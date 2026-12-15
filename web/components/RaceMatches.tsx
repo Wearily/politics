@@ -1,0 +1,116 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { match } from "../lib/match";
+import type { Match, Positions } from "../lib/match";
+import { IMPORTANT, coreQuestions, replay } from "../lib/quiz";
+import type { Bank } from "../lib/quiz";
+import { load } from "../lib/store";
+
+type Person = { id: number; name: string; party_name: string; positions: Positions };
+type Row = { person: Person; result: Match };
+type State =
+  | { kind: "loading" }
+  | { kind: "no_positions" }
+  | { kind: "no_quiz" }
+  | { kind: "matches"; rows: Row[]; bank: Bank };
+
+const percent = (share: number) => `${Math.round(share * 100)}%`;
+
+export function RaceMatches({ raceId }: { raceId: string }) {
+  const [state, setState] = useState<State>({ kind: "loading" });
+
+  useEffect(() => {
+    Promise.all([
+      fetch("/data/bank.json").then((r) => r.json()),
+      fetch(`/data/race/${raceId}.json`).then((r) => r.json()),
+    ]).then(([bank, race]: [Bank, { candidates: Person[] }]) => {
+      const scored = race.candidates.filter((person) => Object.keys(person.positions ?? {}).length > 0);
+      if (scored.length === 0) return setState({ kind: "no_positions" });
+      const saved = load(bank.version);
+      if (saved.answers.length < coreQuestions(bank).length) return setState({ kind: "no_quiz" });
+      const importance = Object.fromEntries(saved.important.map((topic) => [topic, IMPORTANT]));
+      const profile = replay(bank, saved.answers, importance);
+      const rows = scored.map((person) => ({ person, result: match(profile, person.positions, bank) }));
+      // Candidates with a number first, closest at the top; the rest keep their order.
+      rows.sort((x, y) => (y.result.score ?? -1) - (x.result.score ?? -1));
+      setState({ kind: "matches", rows, bank });
+    }).catch(() => setState({ kind: "no_positions" }));
+  }, [raceId]);
+
+  if (state.kind === "loading") return <div className="notice" aria-busy="true"><h3>How you match</h3></div>;
+  if (state.kind === "no_positions") {
+    return (
+      <div className="notice">
+        <h3>How you match</h3>
+        <p className="soft small">Not available yet. Candidates’ positions are still being worked out.</p>
+        <p className="small" style={{ marginTop: "0.4rem" }}><Link href="/quiz">Take the quiz now</Link> so your side is ready.</p>
+      </div>
+    );
+  }
+  if (state.kind === "no_quiz") {
+    return (
+      <div className="notice">
+        <h3>How you match</h3>
+        <p className="soft small">Answer 13 questions to see who in this race is closest to you.</p>
+        <div className="actions" style={{ margin: "0.75rem 0 0" }}><Link className="primary" href={`/quiz?race=${raceId}`}>See how you match</Link></div>
+      </div>
+    );
+  }
+  return (
+    <section className="matches">
+      <h2 className="sub">How you match</h2>
+      <ol>
+        {state.rows.map(({ person, result }) => (
+          <li key={person.id}>
+            <details>
+              <summary>
+                <span className="score">{result.score === null ? "–" : percent(result.score)}</span>
+                <span>
+                  <Link className="matchname" href={`/candidate/${person.id}`}>{person.name}</Link>
+                  <span className="soft small matchnote">
+                    {person.party_name} · {result.score === null ? "Not enough information to compare"
+                      : result.limited ? "Limited information" : basis(result)}
+                  </span>
+                  <span className="topicrow" aria-hidden="true">
+                    {state.bank.topics.map((topic) => <Square key={topic.id} score={result.topics[topic.id].score} />)}
+                  </span>
+                </span>
+              </summary>
+              <ul className="topiclist">
+                {state.bank.topics.map((topic) => {
+                  const score = result.topics[topic.id].score;
+                  return (
+                    <li key={topic.id}>
+                      <Square score={score} />
+                      <span>{topic.name}</span>
+                      <span className="soft">{score === null ? "No position found" : percent(score)}</span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </details>
+          </li>
+        ))}
+      </ol>
+      <p className="soft small">Agreement on the issues you answered, counted more where you said it matters. Tap a candidate for topics.</p>
+      <div className="actions"><Link className="secondary" href={`/quiz?race=${raceId}`}>Sharpen for this race</Link></div>
+    </section>
+  );
+}
+
+function basis(result: Match): string {
+  if (result.usedStated === 0) return "Based on their record";
+  if (result.usedRecord === 0) return "Based on what they say";
+  return "Based on their record and what they say";
+}
+
+// Closeness on one topic: the square fills from the bottom. Empty outline = no position found.
+function Square({ score }: { score: number | null }) {
+  return (
+    <i className={`sq${score === null ? " none" : ""}`}>
+      {score !== null && <b style={{ height: `${Math.round(score * 100)}%` }} />}
+    </i>
+  );
+}

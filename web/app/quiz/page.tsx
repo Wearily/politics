@@ -3,22 +3,14 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { IMPORTANT, axisEstimate, coreQuestions, nextQuestion, replay } from "../../lib/quiz";
 import type { Answer, Bank, Question } from "../../lib/quiz";
+import { candidateSpread } from "../../lib/match";
+import type { Positions } from "../../lib/match";
+import { fresh, load, save } from "../../lib/store";
+import type { Saved } from "../../lib/store";
 import { ProfileView } from "./profile";
 
-const STORE = "poltics.quiz.v1";
 const DEEPER_TARGET = 25;      // the "about 25 more" the profile screen promises
-
-type Saved = {
-  bankVersion: number;
-  answers: [string, Answer][];
-  important: string[];
-  importanceDone: boolean;
-  flips: Record<string, boolean>;   // question id -> statement B shown first
-  view: "quiz" | "profile";
-};
-
-const fresh = (bankVersion: number): Saved =>
-  ({ bankVersion, answers: [], important: [], importanceDone: false, flips: {}, view: "quiz" });
+const RACE_QUESTIONS = 6;      // a race quiz is short
 
 // From the first statement shown to the second.
 const STEPS: { label: string; dot: string }[] = [
@@ -35,13 +27,20 @@ export default function QuizPage() {
   const [saved, setSaved] = useState<Saved | null>(null);
   const [failed, setFailed] = useState(false);
 
+  // A race quiz: /quiz?race=tx asks only about what separates that race's candidates.
+  const [race, setRace] = useState<{ id: string; spread: Record<string, number>; start: number } | null>(null);
+
   useEffect(() => {
-    fetch("/data/bank.json").then((r) => r.json()).then((loaded: Bank) => {
-      let state = fresh(loaded.version);
-      try {
-        const stored = JSON.parse(localStorage.getItem(STORE) ?? "null") as Saved | null;
-        if (stored && stored.bankVersion === loaded.version) state = stored;
-      } catch { /* unreadable storage: start over */ }
+    const raceId = new URLSearchParams(window.location.search).get("race");
+    fetch("/data/bank.json").then((r) => r.json()).then(async (loaded: Bank) => {
+      const state = load(loaded.version);
+      if (raceId && /^[a-z-]+$/.test(raceId)) {
+        try {
+          const file: { candidates: { positions: Positions }[] } = await fetch(`/data/race/${raceId}.json`).then((r) => r.json());
+          setRace({ id: raceId, spread: candidateSpread(file.candidates.map((c) => c.positions ?? {}), loaded), start: state.answers.length });
+          state.view = "quiz";
+        } catch { /* unknown race: carry on with the base quiz */ }
+      }
       setBank(loaded);
       setSaved(state);
     }).catch(() => setFailed(true));
@@ -51,7 +50,7 @@ export default function QuizPage() {
     setSaved((old) => {
       if (!old) return old;
       const next = change(old);
-      try { localStorage.setItem(STORE, JSON.stringify(next)); } catch { /* private mode */ }
+      save(next);
       return next;
     });
   }, []);
@@ -66,8 +65,17 @@ export default function QuizPage() {
 
   const core = coreQuestions(bank);
   const inCore = saved.answers.length < core.length;
+  const raceAsked = race ? saved.answers.length - Math.max(race.start, core.length) : 0;
   const question: Question | null = inCore ? core[saved.answers.length]
-    : saved.importanceDone && saved.view === "quiz" ? nextQuestion(profile, bank) : null;
+    : !saved.importanceDone || saved.view !== "quiz" ? null
+    : race ? (raceAsked < RACE_QUESTIONS ? nextQuestion(profile, bank, 0.02, race.spread) : null)
+    : nextQuestion(profile, bank);
+
+  // In a race quiz, the race page is where you land once the questions run out.
+  if (race && !inCore && saved.importanceDone && !question) {
+    window.location.replace(`/race/${race.id}`);
+    return <main className="page" aria-busy="true" />;
+  }
 
   const answer = (question: Question, value: Answer) =>
     update((old) => ({ ...old, answers: [...old.answers, [question.id, value]] }));
@@ -81,11 +89,13 @@ export default function QuizPage() {
         question={question}
         topic={bank.topics.find((t) => t.id === question.topic)?.name ?? ""}
         flipped={flipFor(question.id, saved, update)}
-        count={inCore ? `${saved.answers.length + 1} of ${core.length}` : `${deeper + 1} of about ${Math.max(DEEPER_TARGET, deeper + 1)}`}
-        progress={inCore ? saved.answers.length / core.length : Math.min(1, deeper / DEEPER_TARGET)}
+        count={inCore ? `${saved.answers.length + 1} of ${core.length}`
+          : race ? `${raceAsked + 1} of up to ${RACE_QUESTIONS}` : `${deeper + 1} of about ${Math.max(DEEPER_TARGET, deeper + 1)}`}
+        progress={inCore ? saved.answers.length / core.length : race ? raceAsked / RACE_QUESTIONS : Math.min(1, deeper / DEEPER_TARGET)}
         onAnswer={(value) => answer(question, value)}
         onBack={saved.answers.length > 0 ? back : undefined}
-        onStop={inCore ? undefined : () => update((old) => ({ ...old, view: "profile" }))}
+        onStop={inCore ? undefined : race ? () => { window.location.href = `/race/${race.id}`; } : () => update((old) => ({ ...old, view: "profile" }))}
+        stopLabel={race ? "Back to the race" : "See my profile"}
       />
     );
   }
@@ -105,8 +115,8 @@ export default function QuizPage() {
             );
           })}
         </div>
-        <button className="primary" onClick={() => update((old) => ({ ...old, importanceDone: true, view: "profile" }))}>
-          {saved.important.length ? "See my profile" : "Skip and see my profile"}
+        <button className="primary" onClick={() => update((old) => ({ ...old, importanceDone: true, view: race ? "quiz" : "profile" }))}>
+          {race ? "Continue" : saved.important.length ? "See my profile" : "Skip and see my profile"}
         </button>
         <div className="quizfoot"><button className="textlink" onClick={back}>Back</button></div>
       </main>
@@ -139,7 +149,7 @@ function flipFor(questionId: string, saved: Saved, update: (change: (old: Saved)
 
 function QuestionScreen(props: {
   question: Question; topic: string; flipped: boolean; count: string; progress: number;
-  onAnswer: (value: Answer) => void; onBack?: () => void; onStop?: () => void;
+  onAnswer: (value: Answer) => void; onBack?: () => void; onStop?: () => void; stopLabel?: string;
 }) {
   const { question, flipped, onAnswer } = props;
   const [first] = useState(flipped);          // hold the order steady while this screen is up
@@ -183,7 +193,7 @@ function QuestionScreen(props: {
           <button className="textlink" onClick={() => onAnswer("dont_care")}>Doesn’t matter to me</button>
         </span>
       </div>
-      {props.onStop && <div className="actions"><button className="secondary" onClick={props.onStop}>See my profile</button></div>}
+      {props.onStop && <div className="actions"><button className="secondary" onClick={props.onStop}>{props.stopLabel}</button></div>}
     </main>
   );
 }

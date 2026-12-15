@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { STATE_NAMES, longDate, money, race, races, years } from "../../../lib/data";
 import type { Candidate, Race } from "../../../lib/data";
+import { RaceMatches } from "../../../components/RaceMatches";
 
 export function generateStaticParams() {
   return races().map((item) => ({ id: item.id }));
@@ -39,11 +40,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
       </dl>
       <p className="soft small">{method(data)}{!data.rules.verified && " (Rule not yet checked against the state’s election office.)"}</p>
 
-      <div className="notice">
-        <h3>How you match</h3>
-        <p className="soft small">Not available yet. Candidates’ positions are still being worked out.</p>
-        <p className="small" style={{ marginTop: "0.4rem" }}><Link href="/quiz">Take the quiz now</Link> so your side is ready.</p>
-      </div>
+      <RaceMatches raceId={data.id} />
 
       <h2 className="sub">{data.candidates.length} candidates</h2>
       <ul className="cards">{first.map((person) => <Card key={person.id} person={person} />)}</ul>

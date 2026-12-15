@@ -15,7 +15,7 @@ const NOISE_SHARP = 0.25;
 const NOISE_BROAD = 0.35;
 const ASSUMED_LINK = 0.3;
 export const IMPORTANT = 3.0;
-const NORMAL = 1.0;
+export const NORMAL = 1.0;
 
 export const ANSWERS = { strong_a: -1.0, a: -0.5, between: 0.0, b: 0.5, strong_b: 1.0 } as const;
 export type Answer = keyof typeof ANSWERS | "not_sure" | "dont_care";
@@ -110,13 +110,17 @@ export function recordAnswer(profile: Profile, question: Question, answer: Answe
 
 // Value of asking a question: the uncertainty it is expected to remove,
 // counting each axis by how much its topic matters to the person.
-function score(profile: Profile, question: Question, topicOf: Map<string, string>): number {
+// With `spread` (how much a race's candidates differ on each axis) it becomes
+// the race-quiz score: an axis the candidates agree on counts for nothing.
+function score(profile: Profile, question: Question, topicOf: Map<string, string>,
+               spread?: Record<string, number>): number {
   const [covH, readingVariance] = gain(profile, question, readingWeights(profile, question));
   let total = 0;
   for (let i = 0; i < profile.order.length; i++) {
     const axisId = profile.order[i];
     if (profile.ignored.has(axisId)) continue;
-    const weight = profile.importance[topicOf.get(axisId)!] ?? NORMAL;
+    let weight = profile.importance[topicOf.get(axisId)!] ?? NORMAL;
+    if (spread) weight *= spread[axisId] ?? 0;
     total += (weight * covH[i] ** 2) / readingVariance;
   }
   return total;
@@ -127,7 +131,8 @@ export function coreQuestions(bank: Bank): Question[] {
 }
 
 // The best unasked non-core question, or null when nothing is worth asking.
-export function nextQuestion(profile: Profile, bank: Bank, minimumScore = 0.02): Question | null {
+export function nextQuestion(profile: Profile, bank: Bank, minimumScore = 0.02,
+                             spread?: Record<string, number>): Question | null {
   const topicOf = new Map(bank.axes.map((axis) => [axis.id, axis.topic]));
   const asked = new Set(profile.asked);
   let best: Question | null = null;
@@ -135,7 +140,7 @@ export function nextQuestion(profile: Profile, bank: Bank, minimumScore = 0.02):
   for (const question of bank.questions) {
     if (question.core || asked.has(question.id)) continue;
     if (Object.keys(question.axes).every((axisId) => profile.ignored.has(axisId))) continue;
-    const value = score(profile, question, topicOf);
+    const value = score(profile, question, topicOf, spread);
     if (value > bestScore) { best = question; bestScore = value; }
   }
   return best !== null && bestScore >= minimumScore ? best : null;

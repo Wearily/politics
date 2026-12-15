@@ -38,3 +38,31 @@ test("an unanswered quiz knows nothing", () => {
   const profile = start(bank);
   for (const axis of bank.axes) assert.equal(axisEstimate(profile, axis.id).certainty, 0);
 });
+
+import { candidateSpread, match } from "./match.ts";
+
+const close = (got: number | null, want: number | null, what: string) =>
+  want === null ? assert.equal(got, null, what) : assert.ok(got !== null && Math.abs(got - want) < 1e-9, what);
+
+test("matches candidates the same way as the Python engine", () => {
+  const profile = replay(bank, answers, example.importance);
+  example.candidates.forEach((candidate: any, i: number) => {
+    const got = match(profile, candidate, bank), want = example.matches[i];
+    close(got.score, want.score, `candidate ${i} score`);
+    close(got.coverage, want.coverage, `candidate ${i} coverage`);
+    assert.equal(got.limited, want.limited);
+    assert.equal(got.usedRecord, want.used_record);
+    assert.equal(got.usedStated, want.used_stated);
+    for (const [topic, expected] of Object.entries<any>(want.topics)) {
+      close(got.topics[topic].score, expected.score, `candidate ${i} ${topic}`);
+      close(got.topics[topic].coverage, expected.coverage, `candidate ${i} ${topic} coverage`);
+    }
+  });
+});
+
+test("the race quiz asks about what separates the candidates", () => {
+  const profile = replay(bank, answers, example.importance);
+  const spread = candidateSpread(example.candidates, bank);
+  for (const [axisId, want] of Object.entries<number>(example.spread)) close(spread[axisId], want, `spread ${axisId}`);
+  assert.equal(nextQuestion(profile, bank, 0.02, spread)?.id ?? null, example.race_question);
+});

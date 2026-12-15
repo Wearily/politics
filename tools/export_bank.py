@@ -13,7 +13,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from engine import bank as bank_module, quiz  # noqa: E402
+from engine import bank as bank_module, match as match_module, quiz  # noqa: E402
 
 BANK_FILE = ROOT / "web" / "public" / "data" / "bank.json"
 EXAMPLE_FILE = ROOT / "web" / "lib" / "quiz.example.json"
@@ -53,7 +53,34 @@ def example() -> dict:
         answer = cycle[(i * 2 + 1) % len(cycle)]
         quiz.record_answer(profile, question, answer)
         answers.append([question.id, answer])
+    # Three made-up candidates with patchy data, to check matching and the race quiz.
+    candidates = []
+    for c in range(3):
+        data = {}
+        for i, axis in enumerate(profile.order):
+            entry = {}
+            if (i + c) % 3 != 0:
+                entry["record"] = [round(((i * 7 + c * 5) % 9 - 4) / 4, 2), round(0.3 + ((i + c) % 5) * 0.15, 2)]
+            if (i + 2 * c) % 4 == 0:
+                entry["stated"] = [round(((i * 3 + c * 11) % 9 - 4) / 4, 2), 0.6]
+            if c == 2 and i > 8:
+                entry = {}                      # a candidate with very little known
+            if entry:
+                data[axis] = entry
+        candidates.append(data)
+    as_engine = [{axis: {kind: tuple(pair) for kind, pair in entry.items()} for axis, entry in c.items()}
+                 for c in candidates]
+    matches = []
+    for data in as_engine:
+        m = match_module.match(profile, data, bank)
+        matches.append({"score": m.score, "coverage": m.coverage, "limited": m.limited,
+                        "used_record": m.used_record, "used_stated": m.used_stated,
+                        "topics": {t: {"score": tm.score, "coverage": tm.coverage} for t, tm in m.topics.items()}})
+    spread = match_module.candidate_spread(as_engine, bank)
+    race_question = quiz.next_question(profile, bank, spread)
     return {
+        "candidates": candidates, "matches": matches, "spread": spread,
+        "race_question": race_question.id if race_question else None,
         "core_count": len(quiz.core_questions(bank)),
         "importance": importance,
         "answers": answers,

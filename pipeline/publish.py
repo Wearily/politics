@@ -42,6 +42,16 @@ def last_office(conn: psycopg.Connection, person_id: int, today) -> dict | None:
             "from": first.year, "to": _left(row[3], today)}
 
 
+def positions(conn: psycopg.Connection, person_id: int) -> dict:
+    """axis id -> {"record": [value, confidence], "stated": [...]}, the shape
+    the matching code takes. Empty until the scoring stages have run."""
+    found: dict[str, dict] = {}
+    for axis_id, kind, value, confidence in conn.execute(
+            "select axis_id, kind, value, confidence from position where person_id = %s", (person_id,)):
+        found.setdefault(axis_id, {})[kind] = [round(float(value), 3), round(float(confidence), 3)]
+    return found
+
+
 def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     (race_id, state, special, name, primary_type, primary_method, general_method,
      primary_runoff, general_runoff, verified) = race
@@ -72,6 +82,7 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
             "raised": round(float(receipts)) if receipts is not None else None,
             "office": last_office(conn, person_id, today),
             "votes_on_record": votes.get(person_id, 0),
+            "positions": positions(conn, person_id),
         })
     return {
         "id": slug(state, special), "state": state, "name": name, "special": special,
@@ -162,7 +173,7 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today) ->
     return {**{k: person[k] for k in ("id", "name", "party", "party_name", "incumbent", "photo", "website", "raised")},
             "race": {"id": race["id"], "state": race["state"], "special": race["special"]},
             "offices": offices, "record": record,
-            "positions": None}          # filled in once bills are labelled
+            "positions": person["positions"]}
 
 
 def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:

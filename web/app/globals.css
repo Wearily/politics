@@ -146,3 +146,19 @@ details[open] .votetitle { display: block; }
 .votemeta { display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; align-items: center; margin-top: 0.15rem; }
 .context { padding: 0 0 1rem 2.35rem; display: grid; gap: 0.45rem; }
 .links { display: flex; gap: 1.25rem; }
+
+/* Matches */
+.matches ol { list-style: none; margin: 0; padding: 0; }
+.matches ol > li { border-bottom: 1px solid var(--line); }
+.matches summary { display: flex; gap: 0.9rem; align-items: flex-start; padding: 0.9rem 0; cursor: pointer; list-style: none; }
+.matches summary::-webkit-details-marker { display: none; }
+.score { flex: none; width: 4.2rem; font: 500 2rem/1 var(--serif); font-variant-numeric: tabular-nums; }
+.matchname { display: block; font: 500 1.2rem/1.2 var(--serif); text-decoration: none; }
+.matchnote { display: block; margin: 0.1rem 0 0.45rem; }
+.topicrow { display: flex; gap: 3px; }
+/* Closeness is shown by how full the square is, so it never depends on colour. */
+.sq { position: relative; flex: none; width: 0.95rem; height: 0.95rem; border: 1.5px solid var(--ink); border-radius: 2px; overflow: hidden; }
+.sq b { position: absolute; left: 0; right: 0; bottom: 0; background: var(--ink); }
+.sq.none { border-style: dashed; border-color: #a8a398; }
+.topiclist { list-style: none; margin: 0; padding: 0 0 1rem 5.1rem; display: grid; gap: 0.4rem; font-size: 0.875rem; }
+.topiclist li { display: grid; grid-template-columns: auto 1fr auto; gap: 0.6rem; align-items: center; }
