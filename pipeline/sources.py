@@ -1,0 +1,92 @@
+"""Download and parse the outside files the roster is built from.
+
+Downloads are cached under .cache/ so re-runs do not refetch.
+"""
+
+import io
+import zipfile
+from dataclasses import dataclass
+from datetime import date, datetime
+from pathlib import Path
+
+import requests
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+CACHE = ROOT / ".cache"
+
+# The FEC publishes its bulk files from this bucket (linked from fec.gov).
+FEC_BULK = "https://cg-519a459a-0ea3-42c2-b7bc-fa1143481f74.s3-us-gov-west-1.amazonaws.com/bulk-downloads"
+LEGISLATORS = "https://raw.githubusercontent.com/unitedstates/congress-legislators/main"
+
+INCUMBENCY = {"I": "incumbent", "C": "challenger", "O": "open_seat"}
+
+
+def fetch(url: str, name: str, refresh: bool = False) -> Path:
+    CACHE.mkdir(exist_ok=True)
+    path = CACHE / name
+    if refresh or not path.exists():
+        response = requests.get(url, timeout=120)
+        response.raise_for_status()
+        path.write_bytes(response.content)
+    return path
+
+
+def _zip_lines(path: Path) -> list[list[str]]:
+    with zipfile.ZipFile(path) as archive:
+        raw = archive.read(archive.namelist()[0])
+    text = io.StringIO(raw.decode("latin-1"))
+    return [line.rstrip("\n").split("|") for line in text if line.strip()]
+
+
+@dataclass
+class FecCandidate:
+    fec_id: str
+    name: str
+    party: str
+    state: str
+    incumbency: str | None
+    receipts: float | None = None
+    disbursements: float | None = None
+    finance_as_of: date | None = None
+
+
+def fec_senate_candidates(cycle: int, refresh: bool = False) -> list[FecCandidate]:
+    """Everyone registered with the FEC for a Senate seat in this cycle, with
+    their campaign's money totals where the FEC has a summary."""
+    yy = str(cycle)[-2:]
+    master = _zip_lines(fetch(f"{FEC_BULK}/{cycle}/cn{yy}.zip", f"cn{yy}.zip", refresh))
+    summary = _zip_lines(fetch(f"{FEC_BULK}/{cycle}/weball{yy}.zip", f"weball{yy}.zip", refresh))
+
+    money = {}
+    for row in summary:
+        as_of = datetime.strptime(row[27], "%m/%d/%Y").date() if row[27] else None
+        money[row[0]] = (float(row[5] or 0), float(row[7] or 0), as_of)
+
+    candidates = []
+    for row in master:
+        fec_id, name, party, year, state, office = row[0], row[1], row[2], row[3], row[4], row[5]
+        if office != "S" or year != str(cycle):
+            continue
+        receipts, disbursements, as_of = money.get(fec_id, (None, None, None))
+        candidates.append(FecCandidate(
+            fec_id=fec_id, name=name, party=party or None, state=state,
+            incumbency=INCUMBENCY.get(row[7]),
+            receipts=receipts, disbursements=disbursements, finance_as_of=as_of,
+        ))
+    return candidates
+
+
+def legislators(refresh: bool = False) -> list[dict]:
+    """Every current and former member of Congress, from the
+    unitedstates/congress-legislators project."""
+    loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+    people = []
+    for name in ("legislators-current.yaml", "legislators-historical.yaml"):
+        path = fetch(f"{LEGISLATORS}/{name}", name, refresh)
+        people.extend(yaml.load(path.read_text(), Loader=loader))
+    return people
+
+
+def race_file(cycle: int) -> dict:
+    return yaml.safe_load((ROOT / f"data/senate_{cycle}.yaml").read_text())

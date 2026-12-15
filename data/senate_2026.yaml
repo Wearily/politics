@@ -1,0 +1,55 @@
+# The 2026 US Senate races and the rules each state uses.
+#
+# NOT YET VERIFIED. The seat list and rules below were written from general
+# knowledge and need checking against each state's election office before they
+# are relied on. Primary and runoff dates are deliberately absent: they will be
+# loaded from an official calendar, not typed in.
+#
+# Defaults apply unless a race overrides them.
+cycle: 2026
+office: us_senate
+general_date: 2026-11-03
+
+defaults:
+  seat_class: 2
+  special: false
+  primary_type: partisan          # partisan | top_two | top_four
+  primary_method: plurality       # plurality | majority_runoff | ranked_choice
+  general_method: plurality
+
+races:
+  - {state: AL, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AK, primary_type: top_four, general_method: ranked_choice}
+  - {state: AR, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: CO}
+  - {state: DE}
+  - {state: FL, special: true, seat_class: 3}
+  - {state: GA, primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: ID}
+  - {state: IL}
+  - {state: IA}
+  - {state: KS}
+  - {state: KY}
+  - {state: LA, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: ME, primary_method: ranked_choice, general_method: ranked_choice}
+  - {state: MA}
+  - {state: MI}
+  - {state: MN}
+  - {state: MS, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: MT}
+  - {state: NE}
+  - {state: NH}
+  - {state: NJ}
+  - {state: NM}
+  - {state: NC, primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: OH, special: true, seat_class: 3}
+  - {state: OK, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: OR}
+  - {state: RI}
+  - {state: SC, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SD, primary_method: majority_runoff, primary_runoff_threshold: 0.35}
+  - {state: TN}
+  - {state: TX, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: VA}
+  - {state: WV}
+  - {state: WY}

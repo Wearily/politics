@@ -81,14 +81,35 @@ code that produced each row.
 
 ### A. Roster
 
-1. Pull every 2026 Senate candidate from the FEC API.
-2. Keep those who appeared on a ballot, using state results.
-3. Build contests per state from the election calendar and each state's rules.
-4. **Match identities** across FEC, Bioguide, Wikidata and Open States: exact
-   name and state first, then fuzzy name match, then a model tie-break on bio
-   facts. Anything below a confidence bar goes to review. A wrong match here
+Built (`python -m pipeline roster`):
+
+1. Create each race and its contests from `data/senate_2026.yaml`, which also
+   holds each state's rules (runoff thresholds, top-four, ranked choice).
+2. Load every 2026 Senate filer in those states from the FEC's bulk candidate
+   file, with money raised and spent from the FEC's summary file. A filer who
+   has raised or spent $5,000, the FEC's own bar for being a candidate, is
+   marked active.
+3. **Match identities.** Filers whose FEC id appears in the
+   congress-legislators data are matched exactly and receive their other
+   identifiers and every term they have served. A filer whose name and state
+   fit someone who served, but whose FEC id is new, becomes a suggestion in
+   the review queue and is never matched automatically. A wrong match here
    attaches one person's votes to another, so this is the one stage where
    review is required rather than sampled.
+4. Filers in the same race with the same name are flagged as possible
+   duplicates for review.
+
+Not built yet:
+
+- **Who was on a ballot.** Filing with the FEC is not the same as appearing on
+  a ballot. Confirming that, and attaching each person to the contests they
+  ran in with their results, needs state results data.
+- **Primary and runoff dates**, from an official calendar.
+- **Identifiers for people who never served in Congress** (Wikidata, Open
+  States), which is also where photos and everyday names ("Ken", not "Warren
+  Kenneth") come from.
+- Name suggestions miss nicknames the source does not list ("Michael" filed,
+  "Mike" served).
 
 ### B. Collect
 
