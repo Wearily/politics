@@ -7,6 +7,8 @@
     python -m pipeline enrich            names, photos, websites; confirm identities
     python -m pipeline votes             load roll calls and votes for rostered members
     python -m pipeline bills             load bill titles, summaries and sponsors
+    python -m pipeline label-bills       AI: what each bill means for each axis (costs money)
+    python -m pipeline score-record      labelled votes and sponsorships -> record positions
 
     python -m pipeline review list [--kind identity_match]
     python -m pipeline review approve ID [--note "why"]
@@ -16,7 +18,7 @@
 import argparse
 import json
 
-from . import bills, db, election_calendar, enrich, review, roster, taxonomy, votes
+from . import bills, db, label_bills, score_record, election_calendar, enrich, review, roster, taxonomy, votes
 
 
 def main() -> None:
@@ -35,6 +37,10 @@ def main() -> None:
         cmd.add_argument("--since-congress", type=int, default=113,
                          help="earliest Congress to load (113 began in 2013)")
         cmd.add_argument("--refresh", action="store_true", help="download source files again")
+    label_cmd = commands.add_parser("label-bills")
+    label_cmd.add_argument("--limit", type=int, default=10,
+                           help="how many bills to label this run (each costs two model calls)")
+    commands.add_parser("score-record")
     review_cmd = commands.add_parser("review")
     review_cmd.add_argument("action", choices=("list", "approve", "reject"))
     review_cmd.add_argument("id", type=int, nargs="?")
@@ -53,6 +59,10 @@ def main() -> None:
             result = election_calendar.run(conn, cycle=args.cycle, refresh=args.refresh)
         elif args.command == "enrich":
             result = enrich.run(conn, refresh=args.refresh)
+        elif args.command == "label-bills":
+            result = label_bills.run(conn, limit=args.limit)
+        elif args.command == "score-record":
+            result = score_record.run(conn)
         elif args.command == "review":
             if args.action == "list":
                 result = review.list_open(conn, args.kind)

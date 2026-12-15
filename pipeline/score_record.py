@@ -1,0 +1,114 @@
+"""Stages E-G for the record: labelled bills + votes and sponsorships ->
+evidence -> record positions.
+
+Rebuilds all record evidence and positions from scratch each run, which is
+cheap and keeps them an exact function of the labels and votes.
+
+Only labels both labelling runs agreed on are used, only from focused bills,
+and each counts in proportion to how central its provision is to the bill.
+A no vote is read as opposition at reduced weight until the stage that looks
+for the person's own explanation exists.
+"""
+
+import json
+from collections import defaultdict
+from datetime import date
+
+import psycopg
+
+from engine.aggregate import Evidence, aggregate
+
+EXTRACTOR_VERSION = "record-1"
+ROLE_WEIGHT = {"main_purpose": 1.0, "major_part": 0.5, "rider": 0.1}
+ACTION_WEIGHT = {"sponsorship": 1.5, "cosponsorship": 1.2, "yea": 1.0, "nay": 0.6}
+VOTE_TYPE_WEIGHT = {"passage": 1.0, "cloture": 0.5}
+BROKE_WITH_PARTY_BONUS = 1.5          # a vote against one's own party says more
+
+
+def vote_evidence(vote: str, value: float, role: str, vote_type: str,
+                  broke_with_party: bool | None) -> tuple[float, float, str] | None:
+    """(value, weight, reading) for one vote on one labelled provision, or
+    None when the vote says nothing (absent, present, unscored vote type)."""
+    if vote not in ("yea", "nay") or vote_type not in VOTE_TYPE_WEIGHT:
+        return None
+    weight = ROLE_WEIGHT[role] * VOTE_TYPE_WEIGHT[vote_type] * ACTION_WEIGHT[vote]
+    if broke_with_party:
+        weight *= BROKE_WITH_PARTY_BONUS
+    if vote == "yea":
+        return value, weight, "supported"
+    return -value, weight, "default"
+
+
+def run(conn: psycopg.Connection, today: date | None = None) -> dict:
+    today = today or date.today()
+    axis_version = conn.execute("select max(version) from axis").fetchone()[0]
+    conn.execute("delete from evidence where kind = 'record'")
+    conn.execute("delete from position where kind = 'record'")
+
+    labels = conn.execute(
+        """
+        select b.id, bp.role, l.axis_id, l.value, l.confidence
+        from provision_axis_label l
+        join bill_provision bp on bp.id = l.provision_id
+        join bill b on b.id = bp.bill_id
+        where l.runs_agree and b.label_kind = 'focused'
+        """).fetchall()
+    by_bill = defaultdict(list)
+    for bill_id, role, axis_id, value, confidence in labels:
+        by_bill[bill_id].append((role, axis_id, float(value), float(confidence)))
+    if not by_bill:
+        conn.commit()
+        return {"labelled_bills": 0, "evidence": 0, "positions": 0}
+    bill_ids = list(by_bill)
+
+    rows = []
+    votes = conn.execute(
+        """
+        select v.person_id, rc.id, rc.bill_id, v.vote, rc.vote_type, v.broke_with_party, rc.held_on
+        from vote_cast v join roll_call rc on rc.id = v.roll_call_id
+        where rc.bill_id = any(%s)
+        """, (bill_ids,)).fetchall()
+    for person_id, roll_call_id, bill_id, vote, vote_type, broke, held_on in votes:
+        for role, axis_id, value, confidence in by_bill[bill_id]:
+            scored = vote_evidence(vote, value, role, vote_type, broke)
+            if scored:
+                rows.append((person_id, axis_id, "vote", roll_call_id, None, scored[0], scored[2],
+                             confidence, scored[1], held_on))
+    sponsors = conn.execute(
+        "select s.person_id, s.bill_id, s.role, b.introduced_on from bill_sponsor s "
+        "join bill b on b.id = s.bill_id where s.bill_id = any(%s) and b.introduced_on is not null",
+        (bill_ids,)).fetchall()
+    for person_id, bill_id, sponsor_role, introduced_on in sponsors:
+        source = "sponsorship" if sponsor_role == "sponsor" else "cosponsorship"
+        for role, axis_id, value, confidence in by_bill[bill_id]:
+            rows.append((person_id, axis_id, source, None, bill_id, value, None, confidence,
+                         ROLE_WEIGHT[role] * ACTION_WEIGHT[source], introduced_on))
+
+    with conn.cursor() as cur:
+        cur.executemany(
+            "insert into evidence (person_id, axis_id, axis_version, kind, source_type, roll_call_id, "
+            "bill_id, value, reading, confidence, type_weight, dated, extractor_version) "
+            "values (%s, %s, %s, 'record', %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+            [(r[0], r[1], axis_version, *r[2:], EXTRACTOR_VERSION) for r in rows])
+
+    grouped = defaultdict(list)
+    for person_id, axis_id, _, _, _, value, _, confidence, weight, dated in rows:
+        grouped[(person_id, axis_id)].append(Evidence(value, confidence, dated, type_weight=weight))
+    positions = 0
+    for (person_id, axis_id), items in grouped.items():
+        position = aggregate(items, "record", today)
+        if position is None:
+            continue
+        positions += 1
+        conn.execute(
+            "insert into position (person_id, axis_id, axis_version, kind, value, confidence, spread, "
+            "evidence_count, is_mixed, shifted_from) values (%s, %s, %s, 'record', %s, %s, %s, %s, %s, %s)",
+            (person_id, axis_id, axis_version, position.value, position.confidence, position.spread,
+             position.evidence_count, position.is_mixed, position.shifted_from))
+
+    summary = {"labelled_bills": len(by_bill), "evidence": len(rows), "positions": positions,
+               "people_with_positions": len({key[0] for key in grouped})}
+    conn.execute("insert into pipeline_run (stage, finished_at, summary) values ('score-record', now(), %s)",
+                 (json.dumps(summary),))
+    conn.commit()
+    return summary

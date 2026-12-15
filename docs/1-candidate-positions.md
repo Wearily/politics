@@ -226,6 +226,23 @@ card: what the bill did (from the official summary), what else was packaged
 with it, the type of vote, the party split, and the person's own explanation
 if there is one. Votes that were shown but not scored say so and say why.
 
+**Built so far** (`python -m pipeline label-bills --limit N`, then
+`python -m pipeline score-record`):
+
+- Layer 1 for bills that had a passage vote and have an official summary. Each
+  bill is read twice with the pole order flipped; only labels where both runs
+  agree are kept, and disagreements go to the review queue. The command prints
+  what the run cost.
+- Layer 2 weights: passage 1.0, cloture 0.5, and 1.5 times for a break from
+  party. Only bills labelled as focused are scored.
+- Evidence rows for sponsorships, cosponsorships, and yes and no votes, then
+  record positions through the aggregation in stage F.
+
+Not built yet: layer 3 (the person's stated reason), amendment votes (the
+summary describes the bill, not the amendment), and the flag for a no vote that
+contradicts the person's own sponsorships. No labelling run has happened yet,
+because it needs an AI model key.
+
 ### F. Aggregate into positions
 
 Built in `engine/aggregate.py`, with gap detection (stage G).

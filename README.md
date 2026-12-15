@@ -41,6 +41,18 @@ python -m pipeline votes && python -m pipeline bills
 ```
 
 ```bash
+python -m pipeline label-bills --limit 10
+```
+
+```bash
+python -m pipeline score-record
+```
+
+`label-bills` calls the Claude API and costs money; it needs
+`ANTHROPIC_API_KEY` set and prints the cost of each run. Start with a small
+`--limit`.
+
+```bash
 python -m pipeline review list
 ```
 
