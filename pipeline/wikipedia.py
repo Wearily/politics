@@ -177,6 +177,16 @@ def classify(box: Box) -> tuple[str, str | None] | None:
     return None
 
 
+def campaign_sites(wikitext: str) -> list[tuple[str, str]]:
+    """(name, address) for each campaign website the page lists at its foot."""
+    start = wikitext.rfind("External links")
+    if start < 0:
+        return []
+    return [(plain(name), url) for url, name in
+            re.findall(r"^\*\s*\[(https?://\S+)\s+([^\]]+)\]", wikitext[start:], re.M)
+            if not re.match(r"https?://[^/]*\.gov(/|$)", url)]          # an office's site is not a campaign's
+
+
 def party_code(text: str | None) -> str | None:
     text = (text or "").lower()
     return next((code for word, code in MAJOR.items() if word in text), None)
@@ -217,7 +227,7 @@ def match_people(lines: list[Line], people: list[tuple], party: str | None = Non
 def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> dict:
     now = datetime.now(timezone.utc)
     report = {"races_with_results": 0, "contests_loaded": 0, "pages_missing": [], "tables_not_placed": [],
-              "unmatched_with_5_percent": [], "candidates_placed": 0}
+              "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0}
     for race_id, state, special in conn.execute(
             "select id, state, is_special from race where cycle = %s and office = 'us_senate' order by state", (cycle,)).fetchall():
         title = page_title(state, special, cycle)
@@ -229,6 +239,13 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
             "select p.id, coalesce(p.first_name, ''), p.last_name, "
             "case when rc.party_code = 'DFL' then 'DEM' else rc.party_code end from race_candidate rc "
             "join person p on p.id = rc.person_id where rc.race_id = %s", (race_id,)).fetchall()
+        sites = campaign_sites(text)
+        site_of = match_people([Line(name, "", 0, False) for name, _ in sites], people)
+        for name, url in sites:
+            if name in site_of:
+                report["campaign_sites"] += conn.execute(
+                    "update person set campaign_website = %s where id = %s and campaign_website is null",
+                    (url, site_of[name])).rowcount
         contests = {(stage, party): (contest_id, held) for contest_id, stage, party, held in conn.execute(
             "select id, stage, party, held_on from contest where race_id = %s", (race_id,))}
         best: dict[tuple, Box] = {}

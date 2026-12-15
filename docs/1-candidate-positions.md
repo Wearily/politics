@@ -130,6 +130,11 @@ Not built yet:
 - **Details for most challengers.** Wikidata knows the FEC id of only about a
   quarter of active candidates. The rest still show their legal name and have
   no photo or website; they need a second source.
+- Second source, built: Wikipedia's page for each race (`pipeline/wikipedia.py`).
+  The name on the ballot becomes the display name (208 people), and the
+  campaign websites listed at the foot of each page are stored (108 people,
+  government sites left out). These are the sites the stated-position stage
+  will read.
 
 ### B. Collect
 

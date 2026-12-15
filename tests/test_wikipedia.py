@@ -79,3 +79,8 @@ def test_ballot_names_that_differ_from_filed_names():
     assert wikipedia.match_people([Line("Buddy Carter", "", 1, False)], people, "REP") == {}
     assert wikipedia.match_people([Line("Buddy Carter", "", 1, False)], people[:4], "REP") == {"Buddy Carter": 2}
     assert wikipedia.match_people([Line("Buddy Carter", "Democratic Party (United States)", 1, False)], people[:4]) == {}
+
+
+def test_campaign_sites_listed_at_the_foot_of_the_page():
+    page = "== External links ==\n'''Official campaign websites'''\n* [https://www.kenpaxton.com/ Ken Paxton (R)]\n* [https://jamestalarico.com/ James Talarico (D)]\n{{nav}}"
+    assert wikipedia.campaign_sites(page) == [("Ken Paxton", "https://www.kenpaxton.com/"), ("James Talarico", "https://jamestalarico.com/")]
