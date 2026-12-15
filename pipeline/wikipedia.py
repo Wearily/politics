@@ -80,8 +80,8 @@ def plain(text: str) -> str:
     text = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", text, flags=re.S)
     text = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", text)
     text = re.sub(r"\{\{[^{}]*\}\}", "", text)
-    text = re.sub(r"\((?:incumbent|write-in|withdrawn)[^)]*\)", "", text, flags=re.I)
-    return re.sub(r"\s+", " ", text.replace("'''", "").replace("''", "")).strip()
+    text = re.sub(r"\([^)]*\)", "", text)              # (incumbent), (withdrew), (write-in)
+    return re.sub(r"\s+", " ", text.replace("'''", "").replace("''", "")).strip(" '")
 
 
 def _fields(template: str) -> dict[str, str]:
@@ -297,5 +297,14 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
             loaded += 1
         report["contests_loaded"] += loaded
         report["races_with_results"] += bool(loaded)
+    # The name on the ballot is the name people know a candidate by.
+    report["names_taken_from_ballot"] = conn.execute(
+        """
+        update person p set display_name = b.ballot_name
+        from (select distinct on (cd.person_id) cd.person_id, cd.ballot_name
+              from candidacy cd join contest c on c.id = cd.contest_id
+              order by cd.person_id, array_position(array['general_runoff', 'general', 'primary_runoff', 'primary'], c.stage)) b
+        where b.person_id = p.id and p.display_name is null and b.ballot_name is not null
+        """).rowcount
     conn.commit()
     return report
