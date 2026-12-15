@@ -127,3 +127,18 @@ def test_answer_shape_is_accepted_by_openai_strict_mode():
     from openai.lib._pydantic import to_strict_json_schema
     schema = to_strict_json_schema(BillLabel)
     assert schema["additionalProperties"] is False and set(schema["required"]) == {"kind", "provisions"}
+
+
+# ---- back test
+
+def test_backtest_agrees_when_positions_follow_the_outside_score():
+    from pipeline.backtest import axis_agreement, correlation, distance_agreement
+    outside = {i: (i - 5) / 5 for i in range(11)}
+    positions = {i: {"tracks": outside[i] * 0.8, "flipped": -outside[i], "flat": 0.2,
+                     "noise": [0.3, -0.9, 0.1, 0.8, -0.2, 0.0, 0.6, -0.7, 0.4, -0.1, 0.2][i],
+                     "a": outside[i], "b": outside[i] / 2} for i in outside}
+    axes = axis_agreement(positions, outside)
+    assert axes["tracks"]["r"] == 1.0 and axes["flipped"]["r"] == -1.0      # direction does not matter
+    assert axes["flat"]["r"] is None and abs(axes["noise"]["r"]) < 0.3
+    assert distance_agreement(positions, outside)["r"] > 0.9
+    assert correlation([1, 2], [1, 2]) is None

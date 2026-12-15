@@ -9,6 +9,7 @@
     python -m pipeline bills             load bill titles, summaries and sponsors
     python -m pipeline label-bills       AI: what each bill means for each axis (costs money)
     python -m pipeline score-record      labelled votes and sponsorships -> record positions
+    python -m pipeline backtest          compare record positions with Voteview's scores
     python -m pipeline publish           write the files the website reads
 
     python -m pipeline review list [--kind identity_match]
@@ -19,7 +20,7 @@
 import argparse
 import json
 
-from . import bills, db, label_bills, publish, score_record, election_calendar, enrich, review, roster, taxonomy, votes
+from . import backtest, bills, db, label_bills, publish, score_record, election_calendar, enrich, review, roster, taxonomy, votes
 
 
 def main() -> None:
@@ -42,6 +43,7 @@ def main() -> None:
     label_cmd.add_argument("--limit", type=int, default=10,
                            help="how many bills to label this run (each costs two model calls)")
     commands.add_parser("score-record")
+    commands.add_parser("backtest")
     commands.add_parser("publish").add_argument("--cycle", type=int, default=2026)
     review_cmd = commands.add_parser("review")
     review_cmd.add_argument("action", choices=("list", "approve", "reject"))
@@ -65,6 +67,8 @@ def main() -> None:
             result = label_bills.run(conn, limit=args.limit)
         elif args.command == "score-record":
             result = score_record.run(conn)
+        elif args.command == "backtest":
+            result = backtest.run(conn)
         elif args.command == "publish":
             result = publish.run(conn, cycle=args.cycle)
         elif args.command == "review":
