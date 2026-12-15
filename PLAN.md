@@ -15,7 +15,7 @@ Every position links to the evidence behind it.
 |---|---|
 | First scope | Back test and proof of concept on all 2026 US Senate races (33 regular seats plus the Ohio and Florida specials), including primaries |
 | Votes vs. stated positions | Show both per topic and flag the gap. Matching uses the record where one exists |
-| Quiz | Adaptive: broad questions first, deeper only on the issues the person cares about |
+| Quiz | A general base quiz that builds a political profile, plus a short separate quiz per race. Adaptive: deeper only on the issues the person cares about |
 | Match display | One overall match % per candidate, weighted by the person's priorities, with a per-topic breakdown |
 | Funding | Free, public data sources only for now. Paid live feeds wait |
 | Stack | Next.js front end, Python pipeline, Postgres with pgvector, Claude API for extraction |
@@ -99,10 +99,12 @@ measured per party in the back test and must be similar before launch.
 - An item bank where each question is a concrete tradeoff tied to one or more
   axes. Questions are worded in both directions so agreeing with everything
   does not lean one way.
-- **Round 1** (about 10-12 questions): one or two broad questions per topic,
-  then the person picks the topics that matter most to them.
-- **Round 2**: deeper questions only on those topics, chosen to reduce
-  uncertainty fastest, stopping when the position is clear.
+- **Base quiz**: the same for everyone and independent of any race. About 12
+  core questions, one per topic, then the person picks the topics that matter
+  most and sees their political profile. An optional deeper part goes further
+  on those topics.
+- **Race quiz**: a short optional follow-up on a race page that asks only
+  about what separates that race's candidates.
 - Answers are a five-point scale plus "not sure" and "don't care".
 - No account is needed to take the quiz and see matches. An account is only
   for saving results. Political beliefs are sensitive, so the default is to

@@ -42,7 +42,7 @@ Each question is tied to one or two axes. Three kinds:
 |---|---|---|
 | Tradeoff pair | "Which is closer to your view?" with two statements | Default. Hardest to word in a leading way, because both sides get a full sentence |
 | Scale | A statement with five answers from strongly disagree to strongly agree | Where a tradeoff reads awkwardly |
-| Importance | Tap topics that matter most | Once, after round 1 |
+| Importance | Tap topics that matter most | Once, after the core questions |
 
 Every question also offers **Not sure** (no effect on the vector) and **Don't
 care** (sets that axis's weight to zero for this person).
