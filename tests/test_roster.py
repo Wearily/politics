@@ -92,3 +92,31 @@ def test_suggestions_see_through_legal_names_and_short_forms_but_not_ancient_mem
 def test_published_race_ids():
     from pipeline.publish import slug
     assert slug("TX", False) == "tx" and slug("OH", True) == "oh-special"
+
+
+def test_money_follows_a_campaign_committee_that_became_a_pac():
+    from datetime import date
+    from pipeline.sources import converted_committee_money
+    links = [["S1", "2026", "2026", "C1", "N", "U", "1"],      # the candidate's own, now a PAC
+             ["S1", "2026", "2026", "C2", "N", "U", "2"],      # linked, but registered to someone else
+             ["S2", "2026", "2024", "C3", "N", "U", "3"]]      # another cycle
+    committee = lambda cid, cand: [cid] + [""] * 13 + [cand]
+    total = lambda cid, got, spent: [cid, "", "N", "U", "Q", got] + ["0"] * 6 + [spent] + ["0"] * 13 + ["11/23/2026"]
+    money = converted_committee_money(
+        links, [committee("C1", "S1"), committee("C2", "S9"), committee("C3", "S2")],
+        [total("C1", "100.5", "90"), total("C2", "5", "5"), total("C3", "7", "7")], 2026)
+    assert money == {"S1": (100.5, 90.0, date(2026, 11, 23))}
+
+
+def test_two_registrations_sharing_a_campaign_are_one_person():
+    from pipeline.roster import build_entries
+    from pipeline.sources import FecCandidate
+    filings = [
+        FecCandidate("S1", "FARIS, MICHAEL", "REP", "KY", "challenger", 61530.0, 60000.0),
+        FecCandidate("S2", "FARIS, MICHAEL JAMES", "REP", "KY", "challenger", 61530.0, 60000.0),
+        FecCandidate("S3", "FARIS, MICHAEL", "REP", "KY", "challenger", 10.0, 0.0),      # different money
+        FecCandidate("S4", "SOLOMON, GAVIN", "REP", "KY", "challenger", 0.0, 0.0),       # no money: no evidence
+        FecCandidate("S5", "SOLOMON, GAVIN", "REP", "KY", "challenger", 0.0, 0.0),
+    ]
+    entries = build_entries(filings, [], {"KY"})
+    assert sorted(sorted(f.fec_id for f in e.filings) for e in entries) == [["S1", "S2"], ["S3"], ["S4"], ["S5"]]

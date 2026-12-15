@@ -112,6 +112,16 @@ Built (`python -m pipeline roster`):
 7. **Review** (`python -m pipeline review list`): remaining suggestions wait
    for a person to approve or reject them.
 
+Two corrections the roster makes on its own, both from FEC files:
+
+- A candidate whose campaign committee was later turned into a PAC drops out
+  of the FEC's candidate money summary. Their totals are taken from that
+  committee instead, when the FEC links it to them and the committee's own
+  registration names them.
+- Two registrations in one race with the same name, party and non-zero money
+  totals share a committee and are merged into one person. Anything short of
+  that stays in the review queue.
+
 Not built yet:
 
 - **Who was on a ballot.** Filing with the FEC is not the same as appearing on

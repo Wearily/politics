@@ -55,6 +55,30 @@ class FecCandidate:
     finance_as_of: date | None = None
 
 
+def converted_committee_money(links: list[list[str]], committees: list[list[str]],
+                              committee_totals: list[list[str]], cycle: int) -> dict[str, tuple]:
+    """Money totals for candidates whose campaign committee no longer counts as
+    one. A candidate who stops running often turns the campaign committee into
+    a PAC; the FEC then drops them from the candidate summary even though the
+    committee raised money for that campaign. A committee counts here only if
+    the FEC links it to the candidate for this cycle and the committee's own
+    registration names that candidate.
+
+    Returns candidate id -> (receipts, disbursements, as-of date)."""
+    names_candidate = {row[0]: row[14] for row in committees}
+    totals = {row[0]: row for row in committee_totals}
+    money: dict[str, tuple] = {}
+    for fec_id, _, election_year, committee_id, *_ in links:
+        row = totals.get(committee_id)
+        if election_year != str(cycle) or row is None or names_candidate.get(committee_id) != fec_id:
+            continue
+        as_of = datetime.strptime(row[26], "%m/%d/%Y").date() if row[26] else None
+        receipts, disbursements, latest = money.get(fec_id, (0.0, 0.0, None))
+        money[fec_id] = (receipts + float(row[5] or 0), disbursements + float(row[12] or 0),
+                         max(filter(None, (latest, as_of)), default=None))
+    return money
+
+
 def fec_senate_candidates(cycle: int, refresh: bool = False) -> list[FecCandidate]:
     """Everyone registered with the FEC for a Senate seat in this cycle, with
     their campaign's money totals where the FEC has a summary."""
@@ -66,6 +90,13 @@ def fec_senate_candidates(cycle: int, refresh: bool = False) -> list[FecCandidat
     for row in summary:
         as_of = datetime.strptime(row[27], "%m/%d/%Y").date() if row[27] else None
         money[row[0]] = (float(row[5] or 0), float(row[7] or 0), as_of)
+
+    converted = converted_committee_money(
+        _zip_lines(fetch(f"{FEC_BULK}/{cycle}/ccl{yy}.zip", f"ccl{yy}.zip", refresh)),
+        _zip_lines(fetch(f"{FEC_BULK}/{cycle}/cm{yy}.zip", f"cm{yy}.zip", refresh)),
+        _zip_lines(fetch(f"{FEC_BULK}/{cycle}/webk{yy}.zip", f"webk{yy}.zip", refresh)), cycle)
+    for fec_id, totals in converted.items():
+        money.setdefault(fec_id, totals)
 
     candidates = []
     for row in master:

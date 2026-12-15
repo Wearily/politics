@@ -76,6 +76,22 @@ def build_entries(fec: list[sources.FecCandidate], legislators: list[dict],
             else (filing.state, "fec", filing.fec_id)
         groups[key].append(filing)
 
+    # Two registrations in one race with the same name, the same party and the
+    # same non-zero money totals share a campaign committee: one person who
+    # registered twice. Anything short of that is left for review.
+    same_campaign: dict[tuple, tuple] = {}
+    for key in list(groups):
+        filing = groups[key][0]
+        if key[1] != "fec" or not filing.receipts:
+            continue
+        name = parse_fec_name(filing.name)
+        signature = (filing.state, match_key(name.first, name.last), filing.party,
+                     filing.receipts, filing.disbursements)
+        if signature in same_campaign:
+            groups[same_campaign[signature]].extend(groups.pop(key))
+        else:
+            same_campaign[signature] = key
+
     entries = []
     for (state, _, _), filings in groups.items():
         person = by_fec.get(filings[0].fec_id)
@@ -278,6 +294,26 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
             (race_ids[entry.state], person_id, lead.party, lead.fec_id, lead.incumbency,
              lead.receipts, lead.disbursements, lead.finance_as_of, entry.is_active),
         )
+
+    # A person merged into another this run no longer stands in the race.
+    stale = conn.execute(
+        "delete from race_candidate where race_id = any(%s) and not person_id = any(%s) returning person_id",
+        (list(race_ids.values()), list(person_ids.values()))).fetchall()
+    conn.execute(
+        "delete from person p where p.id = any(%s) "
+        "and not exists (select 1 from race_candidate rc where rc.person_id = p.id) "
+        "and not exists (select 1 from office_term t where t.person_id = p.id)",
+        ([row[0] for row in stale],))
+
+    # ...and a duplicate question about them has answered itself.
+    conn.execute(
+        """
+        update review_item set status = 'corrected', resolved_at = now(),
+               resolution = '{"note": "merged: the registrations share one campaign committee"}'
+        where kind = 'possible_duplicate' and status = 'open'
+          and (select count(*) from person p
+               where p.id in (select value::bigint from jsonb_array_elements_text(subject->'person_ids'))) < 2
+        """)
 
     duplicates = possible_duplicates(entries)
     for group in duplicates:
