@@ -5,7 +5,7 @@ name: Publish site
 
 on:
   push:
-    branches: [main, claude/zen-mayer-n5rws8]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
