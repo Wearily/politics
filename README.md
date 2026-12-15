@@ -10,7 +10,7 @@ topic. Start with [PLAN.md](PLAN.md); the detailed design is in [docs/](docs/).
 | `data/axes.yaml`, `data/questions.yaml` | The axis list and quiz question bank (draft 1) |
 | `data/senate_2026.yaml` | The 35 Senate races of 2026 and each state's election rules (unverified) |
 | `db/migrations/` | Database schema |
-| `pipeline/` | Data pipeline. So far: migrations, taxonomy load, candidate roster |
+| `pipeline/` | Data pipeline. So far: migrations, taxonomy load, candidate roster, roll-call votes |
 | `tools/check_bank.py` | Checks the axis and question files and rebuilds `docs/4-axes-and-questions.md` |
 | `tests/` | Tests |
 
@@ -36,8 +36,13 @@ python -m pipeline roster
 ```
 
 ```bash
+python -m pipeline votes
+```
+
+```bash
 python -m pytest
 ```
 
 The roster step downloads the FEC's candidate files and the
-congress-legislators data into `.cache/` on first run.
+congress-legislators data into `.cache/` on first run. The votes step
+downloads Voteview's files (about 250 MB) and needs the roster to have run.

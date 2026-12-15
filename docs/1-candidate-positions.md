@@ -113,8 +113,13 @@ Not built yet:
 
 ### B. Collect
 
-- **Federal votes**: Senate roll-call XML and House clerk XML for every term
-  the person served.
+- **Federal votes** (built: `python -m pipeline votes`): every House and
+  Senate roll call since 2013 from Voteview, for each chamber and Congress in
+  which a rostered person served. Stored per roll call: the question, its
+  type, totals, the split by party and a link to the official Senate or House
+  page. Stored per person: how they voted and whether they broke with their
+  party. Voteview's ideology scores are kept alongside as an outside check.
+  Still needed from Congress.gov: bill titles, summaries and sponsors.
 - **Sponsorships**: bills a person sponsored or cosponsored. This is a cleaner
   signal than votes, because nobody cosponsors a bill by accident.
 - **State votes**: Open States for candidates who were state legislators.
