@@ -6,18 +6,33 @@ to go deeper.
 
 ## 2.1 Onboarding flow
 
+There are two quizzes with different jobs.
+
+- **The base quiz** builds the person's political profile. It is the same for
+  everyone, has nothing to do with any race, and is the centre of onboarding.
+- **A race quiz** is a short optional follow-up on one race's page. It asks
+  only about what separates the candidates in that race.
+
+Both write to the same belief vector, so a race quiz also sharpens the profile.
+
+Flow:
+
 1. **Landing.** One line of explanation and one button.
-2. **Where do you vote?** State only. A Senate race needs nothing more. (House
+2. **Base quiz, core.** About 12 questions, one per screen.
+3. **What matters to you?** Tap the topics you care about most.
+4. **Your profile.** The person's political profile (section 2.5). No sign-up
+   wall.
+5. **Go deeper (optional).** The rest of the base quiz, about 25 more
+   questions, with the profile updating as they go.
+6. **Where do you vote?** State only. A Senate race needs nothing more. (House
    races would later need an address to find the district.)
-3. **Round 1.** About 12 questions, one per screen.
-4. **What matters to you?** Tap the topics you care about most.
-5. **Results.** The person's race page with matches filled in. This appears
-   straight after step 4. No sign-up wall.
-6. **Sharpen it (optional).** More questions, each one updating the match live.
-7. **Save (optional).** Email link sign-in. Nothing else is asked for.
+7. **Race page** with matches filled in, and a "sharpen for this race" button
+   that opens the race quiz.
+8. **Save (optional).** Email link sign-in. Nothing else is asked for.
 
 A person arriving on a race page first sees it without matches and a "see how
-you match" button that drops them into step 3.
+you match" button that starts the base quiz at step 2 and returns them to that
+race afterwards.
 
 ## 2.2 Question bank
 
@@ -71,28 +86,61 @@ use.
 
 ## 2.4 Choosing the next question
 
-**Round 1** is nearly fixed: the single broadest question for each topic, in
-random order. Everyone sees roughly the same set, which keeps results
-comparable and makes the bank easy to test.
+**Base quiz, core** is nearly fixed: the single broadest question for each
+topic, in random order. Everyone sees roughly the same set, which keeps
+profiles comparable and makes the bank easy to test.
 
-**Round 2** is adaptive. The next question is the unasked one with the highest
-score:
+**Base quiz, deeper** is adaptive but knows nothing about races. The next
+question is the unasked one with the highest score:
 
 ```
 score = expected drop in variance on its axes
         × the person's importance for that topic
-        × how much the candidates in this race differ on those axes
 ```
 
-The third term matters most. If every candidate in a person's race agrees on
-an axis, asking about it cannot change the ranking, so it is skipped. In a
-primary this automatically steers the quiz toward the few issues that separate
-same-party candidates.
+It goes deepest where the person cares most and where their answers so far
+leave the most doubt. It stops when every axis in the topics they care about
+is reasonably certain, or at about 25 more questions, or when the person stops.
 
-Round 2 stops when the ranking of candidates has not changed over the last few
-questions, or at a cap of about 25 more questions, or when the person stops.
+**Race quiz** is separate, short (5-8 questions) and tied to one contest:
 
-## 2.5 Matching
+```
+score = expected drop in variance on its axes
+        × the person's importance for that topic
+        × how much the candidates in this contest differ on those axes
+```
+
+If every candidate in the contest agrees on an axis, asking about it cannot
+change the ranking, so it is skipped. In a primary this steers toward the few
+issues that separate same-party candidates. Questions the person already
+answered in the base quiz are not repeated. If the bank has no question sharp
+enough for a difference between two candidates, that gap is logged so a
+question can be written for it. The race quiz stops when the ranking of
+candidates has not changed over the last few questions.
+
+## 2.5 The profile
+
+The profile is what the person gets for finishing the base quiz, before any
+candidate is involved. It has to be worth doing on its own, the way a
+political compass is, but with far more than two dimensions behind it.
+
+- **Topic by topic.** For each topic, where the person sits on each axis, in
+  the same anchor wording used for candidates, with how certain the estimate
+  is. This is the real result.
+- **The map.** One picture: the person as a dot among all sitting senators.
+  The 50-60 axes are reduced to the two directions along which senators
+  actually differ most, worked out from the data rather than assumed. Each
+  direction is labelled by the axes that drive it. The map is a summary for
+  orientation; matching never uses it.
+- **Closest and furthest.** The few senators nearest to and furthest from the
+  person overall, as a first taste of matching.
+- **What stands out.** Axes where the person departs from others who are
+  otherwise near them. This is what a two-axis compass cannot show.
+
+No label such as "liberal" or "conservative" is ever assigned. The profile
+shows positions, not a type.
+
+## 2.6 Matching
 
 Inputs: the person's value `u` and certainty `c` per axis, importance `I` per
 topic, and each candidate's value `p` and confidence `q` per axis.
@@ -127,7 +175,7 @@ Decisions inside this:
 - **Primaries.** Same formula. The page sorts axes by how much the candidates
   differ and leads with those.
 
-## 2.6 Where the computation runs
+## 2.7 Where the computation runs
 
 The matching function is small: a few candidates times 60 axes. So candidate
 vectors are sent to the browser and **matching runs on the person's device**.
@@ -138,14 +186,14 @@ This means the site can truthfully say "we don't see your answers", it removes
 most of the privacy risk of holding political beliefs, and it makes the pages
 almost free to serve. The same function also runs in the pipeline for testing.
 
-## 2.7 Accounts
+## 2.8 Accounts
 
 - Email link sign-in only. No password, no profile.
 - Stores the answers, the vector and the topic importances.
 - One button deletes everything.
 - Research sharing is a separate, off-by-default choice.
 
-## 2.8 Refining by chat (later)
+## 2.9 Refining by chat (later)
 
 After the quiz a person can describe a view in their own words. That text goes
 through the **same scorer used for candidates' statements** and comes back as
@@ -153,7 +201,7 @@ proposed changes ("this moves you toward X on asylum rules"). The person
 accepts or rejects each one. Nothing changes silently, and the chat never
 argues a position.
 
-## 2.9 Testing the quiz
+## 2.10 Testing the quiz
 
 - **Made-up voters**: profiles with known vectors answer the quiz by rule; the
   recovered vector must be close and the top match must be the expected one.
@@ -166,9 +214,11 @@ argues a position.
 - **Face validity**: testers rate whether their top match and their per-topic
   results make sense.
 
-## 2.10 Requirements
+## 2.11 Requirements
 
-- A first result within about three minutes and 12 questions.
+- A first profile within about three minutes and 12 questions.
+- The base quiz never depends on a race; a race quiz never repeats a base
+  question.
 - No account needed to see matches.
 - Answers do not leave the device without an explicit choice.
 - The same answers always give the same result.

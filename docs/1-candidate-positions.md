@@ -126,31 +126,68 @@ For each passage:
 
 ### E. Label bills and score record
 
-For each bill that had a substantive vote or a sponsorship:
+A vote is not a yes or no on one idea. Bills bundle things together, and people
+vote against bills they mostly like. So a vote is read in three layers: what
+was in the bill, what kind of vote it was, and why the person says they voted
+that way.
 
-1. Classify the roll call: final passage, amendment, cloture, nomination,
-   procedural. Procedural votes and nominations are dropped in the first
-   version.
-2. The model reads the official summary and returns, for each relevant axis,
-   where a yes vote sits on the scale and how strongly.
+**Layer 1: what was in the bill.** Bills are labelled by provision, not as a
+whole.
+
+1. Split the bill into its main provisions, using the sections of the official
+   summary.
+2. For each provision the model returns the axes it bears on, where a yes sits
+   on each scale, and its **role**: the bill's main purpose, a major part, or
+   a side provision riding along.
 3. **Label twice**, with the pole order flipped the second time. If the two
    runs disagree the bill goes to review and is not used until resolved.
-4. Bills that touch many axes at once (omnibus and large spending packages)
-   are dropped: a vote on them says little about any one issue.
+4. A vote on the bill counts toward an axis in proportion to that provision's
+   role. Main purpose counts fully, a major part counts less, a rider counts
+   almost nothing. A package with no main purpose (an omnibus) produces no
+   scored evidence, but still appears in the person's vote history.
 
-Then each vote or sponsorship becomes an evidence row:
+**Layer 2: what kind of vote it was.** Stored per roll call (`roll_call`
+gains these fields):
+
+| Field | Why it matters |
+|---|---|
+| Type: amendment, final passage, cloture, nomination, procedural | An amendment vote is usually about one thing, so it is the most precise evidence. Procedural votes and nominations are not scored in the first version |
+| What the alternative was | A vote for a narrower substitute reads differently from a vote for the only option |
+| Must-pass or not | Votes on funding deadlines and similar say little about any provision |
+| Split by party, and whether the person broke with their party | A break from party is strong evidence; a party-line vote is ordinary evidence |
+| Outcome and margin | Context for the page |
+
+**Layer 3: the person's stated reason.** Floor statements (Congressional
+Record) and press releases from around the vote date are searched for an
+explanation of that vote. If one is found, with a verified quote, it sets the
+**reading** of the vote:
+
+| Reading | Counts toward the axis? |
+|---|---|
+| Supported it | Yes, on the bill's side |
+| Opposed it on substance | Yes, on the opposite side |
+| Opposed it as not going far enough | Yes, on the bill's side and beyond |
+| Opposed it over an unrelated provision | No. Shown, not scored |
+| Opposed it over process or cost | No. Shown, not scored |
+| No explanation found | Default reading from layers 1 and 2, at reduced weight for a no |
+
+Each vote or sponsorship then becomes an evidence row:
 
 | Action | Evidence |
 |---|---|
-| Sponsored | Bill's value, full weight |
-| Cosponsored | Bill's value, high weight |
-| Voted yes | Bill's value, normal weight |
-| Voted no | Opposite side of the bill's value, reduced weight |
+| Sponsored | Provision values, full weight |
+| Cosponsored | Provision values, high weight |
+| Voted yes | Provision values, weighted by role and vote type |
+| Voted no | According to the reading above |
 | Absent or present | Nothing |
 
-A no vote is weaker evidence because it can mean "this does not go far
-enough". When a no vote contradicts the same person's sponsorships on that
-axis, it is flagged rather than averaged in.
+When a no vote with no explanation contradicts the same person's sponsorships
+on that axis, it is flagged for review rather than averaged in.
+
+**What the visitor sees.** Every vote in an evidence list opens a context
+card: what the bill did (from the official summary), what else was packaged
+with it, the type of vote, the party split, and the person's own explanation
+if there is one. Votes that were shown but not scored say so and say why.
 
 ### F. Aggregate into positions
 

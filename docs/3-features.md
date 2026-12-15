@@ -73,8 +73,10 @@ link.
 
 **Goal**: a trustworthy result quickly; depth for those who want it.
 
-One question per screen, large answer buttons, progress shown, back and skip
-always available. Details in document 2.
+Two quizzes: the base quiz that builds the profile, and a short race quiz on
+each race page. One question per screen, large answer buttons, progress shown,
+back and skip always available. The profile screen leads with the map and the
+topic-by-topic view. Details in document 2.
 
 Done when: median time to first result is under three minutes and the tests
 in document 2 pass.
