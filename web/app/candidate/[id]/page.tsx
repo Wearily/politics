@@ -90,19 +90,28 @@ function VoteRow({ vote }: { vote: Vote }) {
         <summary>
           <span className={`mark2 ${yes ? "yes" : "no"}`} aria-hidden="true">{yes ? "✓" : "✕"}</span>
           <span>
-            <span className="votetitle">{vote.title ?? vote.question}</span>
+            <span className="votetitle">{vote.amendment?.purpose ?? vote.title ?? vote.question}</span>
             <span className="soft small votemeta">
               Voted {yes ? "yes" : "no"} · {longDate(vote.date)}
               {vote.broke_with_party && <span className="tag">Broke with party</span>}
+              {vote.amendment?.own && <span className="tag">Their amendment</span>}
             </span>
           </span>
         </summary>
         <div className="context">
           <p className="small"><b>{VOTE_KIND[vote.type] ?? "Vote"}</b>{vote.bill && ` · ${vote.bill}`}{vote.area && ` · ${vote.area}`}</p>
+          {vote.amendment && (
+            <p className="small">
+              <span className="soft">Amendment{vote.amendment.label && ` (${vote.amendment.label})`}: </span>
+              {vote.amendment.purpose ?? "No statement of purpose on file."}
+              {vote.amendment.sponsor && <span className="soft"> Offered by {vote.amendment.sponsor}.</span>}
+            </p>
+          )}
+          {vote.amendment && vote.title && <p className="small"><span className="soft">To the bill: </span>{vote.title}</p>}
+          {vote.type === "amendment" && !vote.amendment && <p className="small soft">What this amendment did is not on file.</p>}
           {vote.summary
-            ? <p className="small"><span className="soft">Official summary: </span>{vote.summary}</p>
+            ? <p className="small"><span className="soft">Official summary{vote.type === "amendment" && " of the whole bill"}: </span>{vote.summary}</p>
             : <p className="small soft">No official summary for this measure.</p>}
-          {vote.type === "amendment" && <p className="small soft">This vote was on an amendment; the summary describes the whole bill, not the amendment.</p>}
           <p className="small">
             <span className="soft">{vote.chamber} result: </span>{vote.result ?? "not recorded"}
             {vote.yeas !== null && vote.nays !== null && `, ${vote.yeas} yes to ${vote.nays} no`}

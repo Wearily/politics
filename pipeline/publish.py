@@ -129,9 +129,11 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> li
         f"""
         select rc.held_on, rc.chamber, rc.question, rc.vote_type, rc.description, rc.result, rc.yeas, rc.nays,
                rc.party_split, rc.source_url, vc.vote, vc.broke_with_party,
-               b.number, b.title, b.summary, b.source_url, b.policy_area
+               b.number, b.title, b.summary, b.source_url, b.policy_area,
+               a.kind, a.number, a.purpose, a.sponsor_name, a.sponsor_person = vc.person_id
         from vote_cast vc join roll_call rc on rc.id = vc.roll_call_id
         left join bill b on b.id = rc.bill_id
+        left join amendment a on a.id = rc.amendment_id
         where vc.person_id = %s and vc.vote in ('yea', 'nay') and rc.vote_type = any(%s)
           {"and vc.broke_with_party" if only_breaks else ""}
         order by rc.held_on desc, rc.number desc limit %s
@@ -145,8 +147,13 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> li
         "title": title or description,
         "summary": summary_excerpt(summary, title),
         "bill_source": bill_source, "area": area,
+        # For an amendment vote: what the amendment itself was for.
+        "amendment": {"label": f"{'S.Amdt.' if a_kind == 'SAMDT' else 'H.Amdt.'} {a_number}",
+                      "purpose": a_purpose, "sponsor": a_sponsor, "own": bool(a_own)} if a_number
+                     else ({"label": None, "purpose": description, "sponsor": None, "own": False}
+                           if vote_type == "amendment" and description and title else None),
     } for (held, chamber, question, vote_type, description, result, yeas, nays, split, source, vote, broke,
-           number, title, summary, bill_source, area) in rows]
+           number, title, summary, bill_source, area, a_kind, a_number, a_purpose, a_sponsor, a_own) in rows]
 
 
 def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today) -> dict:

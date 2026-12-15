@@ -51,7 +51,22 @@ def parse_bill(xml_bytes: bytes) -> dict | None:
         return [item.findtext("bioguideId") for item in bill.findall(path)
                 if item.findtext("bioguideId") and not item.findtext("sponsorshipWithdrawnDate")]
 
+    amendments = []
+    for item in bill.findall("amendments/amendment"):
+        purpose = strip_html(item.findtext("purpose") or item.findtext("description"))
+        votes = {(vote.findtext("chamber"), vote.findtext("sessionNumber"), vote.findtext("rollNumber"))
+                 for vote in item.findall(".//recordedVote")}
+        if not item.findtext("number") or not votes:
+            continue                              # only amendments that got a recorded vote are kept
+        amendments.append({
+            "kind": item.findtext("type"), "number": item.findtext("number"), "purpose": purpose,
+            "sponsor_name": item.findtext("sponsors/item/fullName"),
+            "sponsor_bioguide": item.findtext("sponsors/item/bioguideId"),
+            "votes": sorted(v for v in votes if all(v)),
+        })
+
     return {
+        "amendments": amendments,
         "number": f"{bill_type.lower()}{number}",
         "session": bill.findtext("congress"),
         "title": bill.findtext("title"),
@@ -69,7 +84,7 @@ def load_archive(conn: psycopg.Connection, congress: int, bill_type: str,
                  voted: set[str], people: dict[str, int], refresh: bool) -> dict:
     name = f"BILLSTATUS-{congress}-{bill_type}.zip"
     path = sources.fetch(f"{GOVINFO}/{congress}/{bill_type}/{name}", name, refresh)
-    kept = sponsorships = 0
+    kept = sponsorships = amendment_votes = 0
     with zipfile.ZipFile(path) as archive:
         for member in archive.namelist():
             if not member.endswith(".xml"):
@@ -96,6 +111,24 @@ def load_archive(conn: psycopg.Connection, congress: int, bill_type: str,
                  bill["source_url"], bill["policy_area"], json.dumps(bill["subjects"])),
             ).fetchone()[0]
             kept += 1
+            for item in bill["amendments"]:
+                amendment_id = conn.execute(
+                    """
+                    insert into amendment (bill_id, kind, number, purpose, sponsor_name, sponsor_person)
+                    values (%s, %s, %s, %s, %s, %s)
+                    on conflict (bill_id, kind, number) do update set
+                        purpose = excluded.purpose, sponsor_name = excluded.sponsor_name,
+                        sponsor_person = excluded.sponsor_person
+                    returning id
+                    """,
+                    (bill_id, item["kind"], item["number"], item["purpose"], item["sponsor_name"],
+                     people.get(item["sponsor_bioguide"]))).fetchone()[0]
+                for chamber, session_number, roll_number in item["votes"]:
+                    amendment_votes += conn.execute(
+                        "update roll_call set amendment_id = %s where chamber = %s and session = %s "
+                        "and clerk_session = %s and clerk_number = %s and vote_type = 'amendment'",
+                        (amendment_id, "us_house" if chamber == "House" else "us_senate", bill["session"],
+                         int(session_number), int(roll_number))).rowcount
             for bioguide, role in ours:
                 conn.execute(
                     "insert into bill_sponsor (bill_id, person_id, role) values (%s, %s, %s) "
@@ -103,7 +136,7 @@ def load_archive(conn: psycopg.Connection, congress: int, bill_type: str,
                     (bill_id, people[bioguide], role))
                 sponsorships += 1
     conn.commit()
-    return {"bills": kept, "sponsorships": sponsorships}
+    return {"bills": kept, "sponsorships": sponsorships, "amendment_votes": amendment_votes}
 
 
 def run(conn: psycopg.Connection, since_congress: int = 113, refresh: bool = False) -> dict:
@@ -115,7 +148,7 @@ def run(conn: psycopg.Connection, since_congress: int = 113, refresh: bool = Fal
 
     run_id = conn.execute(
         "insert into pipeline_run (stage) values ('bills') returning id").fetchone()[0]
-    totals = {"archives": 0, "bills": 0, "sponsorships": 0}
+    totals = {"archives": 0, "bills": 0, "sponsorships": 0, "amendment_votes": 0}
     for congress in congresses:
         voted = {row[0] for row in conn.execute(
             "select number from bill where jurisdiction = 'us' and session = %s", (str(congress),))}
@@ -124,6 +157,7 @@ def run(conn: psycopg.Connection, since_congress: int = 113, refresh: bool = Fal
             totals["archives"] += 1
             totals["bills"] += result["bills"]
             totals["sponsorships"] += result["sponsorships"]
+            totals["amendment_votes"] += result["amendment_votes"]
 
     row = conn.execute(
         "select count(*) filter (where b.title is not null), count(*) filter (where b.summary is not null), "

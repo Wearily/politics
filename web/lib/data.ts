@@ -25,6 +25,7 @@ export type Vote = {
   result: string | null; yeas: number | null; nays: number | null;
   split: Record<string, { yea: number; nay: number }> | null; source: string | null;
   bill: string | null; title: string | null; summary: string | null; bill_source: string | null; area: string | null;
+  amendment: { label: string | null; purpose: string | null; sponsor: string | null; own: boolean } | null;
 };
 export type Office = { title: string; state: string; from: number; to: number | null };
 export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_name" | "incumbent" | "photo" | "website" | "raised"> & {
