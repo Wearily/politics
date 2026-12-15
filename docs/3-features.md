@@ -1,0 +1,178 @@
+# 3. Features, one by one
+
+For each feature: what it is for, what it needs from the back end, how simple
+the screen must be, and when it counts as done.
+
+## 3.1 How data reaches the page
+
+Candidate data changes at most daily. So the pipeline **publishes finished
+files** (one per race, one per candidate, one for the axis list, one for the
+question bank) and the site serves them from a CDN. Only two things are live:
+election results, and the question box.
+
+| Data | Served as | Changes |
+|---|---|---|
+| Axis list, question bank | Static file | On a new version |
+| Race with its candidates and their vectors | Static file per race | After each pipeline run |
+| Candidate detail | Static file per candidate | After each pipeline run |
+| Evidence for a candidate and axis | Fetched on demand | After each pipeline run |
+| Results and projections | Small file refreshed every 30-60 seconds | Election night |
+| Saved accounts, shared answers | Database, behind sign-in | On user action |
+| Questions to the AI | Live request | Per question |
+
+This keeps the site fast and cheap, and it means a traffic spike on election
+night hits the CDN instead of the database.
+
+## 3.2 Rules for every screen
+
+- Phone first. Everything works one-handed.
+- No paragraph longer than one sentence on a race or candidate page. Detail
+  sits one tap away.
+- Any number can be opened to show its evidence within two taps.
+- Agreement is never shown in red or blue. Party colours are for party labels
+  only; closeness uses a neutral scale plus a shape or icon so it does not
+  depend on colour.
+- All descriptive text comes from the axis anchors or from quotes. No
+  generated summaries.
+- Missing information is stated ("No voting record", "No position found"), not
+  hidden.
+
+## 3.3 Race page
+
+**Goal**: in ten seconds, see who is running and who is closest to you.
+
+Shows, per candidate: photo, name, party, current or last office, overall
+match with its coverage, a row of topic icons shaded by closeness, gap markers.
+Above the cards: the race, the stage, the date, the method (with a one-line
+explainer for ranked choice or top-four).
+
+Tap a topic to compare all candidates on that topic's axes, with the person's
+own position marked on the same line.
+
+Needs: race file, matching function, quiz state from the browser.
+
+Done when: a tester who has taken the quiz can name their closest candidate
+and one topic where they disagree with them, without scrolling past the first
+screen on a phone.
+
+## 3.4 Candidate page
+
+**Goal**: what this person has done and says, per topic, with proof.
+
+Shows: header facts; for each topic, the record position and stated position
+as two markers on a line, the anchor label for each, gap or mixed or shifted
+flags; "talks about most"; offices held. Tap any marker for the evidence list:
+quote or vote, date, link to source.
+
+Needs: candidate file, evidence on demand.
+
+Done when: every marker opens to at least one evidence item with a working
+link.
+
+## 3.5 Quiz
+
+**Goal**: a trustworthy result quickly; depth for those who want it.
+
+One question per screen, large answer buttons, progress shown, back and skip
+always available. Details in document 2.
+
+Done when: median time to first result is under three minutes and the tests
+in document 2 pass.
+
+## 3.6 Map
+
+**Goal**: see the whole country and jump to a race.
+
+States with a race are tappable and coloured by status: upcoming, in progress,
+projected, final. A list view carries the same information for small screens
+and screen readers.
+
+Needs: a small index file of races with status.
+
+Done when: every 2026 Senate race is reachable in two taps from the home page.
+
+## 3.7 Election night
+
+**Goal**: live counts and who has called it, without the site ever making a
+call itself.
+
+Back end:
+
+- One **adapter** per results source. Each converts its source's format into
+  the same snapshot row: contest, time, area (state or county), candidate,
+  votes, share of expected vote counted.
+- Snapshots are only ever added, never edited. The current state is the latest
+  snapshot; the history is the replay.
+- **Ranked choice** contests store one set of totals per round.
+- **Projections** are rows of outlet, contest, winner, time and source link. A
+  check appears next to an outlet's name only when such a row exists. There is
+  no free feed for these; in the first version they are entered through a
+  small admin form, with the source link required.
+- A race is shown as decided only when a listed outlet has projected it or the
+  state has certified it.
+
+**Replay** is the same system with the clock replaced: stored snapshots are
+released in time order at a chosen speed. This is how the 2026 back test runs
+and how the pages are rehearsed before a real election.
+
+Done when: a full replay of 2026 Senate night runs end to end with correct
+final totals in every race and the map and race pages updating throughout.
+
+## 3.8 Ask a question
+
+**Goal**: answer specific questions from the evidence. Not the main feature.
+
+Back end: the question is embedded, the closest evidence and passages for the
+candidates in view are retrieved, and the model answers using only those, with
+a citation on every claim. If nothing relevant is found the answer is "there
+is nothing on record about that". It does not give opinions, predictions or
+voting advice, and it treats all candidates under the same rules.
+
+Done when: on a test set of questions, every answer's claims trace to cited
+evidence, and questions with no evidence get the "nothing on record" reply.
+
+## 3.9 Review tool (internal)
+
+**Goal**: keep the automated pipeline honest with little effort.
+
+A queue of items to check: uncertain identity matches, bills where the two
+labelling runs disagreed, the random evidence sample, flagged no-votes. Each
+shows the source next to the model's reading with approve, correct or reject.
+Corrections are stored and reused when the pipeline re-runs, and feed the
+per-party accuracy numbers.
+
+Done when: a reviewer can clear 100 items in under an hour.
+
+## 3.10 Corrections
+
+A "something wrong?" link on every evidence item, open to anyone including
+campaigns. Reports go into the review queue. A public change log lists
+corrections made. This is part of being credibly nonpartisan, not an extra.
+
+## 3.11 Goals for the whole system
+
+| Goal | Measure |
+|---|---|
+| Accurate | At least 95% of sampled evidence correct |
+| Even-handed | No meaningful accuracy difference by party; both-sides wording review passed |
+| Traceable | Every number opens to its sources in two taps |
+| Repeatable | Same inputs give same positions and same matches |
+| Private | Answers stay on the device by default |
+| Simple | First result in under three minutes; race page readable in ten seconds |
+| Automated | Human time is review only, about an hour per pipeline run |
+| Cheap | Static pages; model spend only when sources change |
+
+## 3.12 Order of work
+
+Unchanged from the main plan, with one addition at the front:
+
+0. **Axis list and question bank drafts.** Everything depends on them, and
+   they need the most human judgement.
+1. Schema and roster.
+2. Record pipeline, then accuracy test.
+3. Stated pipeline and gap detection.
+4. Matching function and quiz, then tester round.
+5. Race page, candidate page, map.
+6. Primaries.
+7. Election night and replay.
+8. Question box, chat refinement, deal-breakers.

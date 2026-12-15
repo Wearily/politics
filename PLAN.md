@@ -199,3 +199,12 @@ not feel right, the rest does not matter.
 - **Photo rights** for candidates who are not in Congress.
 - **Still undecided**: the name, how it is funded, and whether accounts exist
   at launch.
+
+## Detailed design
+
+- [1. How candidate positions are built](docs/1-candidate-positions.md): axis
+  system, data model, pipeline stages, scoring and aggregation.
+- [2. Quiz, onboarding and matching](docs/2-quiz-and-matching.md): onboarding
+  flow, question bank, adaptive logic, match formula, privacy.
+- [3. Features, one by one](docs/3-features.md): each page and back-end
+  feature with its requirements and finish line.
