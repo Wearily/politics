@@ -44,3 +44,21 @@ def test_names_in_capitals_are_made_readable():
     assert tidy_name("TEXANS FOR A CONSERVATIVE MAJORITY") == "Texans for a Conservative Majority"
     assert tidy_name("LONE STAR RISING PAC") == "Lone Star Rising PAC"
     assert tidy_name("DSCC") == "DSCC"
+
+
+def _donation(committee, kind, state, employer, amount, name="DOE, JANE", memo=""):
+    row = [""] * 21
+    row[0], row[5], row[6], row[7], row[9], row[10], row[11], row[14], row[18] = \
+        committee, kind, "IND", name, state, "78701", employer, amount, memo
+    return row
+
+
+def test_donors_are_counted_by_place_and_employer():
+    owner = {"C1": (1, 7, "TX")}
+    lines = [_donation("C1", "15", "TX", "Acme, Inc.", "1000"), _donation("C1", "15E", "CA", "ACME INC", "500", "ROE, SAM"),
+             _donation("C1", "15", "TX", "RETIRED", "250"), _donation("C1", "22Y", "TX", "ACME INC", "100"),
+             _donation("C1", "15", "NY", "ACME INC", "9999", memo="X"), _donation("C9", "15", "TX", "ACME INC", "1")]
+    place, employers = money.donor_lines(lines, owner)
+    assert place[(1, 7)] == [1150, 500]
+    amount, donors = employers[(1, 7)]["ACME INC"]
+    assert amount == 1400 and len(donors) == 2 and "RETIRED" not in employers[(1, 7)]

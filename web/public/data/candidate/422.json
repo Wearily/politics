@@ -28,7 +28,7 @@
     "transfers": 0,
     "other": 0
    },
-   "large_in_state_share": null
+   "large_in_state_share": 0.01
   },
   "pac_groups": [
    {
@@ -67,7 +67,13 @@
     }
    ]
   },
-  "employers": []
+  "employers": [
+   {
+    "name": "NO Employer",
+    "amount": 1825,
+    "donors": 4
+   }
+  ]
  },
  "race": {
   "id": "ne",

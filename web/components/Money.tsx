@@ -51,7 +51,7 @@ export function Money({ data }: { data: MoneyDetail | null }) {
           </ul>
           {summary.large_in_state_share !== null && (
             <p className="small" style={{ marginTop: "0.6rem" }}>
-              <b>{Math.round(summary.large_in_state_share * 100)}%</b> of the money from larger donors came from inside the state.
+              <b>{Math.round(summary.large_in_state_share * 100)}%</b> of larger donations with an address on file came from inside the state.
             </p>
           )}
         </>
@@ -87,7 +87,7 @@ export function Money({ data }: { data: MoneyDetail | null }) {
       {data.employers.length > 0 && (
         <details className="more">
           <summary>Where larger donors work</summary>
-          <p className="soft small">Employers that donors wrote on their donation. The money is from the people, not the employer.</p>
+          <p className="soft small">Employers named by at least three donors. The money is from the people, not the employer.</p>
           <ul className="plain">
             {data.employers.map((employer) => (
               <li key={employer.name}>

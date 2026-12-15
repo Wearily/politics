@@ -63,7 +63,7 @@ def main() -> None:
     results_cmd.add_argument("--url")
     results_cmd.add_argument("--at")
     commands.add_parser("wiki-results").add_argument("--refresh", action="store_true")
-    commands.add_parser("money")
+    commands.add_parser("money").add_argument("--donors", action="store_true")
     commands.add_parser("websites").add_argument("--limit", type=int, default=None)
     commands.add_parser("publish").add_argument("--cycle", type=int, default=2026)
     review_cmd = commands.add_parser("review")
@@ -102,6 +102,8 @@ def main() -> None:
             result = wikipedia.run(conn, refresh=args.refresh)
         elif args.command == "money":
             result = money.run(conn)
+            if args.donors:
+                result["donors"] = money.load_donors(conn)
         elif args.command == "websites":
             result = websites.run(conn, limit=args.limit)
         elif args.command == "backtest":

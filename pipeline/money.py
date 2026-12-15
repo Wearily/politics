@@ -12,9 +12,12 @@ This reports who gave. It does not say what a giver wanted: a PAC's category
 and the name of the group behind it are shown so a reader can judge.
 
     python -m pipeline money
+    python -m pipeline money --donors     also read the itemized donations file (2.7 GB download)
 """
 
 import csv
+import io
+import subprocess
 from collections import defaultdict
 from datetime import datetime
 
@@ -111,6 +114,84 @@ def committee_flows(lines: list[list[str]], candidate_ids: set[str]) -> tuple[di
         elif kind in COORDINATED:
             spending[row[16]][(row[0], True, True)] += amount
     return gifts, spending
+
+
+# What donors write when they have no employer to name.
+NO_EMPLOYER = {"", "RETIRED", "SELF-EMPLOYED", "SELF EMPLOYED", "SELF", "NOT EMPLOYED", "UNEMPLOYED", "NONE", "N/A", "NA",
+               "HOMEMAKER", "INFORMATION REQUESTED", "INFORMATION REQUESTED PER BEST EFFORTS", "REQUESTED", "STUDENT",
+               "NOT APPLICABLE", "N.A.", "REFUSED", "ENTREPRENEUR", "DISABLED", "SELF EMPLOYED-SELF EMPLOYED"}
+EMPLOYERS_KEPT = 15
+MIN_DONORS = 3
+
+
+def donor_lines(lines, committee_owner: dict[str, tuple[int, int, str]]) -> tuple[dict, dict]:
+    """Read itemized donations from people (the FEC's indiv file, one list per
+    line) and add them up per campaign.
+
+    committee_owner maps a campaign committee to (race, person, state).
+    Returns (place, employers): place[(race, person)] = [in-state dollars,
+    out-of-state dollars]; employers[(race, person)][employer] = [dollars,
+    set of donors]. Memo lines repeat money counted elsewhere and are skipped;
+    refunds are negative and net out."""
+    place: dict[tuple, list[float]] = defaultdict(lambda: [0.0, 0.0])
+    employers: dict[tuple, dict[str, list]] = defaultdict(lambda: defaultdict(lambda: [0.0, set()]))
+    for row in lines:
+        owner = committee_owner.get(row[0])
+        if owner is None or len(row) < 19 or row[18] == "X":
+            continue
+        kind = row[5]
+        if not (kind.startswith("15") or kind == "22Y") or row[6] not in ("IND", ""):
+            continue
+        amount = _amount(row[14])
+        if kind == "22Y":
+            amount = -abs(amount)
+        race_id, person_id, state = owner
+        place[(race_id, person_id)][0 if row[9] == state else 1] += amount
+        employer = " ".join(row[11].upper().replace(".", "").replace(",", " ").split())
+        if employer not in NO_EMPLOYER:
+            entry = employers[(race_id, person_id)][employer]
+            entry[0] += amount
+            entry[1].add((row[7], row[10][:5]))
+    return place, employers
+
+
+def load_donors(conn: psycopg.Connection, cycle: int = 2026) -> dict:
+    """Where larger donors live and work. Reads the file as it is unzipped, so
+    the 10 GB of text is never held on disk or in memory."""
+    yy = str(cycle)[2:]
+    archive = sources.CACHE / f"indiv{yy}.zip"
+    if not archive.exists():
+        subprocess.run(["curl", "-sf", "-o", str(archive), f"{sources.FEC_BULK}/{cycle}/indiv{yy}.zip"], check=True)
+    fec_owner = {fec_id: (race_id, person_id, state) for race_id, person_id, state, fec_id in conn.execute(
+        """
+        select rc.race_id, rc.person_id, r.state, x.value
+        from race_candidate rc join race r on r.id = rc.race_id
+        join person_external_id x on x.person_id = rc.person_id and x.scheme = 'fec'
+        where r.cycle = %s and r.office = 'us_senate'
+        """, (cycle,))}
+    committee_owner = {}
+    for row in sources._zip_lines(sources.fetch(f"{sources.FEC_BULK}/{cycle}/ccl{yy}.zip", f"ccl{yy}.zip")):
+        if row[0] in fec_owner and row[0].startswith("S") and row[5] in ("P", "A"):     # the campaign's own committees
+            committee_owner[row[3]] = fec_owner[row[0]]
+    stream = subprocess.Popen(["unzip", "-p", str(archive), "itcont.txt"], stdout=subprocess.PIPE)
+    text = io.TextIOWrapper(stream.stdout, encoding="latin-1")
+    place, employers = donor_lines((line.rstrip("\n").split("|") for line in text), committee_owner)
+    stream.wait()
+    conn.execute("delete from donor_employer where race_id in (select id from race where cycle = %s)", (cycle,))
+    for (race_id, person_id), (inside, outside) in place.items():
+        conn.execute("update finance_summary set large_in_state = %s, large_out_state = %s "
+                     "where race_id = %s and person_id = %s",
+                     (round(max(inside, 0), 2), round(max(outside, 0), 2), race_id, person_id))
+    for (race_id, person_id), by_employer in employers.items():
+        # An employer named by one or two donors says more about those people than about the campaign.
+        shared = [item for item in by_employer.items() if len(item[1][1]) >= MIN_DONORS]
+        top = sorted(shared, key=lambda item: -item[1][0])[:EMPLOYERS_KEPT]
+        for employer, (amount, donors) in top:
+            if amount > 0:
+                conn.execute("insert into donor_employer values (%s,%s,%s,%s,%s)",
+                             (race_id, person_id, employer, round(amount, 2), len(donors)))
+    conn.commit()
+    return {"campaign_committees": len(committee_owner), "campaigns_with_itemized_donors": len(place)}
 
 
 def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> dict:

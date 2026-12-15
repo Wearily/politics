@@ -38,6 +38,8 @@ python -m pipeline roster && python -m pipeline calendar && python -m pipeline e
 
 ```bash
 python -m pipeline votes && python -m pipeline bills
+python -m pipeline wiki-results      # final results, ballots, campaign sites from Wikipedia
+python -m pipeline money --donors    # where campaign money came from; --donors reads a 2.7 GB file
 ```
 
 ```bash
