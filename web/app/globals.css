@@ -162,3 +162,27 @@ details[open] .votetitle { display: block; }
 .sq.none { border-style: dashed; border-color: #a8a398; }
 .topiclist { list-style: none; margin: 0; padding: 0 0 1rem 5.1rem; display: grid; gap: 0.4rem; font-size: 0.875rem; }
 .topiclist li { display: grid; grid-template-columns: auto 1fr auto; gap: 0.6rem; align-items: center; }
+
+/* Results */
+.results-none { margin-top: 1rem; }
+.simulated { border: 2px solid var(--ink); background: var(--accent-soft); padding: 0.5rem 0.75rem; border-radius: 0.4rem; font-weight: 600; font-size: 0.875rem; margin: 0.75rem 0; }
+.resultline { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.6rem; margin: 0.75rem 0 0.25rem; }
+.status { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.1rem 0.5rem; border: 1.5px solid var(--ink); border-radius: 2rem; }
+.status.s-projected, .status.s-final { background: var(--ink); color: var(--paper); }
+.status.s-counting { border-style: dashed; }
+.tally { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.tally li { display: grid; grid-template-columns: 1fr auto; gap: 0 0.75rem; padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
+.tallyname { font-weight: 600; }
+.tallynum { font: 500 1.2rem/1.2 var(--serif); font-variant-numeric: tabular-nums; text-align: right; }
+.tallyvotes { grid-column: 1 / -1; font-variant-numeric: tabular-nums; }
+.bar2 { grid-column: 1 / -1; height: 6px; background: var(--line); border-radius: 3px; margin-top: 0.3rem; overflow: hidden; }
+.bar2 i { display: block; height: 100%; background: var(--ink); transition: width 0.4s; }
+.calls { list-style: none; margin: 0; padding: 0; }
+.calls li { display: grid; grid-template-columns: auto 1fr auto; gap: 0.6rem; align-items: baseline; padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
+.check { width: 1.3rem; height: 1.3rem; display: inline-grid; place-items: center; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 0.75rem; font-weight: 700; }
+/* Map status: counting is striped, projected carries a dot. Shape, not colour. */
+.tile.t-counting, .swatch.t-counting { background: repeating-linear-gradient(135deg, var(--ink) 0 4px, #6b675f 4px 8px); }
+.tile.t-projected, .tile.t-final { position: relative; }
+.tile.t-projected::after, .tile.t-final::after, .swatch.t-projected::after { content: ""; position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: var(--paper); }
+.swatch { position: relative; display: inline-block; }
+.swatch.t-projected::after { top: 1px; right: 1px; width: 4px; height: 4px; }

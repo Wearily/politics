@@ -1,0 +1,80 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
+type Line = { id: number | null; name: string; party: string | null; votes: number; share: number };
+type Projection = { outlet: string; candidate: number; name: string | null; called_at: string; source: string };
+type Contest = {
+  stage: string; party: string | null; method: string; status: "counting" | "projected" | "final";
+  round: number; rounds: number; expected_share_counted: number | null; updated: string; total_votes: number;
+  candidates: Line[]; projections: Projection[]; simulated: boolean;
+};
+
+const REFRESH_MS = 30_000;
+const STAGE: Record<string, string> = { primary: "Primary", primary_runoff: "Primary runoff", general: "General election", general_runoff: "General runoff" };
+const STATUS: Record<string, string> = { counting: "Counting", projected: "Projected", final: "Final" };
+const clock = (iso: string) => new Date(iso).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+const percent = (share: number) => `${(share * 100).toFixed(1)}%`;
+
+// The count for a race, refreshed while the page is open. This panel only
+// reports: the "projected" word appears when a named outlet has made a call.
+export function RaceResults({ raceId }: { raceId: string }) {
+  const [contests, setContests] = useState<Contest[] | null | "none">(null);
+
+  useEffect(() => {
+    let stopped = false;
+    const load = () => fetch(`/data/results/${raceId}.json`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => { if (!stopped) setContests(data?.contests ?? "none"); })
+      .catch(() => { if (!stopped) setContests((old) => old ?? "none"); });
+    load();
+    const timer = setInterval(load, REFRESH_MS);
+    return () => { stopped = true; clearInterval(timer); };
+  }, [raceId]);
+
+  if (contests === null) return null;
+  if (contests === "none") return <p className="soft small results-none">Results are not loaded yet.</p>;
+  const contest = contests[contests.length - 1];       // the latest stage
+  const top = contest.candidates[0]?.votes ?? 0;
+  return (
+    <section className="results" aria-live="polite">
+      <h2 className="sub">Results</h2>
+      {contest.simulated && <p className="simulated">Simulated count for testing. These are not real results.</p>}
+      <p className="resultline">
+        <span className={`status s-${contest.status}`}>{STATUS[contest.status]}</span>
+        <span className="soft small">
+          {STAGE[contest.stage]}{contest.party && `, ${contest.party}`}
+          {contest.expected_share_counted !== null && ` · ${Math.round(contest.expected_share_counted * 100)}% of expected vote in`}
+          {` · updated ${clock(contest.updated)}`}
+        </span>
+      </p>
+      {contest.rounds > 1 && <p className="soft small">Ranked-choice count, round {contest.round} of {contest.rounds} so far.</p>}
+      <ul className="tally">
+        {contest.candidates.map((line) => (
+          <li key={line.id ?? "other"}>
+            <span className="tallyname">
+              <span className={`party p-${(line.party ?? "").toLowerCase()}`}>{line.name}</span>
+            </span>
+            <span className="tallynum">{percent(line.share)}</span>
+            <span className="tallyvotes soft small">{line.votes.toLocaleString("en-US")}</span>
+            <span className="bar2"><i style={{ width: `${top ? (line.votes / top) * 100 : 0}%` }} /></span>
+          </li>
+        ))}
+      </ul>
+      <h3 className="listhead">Who has projected a winner</h3>
+      {contest.projections.length === 0
+        ? <p className="soft small">No outlet has projected this race.</p>
+        : (
+          <ul className="calls">
+            {contest.projections.map((call) => (
+              <li key={call.outlet}>
+                <span className="check" aria-hidden="true">✓</span>
+                <span><b>{call.outlet}</b> projects {call.name ?? "a winner"}</span>
+                <a className="soft small" href={call.source}>{clock(call.called_at)} · source</a>
+              </li>
+            ))}
+          </ul>
+        )}
+    </section>
+  );
+}

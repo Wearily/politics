@@ -2,6 +2,7 @@ import Link from "next/link";
 import { STATE_NAMES, longDate, money, race, races, years } from "../../../lib/data";
 import type { Candidate, Race } from "../../../lib/data";
 import { RaceMatches } from "../../../components/RaceMatches";
+import { RaceResults } from "../../../components/RaceResults";
 
 export function generateStaticParams() {
   return races().map((item) => ({ id: item.id }));
@@ -40,6 +41,8 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
       </dl>
       <p className="soft small">{method(data)}{!data.rules.verified && " (Rule not yet checked against the state’s election office.)"}</p>
 
+      <RaceResults raceId={data.id} />
+
       <RaceMatches raceId={data.id} />
 
       <h2 className="sub">{data.candidates.length} candidates</h2>
@@ -52,7 +55,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
       )}
       <p className="soft small" style={{ marginTop: "1.5rem" }}>
         Listed: everyone who registered with the Federal Election Commission for this seat and raised or spent at least $5,000,
-        ordered by money raised. Who appeared on a ballot, and the results, are not loaded yet.
+        ordered by money raised. Who appeared on a ballot is not loaded yet.
       </p>
     </main>
   );

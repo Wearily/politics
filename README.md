@@ -64,6 +64,24 @@ python -m pytest
 The data stages download their sources into `.cache/` on first run (about
 450 MB in total, most of it bill files) and are safe to re-run.
 
+## Results and replay
+
+```bash
+python tools/simulate_night.py
+```
+
+```bash
+python -m pipeline results replay --from 2026-11-03T19:00:00-05:00 --to 2026-11-04T00:30:00-05:00 --step-minutes 10 --pause 2
+```
+
+```bash
+python tools/simulate_night.py --clear && python -m pipeline results publish
+```
+
+The first writes a made-up election night (there is no real results source
+yet), the second plays it back into the files the site polls, and the third
+removes it again.
+
 ## The website
 
 The quiz runs in the browser from `web/` (Next.js, built to plain files). The

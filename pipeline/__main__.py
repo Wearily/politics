@@ -10,6 +10,7 @@
     python -m pipeline label-bills       AI: what each bill means for each axis (costs money)
     python -m pipeline score-record      labelled votes and sponsorships -> record positions
     python -m pipeline websites          campaign websites from FEC committee registrations (slow without a key)
+    python -m pipeline results ...       publish the count as of a time, replay a night, record a projection
     python -m pipeline backtest          compare record positions with Voteview's scores
     python -m pipeline publish           write the files the website reads
 
@@ -20,8 +21,9 @@
 
 import argparse
 import json
+from datetime import datetime, timedelta
 
-from . import backtest, bills, db, label_bills, publish, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
+from . import backtest, bills, db, label_bills, publish, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
 
 
 def main() -> None:
@@ -45,6 +47,19 @@ def main() -> None:
                            help="how many bills to label this run (each costs two model calls)")
     commands.add_parser("score-record")
     commands.add_parser("backtest")
+    results_cmd = commands.add_parser("results")
+    results_cmd.add_argument("action", choices=["publish", "replay", "project"])
+    results_cmd.add_argument("--as-of")
+    results_cmd.add_argument("--from", dest="start")
+    results_cmd.add_argument("--to", dest="end")
+    results_cmd.add_argument("--step-minutes", type=int, default=10)
+    results_cmd.add_argument("--pause", type=float, default=0.0, help="seconds to wait between steps")
+    results_cmd.add_argument("--race")
+    results_cmd.add_argument("--stage", default="general")
+    results_cmd.add_argument("--outlet")
+    results_cmd.add_argument("--candidate", type=int)
+    results_cmd.add_argument("--url")
+    results_cmd.add_argument("--at")
     commands.add_parser("websites").add_argument("--limit", type=int, default=None)
     commands.add_parser("publish").add_argument("--cycle", type=int, default=2026)
     review_cmd = commands.add_parser("review")
@@ -69,6 +84,16 @@ def main() -> None:
             result = label_bills.run(conn, limit=args.limit)
         elif args.command == "score-record":
             result = score_record.run(conn)
+        elif args.command == "results":
+            when = lambda text: datetime.fromisoformat(text) if text else None
+            if args.action == "publish":
+                result = results.publish(conn, when(args.as_of))
+            elif args.action == "replay":
+                result = results.replay(conn, when(args.start), when(args.end),
+                                        timedelta(minutes=args.step_minutes), args.pause)
+            else:
+                result = results.add_projection(conn, args.race, args.stage, args.outlet, args.candidate,
+                                                args.url, when(args.at))
         elif args.command == "websites":
             result = websites.run(conn, limit=args.limit)
         elif args.command == "backtest":

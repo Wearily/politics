@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { STATE_NAMES, TILES, longDate, races } from "../../lib/data";
+import { RaceTiles } from "../../components/RaceTiles";
 
 export const metadata = { title: "2026 Senate races · Poltics" };
 
@@ -13,19 +14,11 @@ export default function Races() {
       <h1 className="h" style={{ marginTop: "1.5rem" }}>2026 Senate races</h1>
       <p className="summary">{all.length} races. Tap a state.</p>
 
-      <div className="tiles" role="group" aria-label="Map of states with a Senate race">
-        {Object.entries(TILES).map(([state, [column, row]]) => {
-          const here = byState.get(state);
-          const style = { gridColumn: column + 1, gridRow: row + 1 };
-          return here
-            ? <Link key={state} href={`/race/${here[0].id}`} className="tile on" style={style} aria-label={`${STATE_NAMES[state]}: ${here[0].name}`}>{state}</Link>
-            : <span key={state} className="tile" style={style} aria-hidden="true">{state}</span>;
-        })}
-      </div>
-      <div className="key">
-        <span><b className="swatch on" /> Senate race in 2026</span>
-        <span><b className="swatch" /> No race</span>
-      </div>
+      <RaceTiles tiles={Object.entries(TILES).map(([state, [column, row]]) => {
+        const here = byState.get(state);
+        return { state, column, row, name: STATE_NAMES[state], raceId: here ? here[0].id : null,
+                 label: here ? `${STATE_NAMES[state]}: ${here[0].name}` : STATE_NAMES[state] };
+      })} />
 
       <ul className="racelist">
         {all.map((item) => (
@@ -37,7 +30,6 @@ export default function Races() {
           </li>
         ))}
       </ul>
-      <p className="soft small">Results are not loaded yet.</p>
     </main>
   );
 }

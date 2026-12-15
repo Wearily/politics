@@ -141,6 +141,19 @@ and how the pages are rehearsed before a real election.
 Done when: a full replay of 2026 Senate night runs end to end with correct
 final totals in every race and the map and race pages updating throughout.
 
+Built (`pipeline/results.py`, `python -m pipeline results ...`): the count as
+of any clock time from stored snapshots, including adding up areas and ranked
+choice rounds; publishing it as one small file per race plus an index; replay
+by stepping the clock; and recording an outlet's projection, which requires a
+link to the outlet's own call. The race page shows the count, share of
+expected vote in, and each outlet that has projected a winner with a check and
+its source, refreshing every 30 seconds; the map marks races as counting or
+projected. `tools/simulate_night.py` writes a made-up night, tagged as
+simulated and shown with a banner, to rehearse all of this.
+
+Not built yet: any adapter for a real results source, so no real results are
+loaded. Wikidata was checked and has winners for only 4 of the 35 races.
+
 ## 3.8 Ask a question
 
 **Goal**: answer specific questions from the evidence. Not the main feature.
