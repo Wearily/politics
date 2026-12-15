@@ -73,3 +73,57 @@ def test_how_votes_become_evidence():
     for vote, vote_type in (("absent", "passage"), ("present", "passage"), ("yea", "procedural"),
                             ("yea", "amendment")):
         assert vote_evidence(vote, 0.5, "main_purpose", vote_type, False) is None
+
+
+# ---- the model provider layer
+
+from pipeline import model as model_module  # noqa: E402
+from pipeline.label_bills import Usage, ask  # noqa: E402
+from pipeline.model import Prices, Tokens  # noqa: E402
+
+
+class FakeReader:
+    name = "fake:model"
+    prices = Prices(1.0, 10.0, 0.1, 0.0)
+
+    def __init__(self, answer):
+        self.answer, self.seen = answer, []
+
+    def read(self, instructions, document, shape):
+        self.seen.append((instructions, document, shape))
+        return self.answer, Tokens(input=100, cache_read=900, output=50)
+
+
+def test_ask_goes_through_any_provider_and_counts_tokens():
+    bank = bank_module.load()
+    answer = BillLabel(kind="focused", provisions=[])
+    reader, usage = FakeReader(answer), Usage()
+    assert ask(reader, bank, "A title", "A summary", flipped=False, usage=usage) is answer
+    assert ask(reader, bank, "A title", "A summary", flipped=True, usage=usage) is answer
+    first, second = reader.seen
+    assert first[0] != second[0] and first[1] == second[1] and first[2] is BillLabel
+    assert "Sponsor" not in first[1]
+    assert usage.calls == 2 and usage.tokens.cache_read == 1800
+    assert abs(reader.prices.dollars(usage.tokens) - (200 * 1 + 100 * 10 + 1800 * 0.1) / 1e6) < 1e-12
+
+
+def test_provider_follows_the_key_that_is_set(monkeypatch):
+    for name in ("MODEL_PROVIDER", "OPENAI_API_KEY", "ANTHROPIC_API_KEY"):
+        monkeypatch.delenv(name, raising=False)
+    try:
+        model_module.provider()
+        assert False, "should stop when no key is set"
+    except SystemExit:
+        pass
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
+    assert model_module.provider() == "anthropic"
+    monkeypatch.setenv("OPENAI_API_KEY", "x")
+    assert model_module.provider() == "openai"
+    monkeypatch.setenv("MODEL_PROVIDER", "anthropic")
+    assert model_module.provider() == "anthropic"
+
+
+def test_answer_shape_is_accepted_by_openai_strict_mode():
+    from openai.lib._pydantic import to_strict_json_schema
+    schema = to_strict_json_schema(BillLabel)
+    assert schema["additionalProperties"] is False and set(schema["required"]) == {"kind", "provisions"}

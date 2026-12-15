@@ -1,0 +1,73 @@
+"""Publishes the axis list and question bank as the one static file the site
+reads, and writes a worked example the browser scoring code is tested against.
+
+    python tools/export_bank.py
+"""
+
+import json
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from engine import bank as bank_module, quiz  # noqa: E402
+
+BANK_FILE = ROOT / "web" / "public" / "data" / "bank.json"
+EXAMPLE_FILE = ROOT / "web" / "lib" / "quiz.example.json"
+
+
+def bank_json() -> dict:
+    axis_data = yaml.safe_load((ROOT / "data" / "axes.yaml").read_text())
+    question_data = yaml.safe_load((ROOT / "data" / "questions.yaml").read_text())
+    return {
+        "version": axis_data["version"],
+        "topics": [{"id": t["id"], "name": t["name"]} for t in axis_data["topics"]],
+        "axes": [{"id": a["id"], "topic": t["id"], "name": a["name"], "a": a["a"], "b": a["b"],
+                  "anchors": a["anchors"]}
+                 for t in axis_data["topics"] for a in t["axes"]],
+        "questions": [{"id": q["id"], "topic": q["topic"], "core": bool(q.get("core")),
+                       "a": q["a"], "b": q["b"], "axes": q["axes"]}
+                      for q in question_data["questions"]],
+    }
+
+
+def example() -> dict:
+    """A fixed run through the quiz: every core question, then fifteen chosen
+    by the engine. The browser code must pick the same questions and reach the
+    same numbers."""
+    bank = bank_module.load()
+    cycle = ["strong_a", "b", "between", "a", "strong_b", "not_sure", "b", "a", "dont_care"]
+    importance = {"econ": quiz.IMPORTANT, "health": quiz.IMPORTANT}
+    profile = quiz.Profile.start(bank)
+    answers = []
+    for i, question in enumerate(quiz.core_questions(bank)):
+        answer = cycle[i % len(cycle)]
+        quiz.record_answer(profile, question, answer)
+        answers.append([question.id, answer])
+    profile.importance = importance
+    for i in range(15):
+        question = quiz.next_question(profile, bank)
+        answer = cycle[(i * 2 + 1) % len(cycle)]
+        quiz.record_answer(profile, question, answer)
+        answers.append([question.id, answer])
+    return {
+        "core_count": len(quiz.core_questions(bank)),
+        "importance": importance,
+        "answers": answers,
+        "axes": {axis: {"mean": profile.axis(axis).mean, "variance": profile.axis(axis).variance,
+                        "ignored": profile.axis(axis).ignored} for axis in profile.order},
+    }
+
+
+def main() -> None:
+    BANK_FILE.parent.mkdir(parents=True, exist_ok=True)
+    BANK_FILE.write_text(json.dumps(bank_json(), indent=1) + "\n")
+    EXAMPLE_FILE.write_text(json.dumps(example(), indent=1) + "\n")
+    print(f"wrote {BANK_FILE.relative_to(ROOT)} and {EXAMPLE_FILE.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()

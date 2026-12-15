@@ -1,0 +1,1434 @@
+{
+ "version": 1,
+ "topics": [
+  {
+   "id": "econ",
+   "name": "Economy and taxes"
+  },
+  {
+   "id": "health",
+   "name": "Healthcare"
+  },
+  {
+   "id": "imm",
+   "name": "Immigration"
+  },
+  {
+   "id": "repro",
+   "name": "Abortion and reproductive health"
+  },
+  {
+   "id": "guns",
+   "name": "Guns"
+  },
+  {
+   "id": "energy",
+   "name": "Climate and energy"
+  },
+  {
+   "id": "edu",
+   "name": "Education"
+  },
+  {
+   "id": "foreign",
+   "name": "Foreign policy and defense"
+  },
+  {
+   "id": "justice",
+   "name": "Crime and justice"
+  },
+  {
+   "id": "rights",
+   "name": "Civil rights and identity"
+  },
+  {
+   "id": "gov",
+   "name": "Democracy and government"
+  },
+  {
+   "id": "tech",
+   "name": "Technology and privacy"
+  },
+  {
+   "id": "safety",
+   "name": "Safety net and families"
+  }
+ ],
+ "axes": [
+  {
+   "id": "econ_top_tax",
+   "topic": "econ",
+   "name": "Taxes on high earners and corporations",
+   "a": "Raise them to pay for public priorities",
+   "b": "Cut them to encourage growth",
+   "anchors": [
+    "Supports large tax increases on high earners and corporations",
+    "Supports modest tax increases on high earners or corporations",
+    "Supports keeping current rates",
+    "Supports modest tax cuts for high earners or corporations",
+    "Supports large tax cuts for high earners and corporations"
+   ]
+  },
+  {
+   "id": "econ_spending",
+   "topic": "econ",
+   "name": "Federal spending level",
+   "a": "Cut spending to shrink government and the deficit",
+   "b": "Spend more on public programs",
+   "anchors": [
+    "Supports deep cuts across most federal programs",
+    "Supports targeted cuts to federal spending",
+    "Supports holding spending roughly level",
+    "Supports moderate increases for domestic programs",
+    "Supports major new federal spending programs"
+   ]
+  },
+  {
+   "id": "econ_regulation",
+   "topic": "econ",
+   "name": "Regulation of business",
+   "a": "Stronger rules to protect workers and consumers",
+   "b": "Fewer rules so businesses can grow",
+   "anchors": [
+    "Supports much stronger rules on business across industries",
+    "Supports tighter rules in specific industries",
+    "Supports keeping current rules",
+    "Supports trimming rules in specific industries",
+    "Supports broad rollback of federal business rules"
+   ]
+  },
+  {
+   "id": "econ_trade",
+   "topic": "econ",
+   "name": "Trade and tariffs",
+   "a": "Open trade with low tariffs",
+   "b": "Tariffs to protect American industry",
+   "anchors": [
+    "Supports removing tariffs and signing new trade agreements",
+    "Supports lowering tariffs, with narrow exceptions",
+    "Supports tariffs only on specific goods or countries",
+    "Supports broad tariffs on major trading partners",
+    "Supports high tariffs on most imports"
+   ]
+  },
+  {
+   "id": "econ_labor",
+   "topic": "econ",
+   "name": "Wages and unions",
+   "a": "Let states and markets set wages; limit union power",
+   "b": "A higher federal minimum wage and stronger union rights",
+   "anchors": [
+    "Supports ending the federal minimum wage or national right-to-work",
+    "Supports leaving wages to states and opposes new union rights",
+    "Supports a small minimum wage increase and current union law",
+    "Supports a substantial minimum wage increase or easier union organizing",
+    "Supports a much higher minimum wage and sweeping new union rights"
+   ]
+  },
+  {
+   "id": "health_coverage",
+   "topic": "health",
+   "name": "Government role in health coverage",
+   "a": "Private insurance and market competition",
+   "b": "A government plan that covers everyone",
+   "anchors": [
+    "Supports repealing the Affordable Care Act and shrinking government's role",
+    "Supports scaling back Affordable Care Act rules or subsidies",
+    "Supports keeping the current mix of private and public coverage",
+    "Supports a public option or larger insurance subsidies",
+    "Supports a single government plan covering everyone"
+   ]
+  },
+  {
+   "id": "health_drug_prices",
+   "topic": "health",
+   "name": "Prescription drug prices",
+   "a": "Government negotiates or caps drug prices",
+   "b": "Market pricing to protect new drug development",
+   "anchors": [
+    "Supports government-set price caps on most drugs",
+    "Supports expanding Medicare negotiation to more drugs",
+    "Supports keeping current negotiation as is",
+    "Supports narrowing government negotiation",
+    "Supports ending government drug price negotiation"
+   ]
+  },
+  {
+   "id": "health_medicaid",
+   "topic": "health",
+   "name": "Medicaid and low-income coverage",
+   "a": "Tighter eligibility and work requirements",
+   "b": "Broader eligibility and more funding",
+   "anchors": [
+    "Supports large Medicaid cuts or converting it to capped grants",
+    "Supports work requirements or tighter eligibility checks",
+    "Supports keeping Medicaid as it is",
+    "Supports expanding Medicaid in states that have not",
+    "Supports broad expansion of eligibility and benefits nationwide"
+   ]
+  },
+  {
+   "id": "imm_enforcement",
+   "topic": "imm",
+   "name": "Enforcement inside the country",
+   "a": "Focus on people who commit serious crimes",
+   "b": "Remove everyone who is here illegally",
+   "anchors": [
+    "Supports sharply limiting immigration arrests and deportations",
+    "Supports deporting mainly people convicted of serious crimes",
+    "Supports current enforcement levels",
+    "Supports expanding deportations beyond people with criminal records",
+    "Supports deporting all people in the country illegally"
+   ]
+  },
+  {
+   "id": "imm_legal_levels",
+   "topic": "imm",
+   "name": "Legal immigration levels",
+   "a": "Admit fewer legal immigrants",
+   "b": "Admit more legal immigrants",
+   "anchors": [
+    "Supports large cuts to legal immigration",
+    "Supports modest cuts or ending some visa categories",
+    "Supports keeping current levels",
+    "Supports more visas for workers or families",
+    "Supports large increases in legal immigration"
+   ]
+  },
+  {
+   "id": "imm_status",
+   "topic": "imm",
+   "name": "People living here without legal status",
+   "a": "A path to citizenship",
+   "b": "No legal status",
+   "anchors": [
+    "Supports a path to citizenship for most people here illegally",
+    "Supports citizenship for those brought as children and long-term residents",
+    "Supports legal status without citizenship for some groups",
+    "Opposes legal status, with narrow exceptions",
+    "Opposes any legal status for people here illegally"
+   ]
+  },
+  {
+   "id": "imm_asylum",
+   "topic": "imm",
+   "name": "Asylum and the border",
+   "a": "Restrict asylum claims at the border",
+   "b": "Keep asylum widely available",
+   "anchors": [
+    "Supports closing the border to most asylum claims",
+    "Supports stricter asylum standards and faster removals",
+    "Supports current asylum rules with more border staffing",
+    "Supports more capacity to hear claims and fewer restrictions",
+    "Supports broadly open access to asylum"
+   ]
+  },
+  {
+   "id": "repro_legality",
+   "topic": "repro",
+   "name": "When abortion should be legal",
+   "a": "Illegal in nearly all cases",
+   "b": "A decision for the patient and doctor throughout pregnancy",
+   "anchors": [
+    "Supports banning abortion in nearly all cases",
+    "Supports a ban early in pregnancy, with exceptions",
+    "Supports legal abortion in roughly the first trimester, with later exceptions",
+    "Supports legal abortion until viability",
+    "Supports few or no legal limits on abortion"
+   ]
+  },
+  {
+   "id": "repro_federal",
+   "topic": "repro",
+   "name": "Who sets abortion law",
+   "a": "One national law",
+   "b": "Each state decides",
+   "anchors": [
+    "Supports a federal law that overrides all state abortion laws",
+    "Supports a federal minimum standard that states can build on",
+    "Has not committed to federal or state control",
+    "Prefers state control but is open to limited federal rules",
+    "Opposes any federal abortion law"
+   ]
+  },
+  {
+   "id": "repro_access",
+   "topic": "repro",
+   "name": "Abortion pills, IVF and contraception",
+   "a": "Guarantee access in federal law",
+   "b": "Allow limits on access",
+   "anchors": [
+    "Supports federal guarantees for abortion pills, IVF and contraception",
+    "Supports federal guarantees for IVF and contraception only",
+    "Supports current access without new federal law",
+    "Supports new limits on abortion pills",
+    "Supports limits on abortion pills and on some IVF or contraception methods"
+   ]
+  },
+  {
+   "id": "guns_purchase",
+   "topic": "guns",
+   "name": "Buying a gun",
+   "a": "Background checks on every sale, with waiting periods",
+   "b": "Few federal conditions on buying",
+   "anchors": [
+    "Supports licensing, waiting periods and checks on all sales",
+    "Supports background checks on all sales",
+    "Supports current checks at licensed dealers",
+    "Opposes new purchase rules",
+    "Supports repealing existing federal purchase rules"
+   ]
+  },
+  {
+   "id": "guns_weapons",
+   "topic": "guns",
+   "name": "Types of weapons",
+   "a": "No bans on commonly owned firearms",
+   "b": "Ban assault-style weapons and large magazines",
+   "anchors": [
+    "Supports repealing existing limits on firearm types",
+    "Opposes any new bans on firearm types",
+    "Supports limits on accessories only, such as bump stocks",
+    "Supports banning new sales of assault-style weapons",
+    "Supports banning and buying back assault-style weapons"
+   ]
+  },
+  {
+   "id": "guns_carry",
+   "topic": "guns",
+   "name": "Carrying guns in public",
+   "a": "Strict permits and local limits",
+   "b": "Carry without a permit, nationwide",
+   "anchors": [
+    "Supports strict permit standards and broad gun-free zones",
+    "Supports permits with training requirements",
+    "Supports leaving carry rules to each state",
+    "Supports requiring states to honor other states' permits",
+    "Supports nationwide carry without a permit"
+   ]
+  },
+  {
+   "id": "guns_redflag",
+   "topic": "guns",
+   "name": "Removing guns from people judged dangerous",
+   "a": "Courts can order temporary removal",
+   "b": "Removal without a conviction violates rights",
+   "anchors": [
+    "Supports a national red-flag law",
+    "Supports federal funding for state red-flag laws",
+    "Supports leaving red-flag laws entirely to states",
+    "Opposes federal support for red-flag laws",
+    "Supports blocking or repealing red-flag laws"
+   ]
+  },
+  {
+   "id": "energy_fossil",
+   "topic": "energy",
+   "name": "Oil, gas and coal",
+   "a": "Expand production",
+   "b": "Phase production down",
+   "anchors": [
+    "Supports opening far more land and water to drilling and mining",
+    "Supports faster permits and more production",
+    "Supports keeping production at current levels",
+    "Supports ending new leases on public land",
+    "Supports a set timeline to phase out fossil fuels"
+   ]
+  },
+  {
+   "id": "energy_clean",
+   "topic": "energy",
+   "name": "Public money for clean energy",
+   "a": "Large public investment",
+   "b": "No subsidies; let the market choose",
+   "anchors": [
+    "Supports large new public investment in clean energy",
+    "Supports keeping or extending current clean energy credits",
+    "Supports credits for some technologies only",
+    "Supports phasing out clean energy credits",
+    "Supports ending all clean energy subsidies now"
+   ]
+  },
+  {
+   "id": "energy_emissions",
+   "topic": "energy",
+   "name": "Limits on emissions",
+   "a": "Loosen limits on vehicles and power plants",
+   "b": "Binding limits and targets",
+   "anchors": [
+    "Supports removing federal authority to limit greenhouse gases",
+    "Supports rolling back current emission rules",
+    "Supports keeping current emission rules",
+    "Supports tighter rules on vehicles or power plants",
+    "Supports binding national targets or a price on carbon"
+   ]
+  },
+  {
+   "id": "edu_choice",
+   "topic": "edu",
+   "name": "Public money and school choice",
+   "a": "Keep public money in public schools",
+   "b": "Let funding follow students to any school",
+   "anchors": [
+    "Opposes public funding for private or charter schools",
+    "Opposes vouchers but accepts public charter schools",
+    "Supports limited choice programs for low-income students",
+    "Supports broad voucher or tax-credit programs",
+    "Supports funding that follows every student to any school"
+   ]
+  },
+  {
+   "id": "edu_federal",
+   "topic": "edu",
+   "name": "Federal role in schools",
+   "a": "Leave schools to states",
+   "b": "A strong federal role in funding and standards",
+   "anchors": [
+    "Supports closing the federal Department of Education",
+    "Supports shrinking the federal role and sending funds to states as grants",
+    "Supports the current federal role",
+    "Supports more federal funding for schools",
+    "Supports much more federal funding with national standards"
+   ]
+  },
+  {
+   "id": "edu_college",
+   "topic": "edu",
+   "name": "College costs and student debt",
+   "a": "Forgive debt and make public college free",
+   "b": "Borrowers repay; no forgiveness",
+   "anchors": [
+    "Supports broad debt cancellation and tuition-free public college",
+    "Supports targeted forgiveness and larger grants",
+    "Supports income-based repayment as it exists",
+    "Opposes forgiveness and supports limits on federal lending",
+    "Supports ending federal forgiveness programs and reducing federal loans"
+   ]
+  },
+  {
+   "id": "edu_curriculum",
+   "topic": "edu",
+   "name": "Who shapes what is taught",
+   "a": "Lawmakers and parents can restrict topics and books",
+   "b": "Educators decide",
+   "anchors": [
+    "Supports laws restricting teaching on race and gender, and parent removal of books",
+    "Supports parent review and opt-outs",
+    "Supports local school board control",
+    "Opposes state laws restricting topics or books",
+    "Supports federal protection against curriculum and book restrictions"
+   ]
+  },
+  {
+   "id": "foreign_defense",
+   "topic": "foreign",
+   "name": "Military spending",
+   "a": "Spend less",
+   "b": "Spend more",
+   "anchors": [
+    "Supports large cuts to the military budget",
+    "Supports modest cuts to the military budget",
+    "Supports keeping the military budget level",
+    "Supports modest increases to the military budget",
+    "Supports large increases to the military budget"
+   ]
+  },
+  {
+   "id": "foreign_engagement",
+   "topic": "foreign",
+   "name": "America's role abroad",
+   "a": "Lead alliances and stay engaged",
+   "b": "Reduce commitments and focus at home",
+   "anchors": [
+    "Supports expanding alliances and commitments abroad",
+    "Supports keeping current alliances such as NATO",
+    "Supports alliances if allies pay more",
+    "Supports reducing troops and commitments abroad",
+    "Supports leaving major alliances"
+   ]
+  },
+  {
+   "id": "foreign_ukraine",
+   "topic": "foreign",
+   "name": "Ukraine",
+   "a": "Keep sending military aid",
+   "b": "End aid and press for a settlement",
+   "anchors": [
+    "Supports more military aid until Russia withdraws",
+    "Supports continuing aid at current levels",
+    "Supports aid tied to conditions or negotiations",
+    "Supports reducing aid and pressing for a settlement",
+    "Supports ending aid to Ukraine"
+   ]
+  },
+  {
+   "id": "foreign_israel",
+   "topic": "foreign",
+   "name": "Israel and the Palestinians",
+   "a": "Condition or end military aid to Israel",
+   "b": "Military aid to Israel without conditions",
+   "anchors": [
+    "Supports ending military aid to Israel",
+    "Supports conditions on military aid to Israel",
+    "Supports aid alongside pressure for a two-state outcome",
+    "Supports aid without conditions",
+    "Supports increased aid and opposes pressure on Israeli policy"
+   ]
+  },
+  {
+   "id": "foreign_china",
+   "topic": "foreign",
+   "name": "China",
+   "a": "Keep trade ties and cooperate where possible",
+   "b": "Confront and separate the economies",
+   "anchors": [
+    "Supports closer economic ties and cooperation with China",
+    "Supports keeping trade with limits on sensitive technology",
+    "Supports targeted tariffs and export controls",
+    "Supports broad tariffs and investment limits",
+    "Supports separating the two economies as far as possible"
+   ]
+  },
+  {
+   "id": "justice_policing",
+   "topic": "justice",
+   "name": "Policing",
+   "a": "More funding and authority for police",
+   "b": "More accountability; shift some funds to alternatives",
+   "anchors": [
+    "Supports much more police funding and fewer limits on police",
+    "Supports more police funding",
+    "Supports current funding with some new oversight",
+    "Supports stronger accountability rules, such as limits on legal immunity",
+    "Supports moving funds from police to other services"
+   ]
+  },
+  {
+   "id": "justice_sentencing",
+   "topic": "justice",
+   "name": "Prison sentences",
+   "a": "Shorter sentences and alternatives to prison",
+   "b": "Longer sentences",
+   "anchors": [
+    "Supports ending mandatory minimums and broad sentence reductions",
+    "Supports shorter sentences for nonviolent offenses",
+    "Supports current sentencing law",
+    "Supports longer sentences for violent or repeat offenses",
+    "Supports new mandatory minimums and longer sentences broadly"
+   ]
+  },
+  {
+   "id": "justice_drugs",
+   "topic": "justice",
+   "name": "Marijuana and drug laws",
+   "a": "Keep drugs federally illegal",
+   "b": "Legalize marijuana; treat drug use as a health matter",
+   "anchors": [
+    "Supports stricter enforcement of all federal drug laws",
+    "Opposes federal marijuana legalization",
+    "Supports leaving marijuana to states or easing its federal classification",
+    "Supports federal marijuana legalization",
+    "Supports legal marijuana and removing criminal penalties for drug possession"
+   ]
+  },
+  {
+   "id": "justice_death",
+   "topic": "justice",
+   "name": "Death penalty",
+   "a": "Abolish it",
+   "b": "Keep and extend it",
+   "anchors": [
+    "Supports abolishing the death penalty",
+    "Supports a pause on federal executions",
+    "Supports keeping it for the most serious crimes",
+    "Supports resuming and speeding up federal executions",
+    "Supports extending it to more crimes"
+   ]
+  },
+  {
+   "id": "rights_trans",
+   "topic": "rights",
+   "name": "Transgender policy",
+   "a": "Protections based on gender identity",
+   "b": "Rules based on sex at birth",
+   "anchors": [
+    "Supports federal protection for gender identity in sports, facilities and medical care",
+    "Supports protections with case-by-case rules for sports",
+    "Supports leaving these questions to states or local bodies",
+    "Supports sex-at-birth rules for school sports",
+    "Supports sex-at-birth rules for sports and facilities, and limits on youth medical transition"
+   ]
+  },
+  {
+   "id": "rights_discrimination",
+   "topic": "rights",
+   "name": "LGBTQ protections and religious objections",
+   "a": "Protect the right of religious objectors to opt out",
+   "b": "One anti-discrimination law covering everyone",
+   "anchors": [
+    "Supports broad religious exemptions from anti-discrimination law",
+    "Supports exemptions for religious organizations and small businesses",
+    "Supports current law",
+    "Supports a federal LGBTQ anti-discrimination law with narrow exemptions",
+    "Supports a federal LGBTQ anti-discrimination law without religious exemptions"
+   ]
+  },
+  {
+   "id": "rights_dei",
+   "topic": "rights",
+   "name": "Race-conscious programs and diversity policy",
+   "a": "End them; treat everyone the same regardless of race",
+   "b": "Use them to address unequal outcomes",
+   "anchors": [
+    "Supports banning race-conscious and diversity programs in government and funded institutions",
+    "Supports ending them in federal agencies",
+    "Supports programs based on income, not race",
+    "Supports keeping current diversity programs",
+    "Supports expanding race-conscious programs"
+   ]
+  },
+  {
+   "id": "gov_voting",
+   "topic": "gov",
+   "name": "Voting rules",
+   "a": "Make voting easier with more mail and early voting",
+   "b": "Stricter ID and proof of citizenship",
+   "anchors": [
+    "Supports automatic registration and national mail and early voting standards",
+    "Supports expanding early or mail voting",
+    "Supports leaving rules to states",
+    "Supports photo ID requirements",
+    "Supports proof of citizenship to register and tight limits on mail voting"
+   ]
+  },
+  {
+   "id": "gov_money",
+   "topic": "gov",
+   "name": "Money in politics",
+   "a": "Political spending is protected speech",
+   "b": "Strict limits and full disclosure",
+   "anchors": [
+    "Supports removing limits on political contributions",
+    "Opposes new limits or disclosure rules",
+    "Supports current law",
+    "Supports required disclosure of large donors",
+    "Supports a constitutional amendment to limit political spending"
+   ]
+  },
+  {
+   "id": "gov_executive",
+   "topic": "gov",
+   "name": "Presidential power",
+   "a": "The president should control the executive branch fully",
+   "b": "Congress and courts should check the president closely",
+   "anchors": [
+    "Supports presidential power to dismiss officials and redirect spending at will",
+    "Supports more presidential control over agencies",
+    "Supports the current balance",
+    "Supports new limits on emergency powers or dismissals",
+    "Supports strong new limits on presidential power and independent agencies"
+   ]
+  },
+  {
+   "id": "gov_filibuster",
+   "topic": "gov",
+   "name": "The Senate filibuster",
+   "a": "End it",
+   "b": "Keep the 60-vote rule",
+   "anchors": [
+    "Supports ending the filibuster",
+    "Supports exceptions for certain bills",
+    "Supports requiring senators to hold the floor to block a bill",
+    "Supports keeping it as is",
+    "Supports writing the 60-vote rule into law"
+   ]
+  },
+  {
+   "id": "gov_courts",
+   "topic": "gov",
+   "name": "The Supreme Court",
+   "a": "Leave the Court as it is",
+   "b": "Term limits, a binding ethics code, or more seats",
+   "anchors": [
+    "Opposes any change to the Court",
+    "Opposes structural change but accepts a voluntary ethics code",
+    "Supports a binding ethics code only",
+    "Supports term limits for justices",
+    "Supports adding seats to the Court"
+   ]
+  },
+  {
+   "id": "tech_ai",
+   "topic": "tech",
+   "name": "Rules for artificial intelligence",
+   "a": "Binding federal safety rules",
+   "b": "A light touch to keep America ahead",
+   "anchors": [
+    "Supports licensing or pre-release testing of advanced AI",
+    "Supports binding safety and transparency rules",
+    "Supports voluntary standards",
+    "Opposes new federal AI rules",
+    "Supports blocking states from regulating AI"
+   ]
+  },
+  {
+   "id": "tech_antitrust",
+   "topic": "tech",
+   "name": "Power of large tech companies",
+   "a": "Leave it to competition",
+   "b": "Break up or restrict the largest companies",
+   "anchors": [
+    "Opposes antitrust action against tech companies",
+    "Supports enforcing current law case by case",
+    "Supports closer review of mergers",
+    "Supports new laws limiting how platforms favor their own products",
+    "Supports breaking up the largest tech companies"
+   ]
+  },
+  {
+   "id": "tech_privacy",
+   "topic": "tech",
+   "name": "Surveillance and personal data",
+   "a": "Broad surveillance powers for security",
+   "b": "Warrants and strict limits on data collection",
+   "anchors": [
+    "Supports expanding surveillance powers",
+    "Supports renewing current surveillance powers unchanged",
+    "Supports renewal with added oversight",
+    "Supports requiring warrants to search Americans' data",
+    "Supports ending bulk collection and a strict national privacy law"
+   ]
+  },
+  {
+   "id": "tech_speech",
+   "topic": "tech",
+   "name": "Content on social media",
+   "a": "Platforms should remove more harmful or false content",
+   "b": "Platforms should not restrict lawful speech",
+   "anchors": [
+    "Supports making platforms legally liable for harmful content",
+    "Supports required moderation standards for the largest platforms",
+    "Supports leaving moderation to platforms",
+    "Supports limits on platforms removing lawful speech",
+    "Supports treating platforms as carriers that must host all lawful speech"
+   ]
+  },
+  {
+   "id": "safety_retirement",
+   "topic": "safety",
+   "name": "Social Security and Medicare",
+   "a": "Raise taxes to keep or expand benefits",
+   "b": "Slow cost growth by changing benefits",
+   "anchors": [
+    "Supports higher payroll taxes on high earners to expand benefits",
+    "Supports higher taxes to keep current benefits",
+    "Supports no changes to taxes or benefits",
+    "Supports raising the retirement age or slowing benefit growth for future retirees",
+    "Supports private accounts or major restructuring"
+   ]
+  },
+  {
+   "id": "safety_work",
+   "topic": "safety",
+   "name": "Conditions on food and cash aid",
+   "a": "Aid without work requirements",
+   "b": "Work requirements for aid",
+   "anchors": [
+    "Supports removing work requirements and increasing benefits",
+    "Supports easing current work requirements",
+    "Supports current rules",
+    "Supports adding work requirements to more programs",
+    "Supports strict work requirements and time limits across aid programs"
+   ]
+  },
+  {
+   "id": "safety_housing",
+   "topic": "safety",
+   "name": "Housing costs",
+   "a": "Cut rules so more homes get built privately",
+   "b": "Federal money for affordable housing and rent help",
+   "anchors": [
+    "Supports cutting federal housing programs and relying on private building",
+    "Supports incentives for looser local building rules, with no new spending",
+    "Supports both looser rules and current funding",
+    "Supports more funding for rent help and affordable housing",
+    "Supports large public housing investment or national limits on rent increases"
+   ]
+  },
+  {
+   "id": "safety_family",
+   "topic": "safety",
+   "name": "Support for families",
+   "a": "A larger child credit for all families and paid leave",
+   "b": "Credits tied to work; no new federal program",
+   "anchors": [
+    "Supports monthly child payments to all families and federal paid leave",
+    "Supports a larger child tax credit that includes non-earning families",
+    "Supports the current child tax credit",
+    "Supports credits only for working taxpayers and employer incentives for leave",
+    "Opposes expanding family credits or creating paid leave"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q_econ_core",
+   "topic": "econ",
+   "core": true,
+   "a": "Government should do more to regulate business and narrow the gap between rich and poor.",
+   "b": "Government should tax and regulate less and let the economy grow.",
+   "axes": {
+    "econ_top_tax": 1,
+    "econ_regulation": 1,
+    "econ_spending": -1,
+    "econ_labor": -1
+   }
+  },
+  {
+   "id": "q_econ_top_tax",
+   "topic": "econ",
+   "core": false,
+   "a": "High earners and large companies should pay more in taxes.",
+   "b": "Lower taxes on high earners and companies lead to more jobs and investment.",
+   "axes": {
+    "econ_top_tax": 1
+   }
+  },
+  {
+   "id": "q_econ_spending",
+   "topic": "econ",
+   "core": false,
+   "a": "The federal government spends too much and should cut back, even on popular programs.",
+   "b": "The federal government should spend more on things like health, schools and roads.",
+   "axes": {
+    "econ_spending": 1
+   }
+  },
+  {
+   "id": "q_econ_regulation",
+   "topic": "econ",
+   "core": false,
+   "a": "Businesses need stronger rules to protect workers, customers and the environment.",
+   "b": "Businesses face too many rules, which raises prices and costs jobs.",
+   "axes": {
+    "econ_regulation": 1
+   }
+  },
+  {
+   "id": "q_econ_trade",
+   "topic": "econ",
+   "core": false,
+   "a": "Free trade lowers prices and should be expanded.",
+   "b": "Tariffs on imports are worth higher prices to protect American jobs.",
+   "axes": {
+    "econ_trade": 1
+   }
+  },
+  {
+   "id": "q_econ_labor",
+   "topic": "econ",
+   "core": false,
+   "a": "Wages should be set by employers, workers and states, not by Washington.",
+   "b": "Washington should raise the minimum wage and make it easier to join a union.",
+   "axes": {
+    "econ_labor": 1
+   }
+  },
+  {
+   "id": "q_health_core",
+   "topic": "health",
+   "core": true,
+   "a": "Government should make sure everyone has health coverage, even if taxes rise.",
+   "b": "People should choose and pay for their own coverage, with less government involvement.",
+   "axes": {
+    "health_coverage": -1,
+    "health_medicaid": -1
+   }
+  },
+  {
+   "id": "q_health_coverage",
+   "topic": "health",
+   "core": false,
+   "a": "Competing private insurers serve patients better than a government plan would.",
+   "b": "One government plan for everyone would serve patients better than private insurers.",
+   "axes": {
+    "health_coverage": 1
+   }
+  },
+  {
+   "id": "q_health_drug_prices",
+   "topic": "health",
+   "core": false,
+   "a": "Government should limit what drug companies can charge.",
+   "b": "Limiting drug prices would mean fewer new medicines.",
+   "axes": {
+    "health_drug_prices": 1
+   }
+  },
+  {
+   "id": "q_health_medicaid",
+   "topic": "health",
+   "core": false,
+   "a": "Adults who can work should have to work or train to keep Medicaid.",
+   "b": "Medicaid should cover more low-income people, without work conditions.",
+   "axes": {
+    "health_medicaid": 1
+   }
+  },
+  {
+   "id": "q_imm_core",
+   "topic": "imm",
+   "core": true,
+   "a": "Immigration strengthens the country overall and should be made easier.",
+   "b": "Immigration is too high and the laws should be enforced more strictly.",
+   "axes": {
+    "imm_enforcement": 1,
+    "imm_status": 1,
+    "imm_legal_levels": -1,
+    "imm_asylum": -1
+   }
+  },
+  {
+   "id": "q_imm_enforcement",
+   "topic": "imm",
+   "core": false,
+   "a": "Deportation should focus on people who have committed serious crimes.",
+   "b": "Anyone in the country illegally should be subject to deportation.",
+   "axes": {
+    "imm_enforcement": 1
+   }
+  },
+  {
+   "id": "q_imm_legal_levels",
+   "topic": "imm",
+   "core": false,
+   "a": "The country should admit fewer legal immigrants each year.",
+   "b": "The country should admit more legal immigrants each year.",
+   "axes": {
+    "imm_legal_levels": 1
+   }
+  },
+  {
+   "id": "q_imm_status",
+   "topic": "imm",
+   "core": false,
+   "a": "People who have lived here illegally for years should be able to earn citizenship.",
+   "b": "People who came illegally should not be given legal status.",
+   "axes": {
+    "imm_status": 1
+   }
+  },
+  {
+   "id": "q_imm_asylum",
+   "topic": "imm",
+   "core": false,
+   "a": "Most people who cross the border to claim asylum should be turned back quickly.",
+   "b": "People who reach the border should get a full hearing on their asylum claim.",
+   "axes": {
+    "imm_asylum": 1
+   }
+  },
+  {
+   "id": "q_repro_core",
+   "topic": "repro",
+   "core": true,
+   "a": "Abortion should be illegal in most or all cases.",
+   "b": "Abortion should be legal in most or all cases.",
+   "axes": {
+    "repro_legality": 1
+   }
+  },
+  {
+   "id": "q_repro_legality",
+   "topic": "repro",
+   "core": false,
+   "a": "Abortion should be banned early in pregnancy, with limited exceptions.",
+   "b": "Abortion should stay legal at least until a fetus could survive outside the womb.",
+   "axes": {
+    "repro_legality": 1
+   }
+  },
+  {
+   "id": "q_repro_federal",
+   "topic": "repro",
+   "core": false,
+   "a": "Abortion law should be the same in every state.",
+   "b": "Each state should set its own abortion law.",
+   "axes": {
+    "repro_federal": 1
+   }
+  },
+  {
+   "id": "q_repro_access",
+   "topic": "repro",
+   "core": false,
+   "a": "Federal law should guarantee access to abortion pills, IVF and birth control.",
+   "b": "States should be able to limit abortion pills and regulate fertility treatment.",
+   "axes": {
+    "repro_access": 1
+   }
+  },
+  {
+   "id": "q_guns_core",
+   "topic": "guns",
+   "core": true,
+   "a": "Reducing gun violence requires stricter gun laws.",
+   "b": "Protecting the right to own guns matters more than adding restrictions.",
+   "axes": {
+    "guns_purchase": 1,
+    "guns_carry": 1,
+    "guns_redflag": 1,
+    "guns_weapons": -1
+   }
+  },
+  {
+   "id": "q_guns_purchase",
+   "topic": "guns",
+   "core": false,
+   "a": "Every gun sale, including private ones, should require a background check.",
+   "b": "Law-abiding adults should be able to buy guns without more federal steps.",
+   "axes": {
+    "guns_purchase": 1
+   }
+  },
+  {
+   "id": "q_guns_weapons",
+   "topic": "guns",
+   "core": false,
+   "a": "Adults should be free to own semi-automatic rifles such as the AR-15.",
+   "b": "Sales of semi-automatic rifles such as the AR-15 should be banned.",
+   "axes": {
+    "guns_weapons": 1
+   }
+  },
+  {
+   "id": "q_guns_carry",
+   "topic": "guns",
+   "core": false,
+   "a": "Carrying a gun in public should require a permit and training.",
+   "b": "Adults who can legally own a gun should be able to carry it without a permit.",
+   "axes": {
+    "guns_carry": 1
+   }
+  },
+  {
+   "id": "q_guns_redflag",
+   "topic": "guns",
+   "core": false,
+   "a": "A judge should be able to temporarily take guns from someone shown to be dangerous.",
+   "b": "Nobody should lose their guns without being convicted of a crime.",
+   "axes": {
+    "guns_redflag": 1
+   }
+  },
+  {
+   "id": "q_energy_core",
+   "topic": "energy",
+   "core": true,
+   "a": "Affordable, reliable energy should come first, including more oil and gas.",
+   "b": "Cutting emissions should come first, even if energy costs more for a while.",
+   "axes": {
+    "energy_fossil": 1,
+    "energy_emissions": 1,
+    "energy_clean": -1
+   }
+  },
+  {
+   "id": "q_energy_fossil",
+   "topic": "energy",
+   "core": false,
+   "a": "The country should produce more oil and gas.",
+   "b": "The country should wind down oil and gas production over time.",
+   "axes": {
+    "energy_fossil": 1
+   }
+  },
+  {
+   "id": "q_energy_clean",
+   "topic": "energy",
+   "core": false,
+   "a": "Government should invest heavily in wind, solar and electric vehicles.",
+   "b": "Government should not subsidize any kind of energy.",
+   "axes": {
+    "energy_clean": 1
+   }
+  },
+  {
+   "id": "q_energy_emissions",
+   "topic": "energy",
+   "core": false,
+   "a": "Pollution limits on cars and power plants cost too much and should be eased.",
+   "b": "Pollution limits on cars and power plants should be tightened.",
+   "axes": {
+    "energy_emissions": 1
+   }
+  },
+  {
+   "id": "q_edu_core",
+   "topic": "edu",
+   "core": true,
+   "a": "Public money should go toward strengthening public schools.",
+   "b": "Families should be able to use public money at the school they choose.",
+   "axes": {
+    "edu_choice": 1
+   }
+  },
+  {
+   "id": "q_edu_choice",
+   "topic": "edu",
+   "core": false,
+   "a": "Vouchers for private school take money that public schools need.",
+   "b": "Vouchers for private school give families a way out of schools that fail them.",
+   "axes": {
+    "edu_choice": 1
+   }
+  },
+  {
+   "id": "q_edu_federal",
+   "topic": "edu",
+   "core": false,
+   "a": "Schools should be run by states and towns, with little federal involvement.",
+   "b": "The federal government should fund schools more and hold them to shared standards.",
+   "axes": {
+    "edu_federal": 1
+   }
+  },
+  {
+   "id": "q_edu_college",
+   "topic": "edu",
+   "core": false,
+   "a": "Government should cancel student debt and make public college tuition-free.",
+   "b": "People who borrowed for college should repay it, without taxpayer help.",
+   "axes": {
+    "edu_college": 1
+   }
+  },
+  {
+   "id": "q_edu_curriculum",
+   "topic": "edu",
+   "core": false,
+   "a": "Parents and lawmakers should be able to keep certain topics and books out of schools.",
+   "b": "Teachers and librarians should decide what is taught and what is on the shelves.",
+   "axes": {
+    "edu_curriculum": 1
+   }
+  },
+  {
+   "id": "q_foreign_core",
+   "topic": "foreign",
+   "core": true,
+   "a": "The country is safer when it leads abroad and stands by its allies.",
+   "b": "The country should pull back from foreign commitments and focus on problems at home.",
+   "axes": {
+    "foreign_engagement": 1,
+    "foreign_ukraine": 1
+   }
+  },
+  {
+   "id": "q_foreign_defense",
+   "topic": "foreign",
+   "core": false,
+   "a": "The military budget is too large and should be reduced.",
+   "b": "The military budget should grow to meet rising threats.",
+   "axes": {
+    "foreign_defense": 1
+   }
+  },
+  {
+   "id": "q_foreign_engagement",
+   "topic": "foreign",
+   "core": false,
+   "a": "Alliances like NATO are worth what they cost.",
+   "b": "Allies rely on America too much, and commitments like NATO should be reduced.",
+   "axes": {
+    "foreign_engagement": 1
+   }
+  },
+  {
+   "id": "q_foreign_ukraine",
+   "topic": "foreign",
+   "core": false,
+   "a": "America should keep arming Ukraine against Russia.",
+   "b": "America should stop arming Ukraine and push both sides to settle.",
+   "axes": {
+    "foreign_ukraine": 1
+   }
+  },
+  {
+   "id": "q_foreign_israel",
+   "topic": "foreign",
+   "core": false,
+   "a": "Military aid to Israel should depend on how Israel treats Palestinians.",
+   "b": "Military aid to Israel should continue without conditions.",
+   "axes": {
+    "foreign_israel": 1
+   }
+  },
+  {
+   "id": "q_foreign_china",
+   "topic": "foreign",
+   "core": false,
+   "a": "Trade with China benefits Americans and should mostly continue.",
+   "b": "America should cut economic ties with China, even if prices rise.",
+   "axes": {
+    "foreign_china": 1
+   }
+  },
+  {
+   "id": "q_justice_core",
+   "topic": "justice",
+   "core": true,
+   "a": "The best way to reduce crime is more police and tougher penalties.",
+   "b": "The best way to reduce crime is prevention, treatment and a fairer system.",
+   "axes": {
+    "justice_policing": 1,
+    "justice_sentencing": -1
+   }
+  },
+  {
+   "id": "q_justice_policing",
+   "topic": "justice",
+   "core": false,
+   "a": "Police need more officers, funding and freedom to do their jobs.",
+   "b": "Police need more oversight, and some of their work should go to other services.",
+   "axes": {
+    "justice_policing": 1
+   }
+  },
+  {
+   "id": "q_justice_sentencing",
+   "topic": "justice",
+   "core": false,
+   "a": "Too many people are in prison for too long.",
+   "b": "Sentences are too light and should be longer.",
+   "axes": {
+    "justice_sentencing": 1
+   }
+  },
+  {
+   "id": "q_justice_drugs",
+   "topic": "justice",
+   "core": false,
+   "a": "Marijuana should stay illegal under federal law.",
+   "b": "Marijuana should be legal nationwide.",
+   "axes": {
+    "justice_drugs": 1
+   }
+  },
+  {
+   "id": "q_justice_death",
+   "topic": "justice",
+   "core": false,
+   "a": "The death penalty should be abolished.",
+   "b": "The death penalty should be kept for the worst crimes.",
+   "axes": {
+    "justice_death": 1
+   }
+  },
+  {
+   "id": "q_rights_core",
+   "topic": "rights",
+   "core": true,
+   "a": "Laws should do more to protect LGBTQ people and racial minorities from unequal treatment.",
+   "b": "Laws should treat everyone the same and protect freedom of belief.",
+   "axes": {
+    "rights_trans": 1,
+    "rights_discrimination": -1,
+    "rights_dei": -1
+   }
+  },
+  {
+   "id": "q_rights_trans",
+   "topic": "rights",
+   "core": false,
+   "a": "Transgender people should be treated according to their gender identity in sports and facilities.",
+   "b": "Sports teams and facilities should be separated by sex at birth.",
+   "axes": {
+    "rights_trans": 1
+   }
+  },
+  {
+   "id": "q_rights_discrimination",
+   "topic": "rights",
+   "core": false,
+   "a": "Business owners should be able to decline work that conflicts with their religious beliefs.",
+   "b": "Businesses open to the public should have to serve LGBTQ customers the same as anyone.",
+   "axes": {
+    "rights_discrimination": 1
+   }
+  },
+  {
+   "id": "q_rights_dei",
+   "topic": "rights",
+   "core": false,
+   "a": "Hiring and admissions should never take race into account.",
+   "b": "Hiring and admissions may consider race to make up for unequal opportunity.",
+   "axes": {
+    "rights_dei": 1
+   }
+  },
+  {
+   "id": "q_gov_core",
+   "topic": "gov",
+   "core": true,
+   "a": "The bigger problem in elections is that eligible people find it hard to vote.",
+   "b": "The bigger problem in elections is weak safeguards against ineligible voting.",
+   "axes": {
+    "gov_voting": 1
+   }
+  },
+  {
+   "id": "q_gov_voting",
+   "topic": "gov",
+   "core": false,
+   "a": "Every voter should be able to vote by mail or early without giving a reason.",
+   "b": "Voters should show photo ID, and mail voting should be limited.",
+   "axes": {
+    "gov_voting": 1
+   }
+  },
+  {
+   "id": "q_gov_money",
+   "topic": "gov",
+   "core": false,
+   "a": "Spending money to support a candidate is free speech and should not be capped.",
+   "b": "Political spending should be capped and every large donor made public.",
+   "axes": {
+    "gov_money": 1
+   }
+  },
+  {
+   "id": "q_gov_executive",
+   "topic": "gov",
+   "core": false,
+   "a": "A president needs full control over federal agencies to carry out what voters chose.",
+   "b": "Congress and the courts should keep tight limits on what any president can do.",
+   "axes": {
+    "gov_executive": 1
+   }
+  },
+  {
+   "id": "q_gov_filibuster",
+   "topic": "gov",
+   "core": false,
+   "a": "A simple majority should be enough to pass bills in the Senate.",
+   "b": "Most bills should still need 60 Senate votes, so both parties have a say.",
+   "axes": {
+    "gov_filibuster": 1
+   }
+  },
+  {
+   "id": "q_gov_courts",
+   "topic": "gov",
+   "core": false,
+   "a": "The Supreme Court should be left as it is.",
+   "b": "Supreme Court justices should have term limits.",
+   "axes": {
+    "gov_courts": 1
+   }
+  },
+  {
+   "id": "q_tech_core",
+   "topic": "tech",
+   "core": true,
+   "a": "Government should set firm rules for tech companies and AI.",
+   "b": "Government rules would slow innovation, and companies should mostly govern themselves.",
+   "axes": {
+    "tech_ai": 1,
+    "tech_antitrust": -1
+   }
+  },
+  {
+   "id": "q_tech_ai",
+   "topic": "tech",
+   "core": false,
+   "a": "Powerful AI systems should pass safety checks required by law before release.",
+   "b": "New AI laws would let other countries take the lead.",
+   "axes": {
+    "tech_ai": 1
+   }
+  },
+  {
+   "id": "q_tech_antitrust",
+   "topic": "tech",
+   "core": false,
+   "a": "Big tech companies earned their size by making products people want.",
+   "b": "Big tech companies have too much power and some should be broken up.",
+   "axes": {
+    "tech_antitrust": 1
+   }
+  },
+  {
+   "id": "q_tech_privacy",
+   "topic": "tech",
+   "core": false,
+   "a": "Security agencies need broad access to communications data to stop threats.",
+   "b": "Agencies should need a warrant before looking at any American's data.",
+   "axes": {
+    "tech_privacy": 1
+   }
+  },
+  {
+   "id": "q_tech_speech",
+   "topic": "tech",
+   "core": false,
+   "a": "Social media companies should be required to take down harmful and false content.",
+   "b": "Social media companies should not remove posts that are legal.",
+   "axes": {
+    "tech_speech": 1
+   }
+  },
+  {
+   "id": "q_safety_core",
+   "topic": "safety",
+   "core": true,
+   "a": "Government should do more to help people afford housing, food and childcare.",
+   "b": "Aid programs are large enough, and the focus should be on work and self-reliance.",
+   "axes": {
+    "safety_work": 1,
+    "safety_family": 1,
+    "safety_housing": -1
+   }
+  },
+  {
+   "id": "q_safety_retirement",
+   "topic": "safety",
+   "core": false,
+   "a": "Keep Social Security benefits as promised by raising taxes on high earners.",
+   "b": "Keep Social Security solvent by raising the retirement age for younger workers.",
+   "axes": {
+    "safety_retirement": 1
+   }
+  },
+  {
+   "id": "q_safety_work",
+   "topic": "safety",
+   "core": false,
+   "a": "Food and cash aid should go to people in need, whether or not they work.",
+   "b": "Adults who can work should have to work or train to receive aid.",
+   "axes": {
+    "safety_work": 1
+   }
+  },
+  {
+   "id": "q_safety_housing",
+   "topic": "safety",
+   "core": false,
+   "a": "Housing gets cheaper when rules are cut and builders can build more.",
+   "b": "Housing gets cheaper when government funds affordable homes and helps with rent.",
+   "axes": {
+    "safety_housing": 1
+   }
+  },
+  {
+   "id": "q_safety_family",
+   "topic": "safety",
+   "core": false,
+   "a": "Every family with children should get a monthly payment, working or not.",
+   "b": "Tax breaks for children should go to parents who work.",
+   "axes": {
+    "safety_family": 1
+   }
+  }
+ ]
+}

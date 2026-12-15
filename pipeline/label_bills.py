@@ -16,21 +16,18 @@ import json
 from dataclasses import dataclass
 from typing import Literal
 
-import anthropic
 import psycopg
 from pydantic import BaseModel
 
 from engine import bank as bank_module
 from engine.bank import Bank
 
-MODEL = "claude-opus-5-5"
+from .model import Reader, Tokens, reader as default_reader
+
 EXTRACTOR_VERSION = "bill-label-1"
 ANCHOR_VALUES = (-1.0, -0.5, 0.0, 0.5, 1.0)
 CONFIDENCE = {"low": 0.4, "medium": 0.7, "high": 0.95}
 AGREE_WITHIN = 0.5
-
-# Dollars per million tokens, for the cost report only.
-PRICE_INPUT, PRICE_OUTPUT, PRICE_CACHE_READ, PRICE_CACHE_WRITE = 4.0, 20.0, 0.4, 5.0
 
 INSTRUCTIONS = """\
 You label bills from the United States Congress for a nonpartisan voter guide. \
@@ -206,40 +203,24 @@ class Usage:
     """Running token totals, for the cost report."""
 
     def __init__(self) -> None:
-        self.input = self.output = self.cache_read = self.cache_write = self.calls = 0
+        self.tokens = Tokens()
+        self.calls = 0
 
-    def add(self, usage) -> None:
+    def add(self, tokens: Tokens) -> None:
         self.calls += 1
-        self.input += usage.input_tokens or 0
-        self.output += usage.output_tokens or 0
-        self.cache_read += usage.cache_read_input_tokens or 0
-        self.cache_write += usage.cache_creation_input_tokens or 0
-
-    @property
-    def dollars(self) -> float:
-        return (self.input * PRICE_INPUT + self.output * PRICE_OUTPUT
-                + self.cache_read * PRICE_CACHE_READ + self.cache_write * PRICE_CACHE_WRITE) / 1e6
+        for name in ("input", "cache_read", "cache_write", "output"):
+            setattr(self.tokens, name, getattr(self.tokens, name) + getattr(tokens, name))
 
 
-def ask(client: anthropic.Anthropic, bank: Bank, title: str | None, summary: str,
+def ask(model: Reader, bank: Bank, title: str | None, summary: str,
         flipped: bool, usage: Usage) -> BillLabel | None:
     """One labelling call. Returns None if the model declined or ran out of room."""
-    response = client.messages.parse(
-        model=MODEL,
-        max_tokens=16000,
-        # the instructions and axis list are identical for every bill, so cache them
-        system=[{"type": "text", "text": system_prompt(bank, flipped),
-                 "cache_control": {"type": "ephemeral"}}],
-        messages=[{"role": "user", "content": user_prompt(title, summary)}],
-        output_format=BillLabel,
-    )
-    usage.add(response.usage)
-    if response.stop_reason in ("refusal", "max_tokens"):
-        return None
-    return response.parsed_output
+    answer, tokens = model.read(system_prompt(bank, flipped), user_prompt(title, summary), BillLabel)
+    usage.add(tokens)
+    return answer
 
 
-def store(conn: psycopg.Connection, bill_id: int, result: Reconciled) -> None:
+def store(conn: psycopg.Connection, bill_id: int, result: Reconciled, labelled_with: str) -> None:
     conn.execute("delete from bill_provision where bill_id = %s", (bill_id,))
     provision_ids = []
     for position, provision in enumerate(result.provisions):
@@ -252,10 +233,10 @@ def store(conn: psycopg.Connection, bill_id: int, result: Reconciled) -> None:
             "extractor_version) values (%s, %s, %s, %s, %s, %s) "
             "on conflict (provision_id, axis_id) do nothing",
             (provision_ids[label.provision], label.axis_id, label.value, label.confidence,
-             agreed, EXTRACTOR_VERSION))
+             agreed, labelled_with))
     conn.execute(
         "update bill set label_kind = %s, labelled_with = %s where id = %s",
-        (result.kind, EXTRACTOR_VERSION, bill_id))
+        (result.kind, labelled_with, bill_id))
     if result.disagreements:
         conn.execute(
             "insert into review_item (kind, subject, reason) values ('label_disagreement', %s, %s) "
@@ -265,43 +246,45 @@ def store(conn: psycopg.Connection, bill_id: int, result: Reconciled) -> None:
 
 def pending(conn: psycopg.Connection, limit: int | None) -> list[tuple]:
     """Bills with a summary and a final-passage vote, not yet labelled by this
-    version. Most recent first, since recent votes carry the most weight."""
+    version of the instructions (whichever model read them). Most recent first, since recent votes carry the most weight."""
     return conn.execute(
         """
         select b.id, b.session, b.number, b.title, b.summary
         from bill b
-        where b.summary is not null and b.labelled_with is distinct from %s
+        where b.summary is not null and (b.labelled_with is null or not starts_with(b.labelled_with, %s))
           and exists (select 1 from roll_call rc where rc.bill_id = b.id and rc.vote_type = 'passage')
         order by (select max(rc.held_on) from roll_call rc where rc.bill_id = b.id) desc
         limit %s
         """, (EXTRACTOR_VERSION, limit)).fetchall()
 
 
-def run(conn: psycopg.Connection, limit: int | None = 10,
-        client: anthropic.Anthropic | None = None) -> dict:
-    client = client or anthropic.Anthropic()
+def run(conn: psycopg.Connection, limit: int | None = 10, model: Reader | None = None) -> dict:
+    model = model or default_reader()
+    labelled_with = f"{EXTRACTOR_VERSION} {model.name}"
     bank = bank_module.load()
     usage = Usage()
     done = skipped = disagreed = 0
     kinds: dict[str, int] = {}
     for bill_id, session, number, title, summary in pending(conn, limit):
-        first = ask(client, bank, title, summary, flipped=False, usage=usage)
-        second = ask(client, bank, title, summary, flipped=True, usage=usage)
+        first = ask(model, bank, title, summary, flipped=False, usage=usage)
+        second = ask(model, bank, title, summary, flipped=True, usage=usage)
         if first is None or second is None:
             skipped += 1
             continue
         result = reconcile(first, second, bank)
-        store(conn, bill_id, result)
+        store(conn, bill_id, result, labelled_with)
         conn.commit()
         done += 1
         disagreed += bool(result.disagreements)
         kinds[result.kind] = kinds.get(result.kind, 0) + 1
     remaining = len(pending(conn, None))
+    cost = model.prices.dollars(usage.tokens) if model.prices else None
     return {
+        "model": model.name,
         "bills_labelled": done, "skipped": skipped, "with_disagreements": disagreed, "kinds": kinds,
-        "calls": usage.calls, "cost_dollars": round(usage.dollars, 2),
-        "cost_per_bill": round(usage.dollars / done, 3) if done else None,
-        "tokens": {"input": usage.input, "cache_read": usage.cache_read,
-                   "cache_write": usage.cache_write, "output": usage.output},
+        "calls": usage.calls,
+        "cost_dollars": round(cost, 2) if cost is not None else "unknown: no price set for this model",
+        "cost_per_bill": round(cost / done, 3) if cost is not None and done else None,
+        "tokens": vars(usage.tokens),
         "bills_remaining": remaining,
     }

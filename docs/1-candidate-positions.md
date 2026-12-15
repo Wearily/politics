@@ -241,7 +241,9 @@ if there is one. Votes that were shown but not scored say so and say why.
 Not built yet: layer 3 (the person's stated reason), amendment votes (the
 summary describes the bill, not the amendment), and the flag for a no vote that
 contradicts the person's own sponsorships. No labelling run has happened yet,
-because it needs an AI model key.
+because it needs an AI model key. The model call sits behind one small layer
+(`pipeline/model.py`) that works with an OpenAI or an Anthropic key; each label
+records which model produced it.
 
 ### F. Aggregate into positions
 

@@ -179,3 +179,15 @@ def test_made_up_voters_are_recovered_and_matched_well():
     assert deep["regret"] < 0.2 and deep["top_match_correct"] > 0.5
     assert core["regret"] < 0.35 and core["top_match_correct"] > 0.35      # random is 0.25
     assert deep["regret"] < core["regret"]
+
+
+def test_published_bank_is_up_to_date():
+    """The file the website reads must match data/*.yaml."""
+    import json
+    import sys
+    from pathlib import Path
+    root = Path(__file__).resolve().parent.parent
+    sys.path.insert(0, str(root / "tools"))
+    import export_bank
+    assert json.loads(export_bank.BANK_FILE.read_text()) == export_bank.bank_json()
+    assert json.loads(export_bank.EXAMPLE_FILE.read_text()) == json.loads(json.dumps(export_bank.example()))

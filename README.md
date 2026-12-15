@@ -48,9 +48,10 @@ python -m pipeline label-bills --limit 10
 python -m pipeline score-record
 ```
 
-`label-bills` calls the Claude API and costs money; it needs
-`ANTHROPIC_API_KEY` set and prints the cost of each run. Start with a small
-`--limit`.
+`label-bills` calls an AI model and costs money. It uses whichever key is set:
+`OPENAI_API_KEY` (with `OPENAI_MODEL` naming the model) or `ANTHROPIC_API_KEY`.
+It prints the tokens used and, where the price is known, the cost. Start with
+a small `--limit`.
 
 ```bash
 python -m pipeline review list
@@ -62,3 +63,20 @@ python -m pytest
 
 The data stages download their sources into `.cache/` on first run (about
 450 MB in total, most of it bill files) and are safe to re-run.
+
+## The website
+
+The quiz runs in the browser from `web/` (Next.js, built to plain files). The
+scoring code in `web/lib/quiz.ts` is a port of `engine/quiz.py`, and its tests
+check that both give the same numbers.
+
+```bash
+python tools/export_bank.py
+```
+
+```bash
+cd web && npm install && npm test && npm run build
+```
+
+`export_bank.py` publishes the axis list and question bank to
+`web/public/data/bank.json`; run it again after editing the files in `data/`.
