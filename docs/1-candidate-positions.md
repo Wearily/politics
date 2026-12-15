@@ -99,17 +99,25 @@ Built (`python -m pipeline roster`):
 4. Filers in the same race with the same name are flagged as possible
    duplicates for review.
 
+5. **Dates** (`python -m pipeline calendar`): primary, runoff and general
+   dates from the FEC's official calendar, which is also checked against the
+   rules in the race file. It currently reports one disagreement: the calendar
+   lists a general runoff for Louisiana and the race file does not.
+6. **Details** (`python -m pipeline enrich`): everyday names, portraits and
+   websites from Wikidata, looked up by FEC id. When Wikidata ties a filer's
+   FEC id to the same member of Congress a name match suggested, two
+   independent sources agree and the match is applied.
+7. **Review** (`python -m pipeline review list`): remaining suggestions wait
+   for a person to approve or reject them.
+
 Not built yet:
 
 - **Who was on a ballot.** Filing with the FEC is not the same as appearing on
   a ballot. Confirming that, and attaching each person to the contests they
   ran in with their results, needs state results data.
-- **Primary and runoff dates**, from an official calendar.
-- **Identifiers for people who never served in Congress** (Wikidata, Open
-  States), which is also where photos and everyday names ("Ken", not "Warren
-  Kenneth") come from.
-- Name suggestions miss nicknames the source does not list ("Michael" filed,
-  "Mike" served).
+- **Details for most challengers.** Wikidata knows the FEC id of only about a
+  quarter of active candidates. The rest still show their legal name and have
+  no photo or website; they need a second source.
 
 ### B. Collect
 
@@ -119,9 +127,12 @@ Not built yet:
   type, totals, the split by party and a link to the official Senate or House
   page. Stored per person: how they voted and whether they broke with their
   party. Voteview's ideology scores are kept alongside as an outside check.
-  Still needed from Congress.gov: bill titles, summaries and sponsors.
-- **Sponsorships**: bills a person sponsored or cosponsored. This is a cleaner
-  signal than votes, because nobody cosponsors a bill by accident.
+- **Bills** (built: `python -m pipeline bills`): from GovInfo's bill status
+  files, the title, official summary and subject areas of every bill that had
+  a roll call, plus every bill a rostered person sponsored or cosponsored.
+- **Sponsorships** (built, with bills): bills a person sponsored or
+  cosponsored. This is a cleaner signal than votes, because nobody cosponsors
+  a bill by accident.
 - **State votes**: Open States for candidates who were state legislators.
 - **Campaign site**: find the URL (Wikidata, FEC filings, search), ask the
   Internet Archive for the snapshot closest before the contest date, crawl
@@ -216,6 +227,8 @@ with it, the type of vote, the party split, and the person's own explanation
 if there is one. Votes that were shown but not scored say so and say why.
 
 ### F. Aggregate into positions
+
+Built in `engine/aggregate.py`, with gap detection (stage G).
 
 For one person, one axis, one kind:
 

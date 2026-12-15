@@ -52,7 +52,8 @@ def test_same_name_in_same_race_is_flagged_not_merged():
 
 def test_former_member_under_a_new_fec_id_is_suggested_not_matched():
     entries = roster.build_entries(
-        [filing("S6MI00099", "FORMER, MIKE J", "MI"), filing("S6AK00098", "FORMER, MIKE", "AK")],
+        [filing("S6MI00099", "FORMER, MIKE J", "MI"), filing("S6AK00098", "FORMER, MIKE", "AK"),
+         filing("S6MI00097", "OTHER, PAT", "MI")],
         LEGISLATORS, {"AK", "MI"})
     assert all(e.legislator is None for e in entries)
     matches = roster.member_name_matches(entries, LEGISLATORS)
@@ -68,3 +69,21 @@ def test_race_file_is_complete_and_consistent():
     for race in data["races"]:
         rules = {**data["defaults"], **race}
         assert (rules["primary_method"] == "majority_runoff") == ("primary_runoff_threshold" in rules)
+
+
+def test_suggestions_see_through_legal_names_and_short_forms_but_not_ancient_members():
+    legislators = LEGISLATORS + [{
+        "id": {"bioguide": "H000003", "fec": ["H0IA00004"]},
+        "name": {"first": "Ashley", "last": "Hinson"}, "bio": {},
+        "terms": [{"type": "rep", "start": "2021-01-03", "end": "2027-01-03", "state": "IA", "party": "Republican"}],
+    }, {
+        "id": {"bioguide": "K000004"},
+        "name": {"first": "John", "last": "King"}, "bio": {},
+        "terms": [{"type": "sen", "start": "1819-01-01", "end": "1837-12-31", "state": "GA", "party": "Democrat"}],
+    }]
+    entries = roster.build_entries(
+        [filing("S6IA00050", "ARENHOLZ, ASHLEY HINSON", "IA"), filing("S6MI00051", "FORMER, MICHAEL J", "MI"),
+         filing("S6GA00052", "KING, JOHN", "GA")],
+        legislators, {"IA", "MI", "GA"})
+    matches = roster.member_name_matches(entries, legislators)
+    assert sorted((e.state, p["id"]["bioguide"]) for e, p in matches) == [("IA", "H000003"), ("MI", "R000002")]

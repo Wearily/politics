@@ -19,7 +19,7 @@ from dataclasses import dataclass, field
 import psycopg
 
 from . import sources
-from .names import ParsedName, match_key, parse_fec_name
+from .names import ParsedName, match_key, name_tokens, parse_fec_name
 
 # The FEC's own threshold for counting as a candidate is $5,000 raised or spent.
 ACTIVE_THRESHOLD = 5000
@@ -95,27 +95,36 @@ def build_entries(fec: list[sources.FecCandidate], legislators: list[dict],
     return entries
 
 
+# Nobody running in the 2020s left Congress before this.
+EARLIEST_PLAUSIBLE_SERVICE = "1970-01-01"
+
+
 def member_name_matches(entries: list[RosterEntry], legislators: list[dict]) -> list[tuple[RosterEntry, dict]]:
     """Filers not matched by FEC id whose name and state fit someone who has
     served in Congress. These are suggestions for a reviewer, never applied
-    automatically: a wrong match would attach one person's votes to another."""
-    by_key = defaultdict(list)
+    automatically: a wrong match would attach one person's votes to another.
+
+    A member fits when they served for the same state and both their last name
+    and a first name appear among the words of the filer's name. Comparing
+    words rather than positions catches filings under a married or legal name
+    ("Arenholz, Ashley Hinson") and short forms ("Mike" for "Michael")."""
+    by_state = defaultdict(list)
     for person in legislators:
+        if max(term["end"] for term in person["terms"]) < EARLIEST_PLAUSIBLE_SERVICE:
+            continue
         name = person["name"]
-        firsts = {name["first"], name.get("nickname") or name["first"]}
-        states = {term["state"] for term in person["terms"]}
-        for first in firsts:
-            for state in states:
-                by_key[(state, match_key(first, name["last"]))].append(person)
+        last = name_tokens(name["last"])
+        firsts = [name_tokens(name["first"]), name_tokens(name.get("nickname", ""))]
+        for state in {term["state"] for term in person["terms"]}:
+            by_state[state].append((last, [f for f in firsts if f], person))
 
     matches = []
     for entry in entries:
         if entry.legislator is not None:
             continue
-        seen = set()
-        for person in by_key.get((entry.state, match_key(entry.name.first, entry.name.last)), []):
-            if person["id"]["bioguide"] not in seen:
-                seen.add(person["id"]["bioguide"])
+        words = name_tokens(entry.name.first, entry.name.last)
+        for last, firsts, person in by_state.get(entry.state, []):
+            if last <= words and any(first <= words for first in firsts):
                 matches.append((entry, person))
     return matches
 
@@ -185,6 +194,37 @@ def _find_person(conn: psycopg.Connection, external_ids: dict[str, list[str]]) -
     return None
 
 
+def add_terms(conn: psycopg.Connection, person_id: int, terms: list[dict]) -> None:
+    for term in terms:
+        conn.execute(
+            """
+            insert into office_term (person_id, office, state, district, party, start_date, end_date, source)
+            values (%s, %s, %s, %s, %s, %s, %s, 'congress-legislators')
+            on conflict (person_id, office, start_date) do update set
+                end_date = excluded.end_date, party = excluded.party
+            """,
+            (person_id, TERM_OFFICE[term["type"]], term["state"],
+             str(term["district"]) if term.get("district") is not None else None,
+             term.get("party"), term["start"], term["end"]),
+        )
+
+
+def attach_legislator(conn: psycopg.Connection, person_id: int, legislator: dict) -> None:
+    """Give a person the identifiers and terms of a member of Congress."""
+    ids = {scheme: [str(legislator["id"][scheme])] for scheme in LEGISLATOR_ID_SCHEMES
+           if legislator["id"].get(scheme)}
+    ids["fec"] = legislator["id"].get("fec", [])
+    for scheme, values in ids.items():
+        for value in values:
+            conn.execute(
+                "insert into person_external_id (person_id, scheme, value) values (%s, %s, %s) "
+                "on conflict (scheme, value) do nothing", (person_id, scheme, value))
+    birth = legislator.get("bio", {}).get("birthday")
+    conn.execute("update person set birth_date = coalesce(birth_date, %s) where id = %s",
+                 (birth, person_id))
+    add_terms(conn, person_id, legislator["terms"])
+
+
 def upsert_person(conn: psycopg.Connection, entry: RosterEntry) -> int:
     birth = (entry.legislator or {}).get("bio", {}).get("birthday")
     person_id = _find_person(conn, entry.external_ids)
@@ -205,18 +245,7 @@ def upsert_person(conn: psycopg.Connection, entry: RosterEntry) -> int:
                 "insert into person_external_id (person_id, scheme, value) values (%s, %s, %s) "
                 "on conflict (scheme, value) do nothing", (person_id, scheme, value),
             )
-    for term in (entry.legislator or {}).get("terms", []):
-        conn.execute(
-            """
-            insert into office_term (person_id, office, state, district, party, start_date, end_date, source)
-            values (%s, %s, %s, %s, %s, %s, %s, 'congress-legislators')
-            on conflict (person_id, office, start_date) do update set
-                end_date = excluded.end_date, party = excluded.party
-            """,
-            (person_id, TERM_OFFICE[term["type"]], term["state"],
-             str(term["district"]) if term.get("district") is not None else None,
-             term.get("party"), term["start"], term["end"]),
-        )
+    add_terms(conn, person_id, (entry.legislator or {}).get("terms", []))
     return person_id
 
 
@@ -262,15 +291,32 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
 
     name_matches = member_name_matches(entries, legislators)
     for entry, person in name_matches:
+        bioguide = person["id"]["bioguide"]
+        member_name = person["name"].get("official_full") or f"{person['name']['first']} {person['name']['last']}"
+        owner = conn.execute(
+            "select person_id from person_external_id where scheme = 'bioguide' and value = %s",
+            (bioguide,)).fetchone()
+        if owner and owner[0] != person_ids[id(entry)]:
+            conn.execute(
+                "insert into review_item (kind, subject, reason) values ('possible_duplicate', %s, %s) "
+                "on conflict do nothing",
+                (json.dumps({"person_ids": sorted([owner[0], person_ids[id(entry)]]),
+                             "race_id": race_ids[entry.state]}),
+                 f"May be a second filing by {member_name}, who is already on the roster"))
+            continue
+        if owner:
+            continue                                  # already confirmed as this member
         served = sorted({TERM_OFFICE[t["type"]] for t in person["terms"]})
         last_end = max(t["end"] for t in person["terms"])
         conn.execute(
-            "insert into review_item (kind, subject, reason) values ('identity_match', %s, %s) "
-            "on conflict do nothing",
-            (json.dumps({"person_id": person_ids[id(entry)], "bioguide": person["id"]["bioguide"],
+            "insert into review_item (kind, subject, reason) "
+            "select 'identity_match', %s, %s where not exists "
+            "(select 1 from review_item where kind = 'identity_match' and subject = %s)",
+            (json.dumps({"person_id": person_ids[id(entry)], "bioguide": bioguide,
                          "race_id": race_ids[entry.state]}),
-             f"Name and state match {person['name'].get('official_full') or person['name']['first'] + ' ' + person['name']['last']}, "
-             f"who served in {' and '.join(served)} until {last_end}"),
+             f"Name and state match {member_name}, who served in {' and '.join(served)} until {last_end}",
+             json.dumps({"person_id": person_ids[id(entry)], "bioguide": bioguide,
+                         "race_id": race_ids[entry.state]})),
         )
 
     summary = {

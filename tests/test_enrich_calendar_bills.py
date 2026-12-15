@@ -1,0 +1,81 @@
+from pipeline.bills import parse_bill, strip_html
+from pipeline.election_calendar import rule_mismatches
+from pipeline.enrich import summarise
+
+WD = "http://www.wikidata.org/entity/"
+
+
+def test_summarise_ties_rows_to_people_by_fec_id_or_known_wikidata_id():
+    rows = [
+        {"item": WD + "Q1", "itemLabel": "Ann Example", "fec": "S1", "image": "http://img/a.jpg", "bioguide": "E000001"},
+        {"item": WD + "Q1", "itemLabel": "Ann Example", "fec": "S1", "website": "https://ann.example"},
+        {"item": WD + "Q2", "itemLabel": "Q2"},                      # known item, no English label
+        {"item": WD + "Q9", "itemLabel": "Stranger", "fec": "S999"},  # not on our roster
+    ]
+    records, conflicts = summarise(rows, {"S1": 10}, {"Q2": 20})
+    assert records == {
+        10: {"wikidata": "Q1", "display_name": "Ann Example", "photo_url": "https://img/a.jpg",
+             "bioguide": "E000001", "website": "https://ann.example"},
+        20: {"wikidata": "Q2"},
+    }
+    assert conflicts == {}
+
+
+def test_one_person_pointing_at_two_wikidata_items_is_a_conflict_not_a_record():
+    rows = [{"item": WD + "Q1", "itemLabel": "A", "fec": "S1"}, {"item": WD + "Q2", "itemLabel": "B", "fec": "H1"}]
+    records, conflicts = summarise(rows, {"S1": 10, "H1": 10})
+    assert records == {} and conflicts == {10: {"Q1", "Q2"}}
+
+
+def test_rule_mismatches():
+    plain = {"primary_method": "plurality", "general_method": "plurality"}
+    runoff = {"primary_method": "majority_runoff", "general_method": "majority_runoff"}
+    assert rule_mismatches(plain, {"P", "G"}) == []
+    assert rule_mismatches(runoff, {"P", "R", "G", "GR"}) == []
+    assert rule_mismatches(plain, {"P", "G", "GR"}) == ["calendar lists a general runoff"]
+    assert rule_mismatches(runoff, {"P", "G", "GR"}) == ["rules expect a primary runoff the calendar does not list"]
+    assert rule_mismatches(plain, {"G"}) == ["calendar has no primary date"]
+
+
+def test_strip_html():
+    assert strip_html("<p>One&nbsp;<em>two</em> &amp; three.</p> <p>Four.</p>") == "One two & three.\nFour."
+    assert strip_html("") is None and strip_html(None) is None
+
+
+def test_parse_bill_takes_latest_summary_and_skips_withdrawn_cosponsors():
+    xml = b"""<billStatus><bill>
+      <number>36</number><type>SJRES</type><congress>119</congress>
+      <introducedDate>2025-03-11</introducedDate>
+      <legislationUrl>https://www.congress.gov/bill/119th-congress/senate-joint-resolution/36</legislationUrl>
+      <sponsors><item><bioguideId>A000001</bioguideId></item></sponsors>
+      <cosponsors>
+        <item><bioguideId>B000002</bioguideId></item>
+        <item><bioguideId>C000003</bioguideId><sponsorshipWithdrawnDate>2025-04-01</sponsorshipWithdrawnDate></item>
+      </cosponsors>
+      <policyArea><name>Finance and Financial Sector</name></policyArea>
+      <subjects><legislativeSubjects><item><name>Consumer credit</name></item></legislativeSubjects></subjects>
+      <summaries>
+        <summary><actionDate>2025-03-11</actionDate><text><![CDATA[<p>Old.</p>]]></text></summary>
+        <summary><actionDate>2025-06-01</actionDate><text><![CDATA[<p>New.</p>]]></text></summary>
+      </summaries>
+      <title>A joint resolution.</title>
+    </bill></billStatus>"""
+    assert parse_bill(xml) == {
+        "number": "sjres36", "session": "119", "title": "A joint resolution.", "summary": "New.",
+        "introduced_on": "2025-03-11",
+        "source_url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/36",
+        "policy_area": "Finance and Financial Sector", "subjects": ["Consumer credit"],
+        "sponsors": ["A000001"], "cosponsors": ["B000002"],
+    }
+    assert parse_bill(b"<billStatus/>") is None
+
+
+def test_parse_bill_reads_the_older_file_layout():
+    xml = b"""<billStatus><bill>
+      <billNumber>4200</billNumber><billType>HR</billType><congress>113</congress>
+      <title>An older bill.</title>
+      <summaries><billSummaries><item><actionDate>2014-03-11</actionDate>
+        <text><![CDATA[<p>Old layout.</p>]]></text></item></billSummaries></summaries>
+    </bill></billStatus>"""
+    bill = parse_bill(xml)
+    assert (bill["number"], bill["session"], bill["summary"]) == ("hr4200", "113", "Old layout.")

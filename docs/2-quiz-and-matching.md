@@ -65,24 +65,52 @@ by both-sides readers, the same as the axes.
 
 ## 2.3 Estimating a person's position
 
-Each axis starts as "unknown, probably somewhere in the middle, very
-uncertain". Each answer is treated as a noisy reading of the axis:
+Built in `engine/quiz.py`.
 
-```
-start:        mean = 0, variance = V0   (wide)
-each answer:  reading r with noise variance N (from the question)
+Every axis starts as "unknown, probably somewhere in the middle, very
+uncertain". Each answer is treated as a noisy reading:
 
-new variance = 1 / (1/variance + 1/N)
-new mean     = new variance × (mean/variance + r/N)
+- a sharp question is a reading of one axis;
+- a broad core question is a reading of the average of the axes it names.
 
-certainty = 1 − variance / V0
-```
+Readings are combined the standard way for uncertain measurements (a Kalman
+update). The profile holds a best guess per axis, how uncertain each guess is,
+and **how axes move together**. That last part means an answer also nudges
+related axes that were not asked about: saying taxes on high earners should
+rise shifts the estimate on business regulation the same way, less strongly
+and with less certainty. A later direct answer on regulation overrides the
+nudge.
 
-This is the standard way to combine uncertain measurements. It has three
-useful properties: the first answer on an axis moves the estimate a lot and
-later ones refine it; a contradictory answer pulls back toward the middle and
-keeps certainty low; and it produces a certainty number the matching step can
-use.
+Useful properties: the first answer on an axis moves the estimate a lot and
+later ones refine it; contradictory answers pull back toward the middle and
+keep certainty low; and every axis has a certainty number the matching step
+uses.
+
+**Where the links come from.** For now they are an assumption: axes named
+together in a topic's core question are taken to go together, at a fixed
+moderate strength. Once candidate positions exist, the links will be measured
+from how real candidates' positions move together, across topics as well as
+within them. That is what should make a short quiz informative.
+
+### What the simulation shows
+
+`tools/simulate_quiz.py` creates made-up voters with known beliefs, has them
+answer with realistic inconsistency, and checks what the quiz recovers. Each
+voter is compared with four made-up candidates.
+
+| | Questions | Profile vs. truth | Picks the truly closest | Regret |
+|---|---|---|---|---|
+| Core questions only | 13 | 0.51 | 50% | 24% |
+| Core plus deeper | 38 | 0.88 | about 70% | about 10% |
+
+Picking at random would be right 25% of the time. Regret is how much worse the
+chosen candidate is than the best one: 0% is the best, 100% the worst.
+
+Reading this honestly: thirteen broad questions cannot describe 51 axes, so
+the first profile is a rough sketch and must look like one. The deeper
+questions are what make it accurate. These numbers come from voters invented
+to be consistent with the question bank, so they show the method works as
+designed, not that it works on real people. That takes testers.
 
 ## 2.4 Choosing the next question
 
@@ -94,9 +122,13 @@ profiles comparable and makes the bank easy to test.
 question is the unasked one with the highest score:
 
 ```
-score = expected drop in variance on its axes
-        × the person's importance for that topic
+score = Σ over every axis of
+        expected drop in that axis's uncertainty
+        × the person's importance for the axis's topic
 ```
+
+Because axes are linked, a question is credited for what it reveals about
+related axes too.
 
 It goes deepest where the person cares most and where their answers so far
 leave the most doubt. It stops when every axis in the topics they care about
@@ -105,9 +137,10 @@ is reasonably certain, or at about 25 more questions, or when the person stops.
 **Race quiz** is separate, short (5-8 questions) and tied to one contest:
 
 ```
-score = expected drop in variance on its axes
-        × the person's importance for that topic
-        × how much the candidates in this contest differ on those axes
+score = Σ over every axis of
+        expected drop in that axis's uncertainty
+        × the person's importance for the axis's topic
+        × how much the candidates in this contest differ on that axis
 ```
 
 If every candidate in the contest agrees on an axis, asking about it cannot
@@ -141,6 +174,8 @@ No label such as "liberal" or "conservative" is ever assigned. The profile
 shows positions, not a type.
 
 ## 2.6 Matching
+
+Built in `engine/match.py`.
 
 Inputs: the person's value `u` and certainty `c` per axis, importance `I` per
 topic, and each candidate's value `p` and confidence `q` per axis.

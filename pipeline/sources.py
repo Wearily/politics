@@ -22,11 +22,15 @@ LEGISLATORS = "https://raw.githubusercontent.com/unitedstates/congress-legislato
 INCUMBENCY = {"I": "incumbent", "C": "challenger", "O": "open_seat"}
 
 
+# A generic client name; some of these sites refuse the library default.
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; candidate-data-pipeline/0.1)"}
+
+
 def fetch(url: str, name: str, refresh: bool = False) -> Path:
     CACHE.mkdir(exist_ok=True)
     path = CACHE / name
     if refresh or not path.exists():
-        response = requests.get(url, timeout=120)
+        response = requests.get(url, timeout=300, headers=HEADERS)
         response.raise_for_status()
         path.write_bytes(response.content)
     return path

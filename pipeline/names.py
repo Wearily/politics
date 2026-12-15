@@ -86,3 +86,30 @@ def match_key(first: str, last: str) -> str:
 
     first_word = clean(first).split(" ")[0] if clean(first) else ""
     return f"{clean(last).replace(' ', '')}|{first_word}"
+
+
+# Short forms mapped to one spelling, so "Mike" and "Michael" compare equal.
+NICKNAMES = {
+    "mike": "michael", "dan": "daniel", "danny": "daniel", "tom": "thomas", "bill": "william",
+    "bob": "robert", "rob": "robert", "jim": "james", "joe": "joseph", "chris": "christopher",
+    "ed": "edward", "dick": "richard", "rick": "richard", "rich": "richard", "ben": "benjamin",
+    "steve": "steven", "stephen": "steven", "tim": "timothy", "pat": "patrick", "dave": "david",
+    "matt": "matthew", "greg": "gregory", "jeff": "jeffrey", "ken": "kenneth", "ron": "ronald",
+    "don": "donald", "andy": "andrew", "tony": "anthony", "nick": "nicholas", "josh": "joshua",
+    "sam": "samuel", "pete": "peter", "liz": "elizabeth", "beth": "elizabeth", "kathy": "katherine",
+    "kate": "katherine", "sue": "susan", "debbie": "deborah", "cindy": "cynthia", "chuck": "charles",
+    "charlie": "charles", "larry": "lawrence", "jerry": "gerald", "jack": "john", "will": "william",
+}
+
+
+def name_tokens(*parts: str) -> set[str]:
+    """Every word of a name, lower-case, without accents or punctuation, with
+    short forms replaced by their long form and single initials dropped."""
+    tokens = set()
+    for part in parts:
+        text = unicodedata.normalize("NFKD", part or "")
+        text = "".join(c for c in text if not unicodedata.combining(c)).lower()
+        for word in re.sub(r"[^a-z ]", " ", text).split():
+            if len(word) > 1:
+                tokens.add(NICKNAMES.get(word, word))
+    return tokens

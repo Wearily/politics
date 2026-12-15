@@ -1,15 +1,22 @@
-"""Command line for the pipeline.
+"""Command line for the pipeline. Stages, in the order they are run:
 
     python -m pipeline migrate           apply database migrations
     python -m pipeline load-taxonomy     load data/axes.yaml
     python -m pipeline roster            build races and the candidate roster
+    python -m pipeline calendar          load official election dates
+    python -m pipeline enrich            names, photos, websites; confirm identities
     python -m pipeline votes             load roll calls and votes for rostered members
+    python -m pipeline bills             load bill titles, summaries and sponsors
+
+    python -m pipeline review list [--kind identity_match]
+    python -m pipeline review approve ID [--note "why"]
+    python -m pipeline review reject ID [--note "why"]
 """
 
 import argparse
 import json
 
-from . import db, roster, taxonomy, votes
+from . import bills, db, election_calendar, enrich, review, roster, taxonomy, votes
 
 
 def main() -> None:
@@ -17,13 +24,22 @@ def main() -> None:
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("migrate")
     commands.add_parser("load-taxonomy")
-    roster_cmd = commands.add_parser("roster")
-    roster_cmd.add_argument("--cycle", type=int, default=2026)
-    roster_cmd.add_argument("--refresh", action="store_true", help="download source files again")
-    votes_cmd = commands.add_parser("votes")
-    votes_cmd.add_argument("--since-congress", type=int, default=113,
-                           help="earliest Congress to load (113 began in 2013)")
-    votes_cmd.add_argument("--refresh", action="store_true", help="download source files again")
+    for name in ("roster", "calendar"):
+        cmd = commands.add_parser(name)
+        cmd.add_argument("--cycle", type=int, default=2026)
+        cmd.add_argument("--refresh", action="store_true", help="download source files again")
+    cmd = commands.add_parser("enrich")
+    cmd.add_argument("--refresh", action="store_true", help="download source files again")
+    for name in ("votes", "bills"):
+        cmd = commands.add_parser(name)
+        cmd.add_argument("--since-congress", type=int, default=113,
+                         help="earliest Congress to load (113 began in 2013)")
+        cmd.add_argument("--refresh", action="store_true", help="download source files again")
+    review_cmd = commands.add_parser("review")
+    review_cmd.add_argument("action", choices=("list", "approve", "reject"))
+    review_cmd.add_argument("id", type=int, nargs="?")
+    review_cmd.add_argument("--kind")
+    review_cmd.add_argument("--note")
     args = parser.parse_args()
 
     with db.connect() as conn:
@@ -31,10 +47,23 @@ def main() -> None:
             result = {"applied": db.migrate(conn)}
         elif args.command == "load-taxonomy":
             result = taxonomy.load_taxonomy(conn)
+        elif args.command == "roster":
+            result = roster.run(conn, cycle=args.cycle, refresh=args.refresh)
+        elif args.command == "calendar":
+            result = election_calendar.run(conn, cycle=args.cycle, refresh=args.refresh)
+        elif args.command == "enrich":
+            result = enrich.run(conn, refresh=args.refresh)
+        elif args.command == "review":
+            if args.action == "list":
+                result = review.list_open(conn, args.kind)
+            elif args.id is None:
+                parser.error("approve and reject need an item id")
+            else:
+                result = review.decide(conn, args.id, args.action == "approve", args.note)
         elif args.command == "votes":
             result = votes.run(conn, since_congress=args.since_congress, refresh=args.refresh)
         else:
-            result = roster.run(conn, cycle=args.cycle, refresh=args.refresh)
+            result = bills.run(conn, since_congress=args.since_congress, refresh=args.refresh)
     print(json.dumps(result, indent=2))
 
 
