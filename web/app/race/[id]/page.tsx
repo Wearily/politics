@@ -37,7 +37,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
       </dl>
       <p className="soft small">{method(data)}{!data.rules.verified && " (Rule not yet checked against the state’s election office.)"}</p>
 
-      <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} />
+      <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} polls={data.polls} />
       <p className="soft small" style={{ marginTop: "1.5rem" }}>
         Listed: everyone who registered with the Federal Election Commission for this seat and raised or spent at least $5,000.
         Those who reached a ballot come first, by votes; the rest by money raised. Results are the finished counts as given on

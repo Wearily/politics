@@ -17,6 +17,55 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-09-15",
+   "candidates": [
+    {
+     "id": 4,
+     "name": "Chris Coons"
+    },
+    {
+     "id": 147,
+     "name": "Jeff Appelhans"
+    },
+    {
+     "id": 144,
+     "name": "Mary Louve"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "RedBox Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by A Fight Worth Having super PAC",
+     "sample": 1099,
+     "population": "RV",
+     "moe": 3.3,
+     "undecided": 17.0,
+     "url": "https://afightworthhaving.com/polling/delaware-2026",
+     "values": {
+      "4": 64.0,
+      "144": 4.0,
+      "147": 6.0
+     },
+     "start": "2026-09-13",
+     "end": "2026-09-13",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "4": 78.0,
+    "147": 10.6,
+    "144": 7.5
+   },
+   "miss": null
+  }
+ },
  "candidates": [
   {
    "id": 4,

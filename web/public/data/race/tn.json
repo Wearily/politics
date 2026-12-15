@@ -17,6 +17,88 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 15,
+     "name": "Bill Hagerty"
+    },
+    {
+     "id": 73,
+     "name": "Marquita Bradshaw"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 718,
+     "population": "LV",
+     "moe": 3.58,
+     "undecided": 3.0,
+     "url": "https://www.targoz.com/market-matters-blog/2026/11/2/tennessee-poll-blackburn-leads-green-by-19-points-hagerty-leads-bradshaw-by-20-points",
+     "values": {
+      "15": 57.0,
+      "73": 37.0
+     },
+     "start": "2026-10-24",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the Beacon Center of Tennessee",
+     "sample": 1157,
+     "population": "RV",
+     "moe": 2.77,
+     "undecided": 12.0,
+     "url": "https://tennsight.com/wp-content/uploads/2026/08/Beacon-Poll-of-TN-August-2026-Crosstabs-Party-Ideology-and-Region-1.pdf",
+     "values": {
+      "15": 51.0,
+      "73": 31.0
+     },
+     "start": "2026-08-15",
+     "end": "2026-08-26",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-11-02",
+    "to": "2026-11-02",
+    "values": {
+     "73": 37.0,
+     "15": 57.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-11-02",
+    "to": "2026-11-02",
+    "values": {
+     "73": 37.0,
+     "15": 57.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "15": 55.1,
+    "73": 42.9
+   },
+   "miss": {
+    "winner": 15,
+    "runner_up": 73,
+    "polled_margin": 20.0,
+    "actual_margin": 12.1,
+    "difference": -7.9
+   }
+  }
+ },
  "candidates": [
   {
    "id": 15,

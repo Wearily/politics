@@ -17,6 +17,224 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-06-30",
+   "candidates": [
+    {
+     "id": 3,
+     "name": "John Hickenlooper"
+    },
+    {
+     "id": 128,
+     "name": "Julie Gonzales"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Colorado Community Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 796,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 25.0,
+     "url": "https://www.coloradocommunityresearch.com/past-polls-surveys/undecided-voters-define-colorado-democratic-senate-primary-despite-near-universal-name-id-for-hickenlooper",
+     "values": {
+      "3": 41.0,
+      "128": 34.0
+     },
+     "start": "2026-05-17",
+     "end": "2026-05-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Data for Progress",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by the Working Families Party, which has endorsed Gonzales.",
+     "sample": 739,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 37.0,
+     "url": "https://workingfamilies.org/wp-content/uploads/2026/02/Colorado-Senate-Democratic-Primary-Poll-Summary-of-Findings-WFP-1.pdf",
+     "values": {
+      "3": 45.0,
+      "128": 13.0
+     },
+     "start": "2026-02-20",
+     "end": "2026-02-25",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "3": 52.8,
+    "128": 47.2
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 3,
+     "name": "John Hickenlooper"
+    },
+    {
+     "id": 129,
+     "name": "Mark Baisley"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Keating Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 2.0,
+     "url": "https://keatingresearch.com/polls/colorado-statewide-november-2026/",
+     "values": {
+      "3": 58.0,
+      "129": 37.0
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 6.0,
+     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
+     "values": {
+      "3": 57.0,
+      "129": 35.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "CU Boulder/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 710,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": null,
+     "url": "https://www.colorado.edu/lab/aprl/media/84",
+     "values": {
+      "3": 57.0,
+      "129": 39.0
+     },
+     "start": "2026-10-09",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by the Ballot Initiative Strategy Center.",
+     "sample": 600,
+     "population": "RV",
+     "moe": null,
+     "undecided": 8.0,
+     "url": "https://ballot.org/wp-content/uploads/2026/10/LRP-Topline-CO-BISC-State-Partners-10.8.26.pdf",
+     "values": {
+      "3": 52.0,
+      "129": 38.0
+     },
+     "start": "2026-09-16",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 3.0,
+     "url": "https://www.270towin.com/2026-senate-polls/colorado",
+     "values": {
+      "3": 59.0,
+      "129": 38.0
+     },
+     "start": "2026-10-09",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.4,
+     "url": null,
+     "values": {
+      "3": 57.1,
+      "129": 37.5
+     },
+     "start": "2026-11-02",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 3,
+    "from": "2026-10-20",
+    "to": "2026-11-02",
+    "values": {
+     "129": 37.0,
+     "3": 57.3
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-10-20",
+    "to": "2026-11-02",
+    "values": {
+     "129": 37.0,
+     "3": 57.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-11-03",
+     "values": {
+      "129": 37.0,
+      "3": 57.3
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "3": 60.5,
+    "129": 35.0
+   },
+   "miss": {
+    "winner": 3,
+    "runner_up": 129,
+    "polled_margin": 20.3,
+    "actual_margin": 25.5,
+    "difference": 5.2
+   }
+  }
+ },
  "candidates": [
   {
    "id": 3,

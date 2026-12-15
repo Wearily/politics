@@ -17,6 +17,618 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-06-02",
+   "candidates": [
+    {
+     "id": 388,
+     "name": "Kurt Alme"
+    },
+    {
+     "id": 391,
+     "name": "Lee Calhoun"
+    },
+    {
+     "id": 55,
+     "name": "Charles WalkingChild"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Rutgers-Eagleton",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the Montana Free Press",
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": null,
+     "url": null,
+     "values": {
+      "55": 15.0,
+      "388": 73.0,
+      "391": 12.0
+     },
+     "start": "2026-04-29",
+     "end": "2026-05-07",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "388": 76.1,
+    "391": 14.1,
+    "55": 9.7
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 388,
+     "name": "Kurt Alme"
+    },
+    {
+     "id": 387,
+     "name": "Seth Bodnar"
+    },
+    {
+     "id": 384,
+     "name": "Alani Bankhead"
+    },
+    {
+     "id": 385,
+     "name": "Kyle Austin"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 410,
+     "population": "LV",
+     "moe": 4.8,
+     "undecided": 11.0,
+     "url": "https://dfer.org/wp-content/uploads/2026/10/DFER-MT-GE-PollFindings-OCT2026.pdf",
+     "values": {
+      "384": 10.0,
+      "385": 2.0,
+      "387": 39.0,
+      "388": 38.0
+     },
+     "start": "2026-10-22",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Montana State University Billings",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 720,
+     "population": "A",
+     "moe": 3.7,
+     "undecided": 17.0,
+     "url": "https://www.msubillings.edu/class/nams/polls/2026-mountain-states-poll-report.pdf",
+     "values": {
+      "384": 21.0,
+      "385": 3.0,
+      "387": 26.0,
+      "388": 30.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 667,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 2.0,
+     "url": "https://quantusinsights.org/polling/f/montana-senate-alme-leads-by-16-as-bodnar-consolidates",
+     "values": {
+      "384": 21.0,
+      "385": 2.0,
+      "387": 29.0,
+      "388": 46.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 667,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 5.0,
+     "url": "https://quantusinsights.org/polling/f/montana-senate-alme-leads-by-16-as-bodnar-consolidates",
+     "values": {
+      "384": 21.0,
+      "385": 2.0,
+      "387": 28.0,
+      "388": 44.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 667,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://quantusinsights.org/polling/f/montana-senate-alme-leads-by-16-as-bodnar-consolidates",
+     "values": {
+      "384": 22.0,
+      "387": 31.0,
+      "388": 47.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Peak Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "384": 12.0,
+      "385": 3.0,
+      "387": 29.0,
+      "388": 44.0
+     },
+     "start": "2026-10-07",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Education Reform Now Advocacy, a nonprofit associated with Democrats for Education Reform.",
+     "sample": 405,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 13.0,
+     "url": "https://static1.squarespace.com/static/6a5ff8e3d194df57f8833369/t/6ad1270faee1a77937e9dbec/1792091919214/CPOP+Montana+Statewide+Findings+Memo_10.10.pdf",
+     "values": {
+      "384": 13.0,
+      "385": 1.0,
+      "387": 37.0,
+      "388": 35.0
+     },
+     "start": "2026-10-06",
+     "end": "2026-10-08",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "American Pulse Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by KULR-TV",
+     "sample": 604,
+     "population": "LV",
+     "moe": null,
+     "undecided": 7.0,
+     "url": "https://www.montanarightnow.com/elections/montana-senate-race-kurt-alme-tops-bodnar-and-bankhead-in-new-poll-findings/article_cd8401fb-0470-492c-a53a-c7dfe39552ff.html",
+     "values": {
+      "384": 19.0,
+      "385": 3.0,
+      "387": 26.0,
+      "388": 45.0
+     },
+     "start": "2026-09-19",
+     "end": "2026-09-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Aspect Strategic",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Montana Freedom PAC, which supports Bodnar",
+     "sample": 715,
+     "population": "LV",
+     "moe": null,
+     "undecided": 7.0,
+     "url": null,
+     "values": {
+      "384": 14.0,
+      "385": 3.0,
+      "387": 32.0,
+      "388": 44.0
+     },
+     "start": "2026-09-07",
+     "end": "2026-09-15",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 625,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 7.0,
+     "url": "https://quantusinsights.org/f/latest-survey-alme-leads-as-montana%E2%80%99s-senate-opposition-splits",
+     "values": {
+      "384": 23.0,
+      "387": 24.0,
+      "388": 44.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rutgers-Eagleton",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the Montana Free Press",
+     "sample": 845,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": null,
+     "url": "https://montanafreepress.org/2026/09/11/alme-holds-an-8-point-lead-over-bodnar-in-senate-race/",
+     "values": {
+      "384": 16.0,
+      "385": 5.0,
+      "387": 30.0,
+      "388": 38.0
+     },
+     "start": "2026-08-27",
+     "end": "2026-09-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Peak Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Alme's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 13.0,
+     "url": "https://cdn.sanity.io/files/ifn0l6bs/production/72ac898bdf17c5121988f619a81d80fde4e18325.pdf",
+     "values": {
+      "384": 19.0,
+      "385": 2.0,
+      "387": 22.0,
+      "388": 44.0
+     },
+     "start": "2026-08-23",
+     "end": "2026-08-25",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Hart Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Forward Montana, which supports Bodnar",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 4.0,
+     "url": "https://forwardmontana.org/results-of-new-polling-on-the-montana-u-s-senate-election/",
+     "values": {
+      "384": 15.0,
+      "385": 6.0,
+      "387": 30.0,
+      "388": 45.0
+     },
+     "start": "2026-08-01",
+     "end": "2026-08-04",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Tavern Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 517,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": null,
+     "url": "https://242750075.fs1.hubspotusercontent-na2.net/hubfs/242750075/Toplines%20-%20Montana%20Senate%20late%20July%2020260723_143910%20(2).pdf",
+     "values": {
+      "384": 24.0,
+      "385": 2.0,
+      "387": 25.0,
+      "388": 49.0
+     },
+     "start": "2026-07-23",
+     "end": "2026-07-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tavern Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 517,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": null,
+     "url": "https://242750075.fs1.hubspotusercontent-na2.net/hubfs/242750075/Toplines%20-%20Montana%20Senate%20late%20July%2020260723_143910%20(2).pdf",
+     "values": {
+      "384": 24.0,
+      "387": 27.0,
+      "388": 49.0
+     },
+     "start": "2026-07-23",
+     "end": "2026-07-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GQR",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 4.0,
+     "url": "https://www.gelliottmorris.com/p/2026-07-28-exclusive-independent-leads-democrat-against-republican-montana",
+     "values": {
+      "384": 22.0,
+      "385": 6.0,
+      "387": 27.0,
+      "388": 41.0
+     },
+     "start": "2026-07-23",
+     "end": "2026-07-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Bullfinch Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 793,
+     "population": "LV",
+     "moe": 3.48,
+     "undecided": 18.0,
+     "url": null,
+     "values": {
+      "384": 22.0,
+      "387": 24.0,
+      "388": 36.0
+     },
+     "start": "2026-07-13",
+     "end": "2026-07-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GrayHouse",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 13.0,
+     "url": "https://insideelections.com/montana-senate-new-poll-confirms-gop-edge/",
+     "values": {
+      "384": 25.0,
+      "385": 3.0,
+      "387": 17.0,
+      "388": 41.0
+     },
+     "start": "2026-06-23",
+     "end": "2026-06-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Hart Research",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by The Majority Institute, a research firm that supports Democrats",
+     "sample": 800,
+     "population": "LV",
+     "moe": null,
+     "undecided": 6.0,
+     "url": "https://drive.google.com/file/d/1yUukuOVAyj-X-rivpEaAfaDa6Gp9ILe3/view",
+     "values": {
+      "384": 22.0,
+      "387": 25.0,
+      "388": 47.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-24",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Tavern Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 6.1,
+     "undecided": null,
+     "url": "https://242750075.fs1.hubspotusercontent-na2.net/hubfs/242750075/Toplines%20-%20Montana%20Senate%20General%20Election%2020260616_161028%20(1).pdf",
+     "values": {
+      "384": 26.0,
+      "385": 2.0,
+      "387": 24.0,
+      "388": 49.0
+     },
+     "start": "2026-06-16",
+     "end": "2026-06-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Opinion Strategies",
+     "partisan": "R",
+     "sponsor": "Poll commissioned by The Political Company, a consulting firm that supports Republicans",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 7.0,
+     "url": "https://cdn.sanity.io/files/ifn0l6bs/production/626280779039a0a32a936d7010103c7a8d7acb5e.pdf",
+     "values": {
+      "384": 25.0,
+      "385": 4.0,
+      "387": 20.0,
+      "388": 44.0
+     },
+     "start": "2026-06-08",
+     "end": "2026-06-11",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 15.1,
+     "url": "https://votes.decisiondeskhq.com/polls/general-ballot-test/2026-mt-us-senate/montana",
+     "values": {
+      "384": 16.1,
+      "387": 31.3,
+      "388": 37.5
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 12.1,
+     "url": "https://fiftyplusone.news/polls/senate/general/montana",
+     "values": {
+      "384": 15.7,
+      "387": 32.1,
+      "388": 40.1
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 9.0,
+     "url": null,
+     "values": {
+      "384": 17.1,
+      "387": 32.6,
+      "388": 41.3
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.0,
+     "url": "https://www.270towin.com/2026-senate-polls/montana",
+     "values": {
+      "384": 20.0,
+      "387": 27.5,
+      "388": 45.5
+     },
+     "start": "2026-09-19",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 3,
+    "from": "2026-10-18",
+    "to": "2026-10-23",
+    "values": {
+     "384": 17.7,
+     "387": 32.0,
+     "388": 38.3
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-10-21",
+    "to": "2026-10-21",
+    "values": {
+     "384": 21.0,
+     "385": 3.0,
+     "387": 26.0,
+     "388": 30.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-07-28",
+     "values": {
+      "384": 22.7,
+      "387": 26.0,
+      "388": 42.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-08-04",
+     "values": {
+      "384": 22.7,
+      "387": 26.0,
+      "388": 42.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "384": 16.2,
+      "387": 31.2,
+      "388": 39.8
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "384": 17.7,
+      "387": 32.0,
+      "388": 38.3
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "388": 48.1,
+    "387": 37.7,
+    "384": 12.2,
+    "385": 1.8
+   },
+   "miss": {
+    "winner": 388,
+    "runner_up": 387,
+    "polled_margin": 6.3,
+    "actual_margin": 10.4,
+    "difference": 4.1
+   }
+  }
+ },
  "candidates": [
   {
    "id": 388,

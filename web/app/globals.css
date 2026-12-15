@@ -201,7 +201,7 @@ details[open] .votetitle { display: block; }
 .tabs button { flex: 1; padding: 0.7rem 0.25rem; background: none; border: 0; font-weight: 600; color: var(--soft); border-bottom: 3px solid transparent; margin-bottom: -1.5px; }
 .tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
 .racegrid .panel { display: none; }
-.racegrid[data-tab="results"] .p-results, .racegrid[data-tab="match"] .p-match, .racegrid[data-tab="people"] .p-people { display: block; }
+.racegrid[data-tab="results"] .p-results, .racegrid[data-tab="polls"] .p-polls, .racegrid[data-tab="match"] .p-match, .racegrid[data-tab="people"] .p-people { display: block; }
 .racegrid .sub { border-bottom: 0; margin-top: 1rem; }
 @media (min-width: 60rem) {
   .page.wide { max-width: 72rem; }
@@ -212,8 +212,9 @@ details[open] .votetitle { display: block; }
   .racegrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 0 3rem; align-items: start; margin-top: 0.5rem; }
   .racegrid .panel { display: block; }
   .racegrid .p-results { grid-column: 1; grid-row: 1; }
-  .racegrid .p-match { grid-column: 1; grid-row: 2; }
-  .racegrid .p-people { grid-column: 2; grid-row: 1 / span 3; }
+  .racegrid .p-polls { grid-column: 1; grid-row: 2; }
+  .racegrid .p-match { grid-column: 1; grid-row: 3; }
+  .racegrid .p-people { grid-column: 2; grid-row: 1 / span 4; }
   .racegrid .sub { border-bottom: 1.5px solid var(--ink); margin-top: 1.75rem; }
   .racegrid .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; }
 }
@@ -235,4 +236,21 @@ details[open] .votetitle { display: block; }
 .m-self { background: repeating-linear-gradient(90deg, var(--accent) 0 3px, var(--paper) 3px 6px); }
 .m-transfers { background: #a8a398; }
 .m-other { background: var(--line); }
-@media (max-width: 59.99rem) { .racegrid .p-results .sub, .racegrid .p-people .sub { display: none; } .racegrid .p-people .cards { margin-top: 0.5rem; } }
+@media (max-width: 59.99rem) { .racegrid .p-results .sub, .racegrid .p-polls .sub, .racegrid .p-people .sub { display: none; } .racegrid .p-people .cards { margin-top: 0.5rem; } }
+
+/* Polls */
+.tabs button { font-size: 0.95rem; }
+.miss { margin: 1rem 0; border-style: solid; }
+.polllist { list-style: none; margin: 0; padding: 0; }
+.polllist li { display: grid; grid-template-columns: 1fr auto; gap: 0.1rem 0.75rem; padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
+.polllist .pollmeta { grid-column: 1 / -1; }
+.polllist .tag { margin-left: 0.4rem; white-space: nowrap; }
+.trend { margin: 1.25rem 0 0; }
+.trend svg { width: 100%; height: auto; display: block; }
+.trend .grid { stroke: var(--line); stroke-width: 0.6; }
+.trend .axis { font: 7px var(--sans); fill: var(--soft); }
+.trend .endlabel { font: 600 7.5px var(--sans); fill: var(--ink); }
+.trend .line-a { fill: none; stroke: var(--ink); stroke-width: 1.8; }
+.trend .line-b { fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-dasharray: 4 2.5; }
+.trend .dot-a { fill: var(--ink); opacity: 0.35; }
+.trend .dot-b { fill: var(--paper); stroke: var(--ink); stroke-width: 0.6; opacity: 0.6; }

@@ -11,6 +11,7 @@
     python -m pipeline score-record      labelled votes and sponsorships -> record positions
     python -m pipeline wiki-results      final results and who was on each ballot, from Wikipedia's race pages
     python -m pipeline money             where each campaign's money came from, and outside spending
+    python -m pipeline polls             opinion polls and trackers' averages from Wikipedia's race pages
     python -m pipeline websites          campaign websites from FEC committee registrations (slow without a key)
     python -m pipeline results ...       publish the count as of a time, replay a night, record a projection
     python -m pipeline backtest          compare record positions with Voteview's scores
@@ -25,7 +26,7 @@ import argparse
 import json
 from datetime import datetime, timedelta
 
-from . import money, wikipedia, backtest, bills, db, label_bills, publish, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
+from . import polls, money, wikipedia, backtest, bills, db, label_bills, publish, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
 
 
 def main() -> None:
@@ -64,6 +65,7 @@ def main() -> None:
     results_cmd.add_argument("--at")
     commands.add_parser("wiki-results").add_argument("--refresh", action="store_true")
     commands.add_parser("money").add_argument("--donors", action="store_true")
+    commands.add_parser("polls")
     commands.add_parser("websites").add_argument("--limit", type=int, default=None)
     commands.add_parser("publish").add_argument("--cycle", type=int, default=2026)
     review_cmd = commands.add_parser("review")
@@ -104,6 +106,8 @@ def main() -> None:
             result = money.run(conn)
             if args.donors:
                 result["donors"] = money.load_donors(conn)
+        elif args.command == "polls":
+            result = polls.run(conn)
         elif args.command == "websites":
             result = websites.run(conn, limit=args.limit)
         elif args.command == "backtest":

@@ -17,6 +17,831 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-09-01",
+   "candidates": [
+    {
+     "id": 46,
+     "name": "Ed Markey"
+    },
+    {
+     "id": 311,
+     "name": "Seth Moulton"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 550,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": null,
+     "url": "https://emersoncollegepolling.com/massachusetts-2026-poll-sen-markey-holds-commanding-lead/",
+     "values": {
+      "46": 65.0,
+      "311": 35.0
+     },
+     "start": "2026-08-28",
+     "end": "2026-08-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 550,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 7.0,
+     "url": "https://emersoncollegepolling.com/massachusetts-2026-poll-sen-markey-holds-commanding-lead/",
+     "values": {
+      "46": 60.0,
+      "311": 33.0
+     },
+     "start": "2026-08-28",
+     "end": "2026-08-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 550,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 7.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/989/",
+     "values": {
+      "46": 63.0,
+      "311": 28.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by The Majority Institute",
+     "sample": 645,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 15.0,
+     "url": null,
+     "values": {
+      "46": 59.0,
+      "311": 26.0
+     },
+     "start": "2026-08-17",
+     "end": "2026-08-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by The Majority Institute",
+     "sample": 645,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 25.0,
+     "url": null,
+     "values": {
+      "46": 53.0,
+      "311": 22.0
+     },
+     "start": "2026-08-17",
+     "end": "2026-08-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 445,
+     "population": "LV",
+     "moe": 5.8,
+     "undecided": 17.0,
+     "url": "https://htv-prod-media.s3.amazonaws.com/files/markeymoultontoplinesaug2026masspoll-6a82d54db1726.pdf",
+     "values": {
+      "46": 54.0,
+      "311": 28.0
+     },
+     "start": "2026-08-05",
+     "end": "2026-08-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 445,
+     "population": "LV",
+     "moe": 5.8,
+     "undecided": 7.0,
+     "url": "https://htv-prod-media.s3.amazonaws.com/files/markeymoultontoplinesaug2026masspoll-6a82d54db1726.pdf",
+     "values": {
+      "46": 60.0,
+      "311": 32.0
+     },
+     "start": "2026-08-05",
+     "end": "2026-08-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 451,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 29.0,
+     "url": "https://emersoncollegepolling.com/massachusetts-2026-poll/",
+     "values": {
+      "46": 37.0,
+      "311": 32.0
+     },
+     "start": "2026-05-03",
+     "end": "2026-05-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 353,
+     "population": "LV",
+     "moe": 5.2,
+     "undecided": 15.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1944&context=survey_center_polls",
+     "values": {
+      "46": 46.0,
+      "311": 33.0
+     },
+     "start": "2026-04-16",
+     "end": "2026-04-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": "Poll sponsored by The Boston Globe|name=Globe",
+     "sample": 500,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 20.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/massachusetts2/2026/4_15_2026_mass_dem_poll_press_release.pdf?la=en&hash=691DC8AF5BEB3AD9C2796B979E112B60419BB3AA",
+     "values": {
+      "46": 47.0,
+      "311": 30.0
+     },
+     "start": "2026-04-09",
+     "end": "2026-04-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 352,
+     "population": "LV",
+     "moe": 5.2,
+     "undecided": 30.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1930&context=survey_center_polls",
+     "values": {
+      "46": 35.0,
+      "311": 23.0
+     },
+     "start": "2026-02-12",
+     "end": "2026-02-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 226,
+     "population": "LV",
+     "moe": 6.5,
+     "undecided": 33.0,
+     "url": null,
+     "values": {
+      "46": 45.0,
+      "311": 22.0
+     },
+     "start": "2025-11-19",
+     "end": "2025-11-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 343,
+     "population": "LV",
+     "moe": 5.3,
+     "undecided": 35.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/911/",
+     "values": {
+      "46": 34.0,
+      "311": 25.0
+     },
+     "start": "2025-11-13",
+     "end": "2025-11-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 416,
+     "population": "LV",
+     "moe": 6.1,
+     "undecided": 25.0,
+     "url": "https://www.wcvb.com/article/umass-poll-markey-moulton-primary/69230208",
+     "values": {
+      "46": 44.0,
+      "311": 25.0
+     },
+     "start": "2025-10-21",
+     "end": "2025-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 416,
+     "population": "LV",
+     "moe": 6.1,
+     "undecided": 14.0,
+     "url": "https://www.wcvb.com/article/umass-poll-markey-moulton-primary/69230208",
+     "values": {
+      "46": 51.0,
+      "311": 28.0
+     },
+     "start": "2025-10-21",
+     "end": "2025-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Data for Progress",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 652,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 13.0,
+     "url": "https://www.dataforprogress.org/blog/2025/11/5/markey-leads-moulton-in-2026-primary-for-senator-in-massachusetts",
+     "values": {
+      "46": 53.0,
+      "311": 34.0
+     },
+     "start": "2025-10-23",
+     "end": "2025-10-26",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 9.0,
+     "url": null,
+     "values": {
+      "46": 56.0,
+      "311": 35.0
+     },
+     "start": "2026-08-05",
+     "end": "2026-08-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Race to the WH",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 11.0,
+     "url": "https://www.racetothewh.com/senate/26polls",
+     "values": {
+      "46": 53.6,
+      "311": 35.4
+     },
+     "start": "2026-08-16",
+     "end": "2026-08-16",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 4,
+    "from": "2026-08-12",
+    "to": "2026-08-29",
+    "values": {
+     "46": 59.0,
+     "311": 28.8
+    }
+   },
+   "average_independent": {
+    "polls": 3,
+    "from": "2026-08-12",
+    "to": "2026-08-29",
+    "values": {
+     "46": 61.0,
+     "311": 31.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-08-25",
+     "values": {
+      "46": 58.7,
+      "311": 27.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-01",
+     "values": {
+      "46": 59.0,
+      "311": 28.8
+     },
+     "polls": 4
+    }
+   ],
+   "result": {
+    "46": 64.7,
+    "311": 35.0
+   },
+   "miss": {
+    "winner": 46,
+    "runner_up": 311,
+    "polled_margin": 30.2,
+    "actual_margin": 29.7,
+    "difference": -0.5
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 46,
+     "name": "Ed Markey"
+    },
+    {
+     "id": 312,
+     "name": "John Deaton"
+    },
+    {
+     "id": 616,
+     "name": "Shiva Ayyadurai"
+    },
+    {
+     "id": 310,
+     "name": "Joe Tache"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 905,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 4.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/1014/",
+     "values": {
+      "46": 53.0,
+      "310": 7.0,
+      "312": 32.0,
+      "616": 4.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 6.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/massachusetts2/2026/10_20_2026_massachusetts_statewide_marginals.pdf?la=en&hash=12AC3ACF484DC216ED83A879BAF0781ACEA5FC89",
+     "values": {
+      "46": 60.0,
+      "310": 1.0,
+      "312": 32.0,
+      "616": 1.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Lowell",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 850,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 12.0,
+     "url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx",
+     "values": {
+      "46": 55.0,
+      "312": 26.0
+     },
+     "start": "2026-10-07",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": 4.0,
+     "url": "https://www.umass.edu/poll/about/reports/2026-10-massachusetts-public-opinion-poll",
+     "values": {
+      "46": 56.0,
+      "310": 3.0,
+      "312": 29.0,
+      "616": 6.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": 9.0,
+     "url": "https://www.umass.edu/poll/about/reports/2026-10-massachusetts-public-opinion-poll",
+     "values": {
+      "46": 54.0,
+      "310": 2.0,
+      "312": 28.0,
+      "616": 5.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "MassINC Polling Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 9.0,
+     "url": "https://commonwealthbeacon.org/politics/poll-healey-cruising-in-reelection-bid-with-trump-high-on-voters-mind/",
+     "values": {
+      "46": 54.0,
+      "310": 2.0,
+      "312": 28.0,
+      "616": 3.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "MassINC Polling Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 14.0,
+     "url": "https://commonwealthbeacon.org/politics/poll-healey-cruising-in-reelection-bid-with-trump-high-on-voters-mind/",
+     "values": {
+      "46": 52.0,
+      "310": 2.0,
+      "312": 26.0,
+      "616": 2.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 564,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 8.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=2007&context=survey_center_polls",
+     "values": {
+      "46": 53.0,
+      "310": 9.0,
+      "312": 30.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 881,
+     "population": "LV",
+     "moe": 2.2,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "46": 49.0,
+      "310": 7.0,
+      "312": 30.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 15.0,
+     "url": null,
+     "values": {
+      "46": 51.0,
+      "312": 30.0
+     },
+     "start": "2026-08-05",
+     "end": "2026-08-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 623,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 16.0,
+     "url": null,
+     "values": {
+      "46": 50.0,
+      "312": 34.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 14.0,
+     "url": "https://www.bostonglobe.com/2026/06/16/metro/full-results-poll-of-massachusetts-voters/",
+     "values": {
+      "46": 55.0,
+      "312": 30.0
+     },
+     "start": "2026-06-08",
+     "end": "2026-06-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 603,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "46": 55.0,
+      "312": 32.0
+     },
+     "start": "2026-04-16",
+     "end": "2026-04-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 620,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 15.0,
+     "url": null,
+     "values": {
+      "46": 56.0,
+      "312": 27.0
+     },
+     "start": "2026-02-12",
+     "end": "2026-02-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Deaton's campaign",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 16.0,
+     "url": "https://www.politico.com/f/?id=0000019c-75d4-d0f8-adde-ffde8f8e0000",
+     "values": {
+      "46": 54.0,
+      "312": 30.0
+     },
+     "start": "2026-01-22",
+     "end": "2026-01-25",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": "Poll sponsored by The Boston Globe|name=Globe",
+     "sample": 500,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 15.0,
+     "url": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/massachusetts",
+     "values": {
+      "46": 54.0,
+      "312": 31.0
+     },
+     "start": "2025-11-19",
+     "end": "2025-11-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SurveyUSA",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the Massachusetts Responsible Alliance",
+     "sample": 775,
+     "population": "RV",
+     "moe": null,
+     "undecided": 30.0,
+     "url": "https://www.surveyusa.com/client/PollReport.aspx?g=adc70fa6-00da-4a97-9b1a-7eb4844e0302",
+     "values": {
+      "46": 45.0,
+      "312": 26.0
+     },
+     "start": "2025-02-28",
+     "end": "2025-03-04",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 14.2,
+     "url": "https://www.270towin.com/2026-senate-polls/massachusetts",
+     "values": {
+      "46": 56.0,
+      "312": 29.8
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 15.7,
+     "url": "https://votes.decisiondeskhq.com/polls/general-ballot-test/2026-ma-us-senate/massachusetts/lv-rv-adults",
+     "values": {
+      "46": 55.1,
+      "312": 29.2
+     },
+     "start": "2026-10-31",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 14.2,
+     "url": "https://www.realclearpolling.com/polls/senate/general/2026/massachusetts/deaton-vs-markey",
+     "values": {
+      "46": 56.0,
+      "312": 29.8
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 12.9,
+     "url": null,
+     "values": {
+      "46": 56.7,
+      "312": 30.4
+     },
+     "start": "2026-10-31",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 3,
+    "from": "2026-10-18",
+    "to": "2026-10-31",
+    "values": {
+     "312": 30.0,
+     "46": 56.0
+    }
+   },
+   "average_independent": {
+    "polls": 3,
+    "from": "2026-10-18",
+    "to": "2026-10-31",
+    "values": {
+     "312": 30.0,
+     "46": 56.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-10-20",
+     "values": {
+      "312": 28.7,
+      "46": 56.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "312": 28.7,
+      "46": 56.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "312": 30.0,
+      "46": 56.0
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "46": 63.7,
+    "312": 31.7,
+    "616": 2.3,
+    "310": 2.2
+   },
+   "miss": {
+    "winner": 46,
+    "runner_up": 312,
+    "polled_margin": 26.0,
+    "actual_margin": 32.0,
+    "difference": 6.0
+   }
+  }
+ },
  "candidates": [
   {
    "id": 46,

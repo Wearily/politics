@@ -251,3 +251,28 @@ work (the itemized donations file, 2.7 GB).
 Race cards show age when known (110 of 309) and the share of money from small
 donors. The race page shows one panel at a time on a phone (Results, Your
 match, Candidates) and columns on a wide screen.
+
+## Polls (added after the first plan)
+
+Built (`pipeline/polls.py`, `python -m pipeline polls`, `web/components/Polls.tsx`).
+Source: the polling tables on Wikipedia's page for each race, which cite each
+poll's own release; 1,136 polls and 122 tracker averages across 30 races, for
+generals, primaries and runoffs. A race page has a Polls panel that follows
+the chosen contest:
+
+- **Every poll**, with pollster, dates, sample size, who was asked (likely or
+  registered voters), margin of error, undecided share, a link to the release,
+  and two flags: the pollster is tied to a party (as the table marks it), or
+  the poll was paid for by a side in the race (from the table's footnote).
+- **What poll trackers said**: the averages of named trackers, each linked.
+- **This site's average**, by one stated rule: each pollster's latest poll
+  from the 21 days before the vote, plain mean, no weighting; polls paid for
+  by a side are left out. A second figure leaves out party-tied pollsters too.
+- **Trend**: that same average week by week, with each poll as a dot.
+- **Polls against the result**: the final average's margin beside the real
+  margin. Over the 26 generals with both, the average missed the margin by
+  5.0 points on average and had the wrong leader in 2.
+
+Tables of match-ups that never happened are skipped (a table must include the
+two who finished first). Not built: ranked-choice round polls (Alaska, Maine),
+pollster track records, and any forecast, which this site will not make.

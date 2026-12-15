@@ -17,6 +17,672 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 225,
+     "name": "Juliana Stratton"
+    },
+    {
+     "id": 239,
+     "name": "Don Tracy"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 5.0,
+     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
+     "values": {
+      "225": 53.0,
+      "239": 41.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/il-u-s-senate/2026-10-30/",
+     "values": {
+      "225": 56.0,
+      "239": 44.0
+     },
+     "start": "2026-10-21",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/il-u-s-senate/2026-10-20/",
+     "values": {
+      "225": 59.0,
+      "239": 42.0
+     },
+     "start": "2026-09-26",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll conducted for Chicago News Weekly.",
+     "sample": 569,
+     "population": "LV",
+     "moe": null,
+     "undecided": 15.0,
+     "url": "https://www.cnwmedia.com/article/cnw-poll-pritzker-leads-bailey-by-20-points-democrats-ahead-in-four-other-statewide-races",
+     "values": {
+      "225": 49.0,
+      "239": 36.0
+     },
+     "start": "2026-09-30",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.3,
+     "url": "https://www.270towin.com/2026-senate-polls/illinois",
+     "values": {
+      "225": 53.7,
+      "239": 41.0
+     },
+     "start": "2026-09-30",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 2,
+    "from": "2026-10-30",
+    "to": "2026-11-02",
+    "values": {
+     "225": 54.5,
+     "239": 42.5
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-10-30",
+    "to": "2026-11-02",
+    "values": {
+     "225": 54.5,
+     "239": 42.5
+    }
+   },
+   "trend": [],
+   "result": {
+    "225": 62.1,
+    "239": 36.3
+   },
+   "miss": {
+    "winner": 225,
+    "runner_up": 239,
+    "polled_margin": 12.0,
+    "actual_margin": 25.7,
+    "difference": 13.7
+   }
+  },
+  "primary:DEM": {
+   "held": "2026-03-17",
+   "candidates": [
+    {
+     "id": 225,
+     "name": "Juliana Stratton"
+    },
+    {
+     "id": 228,
+     "name": "Raja Krishnamoorthi"
+    },
+    {
+     "id": 227,
+     "name": "Robin Kelly"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Victory Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 25.0,
+     "url": "https://abc7chicago.com/post/illinois-election-2026-family-rev-jesse-jackson-retracts-endorsement-juliana-stratton-polls-show-close-senate-race/18722230/",
+     "values": {
+      "225": 29.0,
+      "227": 14.0,
+      "228": 32.0
+     },
+     "start": "2026-03-13",
+     "end": "2026-03-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FM3 Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by American Future",
+     "sample": 678,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 11.0,
+     "url": "https://capitolfax.com/2026/03/13/isabel%E2%80%99s-afternoon-roundup-486/",
+     "values": {
+      "225": 38.0,
+      "227": 18.0,
+      "228": 33.0
+     },
+     "start": "2026-03-10",
+     "end": "2026-03-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 700,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 25.0,
+     "url": "https://demlgs.org/wp-content/uploads/2026/03/PPP-IL-Senate-Memo-March-10-2026.pdf",
+     "values": {
+      "225": 32.0,
+      "227": 13.0,
+      "228": 30.0
+     },
+     "start": "2026-03-09",
+     "end": "2026-03-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tulchin Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 15.0,
+     "url": "https://capitolfax.com/2026/03/09/isabel%E2%80%99s-afternoon-roundup-482/",
+     "values": {
+      "225": 28.0,
+      "227": 12.0,
+      "228": 39.0
+     },
+     "start": "2026-03-04",
+     "end": "2026-03-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 717,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 16.0,
+     "url": "https://capitolfax.com/2026/03/05/raja-poll-shows-10-point-lead-on-stratton-kim-and-kifowit-launch-new-comptroller-ads-kaegi-and-hynes-clash-over-%E2%80%98homeowner%E2%80%99-claim/",
+     "values": {
+      "225": 26.0,
+      "227": 14.0,
+      "228": 36.0
+     },
+     "start": "2026-03-03",
+     "end": "2026-03-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 577,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 26.0,
+     "url": "https://demlgs.org/wp-content/uploads/2026/03/PPP-IL-Senate-Memo-March-3-2026.pdf",
+     "values": {
+      "225": 33.0,
+      "227": 11.0,
+      "228": 30.0
+     },
+     "start": "2026-03-02",
+     "end": "2026-03-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 546,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 31.0,
+     "url": "https://demlgs.org/wp-content/uploads/2026/02/PPP-IL-Senate-Memo-Feb-25-2026.pdf",
+     "values": {
+      "225": 37.0,
+      "228": 32.0
+     },
+     "start": "2026-02-23",
+     "end": "2026-02-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 546,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 31.0,
+     "url": "https://demlgs.org/wp-content/uploads/2026/02/PPP-IL-Senate-Memo-Feb-25-2026.pdf",
+     "values": {
+      "225": 27.0,
+      "227": 13.0,
+      "228": 29.0
+     },
+     "start": "2026-02-23",
+     "end": "2026-02-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tulchin Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 16.0,
+     "url": "https://drive.google.com/file/d/1pQLlInZuBH6qjqd6a8GNXp1hnJfnrYu8/view?usp=embed_facebook",
+     "values": {
+      "225": 26.0,
+      "227": 10.0,
+      "228": 42.0
+     },
+     "start": "2026-02-14",
+     "end": "2026-02-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 574,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 37.0,
+     "url": null,
+     "values": {
+      "225": 23.0,
+      "227": 8.0,
+      "228": 34.0
+     },
+     "start": "2026-02-02",
+     "end": "2026-02-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GBAO",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 27.0,
+     "url": "https://drive.google.com/file/d/1I1OFfqCT5wHpNiauBw_LM1jz19mXlpZG/view",
+     "values": {
+      "225": 17.0,
+      "227": 13.0,
+      "228": 43.0
+     },
+     "start": "2026-01-25",
+     "end": "2026-01-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Victory Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 806,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 30.0,
+     "url": "https://www.politicsillinois.com/single-post/raja-maintains-lead-in-senate-race",
+     "values": {
+      "225": 21.0,
+      "227": 11.0,
+      "228": 32.0
+     },
+     "start": "2026-01-21",
+     "end": "2026-01-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GBAO",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 900,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 28.0,
+     "url": "https://www.politico.com/f/?id=0000019b-bfdf-dd3c-a5df-ffff075e0000",
+     "values": {
+      "225": 16.0,
+      "227": 15.0,
+      "228": 41.0
+     },
+     "start": "2026-01-08",
+     "end": "2026-01-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College/WGN-TV",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 568,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 46.0,
+     "url": "https://emersoncollegepolling.com/illinois-2026-poll-krishamoorthi-leads-democratic-senate-primary-plurality-still-undecided/",
+     "values": {
+      "225": 10.0,
+      "227": 8.0,
+      "228": 31.0
+     },
+     "start": "2026-01-03",
+     "end": "2026-01-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by the Democratic Lieutenant Governors Association, which supports Stratton",
+     "sample": 667,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 39.0,
+     "url": "https://www.politico.com/f/?id=0000019b-0af2-da65-a1bf-effb55a20000",
+     "values": {
+      "225": 20.0,
+      "227": 9.0,
+      "228": 32.0
+     },
+     "start": "2025-12-08",
+     "end": "2025-12-09",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1007,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 33.0,
+     "url": "https://www.politico.com/f/?id=0000019b-0680-d533-a99b-06e0144a0000",
+     "values": {
+      "225": 14.0,
+      "227": 7.0,
+      "228": 42.0
+     },
+     "start": "2025-12-04",
+     "end": "2025-12-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Victory Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 28.0,
+     "url": "https://www.fox32chicago.com/news/illinois-jb-pritzker-poll-nov-25",
+     "values": {
+      "225": 18.0,
+      "227": 22.0,
+      "228": 29.0
+     },
+     "start": "2025-11-20",
+     "end": "2025-11-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 576,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 41.0,
+     "url": "https://demlgs.org/wp-content/uploads/2025/09/PPP-Memo-Illinois.pdf",
+     "values": {
+      "225": 18.0,
+      "227": 8.0,
+      "228": 33.0
+     },
+     "start": "2025-09-25",
+     "end": "2025-09-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1143,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 31.0,
+     "url": "https://drive.google.com/file/d/14AvKLNRqMgnBeYnJiQJW7mg9xkDb5GUe/view",
+     "values": {
+      "225": 17.0,
+      "227": 8.0,
+      "228": 41.0
+     },
+     "start": "2025-09-17",
+     "end": "2025-09-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GBAO",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 29.0,
+     "url": "https://www.the-downballot.com/i/171815559/il-sen",
+     "values": {
+      "225": 18.0,
+      "227": 12.0,
+      "228": 38.0
+     },
+     "start": "2025-08-12",
+     "end": "2025-08-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Z to A Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by The Impact Fund PAC, which supports Krishnamoorthi",
+     "sample": 615,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 8.0,
+     "url": "https://newsindiatimes.com/indian-american-pacs-poll-gives-krishnamoorthi-lead-in-illinois-democratic-primary-for-us-senate/",
+     "values": {
+      "225": 28.0,
+      "227": 13.0,
+      "228": 51.0
+     },
+     "start": "2025-08-08",
+     "end": "2025-08-10",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "GBAO",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 31.0,
+     "url": "https://www.politico.com/f/?id=00000197-8127-da70-a9ff-a1378a860000",
+     "values": {
+      "225": 19.0,
+      "227": 14.0,
+      "228": 32.0
+     },
+     "start": "2025-06-05",
+     "end": "2025-06-10",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 5,
+    "from": "2026-03-05",
+    "to": "2026-03-15",
+    "values": {
+     "225": 30.6,
+     "227": 14.2,
+     "228": 34.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-03-15",
+    "to": "2026-03-15",
+    "values": {
+     "225": 29.0,
+     "227": 14.0,
+     "228": 32.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-02-03",
+     "values": {
+      "225": 20.3,
+      "227": 10.7,
+      "228": 36.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-02-10",
+     "values": {
+      "225": 20.3,
+      "227": 10.7,
+      "228": 36.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-03-10",
+     "values": {
+      "225": 28.7,
+      "227": 13.0,
+      "228": 35.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-03-17",
+     "values": {
+      "225": 30.6,
+      "227": 14.2,
+      "228": 34.0
+     },
+     "polls": 5
+    }
+   ],
+   "result": {
+    "225": 40.4,
+    "228": 32.7,
+    "227": 18.3
+   },
+   "miss": {
+    "winner": 225,
+    "runner_up": 228,
+    "polled_margin": -3.4,
+    "actual_margin": 7.7,
+    "difference": 11.1
+   }
+  },
+  "primary:REP": {
+   "held": "2026-03-17",
+   "candidates": [
+    {
+     "id": 239,
+     "name": "Don Tracy"
+    },
+    {
+     "id": 245,
+     "name": "Jeannie Evans"
+    },
+    {
+     "id": 24,
+     "name": "Jimmy Lee Tillman"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Emerson College/WGN-TV",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 432,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 84.0,
+     "url": null,
+     "values": {
+      "24": 3.0,
+      "239": 6.0,
+      "245": 3.0
+     },
+     "start": "2026-01-03",
+     "end": "2026-01-05",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "239": 40.0,
+    "245": 22.8,
+    "24": 5.6
+   },
+   "miss": null
+  }
+ },
  "candidates": [
   {
    "id": 225,

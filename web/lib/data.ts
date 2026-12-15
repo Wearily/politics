@@ -19,6 +19,7 @@ export type Candidate = {
   votes_on_record: number;
 };
 export type Race = {
+  polls: Record<string, ContestPolls>;
   id: string; state: string; name: string; special: boolean;
   dates: { primary: string | null; primary_runoff: string | null; general: string | null; general_runoff: string | null };
   rules: { primary_type: string; primary_method: string; general_method: string; verified: boolean };
@@ -87,4 +88,18 @@ export type MoneyDetail = {
   outside: { for: number; against: number; party_with_campaign: number;
              spenders: { name: string; label: string; supports: boolean; coordinated: boolean; amount: number }[] };
   employers: { name: string; amount: number; donors: number }[];
+};
+
+export type Poll = {
+  pollster: string; partisan: "R" | "D" | null; sponsor: string | null; paid_by_a_side: boolean;
+  start: string | null; end: string; sample: number | null; population: string | null; moe: number | null;
+  undecided: number | null; url: string | null; values: Record<string, number>;
+};
+export type PollAverage = { polls: number; from: string; to: string; values: Record<string, number> };
+export type ContestPolls = {
+  held: string | null; candidates: { id: number; name: string }[]; polls: Poll[]; trackers: Poll[];
+  average: PollAverage | null; average_independent: PollAverage | null;
+  trend: { date: string; values: Record<string, number>; polls: number }[];
+  result: Record<string, number>;
+  miss: { winner: number; runner_up: number; polled_margin: number; actual_margin: number; difference: number } | null;
 };

@@ -17,6 +17,125 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-06-16",
+   "candidates": [
+    {
+     "id": 488,
+     "name": "Kevin Hern"
+    },
+    {
+     "id": 492,
+     "name": "Ty England"
+    },
+    {
+     "id": 489,
+     "name": "William Sean Buckner"
+    },
+    {
+     "id": 490,
+     "name": "Brian Ragain"
+    },
+    {
+     "id": 485,
+     "name": "Nick Hankins"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "JMC Analytics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 550,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 44.0,
+     "url": "https://winwithjmc.com/wp-content/uploads/2026/06/JMC-OK-GOP-Primary-June-2-3-2026-Toplines.pdf",
+     "values": {
+      "485": 1.0,
+      "488": 41.0,
+      "489": 2.0,
+      "490": 4.0,
+      "492": 8.0
+     },
+     "start": "2026-06-02",
+     "end": "2026-06-03",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-06-03",
+    "to": "2026-06-03",
+    "values": {
+     "485": 1.0,
+     "488": 41.0,
+     "489": 2.0,
+     "490": 4.0,
+     "492": 8.0
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "488": 69.8,
+    "492": 13.5,
+    "489": 6.9,
+    "490": 5.9,
+    "485": 3.9
+   },
+   "miss": {
+    "winner": 488,
+    "runner_up": 492,
+    "polled_margin": 33.0,
+    "actual_margin": 56.2,
+    "difference": 23.2
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 488,
+     "name": "Kevin Hern"
+    },
+    {
+     "id": 480,
+     "name": "N'Kiyla Jasmine Thomas"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "CHS & Associates",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "RV",
+     "moe": 4.3,
+     "undecided": 19.0,
+     "url": null,
+     "values": {
+      "480": 25.0,
+      "488": 49.0
+     },
+     "start": "2026-08-03",
+     "end": "2026-08-06",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "488": 57.2,
+    "480": 39.3
+   },
+   "miss": null
+  }
+ },
  "candidates": [
   {
    "id": 488,

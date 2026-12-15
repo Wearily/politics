@@ -17,6 +17,467 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-05-19",
+   "candidates": [
+    {
+     "id": 272,
+     "name": "Andy Barr"
+    },
+    {
+     "id": 268,
+     "name": "Daniel Cameron"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "UpONE Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 16.0,
+     "url": null,
+     "values": {
+      "268": 27.0,
+      "272": 46.0
+     },
+     "start": "2026-05-09",
+     "end": "2026-05-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Opinion Strategies",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 19.0,
+     "url": null,
+     "values": {
+      "268": 24.0,
+      "272": 43.0
+     },
+     "start": "2026-05-03",
+     "end": "2026-05-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by WDKY-TV and Nexstar Media",
+     "sample": 549,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 29.0,
+     "url": "https://fox56news.com/news/kentucky/emerson-college-fox-56-poll-shows-increasing-support-for-barr-booker-in-senate-race/",
+     "values": {
+      "268": 21.0,
+      "272": 28.0
+     },
+     "start": "2026-03-29",
+     "end": "2026-03-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Opinion Strategies",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Keep America Great, a Barr-aligned super PAC",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 27.0,
+     "url": "https://www.politico.com/newsletters/playbook/2026/03/18/pritzker-power-play-00833623",
+     "values": {
+      "268": 31.0,
+      "272": 29.0
+     },
+     "start": "2026-03-10",
+     "end": "2026-03-12",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 870,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 19.0,
+     "url": "https://polls.quantusinsights.org/polls/kentucky-senate-gop-primary-n869-final-szj5bihe?tab=toplines",
+     "values": {
+      "268": 27.0,
+      "272": 28.0
+     },
+     "start": "2026-02-04",
+     "end": "2026-02-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Nexstar Media",
+     "sample": 523,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 37.0,
+     "url": "https://emersoncollegepolling.com/kentucky-2026-poll-gop-voters-split-in-three-way-primary-to-succeed-mcconnell/",
+     "values": {
+      "268": 21.0,
+      "272": 24.0
+     },
+     "start": "2026-01-31",
+     "end": "2026-02-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Morris's campaign",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 32.0,
+     "url": "https://nypost.com/2026/02/04/us-news/charlie-kirk-backed-kentucky-senate-candidate-nate-morris-surging-in-race-to-replace-mitch-mcconnell/",
+     "values": {
+      "268": 29.0,
+      "272": 21.0
+     },
+     "start": "2026-01-27",
+     "end": "2026-01-29",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "OnMessage Inc.",
+     "partisan": "R",
+     "sponsor": "Poll commissioned by Kentucky First Action, a Cameron-aligned super PAC",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 22.0,
+     "url": "https://www.scribd.com/document/981245156/Kentucky-First-Action-Survey-Findings-Memo-1-26",
+     "values": {
+      "268": 40.0,
+      "272": 25.0
+     },
+     "start": "2026-01-05",
+     "end": "2026-01-08",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "UpOne Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 23.0,
+     "url": "https://www.kentucky.com/news/politics-government/article312502174.html",
+     "values": {
+      "268": 42.0,
+      "272": 25.0
+     },
+     "start": "2025-10-13",
+     "end": "2025-10-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 911,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 27.0,
+     "url": "https://coefficient.org/ky-senate-2026-republican-primary/",
+     "values": {
+      "268": 39.0,
+      "272": 22.0
+     },
+     "start": "2025-10-08",
+     "end": "2025-10-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Opinion Strategies",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Barr's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 26.0,
+     "url": "https://www.semafor.com/article/09/09/2025/new-poll-reveals-kentuckys-shifting-senate-race",
+     "values": {
+      "268": 37.0,
+      "272": 29.0
+     },
+     "start": "2025-09-02",
+     "end": "2025-09-04",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "McLaughlin & Associates",
+     "partisan": "R",
+     "sponsor": "Poll commissioned by Cameron's campaign",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 36.0,
+     "url": "https://cameronforkentucky.com/img/KY%20Statewide%20Republican%20Primary%20Executive%20Summary%20-%2004-21-25.pdf",
+     "values": {
+      "268": 44.0,
+      "272": 18.0
+     },
+     "start": "2025-04-13",
+     "end": "2025-04-15",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1134,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 31.0,
+     "url": "https://www.semafor.com/article/03/03/2025/mcconnell-protege-daniel-cameron-leads-in-early-kentucky-senate-primary-poll",
+     "values": {
+      "268": 39.0,
+      "272": 18.0
+     },
+     "start": "2025-02-25",
+     "end": "2025-02-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1298,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 36.0,
+     "url": "https://www.kentucky.com/news/politics-government/article300099259.html",
+     "values": {
+      "268": 37.0,
+      "272": 12.0
+     },
+     "start": "2024-12-02",
+     "end": "2024-12-03",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 25.5,
+     "url": "https://votes.decisiondeskhq.com/polls/primary-ballot-test/2026-ky-us-senate-gop/kentucky/lv-rv-adults",
+     "values": {
+      "268": 27.3,
+      "272": 37.1
+     },
+     "start": "2026-05-11",
+     "end": "2026-05-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 21.9,
+     "url": "https://fiftyplusone.news/polls/senate/republican-primary/kentucky",
+     "values": {
+      "268": 25.4,
+      "272": 44.1
+     },
+     "start": "2026-05-11",
+     "end": "2026-05-11",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 2,
+    "from": "2026-05-05",
+    "to": "2026-05-11",
+    "values": {
+     "272": 44.5,
+     "268": 25.5
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "272": 60.5,
+    "268": 30.8
+   },
+   "miss": {
+    "winner": 272,
+    "runner_up": 268,
+    "polled_margin": 19.0,
+    "actual_margin": 29.7,
+    "difference": 10.7
+   }
+  },
+  "primary:DEM": {
+   "held": "2026-05-19",
+   "candidates": [
+    {
+     "id": 280,
+     "name": "Charles Booker"
+    },
+    {
+     "id": 7,
+     "name": "Amy McGrath"
+    },
+    {
+     "id": 266,
+     "name": "Pamela Stevenson"
+    },
+    {
+     "id": 276,
+     "name": "Logan Forsythe"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 38.0,
+     "url": null,
+     "values": {
+      "7": 18.0,
+      "266": 3.0,
+      "280": 36.0
+     },
+     "start": "2026-03-29",
+     "end": "2026-03-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 523,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 43.0,
+     "url": null,
+     "values": {
+      "7": 19.0,
+      "266": 4.0,
+      "276": 1.0,
+      "280": 30.0
+     },
+     "start": "2026-01-31",
+     "end": "2026-02-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 590,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 31.0,
+     "url": "https://www.salon.com/app/uploads/2025/10/KentuckyDemocraticResults.pdf",
+     "values": {
+      "7": 30.0,
+      "266": 3.0,
+      "276": 2.0,
+      "280": 33.0
+     },
+     "start": "2025-10-17",
+     "end": "2025-10-18",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "280": 46.8,
+    "7": 35.9,
+    "266": 6.2,
+    "276": 2.9
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 272,
+     "name": "Andy Barr"
+    },
+    {
+     "id": 280,
+     "name": "Charles Booker"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Global Strategy Group",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 11.0,
+     "url": "https://fox56news.com/news/kentucky/new-poll-shows-charles-booker-trailing-just-behind-andy-barr-in-race-for-senate/",
+     "values": {
+      "272": 49.0,
+      "280": 40.0
+     },
+     "start": "2026-08-24",
+     "end": "2026-08-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 650,
+     "population": "V",
+     "moe": null,
+     "undecided": 13.0,
+     "url": null,
+     "values": {
+      "272": 49.0,
+      "280": 38.0
+     },
+     "start": "2025-12-18",
+     "end": "2025-12-19",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "272": 55.0,
+    "280": 42.9
+   },
+   "miss": null
+  }
+ },
  "candidates": [
   {
    "id": 272,

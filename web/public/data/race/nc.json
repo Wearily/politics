@@ -17,6 +17,1703 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-03-03",
+   "candidates": [
+    {
+     "id": 400,
+     "name": "Michael Whatley"
+    },
+    {
+     "id": 396,
+     "name": "Don Brown"
+    },
+    {
+     "id": 409,
+     "name": "Michele Morrow"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 50.0,
+     "url": "https://www.carolinajournal.com/wp-content/uploads/2026/02/H23669-CJ-NC-Feb26-V2916079.pdf",
+     "values": {
+      "396": 8.0,
+      "400": 38.0,
+      "409": 2.0
+     },
+     "start": "2026-02-22",
+     "end": "2026-02-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "High Point University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": 6.0,
+     "undecided": 35.0,
+     "url": "https://www.highpoint.edu/src/files/2023/08/HPU-Poll-119-Memo_A_02262026.pdf",
+     "values": {
+      "396": 12.0,
+      "400": 38.0,
+      "409": 2.0
+     },
+     "start": "2026-02-06",
+     "end": "2026-02-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 530,
+     "population": "LV",
+     "moe": null,
+     "undecided": 51.0,
+     "url": "https://www.the-downballot.com/i/185361805/poll-pile",
+     "values": {
+      "396": 6.0,
+      "400": 36.0,
+      "409": 4.0
+     },
+     "start": "2026-01-05",
+     "end": "2026-01-07",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 2,
+    "from": "2026-02-20",
+    "to": "2026-02-23",
+    "values": {
+     "400": 38.0,
+     "409": 2.0,
+     "396": 10.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-02-20",
+    "to": "2026-02-20",
+    "values": {
+     "400": 38.0,
+     "409": 2.0,
+     "396": 12.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "400": 64.6,
+    "396": 15.6,
+    "409": 5.6
+   },
+   "miss": {
+    "winner": 400,
+    "runner_up": 396,
+    "polled_margin": 28.0,
+    "actual_margin": 49.0,
+    "difference": 21.0
+   }
+  },
+  "primary:DEM": {
+   "held": "2026-03-03",
+   "candidates": [
+    {
+     "id": 399,
+     "name": "Roy Cooper"
+    },
+    {
+     "id": 404,
+     "name": "Justin Dues"
+    },
+    {
+     "id": 620,
+     "name": "Marcus Williams"
+    },
+    {
+     "id": 410,
+     "name": "Daryl Farrow"
+    },
+    {
+     "id": 30,
+     "name": "Robert Colon"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "High Point University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": 6.0,
+     "undecided": 14.0,
+     "url": null,
+     "values": {
+      "30": 3.0,
+      "399": 78.0,
+      "404": 3.0,
+      "410": 2.0,
+      "620": 2.0
+     },
+     "start": "2026-02-06",
+     "end": "2026-02-20",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-02-20",
+    "to": "2026-02-20",
+    "values": {
+     "404": 3.0,
+     "410": 2.0,
+     "620": 2.0,
+     "30": 3.0,
+     "399": 78.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-02-20",
+    "to": "2026-02-20",
+    "values": {
+     "404": 3.0,
+     "410": 2.0,
+     "620": 2.0,
+     "30": 3.0,
+     "399": 78.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "399": 92.0,
+    "404": 2.7,
+    "620": 2.5,
+    "410": 1.2,
+    "30": 0.8
+   },
+   "miss": {
+    "winner": 399,
+    "runner_up": 404,
+    "polled_margin": 75.0,
+    "actual_margin": 89.3,
+    "difference": 14.3
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 399,
+     "name": "Roy Cooper"
+    },
+    {
+     "id": 400,
+     "name": "Michael Whatley"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "AtlasIntel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1459,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 0.0,
+     "url": "https://atlasintel.org/poll/usa-north-carolina-atlaspollstergraph-poll-2026-11-02",
+     "values": {
+      "399": 56.0,
+      "400": 42.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "East Carolina University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1041,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": null,
+     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-9-points-as-election-day-nears",
+     "values": {
+      "399": 54.0,
+      "400": 45.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2130,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 1.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_nc_20261026_lv.pdf",
+     "values": {
+      "399": 55.0,
+      "400": 44.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 722,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 2.0,
+     "url": "https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley",
+     "values": {
+      "399": 52.0,
+      "400": 43.0
+     },
+     "start": "2026-10-24",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 722,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 3.0,
+     "url": "https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley",
+     "values": {
+      "399": 51.0,
+      "400": 43.0
+     },
+     "start": "2026-10-24",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 702,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 3.0,
+     "url": "https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley",
+     "values": {
+      "399": 53.0,
+      "400": 44.0
+     },
+     "start": "2026-10-24",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 702,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 2.0,
+     "url": "https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley",
+     "values": {
+      "399": 54.0,
+      "400": 45.0
+     },
+     "start": "2026-10-24",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RedBox Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 3292,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 3.0,
+     "url": "https://afightworthhaving.com/polling/2026/north-carolina",
+     "values": {
+      "399": 50.0,
+      "400": 43.0
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/nc-u-s-senate/",
+     "values": {
+      "399": 57.0,
+      "400": 43.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://www.carolinajournal.com/wp-content/uploads/2026/10/H25035-CJ-NC-Oct26-Toplines.pdf",
+     "values": {
+      "399": 49.0,
+      "400": 39.0
+     },
+     "start": "2026-10-18",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://www.carolinajournal.com/wp-content/uploads/2026/10/H25035-CJ-NC-Oct26-Toplines.pdf",
+     "values": {
+      "399": 52.0,
+      "400": 42.0
+     },
+     "start": "2026-10-18",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "High Point University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 620,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 6.0,
+     "url": "https://www.highpoint.edu/blog/2026/10/hpu-yougov-poll-north-carolina-likely-voters-weigh-in-on-u-s-senate-race-and-more/",
+     "values": {
+      "399": 54.0,
+      "400": 40.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SurveyUSA",
+     "partisan": null,
+     "sponsor": "Poll sponsored by WRAL-TV and WSOC-TV",
+     "sample": 643,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": 5.0,
+     "url": "https://results.surveyusa.com/client/PollReport.aspx?g=0a876c84-9a95-4995-9218-82b1015f5d77",
+     "values": {
+      "399": 54.0,
+      "400": 40.0
+     },
+     "start": "2026-10-07",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1091,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 7.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/10/NC-Gen-Sen-Poll-Report-1011.pdf",
+     "values": {
+      "399": 49.0,
+      "400": 41.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Elon University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 561,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 6.0,
+     "url": "https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/10/Elon-Poll-news-release-10-20-26.pdf",
+     "values": {
+      "399": 52.0,
+      "400": 39.0
+     },
+     "start": "2026-09-29",
+     "end": "2026-10-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 829,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 10.0,
+     "url": "https://carolinaforward.org/news/the-october-2026-carolina-forward-poll/?emci=e7b29264-2cc4-f111-bf5b-000d3a4fbe83&emdi=beb3dd17-f1c6-f111-bf5b-000d3a4fbe83&ceid=27194997",
+     "values": {
+      "399": 50.0,
+      "400": 40.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "East Carolina University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 810,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 6.0,
+     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-s-lead-holds-at-7-points",
+     "values": {
+      "399": 50.0,
+      "400": 43.0
+     },
+     "start": "2026-09-30",
+     "end": "2026-10-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "East Carolina University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 810,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-s-lead-holds-at-7-points",
+     "values": {
+      "399": 53.0,
+      "400": 46.0
+     },
+     "start": "2026-09-30",
+     "end": "2026-10-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 642,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 12.0,
+     "url": "https://www.bigdatapoll.com/blog/tar-heel-state-poll-roy-cooper-holds-solid-lead-over-michael-whatley-for-us-senate-in-north-carolina/",
+     "values": {
+      "399": 47.0,
+      "400": 35.0
+     },
+     "start": "2026-09-27",
+     "end": "2026-09-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 642,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://www.bigdatapoll.com/blog/tar-heel-state-poll-roy-cooper-holds-solid-lead-over-michael-whatley-for-us-senate-in-north-carolina/",
+     "values": {
+      "399": 51.0,
+      "400": 39.0
+     },
+     "start": "2026-09-27",
+     "end": "2026-09-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 698,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 15.0,
+     "url": "https://www.bigdatapoll.com/blog/tar-heel-state-poll-roy-cooper-holds-solid-lead-over-michael-whatley-for-us-senate-in-north-carolina/",
+     "values": {
+      "399": 45.0,
+      "400": 34.0
+     },
+     "start": "2026-09-27",
+     "end": "2026-09-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 698,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://www.bigdatapoll.com/blog/tar-heel-state-poll-roy-cooper-holds-solid-lead-over-michael-whatley-for-us-senate-in-north-carolina/",
+     "values": {
+      "399": 49.0,
+      "400": 38.0
+     },
+     "start": "2026-09-27",
+     "end": "2026-09-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 686,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 4.0,
+     "url": "https://quantusinsights.org/polling/f/roy-cooper-leads-michael-whatley-by-five-in-north-carolina",
+     "values": {
+      "399": 48.0,
+      "400": 43.0
+     },
+     "start": "2026-09-21",
+     "end": "2026-09-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio Ward (R)/ Impact Research",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by AARP",
+     "sample": 1806,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 5.0,
+     "url": "https://www.documentcloud.org/documents/28686304-aarp-2026-north-carolina-statewide-survey-topline-1/",
+     "values": {
+      "399": 53.0,
+      "400": 42.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Common Cause North Carolina",
+     "sample": 857,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 5.0,
+     "url": "https://www.commoncause.org/north-carolina/wp-content/uploads/2026/09/CCNC-Sep-2026-Poll-Release-1.pdf",
+     "values": {
+      "399": 51.0,
+      "400": 41.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Common Cause North Carolina",
+     "sample": 857,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 3.0,
+     "url": "https://www.commoncause.org/north-carolina/wp-content/uploads/2026/09/CCNC-Sep-2026-Poll-Release-1.pdf",
+     "values": {
+      "399": 52.0,
+      "400": 44.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 3864,
+     "population": "RV",
+     "moe": 2.5,
+     "undecided": 5.0,
+     "url": "https://politicalwire.com/2026/09/23/roy-cooper-up-by-double-digits-in-north-carolina/",
+     "values": {
+      "399": 52.0,
+      "400": 41.0
+     },
+     "start": "2026-09-15",
+     "end": "2026-09-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 3742,
+     "population": "LV",
+     "moe": 2.6,
+     "undecided": 4.0,
+     "url": "https://politicalwire.com/2026/09/23/roy-cooper-up-by-double-digits-in-north-carolina/",
+     "values": {
+      "399": 53.0,
+      "400": 41.0
+     },
+     "start": "2026-09-15",
+     "end": "2026-09-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 3511,
+     "population": "LV",
+     "moe": 2.6,
+     "undecided": 4.0,
+     "url": "https://politicalwire.com/2026/09/23/roy-cooper-up-by-double-digits-in-north-carolina/",
+     "values": {
+      "399": 54.0,
+      "400": 41.0
+     },
+     "start": "2026-09-15",
+     "end": "2026-09-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 6.0,
+     "url": "https://insideradvantage.com/nc-top-line-tabs/",
+     "values": {
+      "399": 48.0,
+      "400": 43.0
+     },
+     "start": "2026-09-16",
+     "end": "2026-09-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "High Point University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 813,
+     "population": "RV",
+     "moe": 3.8,
+     "undecided": 8.0,
+     "url": "https://www.highpoint.edu/src/files/2023/08/HPUPoll127MemoA-1.pdf",
+     "values": {
+      "399": 49.0,
+      "400": 39.0
+     },
+     "start": "2026-09-09",
+     "end": "2026-09-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "High Point University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 706,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 5.0,
+     "url": "https://www.highpoint.edu/src/files/2023/08/HPUPoll127MemoA-1.pdf",
+     "values": {
+      "399": 50.0,
+      "400": 42.0
+     },
+     "start": "2026-09-09",
+     "end": "2026-09-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Catawba College/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 885,
+     "population": "LV",
+     "moe": null,
+     "undecided": 13.0,
+     "url": "https://www.catawba.edu/news/all-news/2026/yougov-39/",
+     "values": {
+      "399": 47.0,
+      "400": 35.0
+     },
+     "start": "2026-09-04",
+     "end": "2026-09-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Catawba College/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 885,
+     "population": "LV",
+     "moe": null,
+     "undecided": 10.0,
+     "url": "https://www.catawba.edu/news/all-news/2026/yougov-39/",
+     "values": {
+      "399": 48.0,
+      "400": 37.0
+     },
+     "start": "2026-09-04",
+     "end": "2026-09-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 608,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 12.0,
+     "url": "https://www.carolinajournal.com/cj-poll-cooper-leads-whatley-by-15-as-republican-voters-drift-to-undecided/",
+     "values": {
+      "399": 49.0,
+      "400": 34.0
+     },
+     "start": "2026-09-13",
+     "end": "2026-09-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1084,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 7.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/NC-Gen-Sen-Poll-Full-Report-0911.pdf",
+     "values": {
+      "399": 48.0,
+      "400": 42.0
+     },
+     "start": "2026-09-08",
+     "end": "2026-09-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "East Carolina University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 675,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 14.0,
+     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-7-points",
+     "values": {
+      "399": 46.0,
+      "400": 39.0
+     },
+     "start": "2026-08-31",
+     "end": "2026-09-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "East Carolina University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 675,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": null,
+     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-7-points",
+     "values": {
+      "399": 52.0,
+      "400": 44.0
+     },
+     "start": "2026-08-31",
+     "end": "2026-09-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Elon University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 565,
+     "population": "LV",
+     "moe": 5.6,
+     "undecided": 8.0,
+     "url": "https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/09/Elon-University-Poll-charts-9-10-26.pdf",
+     "values": {
+      "399": 49.0,
+      "400": 38.0
+     },
+     "start": "2026-08-21",
+     "end": "2026-08-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Elon University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 677,
+     "population": "RV",
+     "moe": 5.1,
+     "undecided": 11.0,
+     "url": "https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/09/Elon-University-Poll-charts-9-10-26.pdf",
+     "values": {
+      "399": 49.0,
+      "400": 36.0
+     },
+     "start": "2026-08-21",
+     "end": "2026-08-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Elon University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "A",
+     "moe": 5.1,
+     "undecided": 12.0,
+     "url": "https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/09/Elon-University-Poll-charts-9-10-26.pdf",
+     "values": {
+      "399": 39.0,
+      "400": 29.0
+     },
+     "start": "2026-08-21",
+     "end": "2026-08-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "High Point University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": 8.0,
+     "url": "https://www.highpoint.edu/src/files/2023/08/HPU-Poll-126-Memo-08192026.pdf",
+     "values": {
+      "399": 48.0,
+      "400": 41.0
+     },
+     "start": "2026-08-03",
+     "end": "2026-08-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "High Point University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 660,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 3.0,
+     "url": "https://www.highpoint.edu/src/files/2023/08/HPU-Poll-126-Memo-08192026.pdf",
+     "values": {
+      "399": 50.0,
+      "400": 45.0
+     },
+     "start": "2026-08-03",
+     "end": "2026-08-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 5.0,
+     "url": "https://www.carolinajournal.com/wp-content/uploads/2026/08/H24463-CJ-NC-Aug26-Toplines.pdf",
+     "values": {
+      "399": 52.0,
+      "400": 39.0
+     },
+     "start": "2026-08-09",
+     "end": "2026-08-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 915,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 7.0,
+     "url": "https://carolinaforward.org/news/the-august-2026-carolina-forward-poll/",
+     "values": {
+      "399": 50.0,
+      "400": 43.0
+     },
+     "start": "2026-08-03",
+     "end": "2026-08-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 967,
+     "population": "V",
+     "moe": 3.4,
+     "undecided": 9.0,
+     "url": "https://garypearcenc.substack.com/p/cooper-up-by-9-trump-still-slumps?utm_source=substack&utm_medium=email",
+     "values": {
+      "399": 50.0,
+      "400": 41.0
+     },
+     "start": "2026-07-29",
+     "end": "2026-08-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Elon University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 466,
+     "population": "LV",
+     "moe": 5.6,
+     "undecided": 2.0,
+     "url": "https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/08/Elon-University-Poll-Topline-8-12-26.pdf",
+     "values": {
+      "399": 53.0,
+      "400": 42.0
+     },
+     "start": "2026-07-23",
+     "end": "2026-07-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Elon University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 717,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 7.0,
+     "url": "https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/08/Elon-University-Poll-Topline-8-12-26.pdf",
+     "values": {
+      "399": 51.0,
+      "400": 35.0
+     },
+     "start": "2026-07-23",
+     "end": "2026-07-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Elon University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "A",
+     "moe": 4.2,
+     "undecided": 9.0,
+     "url": "https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/08/Elon-University-Poll-Topline-8-12-26.pdf",
+     "values": {
+      "399": 47.0,
+      "400": 33.0
+     },
+     "start": "2026-07-23",
+     "end": "2026-07-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Fox News",
+     "sample": 1005,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 3.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-democratic-enthusiasm-shapes-north-carolina-senate-race",
+     "values": {
+      "399": 53.0,
+      "400": 44.0
+     },
+     "start": "2026-07-23",
+     "end": "2026-07-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 759,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 8.0,
+     "url": "https://www.publicpolicypolling.com/polls/cooper-leads-but-whatley-has-a-path/",
+     "values": {
+      "399": 48.0,
+      "400": 44.0
+     },
+     "start": "2026-07-10",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 601,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 6.0,
+     "url": "https://www.nytimes.com/interactive/2026/07/01/polls/times-siena-battleground-poll-crosstabs.html",
+     "values": {
+      "399": 50.0,
+      "400": 43.0
+     },
+     "start": "2026-06-15",
+     "end": "2026-06-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Catawba College/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 905,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 18.0,
+     "url": "https://www.catawba.edu/news/all-news/2026/yougovsurvey27/",
+     "values": {
+      "399": 48.0,
+      "400": 34.0
+     },
+     "start": "2026-06-01",
+     "end": "2026-06-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 11.0,
+     "url": "https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/8/85/885dfc5a-352d-4949-8a33-aad807ecee4c/6a05ccdfa3461.pdf.pdf",
+     "values": {
+      "399": 50.0,
+      "400": 39.0
+     },
+     "start": "2026-05-10",
+     "end": "2026-05-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 957,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 9.0,
+     "url": "https://carolinaforward.org/blog/the-may-2026-carolina-forward-poll/",
+     "values": {
+      "399": 49.0,
+      "400": 42.0
+     },
+     "start": "2026-05-04",
+     "end": "2026-05-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 830,
+     "population": "V",
+     "moe": 3.5,
+     "undecided": 9.0,
+     "url": "https://www.thecentersquare.com/north_carolina/article_b415645c-a5af-47b5-970f-1d8cc9a64480.html",
+     "values": {
+      "399": 50.0,
+      "400": 41.0
+     },
+     "start": "2026-04-21",
+     "end": "2026-04-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "High Point University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 703,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 6.0,
+     "url": "https://www.highpoint.edu/src/files/2023/08/HPU-Poll-120-Memo-1.pdf",
+     "values": {
+      "399": 50.0,
+      "400": 42.0
+     },
+     "start": "2026-03-26",
+     "end": "2026-04-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "High Point University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.1,
+     "undecided": 9.0,
+     "url": "https://www.highpoint.edu/src/files/2023/08/HPU-Poll-120-Memo-1.pdf",
+     "values": {
+      "399": 49.0,
+      "400": 39.0
+     },
+     "start": "2026-03-26",
+     "end": "2026-04-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 987,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 6.0,
+     "url": "https://quantusinsights.org/f/north-carolina-2026-democrats-hold-early-edge",
+     "values": {
+      "399": 49.0,
+      "400": 44.0
+     },
+     "start": "2026-03-31",
+     "end": "2026-04-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by The Carolina Journal",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 6.0,
+     "url": "https://www.carolinajournal.com/polls/march-2026-roy-cooper-leads-michael-whatley-in-senate-race-by-nearly-8-points/",
+     "values": {
+      "399": 49.0,
+      "400": 41.0
+     },
+     "start": "2026-03-22",
+     "end": "2026-03-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Catawba College/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 14.0,
+     "url": "https://www.catawba.edu/news/all-news/2026/yougov-24/",
+     "values": {
+      "399": 48.0,
+      "400": 34.0
+     },
+     "start": "2026-03-09",
+     "end": "2026-03-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 556,
+     "population": "V",
+     "moe": 4.2,
+     "undecided": 9.0,
+     "url": "https://www.publicpolicypolling.com/polls/north-carolina-is-always-close/",
+     "values": {
+      "399": 47.0,
+      "400": 44.0
+     },
+     "start": "2026-03-13",
+     "end": "2026-03-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Nexus Strategies/ Strategic Partners Solutions",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Healthier United",
+     "sample": 800,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 14.0,
+     "url": "https://www.carolinajournal.com/poll-cooper-holds-wide-early-lead-over-whatley-in-nc-senate-race/",
+     "values": {
+      "399": 50.0,
+      "400": 32.0
+     },
+     "start": "2026-03-08",
+     "end": "2026-03-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1069,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 7.0,
+     "url": "https://docs.google.com/document/d/1n3RgdfLuny5YYffvdqdPLn4b5lFnsS1YnAMgftIkbUk/edit?tab=t.0",
+     "values": {
+      "399": 50.0,
+      "400": 40.0
+     },
+     "start": "2026-01-31",
+     "end": "2026-02-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "TIPP Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by the League of American Workers",
+     "sample": 1512,
+     "population": "RV",
+     "moe": 2.7,
+     "undecided": 27.0,
+     "url": "https://tippinsights.com/league-of-american-workers-survey-north-carolina/",
+     "values": {
+      "399": 48.0,
+      "400": 24.0
+     },
+     "start": "2026-01-12",
+     "end": "2026-01-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1105,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 9.0,
+     "url": "https://carolinaforward.org/blog/the-january-carolina-forward-poll/",
+     "values": {
+      "399": 47.0,
+      "400": 42.0
+     },
+     "start": "2026-01-05",
+     "end": "2026-01-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 10.0,
+     "url": "https://mcusercontent.com/259a50ef0a1608ab2bc2cf891/files/c8490c1f-3b65-2883-756c-59ead399b1f8/H23440_CJ_NC_Nov_039_25_Toplines.pdf",
+     "values": {
+      "399": 47.0,
+      "400": 39.0
+     },
+     "start": "2025-11-09",
+     "end": "2025-11-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 8.0,
+     "url": "https://www.carolinajournal.com/whatley-narrows-gap-with-cooper-in-new-cj-poll-of-us-senate-race/",
+     "values": {
+      "399": 46.0,
+      "400": 42.0
+     },
+     "start": "2025-09-14",
+     "end": "2025-09-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 855,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 11.0,
+     "url": "https://carolinaforward.org/blog/the-september-carolina-forward-poll/",
+     "values": {
+      "399": 48.0,
+      "400": 41.0
+     },
+     "start": "2025-09-02",
+     "end": "2025-09-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Harper Polling",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by The Carolina Journal",
+     "sample": 600,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 10.0,
+     "url": "https://www.carolinajournal.com/polls/august-2025-cooper-shows-early-lead-on-whatley-in-us-senate-race/",
+     "values": {
+      "399": 47.0,
+      "400": 39.0
+     },
+     "start": "2025-08-11",
+     "end": "2025-08-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 12.0,
+     "url": "https://emersoncollegepolling.com/north-carolina-2026-poll-cooper-starts-us-senate-race-with-six-point-lead-and-clear-name-recognition-advantage-over-whatley",
+     "values": {
+      "399": 47.0,
+      "400": 41.0
+     },
+     "start": "2025-07-28",
+     "end": "2025-07-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Victory Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 2.0,
+     "undecided": 16.0,
+     "url": "https://irp.cdn-website.com/07e08705/files/uploaded/PollSummary_NC-US-Senate_07-31-2025.pdf",
+     "values": {
+      "399": 43.0,
+      "400": 40.0
+     },
+     "start": "2025-07-28",
+     "end": "2025-07-30",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 3.0,
+     "url": "https://www.270towin.com/2026-senate-polls/north-carolina",
+     "values": {
+      "399": 54.2,
+      "400": 42.8
+     },
+     "start": "2026-10-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 2.8,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/north-carolina-us-senate-general-election/polling",
+     "values": {
+      "399": 54.1,
+      "400": 43.1
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 3.4,
+     "url": "https://fiftyplusone.news/polls/senate/general/north-carolina",
+     "values": {
+      "399": 54.1,
+      "400": 42.5
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.4,
+     "url": "https://www.realclearpolling.com/polls/senate/general/2026/north-carolina/cooper-vs-whatley",
+     "values": {
+      "399": 52.8,
+      "400": 41.8
+     },
+     "start": "2026-10-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 3.6,
+     "url": null,
+     "values": {
+      "399": 53.7,
+      "400": 42.6
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 8,
+    "from": "2026-10-20",
+    "to": "2026-11-01",
+    "values": {
+     "400": 43.0,
+     "399": 54.0
+    }
+   },
+   "average_independent": {
+    "polls": 5,
+    "from": "2026-10-20",
+    "to": "2026-11-01",
+    "values": {
+     "400": 42.8,
+     "399": 55.2
+    }
+   },
+   "trend": [
+    {
+     "date": "2025-08-12",
+     "values": {
+      "400": 40.0,
+      "399": 45.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2025-08-19",
+     "values": {
+      "400": 40.0,
+      "399": 45.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-03-24",
+     "values": {
+      "400": 37.8,
+      "399": 48.5
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-03-31",
+     "values": {
+      "400": 39.7,
+      "399": 48.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-04-07",
+     "values": {
+      "400": 40.2,
+      "399": 49.0
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-05-12",
+     "values": {
+      "400": 40.7,
+      "399": 49.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-08-04",
+     "values": {
+      "400": 42.3,
+      "399": 52.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-08-11",
+     "values": {
+      "400": 42.0,
+      "399": 52.0
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-08-18",
+     "values": {
+      "400": 42.2,
+      "399": 51.2
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-08-25",
+     "values": {
+      "400": 42.3,
+      "399": 50.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-15",
+     "values": {
+      "400": 39.0,
+      "399": 49.2
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-09-22",
+     "values": {
+      "400": 41.2,
+      "399": 50.2
+     },
+     "polls": 10
+    },
+    {
+     "date": "2026-09-29",
+     "values": {
+      "400": 40.7,
+      "399": 50.1
+     },
+     "polls": 10
+    },
+    {
+     "date": "2026-10-06",
+     "values": {
+      "400": 41.1,
+      "399": 50.6
+     },
+     "polls": 10
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "400": 41.1,
+      "399": 51.0
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "400": 41.1,
+      "399": 52.4
+     },
+     "polls": 9
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "400": 41.4,
+      "399": 52.4
+     },
+     "polls": 9
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "400": 43.0,
+      "399": 54.0
+     },
+     "polls": 8
+    }
+   ],
+   "result": {
+    "399": 58.8,
+    "400": 39.1
+   },
+   "miss": {
+    "winner": 399,
+    "runner_up": 400,
+    "polled_margin": 11.0,
+    "actual_margin": 19.7,
+    "difference": 8.7
+   }
+  }
+ },
  "candidates": [
   {
    "id": 399,

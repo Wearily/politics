@@ -17,6 +17,175 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 378,
+     "name": "Scott Colom"
+    },
+    {
+     "id": 619,
+     "name": "Cindy Hyde-Smith"
+    },
+    {
+     "id": 54,
+     "name": "Ty Pinkins"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 842,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 9.0,
+     "url": "https://www.politico.com/f/?id=000001a1-6905-d95c-abe7-ffe73ad80000",
+     "values": {
+      "54": 6.0,
+      "378": 40.0,
+      "619": 43.0
+     },
+     "start": "2026-10-21",
+     "end": "2026-10-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Data for Progress",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Way to Lead PAC, which supports Democrats",
+     "sample": 1018,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 12.0,
+     "url": "https://www.filesforprogress.org/datasets/2026/8/dfp_ms_ge26_aug2026_crosstabs.pdf",
+     "values": {
+      "378": 41.0,
+      "619": 47.0
+     },
+     "start": "2026-08-05",
+     "end": "2026-08-15",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Data for Progress",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Way to Lead PAC, which supports Democrats",
+     "sample": 1018,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 11.0,
+     "url": "https://www.filesforprogress.org/datasets/2026/8/dfp_ms_ge26_aug2026_crosstabs.pdf",
+     "values": {
+      "54": 7.0,
+      "378": 38.0,
+      "619": 44.0
+     },
+     "start": "2026-08-05",
+     "end": "2026-08-15",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 13.0,
+     "url": "https://www.splcactionfund.org/news/new-poll-of-likely-voters-shows-mississippi-senate-race-tightening-as-voters-continue-to-sour-on-sen-cindy-hyde-smith/",
+     "values": {
+      "54": 6.0,
+      "378": 39.0,
+      "619": 42.0
+     },
+     "start": "2026-04-08",
+     "end": "2026-04-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 9.0,
+     "url": "https://www.splcactionfund.org/news/new-poll-of-likely-voters-shows-mississippi-senate-race-tightening-as-voters-continue-to-sour-on-sen-cindy-hyde-smith/",
+     "values": {
+      "378": 44.0,
+      "619": 47.0
+     },
+     "start": "2026-04-08",
+     "end": "2026-04-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by the SPLC Action Fund, which opposes Hyde-Smith",
+     "sample": 500,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 11.0,
+     "url": null,
+     "values": {
+      "378": 38.0,
+      "619": 51.0
+     },
+     "start": "2025-06-18",
+     "end": "2025-06-22",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 15.1,
+     "url": null,
+     "values": {
+      "378": 39.2,
+      "619": 45.7
+     },
+     "start": "2026-10-22",
+     "end": "2026-10-22",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 1,
+    "from": "2026-10-22",
+    "to": "2026-10-22",
+    "values": {
+     "378": 40.0,
+     "619": 43.0,
+     "54": 6.0
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "378": 49.4,
+    "619": 48.5,
+    "54": 2.1
+   },
+   "miss": {
+    "winner": 378,
+    "runner_up": 619,
+    "polled_margin": -3.0,
+    "actual_margin": 0.8,
+    "difference": 3.8
+   }
+  }
+ },
  "candidates": [
   {
    "id": 378,

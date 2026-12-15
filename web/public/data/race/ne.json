@@ -17,6 +17,606 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 420,
+     "name": "Pete Ricketts"
+    },
+    {
+     "id": 59,
+     "name": "Dan Osborn"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "GrayHouse",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 534,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": null,
+     "url": "https://www.grayhouse.com/post/grayhouse-poll-ricketts-leads-in-nebraska-by-4",
+     "values": {
+      "59": 44.0,
+      "420": 50.0
+     },
+     "start": "2026-10-29",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GrayHouse",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 534,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 5.0,
+     "url": "https://www.grayhouse.com/post/grayhouse-poll-ricketts-leads-in-nebraska-by-4",
+     "values": {
+      "59": 44.0,
+      "420": 48.0
+     },
+     "start": "2026-10-29",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 3.0,
+     "url": "https://backend.natpublicaffairs.com/media/Nebraska_General_Election_Memo_103126.2.pdf",
+     "values": {
+      "59": 45.0,
+      "420": 48.0
+     },
+     "start": "2026-10-25",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 4.0,
+     "url": "https://backend.natpublicaffairs.com/media/Nebraska_General_Election_Memo_103126.2.pdf",
+     "values": {
+      "59": 48.0,
+      "420": 49.0
+     },
+     "start": "2026-10-25",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 809,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 8.0,
+     "url": "https://www.nytimes.com/interactive/2026/10/31/polls/times-siena-ne-poll-toplines.html",
+     "values": {
+      "59": 43.0,
+      "420": 49.0
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1979,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 0.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ne_20261026_lv.pdf",
+     "values": {
+      "59": 49.0,
+      "420": 49.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": "R",
+     "sponsor": "Poll conducted for NetChoice",
+     "sample": 407,
+     "population": "LV",
+     "moe": 6.3,
+     "undecided": 3.0,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "59": 46.0,
+      "420": 47.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GBAO",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 7.0,
+     "url": "https://data.ddhq.io/polls/2026/10/23/GBAO/Working-Class-Majority-Nebraska-2026-10-18-2026-10-22",
+     "values": {
+      "59": 46.0,
+      "420": 45.0
+     },
+     "start": "2026-10-18",
+     "end": "2026-10-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 1.0,
+     "url": "https://mcusercontent.com/34be366ade846d769ee678a97/files/3ae10722-76ee-42da-fe74-aaa63817df92/IMPACT_NEBRASKA_INTERESTED_PARTIES_POLL_MEMO_OCTOBER_2026.pdf",
+     "values": {
+      "59": 47.0,
+      "420": 49.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 1.0,
+     "url": "https://mcusercontent.com/34be366ade846d769ee678a97/files/3ae10722-76ee-42da-fe74-aaa63817df92/IMPACT_NEBRASKA_INTERESTED_PARTIES_POLL_MEMO_OCTOBER_2026.pdf",
+     "values": {
+      "59": 48.0,
+      "420": 50.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Education Reform Now Advocacy",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 5.0,
+     "url": "https://concordpublicopinionpartners.org/polls/nebraska-ge-2026",
+     "values": {
+      "59": 48.0,
+      "420": 41.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 598,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 5.0,
+     "url": "https://backend.natpublicaffairs.com/media/NE_Tracker_R2_Trend_Memo_102226.7.pdf",
+     "values": {
+      "59": 43.0,
+      "420": 46.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 598,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 3.0,
+     "url": "https://backend.natpublicaffairs.com/media/NE_Tracker_R2_Trend_Memo_102226.7.pdf",
+     "values": {
+      "59": 47.0,
+      "420": 50.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 5.0,
+     "url": "https://backend.natpublicaffairs.com/media/Nebraska_General_Election_Memo_100926.pdf",
+     "values": {
+      "59": 43.0,
+      "420": 46.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 6.0,
+     "url": "https://backend.natpublicaffairs.com/media/Nebraska_General_Election_Memo_100926.pdf",
+     "values": {
+      "59": 46.0,
+      "420": 49.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1809,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 3.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ne_20260921_lv.pdf",
+     "values": {
+      "59": 48.0,
+      "420": 47.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-10-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1113,
+     "population": "LV",
+     "moe": 2.92,
+     "undecided": 11.0,
+     "url": "https://battlegrounds.coefficient.org/ne/",
+     "values": {
+      "59": 40.0,
+      "420": 45.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1113,
+     "population": "LV",
+     "moe": 2.92,
+     "undecided": 8.0,
+     "url": "https://battlegrounds.coefficient.org/ne/",
+     "values": {
+      "59": 43.0,
+      "420": 48.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SurveyUSA",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Grant Forbes, LLC.",
+     "sample": 503,
+     "population": "LV",
+     "moe": 6.4,
+     "undecided": 7.0,
+     "url": "https://results.surveyusa.com/client/PollReport.aspx?g=d94236a7-5861-4b7f-9d81-d5a81ab786cc",
+     "values": {
+      "59": 46.0,
+      "420": 42.0
+     },
+     "start": "2026-09-08",
+     "end": "2026-09-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GBAO",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Working Class Majority PAC, which supports Osborn",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 7.0,
+     "url": "https://static.washingtonsun.com/38/fa/94e79558460286cbf3847a27e4b5/working-class-majority-pac-september-survey-memo-091826.pdf",
+     "values": {
+      "59": 47.0,
+      "420": 46.0
+     },
+     "start": "2026-09-03",
+     "end": "2026-09-08",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 5.0,
+     "url": "https://omaha.com/news/state-regional/government-politics/article_666083f7-4e07-45ae-a534-adbb42b64734.html",
+     "values": {
+      "59": 47.0,
+      "420": 47.0
+     },
+     "start": "2026-08-09",
+     "end": "2026-08-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tavern Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1165,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 12.0,
+     "url": "https://www.tavernresearch.com/research-and-writings/nebraska-senate-poll",
+     "values": {
+      "59": 47.0,
+      "420": 42.0
+     },
+     "start": "2026-05-08",
+     "end": "2026-05-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Osborn's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 5.0,
+     "url": "https://www.osbornforsenate.com/impactpoll",
+     "values": {
+      "59": 47.0,
+      "420": 48.0
+     },
+     "start": "2026-02-02",
+     "end": "2026-02-05",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 900,
+     "population": "LV",
+     "moe": null,
+     "undecided": 5.0,
+     "url": "https://drive.google.com/file/d/1Izlk1L3prsXm04d-1ZRi8cLSliHvySnC/view?",
+     "values": {
+      "59": 47.0,
+      "420": 48.0
+     },
+     "start": "2025-12-11",
+     "end": "2025-12-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 900,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 7.0,
+     "url": null,
+     "values": {
+      "59": 47.0,
+      "420": 46.0
+     },
+     "start": "2025-07-23",
+     "end": "2025-07-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by Osborn's exploratory campaign",
+     "sample": 524,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 9.0,
+     "url": "https://journalstar.com/news/state-regional/government-politics/article_7be6b517-341e-42fd-80a9-56c0d0996353.html",
+     "values": {
+      "59": 45.0,
+      "420": 46.0
+     },
+     "start": "2025-03-28",
+     "end": "2025-04-01",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.4,
+     "url": "https://www.270towin.com/2026-senate-polls/nebraska",
+     "values": {
+      "59": 45.0,
+      "420": 47.6
+     },
+     "start": "2026-10-16",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.7,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/nebraska-us-senate-general-election/polling",
+     "values": {
+      "59": 45.6,
+      "420": 47.7
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.5,
+     "url": "https://fiftyplusone.news/polls/senate/general/nebraska",
+     "values": {
+      "59": 46.4,
+      "420": 48.1
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.8,
+     "url": null,
+     "values": {
+      "59": 46.5,
+      "420": 47.7
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 8,
+    "from": "2026-10-18",
+    "to": "2026-11-01",
+    "values": {
+     "59": 46.5,
+     "420": 47.2
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-10-29",
+    "to": "2026-10-29",
+    "values": {
+     "59": 46.0,
+     "420": 49.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-10-06",
+     "values": {
+      "59": 45.7,
+      "420": 48.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "59": 45.7,
+      "420": 48.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "59": 46.8,
+      "420": 47.2
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "59": 47.0,
+      "420": 46.6
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "59": 46.5,
+      "420": 47.2
+     },
+     "polls": 8
+    }
+   ],
+   "result": {
+    "420": 49.8,
+    "59": 44.1
+   },
+   "miss": {
+    "winner": 420,
+    "runner_up": 59,
+    "polled_margin": 0.7,
+    "actual_margin": 5.7,
+    "difference": 5.0
+   }
+  }
+ },
  "candidates": [
   {
    "id": 420,

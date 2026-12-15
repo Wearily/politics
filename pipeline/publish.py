@@ -56,6 +56,7 @@ def positions(conn: psycopg.Connection, person_id: int) -> dict:
 def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     (race_id, state, special, name, primary_type, primary_method, general_method,
      primary_runoff, general_runoff, verified) = race
+    from .polls import for_race          # here, not at the top: that module reads this one
     contests = conn.execute(
         "select stage, party, held_on from contest where race_id = %s order by held_on nulls last, party",
         (race_id,)).fetchall()
@@ -116,6 +117,7 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
         # A race is "held" once its last scheduled date has passed. Results are a separate feed.
         "held": bool(general and (general_runoff or general) < today),
         "results": None,
+        "polls": for_race(conn, race_id),
         "candidates": candidates,
     }
 

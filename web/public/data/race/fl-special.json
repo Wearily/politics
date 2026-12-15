@@ -17,6 +17,850 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-08-18",
+   "candidates": [
+    {
+     "id": 171,
+     "name": "Angie Nixon"
+    },
+    {
+     "id": 173,
+     "name": "Alexander Vindman"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 41.0,
+     "url": null,
+     "values": {
+      "171": 24.0,
+      "173": 34.0
+     },
+     "start": "2026-07-09",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "171": 56.1,
+    "173": 43.9
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 154,
+     "name": "Ashley Moody"
+    },
+    {
+     "id": 171,
+     "name": "Angie Nixon"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 4.0,
+     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
+     "values": {
+      "154": 51.0,
+      "171": 44.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RedBox Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 2898,
+     "population": "LV",
+     "moe": 2.1,
+     "undecided": 2.0,
+     "url": "https://afightworthhaving.com/polling/2026/florida",
+     "values": {
+      "154": 47.0,
+      "171": 45.0
+     },
+     "start": "2026-10-30",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": "Poll sponsored by 1776 Law Center and Public Polling Project",
+     "sample": 1067,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": null,
+     "url": "https://www.bigdatapoll.com/blog/sunshine-state-poll-ashley-moody-leads-angie-craig-governors-race-tight/",
+     "values": {
+      "154": 52.0,
+      "171": 45.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": "Poll sponsored by 1776 Law Center and Public Polling Project",
+     "sample": 1067,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 7.0,
+     "url": "https://www.bigdatapoll.com/blog/sunshine-state-poll-ashley-moody-leads-angie-craig-governors-race-tight/",
+     "values": {
+      "154": 48.0,
+      "171": 42.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": "Poll sponsored by 1776 Law Center and Public Polling Project",
+     "sample": 1122,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": null,
+     "url": "https://www.bigdatapoll.com/blog/sunshine-state-poll-ashley-moody-leads-angie-craig-governors-race-tight/",
+     "values": {
+      "154": 51.0,
+      "171": 45.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": "Poll sponsored by 1776 Law Center and Public Polling Project",
+     "sample": 1122,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 10.0,
+     "url": "https://www.bigdatapoll.com/blog/sunshine-state-poll-ashley-moody-leads-angie-craig-governors-race-tight/",
+     "values": {
+      "154": 47.0,
+      "171": 41.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stetson University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 852,
+     "population": "RV",
+     "moe": 3.6,
+     "undecided": 3.0,
+     "url": "https://www.stetson.edu/artsci/cpor/media/cpor-fall-2026-report-wave-3-october.pdf",
+     "values": {
+      "154": 49.0,
+      "171": 45.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 6.0,
+     "url": "https://insideradvantage.com/insideradvantage-florida-survey-donalds-49-jolly-45-moody-49-nixon-43/",
+     "values": {
+      "154": 49.0,
+      "171": 43.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1013,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 3.0,
+     "url": "https://www.targoz.com/market-matters-blog/2026/11/2/republicans-lead-all-five-florida-statewide-races",
+     "values": {
+      "154": 52.0,
+      "171": 43.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Political Matrix/The Listener Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 22.0,
+     "url": "https://palafoxproductions.com/new-florida-statewide-poll-for-november-election/",
+     "values": {
+      "154": 42.0,
+      "171": 36.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/fl-u-s-senate/",
+     "values": {
+      "154": 53.0,
+      "171": 47.0
+     },
+     "start": "2026-10-17",
+     "end": "2026-10-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "St. Pete Polls",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 916,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 4.0,
+     "url": "https://data.ddhq.io/polls/2026/10/28/St.-Pete-Polls-Florida",
+     "values": {
+      "154": 49.0,
+      "171": 45.0
+     },
+     "start": "2026-10-25",
+     "end": "2026-10-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 813,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 5.0,
+     "url": "https://www.nytimes.com/interactive/2026/10/28/polls/times-siena-fl-poll-toplines.html",
+     "values": {
+      "154": 50.0,
+      "171": 44.0
+     },
+     "start": "2026-10-19",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": "R",
+     "sponsor": "Poll conducted for NetChoice",
+     "sample": 515,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": 4.0,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "154": 51.0,
+      "171": 43.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RedBox Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 4832,
+     "population": "LV",
+     "moe": 2.5,
+     "undecided": 4.0,
+     "url": "https://afightworthhaving.com/polling/2026/florida",
+     "values": {
+      "154": 50.0,
+      "171": 43.0
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Workbench Strategy",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by Nixon's campaign",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": null,
+     "url": "https://www.politico.com/newsletters/florida-playbook/2026/10/30/gop-closing-message-keep-florida-great-01142052",
+     "values": {
+      "154": 49.0,
+      "171": 47.0
+     },
+     "start": "2026-10-18",
+     "end": "2026-10-22",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1014,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 11.0,
+     "url": "https://battlegrounds.coefficient.org/fl/",
+     "values": {
+      "154": 48.0,
+      "171": 40.0
+     },
+     "start": "2026-10-18",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of North Florida",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1471,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 5.0,
+     "url": "https://static1.squarespace.com/static/6994d571bce3436c60d86870/t/6ad8a5ec13c20404a1f8052b/1792583148294/UNF+PORL+FALL+Statewide+2026+FLLV+-+Press+Release+1021+EMBARGO.pdf",
+     "values": {
+      "154": 49.0,
+      "171": 45.0
+     },
+     "start": "2026-10-12",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/fl-u-s-senate/",
+     "values": {
+      "154": 53.0,
+      "171": 47.0
+     },
+     "start": "2026-09-27",
+     "end": "2026-10-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Univision/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 825,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://st1.uvnimg.com/65/9b/a8b15584426684070c3d05cf6e34/n-univision-florida-poll-crosstabs-base-final.pdf",
+     "values": {
+      "154": 51.0,
+      "171": 42.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "MDW Communications",
+     "partisan": null,
+     "sponsor": "Poll conducted for EDGE Communications",
+     "sample": 2351,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 10.0,
+     "url": "https://www.mdwcomm.com/media/florida-statewide-poll-october-2026.html",
+     "values": {
+      "154": 48.0,
+      "171": 42.0
+     },
+     "start": "2026-10-04",
+     "end": "2026-10-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stetson University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 716,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 6.0,
+     "url": "https://www.stetson.edu/artsci/cpor/media/cpor-fall-2026-report-wave-2-october.pdf",
+     "values": {
+      "154": 52.0,
+      "171": 41.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "St. Pete Polls",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 836,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 6.0,
+     "url": "https://www.stpetepolls.org/files/StPetePolls_2026_State_Gov_October7_K7ZU3GA.pdf",
+     "values": {
+      "154": 47.0,
+      "171": 45.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 3813,
+     "population": "LV",
+     "moe": 2.7,
+     "undecided": 5.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_fl_20260921_lv.pdf",
+     "values": {
+      "154": 49.0,
+      "171": 44.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-10-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the James Madison Institute, a conservative think tank",
+     "sample": 847,
+     "population": "LV",
+     "moe": null,
+     "undecided": 4.0,
+     "url": "https://jamesmadison.org/wp-content/uploads/JMI-October-2026-Poll-Marginals.pdf",
+     "values": {
+      "154": 52.0,
+      "171": 42.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the James Madison Institute, a conservative think tank",
+     "sample": 1171,
+     "population": "RV",
+     "moe": 2.8,
+     "undecided": 8.0,
+     "url": "https://jamesmadison.org/wp-content/uploads/JMI-October-2026-Poll-Marginals.pdf",
+     "values": {
+      "154": 50.0,
+      "171": 38.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mason-Dixon",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 625,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 8.0,
+     "url": "https://s3.documentcloud.org/documents/28724874/fl1026results.pdf",
+     "values": {
+      "154": 50.0,
+      "171": 40.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1063,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 5.0,
+     "url": "https://changeresearch.com/research/2026/2026-09-28-florida-aapor-methodology-statement",
+     "values": {
+      "154": 48.0,
+      "171": 47.0
+     },
+     "start": "2026-09-25",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://insideradvantage.com/fl-u-s-senate-survey-top-line-tabs/",
+     "values": {
+      "154": 49.0,
+      "171": 42.0
+     },
+     "start": "2026-09-20",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stetson University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 830,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 5.0,
+     "url": "https://www.stetson.edu/artsci/cpor/media/cpor-sept.-2026-poll-final.pdf",
+     "values": {
+      "154": 51.0,
+      "171": 40.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "St. Pete Polls",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Florida Politics",
+     "sample": 913,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 7.0,
+     "url": "http://stpetepolls.org/files/StPetePolls_2026_State_Gov_September17_G7V29XU6.pdf",
+     "values": {
+      "154": 45.0,
+      "171": 45.0
+     },
+     "start": "2026-09-15",
+     "end": "2026-09-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 733,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 4.0,
+     "url": "https://quantusinsights.org/f/new-quantus-polls-moody-leads-in-florida-flanagan-in-minnesota",
+     "values": {
+      "154": 50.0,
+      "171": 43.0
+     },
+     "start": "2026-09-08",
+     "end": "2026-09-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1107,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 5.0,
+     "url": "https://changeresearch.com/research/2026/2026-09-10-florida-aapor-methodology-statement",
+     "values": {
+      "154": 47.0,
+      "171": 47.0
+     },
+     "start": "2026-09-07",
+     "end": "2026-09-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of North Florida",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 848,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 6.0,
+     "url": "https://www.unfporl.org/presser-page",
+     "values": {
+      "154": 50.0,
+      "171": 42.0
+     },
+     "start": "2026-07-08",
+     "end": "2026-07-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stetson University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 848,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 11.0,
+     "url": "https://www2.stetson.edu/today/2026/04/stetson-poll-republicans-lead-in-florida-2026-races-but-many-voters-still-undecided/",
+     "values": {
+      "154": 51.0,
+      "171": 38.0
+     },
+     "start": "2026-03-15",
+     "end": "2026-04-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1125,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 16.0,
+     "url": "https://emersoncollegepolling.com/florida-2026-poll-donalds-leads-gop-primary-for-governor-republicans-outpace-democrats-in-florida-elections/",
+     "values": {
+      "154": 47.0,
+      "171": 36.0
+     },
+     "start": "2026-03-29",
+     "end": "2026-03-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of North Florida",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 786,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 15.0,
+     "url": null,
+     "values": {
+      "154": 46.0,
+      "171": 38.0
+     },
+     "start": "2026-02-21",
+     "end": "2026-03-02",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 8.4,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/florida-us-senate-special-election-general/polling",
+     "values": {
+      "154": 48.6,
+      "171": 43.0
+     },
+     "start": "2026-11-02",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.7,
+     "url": "https://fiftyplusone.news/polls/senate/general/florida",
+     "values": {
+      "154": 49.7,
+      "171": 43.6
+     },
+     "start": "2026-11-02",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.9,
+     "url": null,
+     "values": {
+      "154": 49.6,
+      "171": 43.5
+     },
+     "start": "2026-11-02",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.9,
+     "url": "https://www.realclearpolling.com/polls/senate/general/2026/florida/moody-vs-nixon",
+     "values": {
+      "154": 49.7,
+      "171": 43.4
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 14,
+    "from": "2026-10-15",
+    "to": "2026-11-02",
+    "values": {
+     "154": 49.2,
+     "171": 43.1
+    }
+   },
+   "average_independent": {
+    "polls": 10,
+    "from": "2026-10-15",
+    "to": "2026-11-02",
+    "values": {
+     "154": 49.4,
+     "171": 43.3
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-09-22",
+     "values": {
+      "154": 48.4,
+      "171": 43.4
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-09-29",
+     "values": {
+      "154": 48.6,
+      "171": 43.4
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-10-06",
+     "values": {
+      "154": 49.1,
+      "171": 42.9
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "154": 49.4,
+      "171": 43.0
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "154": 49.9,
+      "171": 42.8
+     },
+     "polls": 10
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "154": 50.1,
+      "171": 43.2
+     },
+     "polls": 10
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "154": 49.2,
+      "171": 43.1
+     },
+     "polls": 14
+    }
+   ],
+   "result": {
+    "154": 50.9,
+    "171": 48.0
+   },
+   "miss": {
+    "winner": 154,
+    "runner_up": 171,
+    "polled_margin": 6.1,
+    "actual_margin": 2.9,
+    "difference": -3.2
+   }
+  }
+ },
  "candidates": [
   {
    "id": 154,

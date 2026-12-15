@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { money, years } from "../lib/format";
-import type { Candidate } from "../lib/data";
+import type { Candidate, ContestPolls } from "../lib/data";
+import { Polls } from "./Polls";
 import { RaceMatches } from "./RaceMatches";
 import { RaceResults } from "./RaceResults";
 
@@ -17,7 +18,7 @@ const MAJOR = ["DEM", "DFL", "REP"];
 const PARTY: Record<string, string> = { DEM: "Democratic ", REP: "Republican ", "": "" };
 const STAGES = ["general_runoff", "general", "primary_runoff", "primary"];
 const STAGE_LABEL: Record<string, string> = { primary: "primary", primary_runoff: "primary runoff", general: "General election", general_runoff: "General runoff" };
-const TABS = [{ id: "results", label: "Results" }, { id: "match", label: "Your match" }, { id: "people", label: "Candidates" }];
+const TABS = [{ id: "results", label: "Results" }, { id: "polls", label: "Polls" }, { id: "match", label: "Match" }, { id: "people", label: "Candidates" }];
 const EVERYONE: Group = { id: "all", label: "Everyone", has: () => true };
 
 function groupsFor(candidates: Candidate[], byParty: boolean): Group[] {
@@ -40,7 +41,7 @@ function groupsFor(candidates: Candidate[], byParty: boolean): Group[] {
   ].filter((group) => candidates.some(group.has));
 }
 
-export function RaceField(props: { raceId: string; candidates: Candidate[]; byParty: boolean }) {
+export function RaceField(props: { raceId: string; candidates: Candidate[]; byParty: boolean; polls: Record<string, ContestPolls> }) {
   const [chosen, setChosen] = useState("all");
   const [tab, setTab] = useState("results");
   const groups = groupsFor(props.candidates, props.byParty);
@@ -66,6 +67,9 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
       <div className="racegrid" data-tab={tab}>
         <div className="panel p-results">
           <RaceResults raceId={props.raceId} focus={group.id.includes(":") ? group.id : null} />
+        </div>
+        <div className="panel p-polls">
+          <Polls data={props.polls[group.id.includes(":") ? group.id : "general:"] ?? null} />
         </div>
         <div className="panel p-match">
           <RaceMatches raceId={props.raceId} only={group.id === "all" ? null : people.map((person) => person.id)} />

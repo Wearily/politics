@@ -17,6 +17,351 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-09-09",
+   "candidates": [
+    {
+     "id": 500,
+     "name": "Jack Reed"
+    },
+    {
+     "id": 503,
+     "name": "Connor Burbridge"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 451,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 26.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1989&context=survey_center_polls",
+     "values": {
+      "500": 54.0,
+      "503": 18.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Embold Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the Pell Center for International Relations and Public Policy at Salve Regina University",
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 20.0,
+     "url": "https://salve.edu/documents/pell-center-vov-august-2026-report",
+     "values": {
+      "500": 61.0,
+      "503": 12.0
+     },
+     "start": "2026-08-03",
+     "end": "2026-08-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 337,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": 12.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1970&context=survey_center_polls",
+     "values": {
+      "500": 63.0,
+      "503": 25.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 323,
+     "population": "LV",
+     "moe": 5.4,
+     "undecided": 20.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1945&context=survey_center_polls",
+     "values": {
+      "500": 65.0,
+      "503": 15.0
+     },
+     "start": "2026-04-16",
+     "end": "2026-04-20",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-08-24",
+    "to": "2026-08-24",
+    "values": {
+     "500": 54.0,
+     "503": 18.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-08-24",
+    "to": "2026-08-24",
+    "values": {
+     "500": 54.0,
+     "503": 18.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "500": 76.8,
+    "503": 13.4
+   },
+   "miss": {
+    "winner": 500,
+    "runner_up": 503,
+    "polled_margin": 36.0,
+    "actual_margin": 63.4,
+    "difference": 27.4
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 500,
+     "name": "Jack Reed"
+    },
+    {
+     "id": 69,
+     "name": "Raymond McKay"
+    },
+    {
+     "id": 504,
+     "name": "Michael Bahry"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 753,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 2.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/1015/",
+     "values": {
+      "69": 32.0,
+      "500": 63.0,
+      "504": 3.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College/WPRI-TV",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 9.0,
+     "url": "https://www.wpri.com/12-news-emerson-college-poll-results-october-2026/",
+     "values": {
+      "69": 25.0,
+      "500": 59.0,
+      "504": 7.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Embold Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 815,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 9.0,
+     "url": "https://salve.edu/documents/pell-center-vov-october-2026-report",
+     "values": {
+      "69": 32.0,
+      "500": 55.0,
+      "504": 4.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 595,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 8.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/1009/",
+     "values": {
+      "69": 33.0,
+      "500": 53.0,
+      "504": 5.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 750,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 13.0,
+     "url": null,
+     "values": {
+      "69": 31.0,
+      "500": 51.0,
+      "504": 4.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 664,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "69": 35.0,
+      "500": 52.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 556,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "69": 34.0,
+      "500": 52.0
+     },
+     "start": "2026-04-16",
+     "end": "2026-04-20",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 11.3,
+     "url": "https://www.270towin.com/2026-senate-polls/arkansas",
+     "values": {
+      "69": 29.7,
+      "500": 59.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 11.3,
+     "url": "https://www.realclearpolling.com/polls/senate/general/2026/rhode-island/mckay-vs-reed",
+     "values": {
+      "69": 29.7,
+      "500": 59.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 12.3,
+     "url": null,
+     "values": {
+      "69": 29.4,
+      "500": 58.3
+     },
+     "start": "2026-10-11",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 1,
+    "from": "2026-10-31",
+    "to": "2026-10-31",
+    "values": {
+     "504": 3.0,
+     "500": 63.0,
+     "69": 32.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-10-31",
+    "to": "2026-10-31",
+    "values": {
+     "504": 3.0,
+     "500": 63.0,
+     "69": 32.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "500": 66.8,
+    "69": 29.3,
+    "504": 3.8
+   },
+   "miss": {
+    "winner": 500,
+    "runner_up": 69,
+    "polled_margin": 31.0,
+    "actual_margin": 37.5,
+    "difference": 6.5
+   }
+  }
+ },
  "candidates": [
   {
    "id": 500,

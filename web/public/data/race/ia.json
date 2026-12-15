@@ -17,6 +17,1316 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-06-02",
+   "candidates": [
+    {
+     "id": 210,
+     "name": "Ashley Hinson"
+    },
+    {
+     "id": 203,
+     "name": "Jim Carlin"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "JMC Analytics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 550,
+     "population": "A",
+     "moe": 4.2,
+     "undecided": 23.0,
+     "url": "https://winwithjmc.com/wp-content/uploads/2026/05/IA-Republican-Primary-Toplines-May-27-28-2026.pdf",
+     "values": {
+      "203": 19.0,
+      "210": 58.0
+     },
+     "start": "2026-05-27",
+     "end": "2026-05-28",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-05-28",
+    "to": "2026-05-28",
+    "values": {
+     "210": 58.0,
+     "203": 19.0
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "210": 74.2,
+    "203": 25.8
+   },
+   "miss": {
+    "winner": 210,
+    "runner_up": 203,
+    "polled_margin": 39.0,
+    "actual_margin": 48.4,
+    "difference": 9.4
+   }
+  },
+  "primary:DEM": {
+   "held": "2026-06-02",
+   "candidates": [
+    {
+     "id": 208,
+     "name": "Josh Turek"
+    },
+    {
+     "id": 206,
+     "name": "Zach Wahls"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 672,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 17.0,
+     "url": "https://punchbowl.news/wp-content/uploads/PPP-Iowa-poll.pdf",
+     "values": {
+      "206": 31.0,
+      "208": 52.0
+     },
+     "start": "2026-05-20",
+     "end": "2026-05-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 764,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 20.0,
+     "url": null,
+     "values": {
+      "206": 27.0,
+      "208": 53.0
+     },
+     "start": "2026-05-05",
+     "end": "2026-05-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FM3 Research",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by VoteVets, which supports Turek",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 24.0,
+     "url": "https://www.politico.com/f/?id=0000019d-d4c2-d529-a7bd-f5c6c8de0000",
+     "values": {
+      "206": 28.0,
+      "208": 48.0
+     },
+     "start": "2026-04-21",
+     "end": "2026-04-23",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 36.0,
+     "url": null,
+     "values": {
+      "206": 23.0,
+      "208": 41.0
+     },
+     "start": "2026-04-23",
+     "end": "2026-04-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Bedrock Polling",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Teamsters Local 238",
+     "sample": 1022,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 6.0,
+     "url": "https://teamsters238.com/new-us-senate-race-polling",
+     "values": {
+      "206": 56.0,
+      "208": 38.0
+     },
+     "start": "2026-03-26",
+     "end": "2026-03-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FM3 Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 41.0,
+     "url": null,
+     "values": {
+      "206": 34.0,
+      "208": 25.0
+     },
+     "start": "2026-03-11",
+     "end": "2026-03-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GQR",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 605,
+     "population": "LV",
+     "moe": null,
+     "undecided": 34.0,
+     "url": "https://drive.google.com/file/d/16JqerkZTUJzeFTK8c4oXP58TKM_ccBBK/view",
+     "values": {
+      "206": 42.0,
+      "208": 24.0
+     },
+     "start": "2026-02-18",
+     "end": "2026-02-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NRSC",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1923,
+     "population": "LV",
+     "moe": 2.5,
+     "undecided": 42.0,
+     "url": "https://www.nrsc.org/press-releases/new-nrsc-poll-wahls-leading-turek-in-iowa-democrat-primary-2026-02-19/",
+     "values": {
+      "206": 30.0,
+      "208": 23.0
+     },
+     "start": "2026-02-16",
+     "end": "2026-02-18",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-05-21",
+    "to": "2026-05-21",
+    "values": {
+     "208": 52.0,
+     "206": 31.0
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "208": 62.7,
+    "206": 37.3
+   },
+   "miss": {
+    "winner": 208,
+    "runner_up": 206,
+    "polled_margin": 21.0,
+    "actual_margin": 25.3,
+    "difference": 4.3
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 208,
+     "name": "Josh Turek"
+    },
+    {
+     "id": 210,
+     "name": "Ashley Hinson"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "AtlasIntel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1219,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 0.0,
+     "url": "https://atlasintel.org/poll/usa-iowa-atlaspollstergraph-poll-2026-11-02",
+     "values": {
+      "208": 51.0,
+      "210": 46.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 705,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 5.0,
+     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ia-poll-toplines.html",
+     "values": {
+      "208": 48.0,
+      "210": 47.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GrayHouse",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 601,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 4.0,
+     "url": "https://www.grayhouse.com/post/grayhouse-poll-hinson-leads-in-iowa-by-2",
+     "values": {
+      "208": 46.0,
+      "210": 48.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rasmussen Reports",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 901,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 5.0,
+     "url": "https://www.rasmussenreports.com/public_content/politics/public_surveys/toplines_iowa_senate_october_27_31_2026",
+     "values": {
+      "208": 46.0,
+      "210": 47.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2020,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 0.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ia_20261026_lv.pdf",
+     "values": {
+      "208": 50.0,
+      "210": 49.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1020,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 5.0,
+     "url": "https://battlegrounds.coefficient.org/ia/",
+     "values": {
+      "208": 46.0,
+      "210": 48.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-10-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": "R",
+     "sponsor": "Poll conducted for NetChoice",
+     "sample": 403,
+     "population": "LV",
+     "moe": 6.5,
+     "undecided": 3.0,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "208": 45.0,
+      "210": 43.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 8.0,
+     "url": "https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/",
+     "values": {
+      "208": 45.0,
+      "210": 47.0
+     },
+     "start": "2026-10-21",
+     "end": "2026-10-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 863,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 6.0,
+     "url": null,
+     "values": {
+      "208": 45.0,
+      "210": 48.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 863,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 5.0,
+     "url": null,
+     "values": {
+      "208": 46.0,
+      "210": 49.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1094,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 6.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/10/IA-Midterms-Report-1017.pdf",
+     "values": {
+      "208": 44.0,
+      "210": 46.0
+     },
+     "start": "2026-10-13",
+     "end": "2026-10-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GS Strategy Group (R)/ New River Strategies",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by The Cook Political Report.",
+     "sample": 602,
+     "population": "LV",
+     "moe": null,
+     "undecided": 2.0,
+     "url": "https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october",
+     "values": {
+      "208": 46.0,
+      "210": 44.0
+     },
+     "start": "2026-10-09",
+     "end": "2026-10-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NPA Polling",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 678,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 5.0,
+     "url": "https://backend.natpublicaffairs.com/media/Iowa_General_Election_Memo_101526.3.pdf",
+     "values": {
+      "208": 44.0,
+      "210": 47.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NPA Polling",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 678,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 4.0,
+     "url": "https://backend.natpublicaffairs.com/media/Iowa_General_Election_Memo_101526.3.pdf",
+     "values": {
+      "208": 47.0,
+      "210": 48.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2245,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 4.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ia_20261006_lv.pdf",
+     "values": {
+      "208": 47.0,
+      "210": 46.0
+     },
+     "start": "2026-10-06",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": 6.6,
+     "undecided": 4.0,
+     "url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_Iowa_NOS-and-Tables_202610131230@3bcy%5Ew.pdf",
+     "values": {
+      "208": 48.0,
+      "210": 45.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1100,
+     "population": "RV",
+     "moe": 4.5,
+     "undecided": 3.0,
+     "url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_Iowa_NOS-and-Tables_202610131230@3bcy%5Ew.pdf",
+     "values": {
+      "208": 51.0,
+      "210": 44.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Nexstar Media Group",
+     "sample": 650,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 7.0,
+     "url": "https://emersoncollegepolling.com/iowa-2026-poll-u-s-senate-race-tightens-sand-maintains-edge-for-governor/",
+     "values": {
+      "208": 45.0,
+      "210": 47.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SSRS",
+     "partisan": null,
+     "sponsor": "Poll conducted for CNN",
+     "sample": 801,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": null,
+     "url": "https://www.documentcloud.org/documents/28729018-cnn-iowa-poll-conducted-by-ssrs/",
+     "values": {
+      "208": 43.0,
+      "210": 45.0
+     },
+     "start": "2026-09-29",
+     "end": "2026-10-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 6.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/10_7_2026_iowa_statewide_marginals.pdf?la=en&hash=2D72AC4AC373F8C2FA39466A7E5CD59D2370B6F9",
+     "values": {
+      "208": 48.0,
+      "210": 44.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 606,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 5.0,
+     "url": "https://www.nytimes.com/interactive/2026/10/03/polls/times-siena-iowa-poll-toplines.html",
+     "values": {
+      "208": 47.0,
+      "210": 48.0
+     },
+     "start": "2026-09-22",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rasmussen Reports",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1048,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 7.0,
+     "url": "https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_iowa_senate",
+     "values": {
+      "208": 47.0,
+      "210": 43.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 738,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 5.0,
+     "url": "https://quantusinsights.org/f/quantus-insights-hinson-holds-narrow-edge-in-iowa-senate-race",
+     "values": {
+      "208": 46.0,
+      "210": 47.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-09-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 738,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 4.0,
+     "url": "https://quantusinsights.org/f/quantus-insights-hinson-holds-narrow-edge-in-iowa-senate-race",
+     "values": {
+      "208": 47.0,
+      "210": 49.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-09-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 738,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": null,
+     "url": "https://quantusinsights.org/f/quantus-insights-hinson-holds-narrow-edge-in-iowa-senate-race",
+     "values": {
+      "208": 49.0,
+      "210": 51.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-09-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1008,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 4.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-turek-hinson-close-iowa-senate-race",
+     "values": {
+      "208": 49.0,
+      "210": 47.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-09-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1204,
+     "population": "RV",
+     "moe": 2.5,
+     "undecided": 4.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-turek-hinson-close-iowa-senate-race",
+     "values": {
+      "208": 50.0,
+      "210": 46.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-09-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 4.0,
+     "url": "https://insideradvantage.com/ia-topline-tabs/",
+     "values": {
+      "208": 47.0,
+      "210": 46.0
+     },
+     "start": "2026-09-22",
+     "end": "2026-09-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1050,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 5.0,
+     "url": "https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-september-2026/",
+     "values": {
+      "208": 50.0,
+      "210": 42.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1089,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 10.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/IA-Midterms-Full-Report-0918.pdf",
+     "values": {
+      "208": 42.0,
+      "210": 44.0
+     },
+     "start": "2026-09-16",
+     "end": "2026-09-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 831,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 9.0,
+     "url": null,
+     "values": {
+      "208": 42.0,
+      "210": 46.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 831,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 9.0,
+     "url": null,
+     "values": {
+      "208": 43.0,
+      "210": 48.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by the Iowans for Tax Relief Foundation",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 10.0,
+     "url": "https://itrfoundation.org/wp-content/uploads/2026/09/ITR-Foundation-Poll-Toplines-09-11-2026.pdf",
+     "values": {
+      "208": 43.0,
+      "210": 43.0
+     },
+     "start": "2026-09-09",
+     "end": "2026-09-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rasmussen Reports",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1031,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 11.0,
+     "url": "https://www.rasmussenreports.com/public_content/politics/elections/election_2026/iowa_senate_turek_leads_by_5_points#google_vignette",
+     "values": {
+      "208": 45.0,
+      "210": 40.0
+     },
+     "start": "2026-09-08",
+     "end": "2026-09-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2169,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 11.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/iowa_election_20260903.pdf",
+     "values": {
+      "208": 44.0,
+      "210": 43.0
+     },
+     "start": "2026-09-03",
+     "end": "2026-09-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2041,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 8.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/iowa_election_20260903.pdf",
+     "values": {
+      "208": 47.0,
+      "210": 43.0
+     },
+     "start": "2026-09-03",
+     "end": "2026-09-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 750,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 5.0,
+     "url": "https://emersoncollegepolling.com/iowa-2026-poll-hinson-leads-turek/",
+     "values": {
+      "208": 45.0,
+      "210": 50.0
+     },
+     "start": "2026-08-31",
+     "end": "2026-09-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Global Strategy Group",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Turek's campaign",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 6.0,
+     "url": "https://cdn.sanity.io/files/ifn0l6bs/production/6921ab6530dc305f0b905212787c0fa48aa821ca.pdf",
+     "values": {
+      "208": 46.0,
+      "210": 42.0
+     },
+     "start": "2026-08-27",
+     "end": "2026-08-31",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Abacus Data",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 323,
+     "population": "LV",
+     "moe": null,
+     "undecided": null,
+     "url": "https://abacusdata.ca/the-trade-war-next-door-what-american-voters-think-about-tariffs-canada-and-the-battle-for-the-u-s-senate/",
+     "values": {
+      "208": 54.0,
+      "210": 45.0
+     },
+     "start": "2026-08-26",
+     "end": "2026-08-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Abacus Data",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": null,
+     "url": "https://abacusdata.ca/the-trade-war-next-door-what-american-voters-think-about-tariffs-canada-and-the-battle-for-the-u-s-senate/",
+     "values": {
+      "208": 52.0,
+      "210": 46.0
+     },
+     "start": "2026-08-26",
+     "end": "2026-08-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 10.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/8_26_2026_iowa_statewide_marginals.pdf?la=en&hash=1F0EFC7A92F26315BCC8577EDA5577A5F0843093",
+     "values": {
+      "208": 41.0,
+      "210": 45.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 712,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 6.0,
+     "url": "https://emersoncollegepolling.com/iowa-2026-poll/",
+     "values": {
+      "208": 45.0,
+      "210": 48.0
+     },
+     "start": "2026-08-02",
+     "end": "2026-08-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Fox News",
+     "sample": 1003,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 4.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-close-senate-contest-brewing-iowa",
+     "values": {
+      "208": 50.0,
+      "210": 46.0
+     },
+     "start": "2026-06-23",
+     "end": "2026-06-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 5.0,
+     "url": "https://www.nytimes.com/interactive/2026/07/01/polls/times-siena-battleground-poll-crosstabs.html",
+     "values": {
+      "208": 46.0,
+      "210": 48.0
+     },
+     "start": "2026-06-15",
+     "end": "2026-06-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Iowans for Tax Relief",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 10.0,
+     "url": "https://taxrelief.org/itr-foundation-poll-shows-iowans-want-taxpayer-protection/",
+     "values": {
+      "208": 44.0,
+      "210": 46.0
+     },
+     "start": "2026-06-16",
+     "end": "2026-06-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Global Strategy Group",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Turek's campaign",
+     "sample": 1000,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 8.0,
+     "url": "https://www.politico.com/f/?id=0000019e-eec5-d1ed-a59f-ffddb07d0000",
+     "values": {
+      "208": 47.0,
+      "210": 45.0
+     },
+     "start": "2026-06-08",
+     "end": "2026-06-11",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll conducted for the DSCC",
+     "sample": 557,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": 7.0,
+     "url": "https://www.politico.com/f/?id=0000019e-a539-d916-a39f-ef7da0f30000",
+     "values": {
+      "208": 46.0,
+      "210": 46.0
+     },
+     "start": "2026-06-03",
+     "end": "2026-06-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": "R",
+     "sponsor": "Poll commissioned by NetChoice",
+     "sample": 377,
+     "population": "LV",
+     "moe": 6.6,
+     "undecided": 9.0,
+     "url": "https://netchoice.org/wp-content/uploads/2026/04/NetChoice-Apr-2026-National-Antitrust-Survey-Topline.pdf",
+     "values": {
+      "208": 46.0,
+      "210": 45.0
+     },
+     "start": "2026-04-03",
+     "end": "2026-04-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GQR",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Turek's campaign",
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 11.0,
+     "url": "https://www.politico.com/f/?id=0000019d-8400-d182-a9fd-b63c76ae0000",
+     "values": {
+      "208": 43.0,
+      "210": 47.0
+     },
+     "start": "2026-03-10",
+     "end": "2026-03-16",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1108,
+     "population": "LV",
+     "moe": null,
+     "undecided": 14.0,
+     "url": null,
+     "values": {
+      "208": 41.0,
+      "210": 44.0
+     },
+     "start": "2026-01-08",
+     "end": "2026-01-11",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.5,
+     "url": "https://www.270towin.com/2026-senate-polls/iowa",
+     "values": {
+      "208": 47.7,
+      "210": 46.8
+     },
+     "start": "2026-10-16",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.7,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/iowa-us-senate-general-election/polling",
+     "values": {
+      "208": 47.0,
+      "210": 47.3
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.0,
+     "url": "https://fiftyplusone.news/polls/senate/general/iowa",
+     "values": {
+      "208": 47.8,
+      "210": 47.2
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.8,
+     "url": "https://www.realclearpolling.com/polls/senate/general/2026/iowa/turek-vs-hinson",
+     "values": {
+      "208": 47.1,
+      "210": 47.1
+     },
+     "start": "2026-10-13",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.6,
+     "url": null,
+     "values": {
+      "208": 47.7,
+      "210": 46.7
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 10,
+    "from": "2026-10-13",
+    "to": "2026-11-01",
+    "values": {
+     "208": 46.7,
+     "210": 46.5
+    }
+   },
+   "average_independent": {
+    "polls": 3,
+    "from": "2026-10-29",
+    "to": "2026-11-01",
+    "values": {
+     "208": 49.7,
+     "210": 47.3
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-06-30",
+     "values": {
+      "208": 46.7,
+      "210": 46.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-07-07",
+     "values": {
+      "208": 46.7,
+      "210": 46.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-01",
+     "values": {
+      "208": 46.7,
+      "210": 46.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-08",
+     "values": {
+      "208": 46.8,
+      "210": 45.8
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-09-15",
+     "values": {
+      "208": 46.8,
+      "210": 44.2
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-09-22",
+     "values": {
+      "208": 45.0,
+      "210": 44.3
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-09-29",
+     "values": {
+      "208": 46.1,
+      "210": 44.9
+     },
+     "polls": 9
+    },
+    {
+     "date": "2026-10-06",
+     "values": {
+      "208": 46.4,
+      "210": 45.9
+     },
+     "polls": 11
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "208": 47.2,
+      "210": 46.1
+     },
+     "polls": 12
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "208": 46.7,
+      "210": 46.2
+     },
+     "polls": 12
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "208": 46.2,
+      "210": 46.0
+     },
+     "polls": 9
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "208": 46.7,
+      "210": 46.5
+     },
+     "polls": 10
+    }
+   ],
+   "result": {
+    "208": 50.5,
+    "210": 46.3
+   },
+   "miss": {
+    "winner": 208,
+    "runner_up": 210,
+    "polled_margin": 0.2,
+    "actual_margin": 4.2,
+    "difference": 4.0
+   }
+  }
+ },
  "candidates": [
   {
    "id": 208,

@@ -17,6 +17,167 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-08-04",
+   "candidates": [
+    {
+     "id": 623,
+     "name": "Bert Mizusawa"
+    },
+    {
+     "id": 591,
+     "name": "David Williams"
+    },
+    {
+     "id": 586,
+     "name": "Kim Farington"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "The Public Sentiment Institute",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 326,
+     "population": "RV",
+     "moe": null,
+     "undecided": 45.0,
+     "url": "https://tpsiofficial.substack.com/p/tpsi-new-tpsi-senate-poll-confirms",
+     "values": {
+      "586": 22.0,
+      "591": 16.0,
+      "623": 16.0
+     },
+     "start": "2026-06-12",
+     "end": "2026-06-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Public Sentiment Institute",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 326,
+     "population": "LV",
+     "moe": null,
+     "undecided": 45.0,
+     "url": "https://tpsiofficial.substack.com/p/tpsi-new-tpsi-senate-poll-confirms",
+     "values": {
+      "586": 23.0,
+      "591": 15.0,
+      "623": 16.0
+     },
+     "start": "2026-06-12",
+     "end": "2026-06-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Public Sentiment Institute/ Virginia Project",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 396,
+     "population": "RV",
+     "moe": null,
+     "undecided": 42.0,
+     "url": "https://tpsiofficial.substack.com/p/the-virginia-project-the-public-sentiment",
+     "values": {
+      "586": 20.0,
+      "591": 11.0,
+      "623": 21.0
+     },
+     "start": "2026-05-01",
+     "end": "2026-05-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Public Sentiment Institute/ Virginia Project",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 382,
+     "population": "LV",
+     "moe": null,
+     "undecided": 40.0,
+     "url": "https://tpsiofficial.substack.com/p/the-virginia-project-the-public-sentiment",
+     "values": {
+      "586": 22.0,
+      "591": 10.0,
+      "623": 24.0
+     },
+     "start": "2026-05-01",
+     "end": "2026-05-05",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "623": 51.5,
+    "591": 28.9,
+    "586": 19.6
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 585,
+     "name": "Mark Warner"
+    },
+    {
+     "id": 623,
+     "name": "Bert Mizusawa"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "The Public Sentiment Institute",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 996,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 14.0,
+     "url": null,
+     "values": {
+      "585": 51.0,
+      "623": 33.0
+     },
+     "start": "2026-06-12",
+     "end": "2026-06-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Public Sentiment Institute/ Virginia Project",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1047,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 14.0,
+     "url": null,
+     "values": {
+      "585": 55.0,
+      "623": 29.0
+     },
+     "start": "2026-05-01",
+     "end": "2026-05-05",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "585": 61.6,
+    "623": 38.1
+   },
+   "miss": null
+  }
+ },
  "candidates": [
   {
    "id": 585,

@@ -17,6 +17,198 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-06-02",
+   "candidates": [
+    {
+     "id": 11,
+     "name": "Ben Ray Luj\u00e1n"
+    },
+    {
+     "id": 456,
+     "name": "Matt Dodson"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research & Polling Inc.",
+     "partisan": null,
+     "sponsor": "Poll conducted for the Albuquerque Journal",
+     "sample": 534,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 22.0,
+     "url": "https://www.abqjournal.com/news/journal-poll-ben-ray-lujan-holds-commanding-lead-over-democratic-challenger-in-us-senate-race/3029771",
+     "values": {
+      "11": 69.0,
+      "456": 9.0
+     },
+     "start": "2026-04-17",
+     "end": "2026-04-24",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "11": 84.2,
+    "456": 15.8
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 11,
+     "name": "Ben Ray Luj\u00e1n"
+    },
+    {
+     "id": 460,
+     "name": "Larry Marker"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 7.0,
+     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
+     "values": {
+      "11": 56.0,
+      "460": 37.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Research & Polling Inc.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1125,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 10.0,
+     "url": "https://www.abqjournal.com/news/journal-poll-ben-ray-lujan-keeps-comfortable-lead-in-reelection-bid-for-us-senate-seat/3141065",
+     "values": {
+      "11": 53.0,
+      "460": 37.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SurveyUSA",
+     "partisan": null,
+     "sponsor": "Poll sponsored by KOB-TV",
+     "sample": 567,
+     "population": "LV",
+     "moe": 5.1,
+     "undecided": 10.0,
+     "url": "https://results.surveyusa.com/client/PollReport.aspx?g=6e6ded19-6ad8-4379-8fa9-6a15dfa99052",
+     "values": {
+      "11": 54.0,
+      "460": 36.0
+     },
+     "start": "2026-09-25",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Research & Polling Inc.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 516,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 9.0,
+     "url": "https://www.abqjournal.com/news/journal-poll-us-sen-ben-ray-lujan-has-comfortable-lead-in-reelection-campaign/3112569",
+     "values": {
+      "11": 53.0,
+      "460": 38.0
+     },
+     "start": "2026-08-21",
+     "end": "2026-08-28",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.0,
+     "url": "https://www.270towin.com/2026-senate-polls/new-mexico",
+     "values": {
+      "11": 57.0,
+      "460": 38.0
+     },
+     "start": "2026-09-25",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.3,
+     "url": null,
+     "values": {
+      "11": 55.3,
+      "460": 37.4
+     },
+     "start": "2026-11-02",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 1,
+    "from": "2026-11-02",
+    "to": "2026-11-02",
+    "values": {
+     "11": 56.0,
+     "460": 37.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-11-02",
+    "to": "2026-11-02",
+    "values": {
+     "11": 56.0,
+     "460": 37.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "11": 63.3,
+    "460": 36.7
+   },
+   "miss": {
+    "winner": 11,
+    "runner_up": 460,
+    "polled_margin": 19.0,
+    "actual_margin": 26.5,
+    "difference": 7.5
+   }
+  }
+ },
  "candidates": [
   {
    "id": 11,

@@ -17,6 +17,600 @@
  },
  "held": true,
  "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-06-09",
+   "candidates": [
+    {
+     "id": 513,
+     "name": "Annie Andrews"
+    },
+    {
+     "id": 517,
+     "name": "Brandon Brown"
+    },
+    {
+     "id": 509,
+     "name": "Kyle Freeman"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "The Citadel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 427,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 36.0,
+     "url": null,
+     "values": {
+      "509": 5.0,
+      "513": 45.0,
+      "517": 14.0
+     },
+     "start": "2026-05-21",
+     "end": "2026-05-31",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-05-31",
+    "to": "2026-05-31",
+    "values": {
+     "513": 45.0,
+     "517": 14.0,
+     "509": 5.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-05-31",
+    "to": "2026-05-31",
+    "values": {
+     "513": 45.0,
+     "517": 14.0,
+     "509": 5.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "513": 61.5,
+    "517": 30.2,
+    "509": 8.3
+   },
+   "miss": {
+    "winner": 513,
+    "runner_up": 517,
+    "polled_margin": 31.0,
+    "actual_margin": 31.3,
+    "difference": 0.3
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 513,
+     "name": "Annie Andrews"
+    },
+    {
+     "id": 533,
+     "name": "Darline Graham"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1091,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 4.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/11/SC-Midterms-Survey-Report-1101.pdf",
+     "values": {
+      "513": 46.0,
+      "533": 48.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rasmussen Reports",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1028,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 6.0,
+     "url": "https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_south_carolina_senate",
+     "values": {
+      "513": 47.0,
+      "533": 50.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Resonance Media Services",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/11/Resonance-final-SC-Poll-Memo-11-02-2026.pdf",
+     "values": {
+      "513": 46.0,
+      "533": 45.0
+     },
+     "start": "2026-10-30",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Patinkin Research Strategies",
+     "partisan": "D",
+     "sponsor": "Poll conducted for Project V.O.T.E.",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": null,
+     "url": "https://static1.squarespace.com/static/54512d3ce4b07de69d8320c7/t/6ae4f0f24aec54388059c463/1793388786248/PRS%2BProjectVOTE.SCSW+Poll+Release.103026.pdf",
+     "values": {
+      "513": 48.0,
+      "533": 43.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 707,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 3.0,
+     "url": "https://www.nytimes.com/interactive/2026/10/28/polls/times-siena-sc-poll-toplines.html",
+     "values": {
+      "513": 48.0,
+      "533": 48.0
+     },
+     "start": "2026-10-19",
+     "end": "2026-10-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Media Research",
+     "partisan": null,
+     "sponsor": "Poll conducted for the South Carolina Policy Council",
+     "sample": 895,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 4.0,
+     "url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/",
+     "values": {
+      "513": 46.0,
+      "533": 47.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Citadel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 890,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 15.0,
+     "url": "https://poll.citadel.edu/wp-content/uploads/2026/10/The-Citadel-Poll-Oct2026.pdf",
+     "values": {
+      "513": 39.0,
+      "533": 43.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Citadel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1009,
+     "population": "RV",
+     "moe": 3.4,
+     "undecided": 20.0,
+     "url": "https://poll.citadel.edu/wp-content/uploads/2026/10/The-Citadel-Poll-Oct2026.pdf",
+     "values": {
+      "513": 40.0,
+      "533": 35.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "East Carolina University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 955,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": null,
+     "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-finds-graham-leading-andrews-by-four-points",
+     "values": {
+      "513": 47.0,
+      "533": 51.0
+     },
+     "start": "2026-10-19",
+     "end": "2026-10-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by Fresh Start SC, a super PAC supporting Annie Andrews",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 5.0,
+     "url": "https://freshstartpac.org/wp-content/uploads/2026/10/SC-Senate-Track-Public-Memo.pdf",
+     "values": {
+      "513": 45.0,
+      "533": 44.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-21",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1095,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 1.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/10/SC-Midterms-Survey-Report-1019.pdf",
+     "values": {
+      "513": 46.0,
+      "533": 49.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rasmussen Reports",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 837,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 6.0,
+     "url": "https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_south_carolina_senate",
+     "values": {
+      "513": 45.0,
+      "533": 49.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 4.0,
+     "url": "https://insideradvantage.com/insideradvantage-south-carolina-senate-graham-leads-by-one-point/",
+     "values": {
+      "513": 45.0,
+      "533": 46.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-09-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1087,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 9.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/SC-Midterms-Survey-Report-0926.pdf",
+     "values": {
+      "513": 42.0,
+      "533": 43.0
+     },
+     "start": "2026-09-23",
+     "end": "2026-09-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rasmussen Reports",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1006,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 9.0,
+     "url": "https://www.rasmussenreports.com/public_content/archive/election_2026/south_carolina_senate_graham_leads_by_5_points",
+     "values": {
+      "513": 43.0,
+      "533": 48.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 9.0,
+     "url": "https://insideradvantage.com/top-line-tabs-sc/",
+     "values": {
+      "513": 43.0,
+      "533": 45.0
+     },
+     "start": "2026-09-08",
+     "end": "2026-09-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Abacus Data",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 306,
+     "population": "LV",
+     "moe": null,
+     "undecided": null,
+     "url": "https://abacusdata.ca/the-trade-war-next-door-what-american-voters-think-about-tariffs-canada-and-the-battle-for-the-u-s-senate/",
+     "values": {
+      "513": 42.0,
+      "533": 55.0
+     },
+     "start": "2026-08-26",
+     "end": "2026-08-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Abacus Data",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": null,
+     "url": "https://abacusdata.ca/the-trade-war-next-door-what-american-voters-think-about-tariffs-canada-and-the-battle-for-the-u-s-senate/",
+     "values": {
+      "513": 48.0,
+      "533": 47.0
+     },
+     "start": "2026-08-26",
+     "end": "2026-08-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 700,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 13.0,
+     "url": "https://drannieandrews.com/wp-content/uploads/2026/08/IMPACT-SC-SEN-POLL-MEMO-AUG-2026.pdf",
+     "values": {
+      "513": 41.0,
+      "533": 41.0
+     },
+     "start": "2026-08-18",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 900,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 13.0,
+     "url": "https://x.com/maxpcohen/status/2094727213044191363",
+     "values": {
+      "513": 42.0,
+      "533": 39.0
+     },
+     "start": "2026-08-14",
+     "end": "2026-08-22",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.4,
+     "url": "https://www.270towin.com/2026-senate-polls/south-carolina",
+     "values": {
+      "513": 45.2,
+      "533": 47.4
+     },
+     "start": "2026-10-14",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 8.1,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/south-carolina-us-senate-general-election/polling",
+     "values": {
+      "513": 46.0,
+      "533": 45.9
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 8.4,
+     "url": "https://fiftyplusone.news/polls/senate/general/south-carolina",
+     "values": {
+      "513": 45.8,
+      "533": 45.8
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.6,
+     "url": "https://www.realclearpolling.com/polls/senate/general/2026/south-carolina/graham-nordone-vs-andrews",
+     "values": {
+      "513": 45.4,
+      "533": 48.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.7,
+     "url": null,
+     "values": {
+      "513": 46.1,
+      "533": 47.2
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 8,
+    "from": "2026-10-24",
+    "to": "2026-11-01",
+    "values": {
+     "513": 45.9,
+     "533": 46.9
+    }
+   },
+   "average_independent": {
+    "polls": 4,
+    "from": "2026-10-24",
+    "to": "2026-10-26",
+    "values": {
+     "513": 45.0,
+     "533": 47.2
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-09-15",
+     "values": {
+      "513": 42.7,
+      "533": 49.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-29",
+     "values": {
+      "513": 43.3,
+      "533": 45.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "513": 44.0,
+      "533": 46.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "513": 45.3,
+      "533": 48.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "513": 45.2,
+      "533": 47.8
+     },
+     "polls": 6
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "513": 45.9,
+      "533": 46.9
+     },
+     "polls": 8
+    }
+   ],
+   "result": {
+    "513": 51.1,
+    "533": 46.6
+   },
+   "miss": {
+    "winner": 513,
+    "runner_up": 533,
+    "polled_margin": -1.0,
+    "actual_margin": 4.5,
+    "difference": 5.5
+   }
+  }
+ },
  "candidates": [
   {
    "id": 513,
