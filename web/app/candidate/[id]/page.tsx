@@ -8,7 +8,7 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
-  return { title: `${candidate((await params).id).name} · Poltics` };
+  return { title: `${candidate((await params).id).name} · Politics` };
 }
 
 const PARTY_PLURAL: Record<string, string> = { DEM: "Democrats", REP: "Republicans", IND: "Independents" };
@@ -20,7 +20,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
   const record = person.record;
   return (
     <main className="page">
-      <Link className="wordmark" href="/">Poltics</Link>
+      <Link className="wordmark" href="/">Politics</Link>
       <p className="crumb">
         <Link href={`/race/${person.race.id}`}>{STATE_NAMES[person.race.state]} Senate{person.race.special && " (special)"}</Link>
       </p>

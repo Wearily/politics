@@ -1,0 +1,111 @@
+[
+ {"bill_id": 5294, "kind": "focused", "provisions": [
+  {"summary": "Prohibits governments from banning abortion services before fetal viability, or after viability when a provider determines the pregnancy risks the patient's life or health, and applies to state restrictions enacted before or after the bill.", "role": "main_purpose", "axes": [
+   {"axis_id": "repro_legality", "position": 2, "confidence": "high"},
+   {"axis_id": "repro_federal", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Bars governments from limiting a provider's ability to prescribe certain drugs, offer abortion services via telemedicine, or from imposing medically unnecessary procedures, visits and credentialing conditions.", "role": "major_part", "axes": [
+   {"axis_id": "repro_access", "position": 5, "confidence": "medium"}
+  ]},
+  {"summary": "Allows the Department of Justice, individuals or providers to sue to enforce the bill, with no state immunity.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 114, "kind": "focused", "provisions": [
+  {"summary": "Authorizes private employers to provide compensatory time off at 1 1/2 hours per overtime hour instead of monetary overtime pay, under a collective bargaining or employer-employee agreement, capped at 160 hours.", "role": "main_purpose", "axes": []},
+  {"summary": "Prohibits employers from coercing employees over compensatory time and makes violators liable for damages.", "role": "major_part", "axes": []},
+  {"summary": "Directs the GAO to report to Congress on the use of compensatory time and related complaints and enforcement.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 4565, "kind": "focused", "provisions": [
+  {"summary": "Increases accountability for law enforcement misconduct by lowering the criminal intent standard for federal prosecution of officers, limiting qualified immunity in civil suits, and granting the Department of Justice subpoena power in pattern-or-practice investigations.", "role": "main_purpose", "axes": [
+   {"axis_id": "justice_policing", "position": 2, "confidence": "high"}
+  ]},
+  {"summary": "Establishes a framework against racial profiling, limits unnecessary use of force, and restricts no-knock warrants, chokeholds and carotid holds.", "role": "main_purpose", "axes": [
+   {"axis_id": "justice_policing", "position": 2, "confidence": "high"}
+  ]},
+  {"summary": "Creates a National Police Misconduct Registry, new reporting requirements, uniform accreditation standards and required officer training.", "role": "major_part", "axes": [
+   {"axis_id": "justice_policing", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 631, "kind": "focused", "provisions": [
+  {"summary": "Prohibits the use of federal funds, and District of Columbia funds, for any abortion or for health benefits coverage that includes abortion, except in cases of rape, incest or danger to the woman's life, making existing policies permanent.", "role": "main_purpose", "axes": []},
+  {"summary": "Excludes health plans that cover abortion from the premium assistance tax credit and the small employer health insurance tax credit.", "role": "major_part", "axes": []},
+  {"summary": "Requires health plans to disclose the extent of abortion coverage and any separate premium charge for it at enrollment and in marketing materials.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 119, "kind": "focused", "provisions": [
+  {"summary": "Requires the Treasury to issue obligations, not counted against the debt limit, solely to pay principal and interest on publicly held debt and Social Security trust fund holdings if the debt reaches the statutory limit.", "role": "main_purpose", "axes": []},
+  {"summary": "Prohibits using those obligations to pay Members of Congress and requires weekly reports to Congress while the authority is in use.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 6777, "kind": "focused", "provisions": [
+  {"summary": "Prohibits a federal district court from issuing an injunction unless it applies only to the parties of the particular case before the court.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 7250, "kind": "focused", "provisions": [
+  {"summary": "Provides funding to ICE and CBP for immigration enforcement, including hiring personnel, transportation, 287(g) agreements with state and local agencies, and operations to arrest certain unlawful aliens.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Provides funding to CBP for Border Patrol personnel, border security technology, surveillance, inspection equipment and combating drug trafficking at the borders.", "role": "main_purpose", "axes": []},
+  {"summary": "Provides funding to ICE Homeland Security Investigations for non-immigration functions, including additional child exploitation investigators.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 7106, "kind": "focused", "provisions": [
+  {"summary": "Requires documentary proof of U.S. citizenship to register to vote in federal elections and requires states to identify and remove noncitizens from voter lists.", "role": "main_purpose", "axes": [
+   {"axis_id": "gov_voting", "position": 1, "confidence": "high"}
+  ]},
+  {"summary": "Requires valid photo identification to receive a ballot in a federal election, and a copy of photo identification or an affidavit with partial Social Security number for voting other than in person.", "role": "main_purpose", "axes": [
+   {"axis_id": "gov_voting", "position": 1, "confidence": "medium"}
+  ]},
+  {"summary": "Provides a private right of action and criminal penalties for certain violations.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4340, "kind": "focused", "provisions": [
+  {"summary": "Tightens regulation of tobacco products, including e-cigarettes, by prohibiting flavors other than tobacco, generally prohibiting retail online sales, requiring graphic warning labels and raising civil penalties and user fees.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 4, "confidence": "high"}
+  ]},
+  {"summary": "Imposes an excise tax on nicotine that has been extracted, concentrated or synthesized.", "role": "major_part", "axes": []},
+  {"summary": "Provides funding through FY2025 for tobacco public education, cessation outreach, research grants and a demonstration grant program in medically underserved communities.", "role": "major_part", "axes": []},
+  {"summary": "Waives Medicare coinsurance for colorectal-cancer screening tests beginning in 2024 and lets high-deductible plans cover certain inhalers without a deductible.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 4632, "kind": "focused", "provisions": [
+  {"summary": "Requires the Department of Homeland Security to give U.S. nationals, lawful permanent residents, visa holders, returning asylees and refugees in secondary or deferred inspection a meaningful opportunity to consult with counsel and certain related parties.", "role": "main_purpose", "axes": []},
+  {"summary": "Bars a lawful permanent resident in secondary or deferred inspection from abandoning that status before having an opportunity to seek counsel's advice, unless waived in writing.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 7133, "kind": "focused", "provisions": [
+  {"summary": "Proposes a constitutional amendment prohibiting total federal expenditures for a year from exceeding the average annual receipts of the three prior years, adjusted for population and inflation, unless two-thirds of each chamber votes otherwise or war is declared.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_spending", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Prohibits any new tax or tax rate increase from becoming law without approval by two-thirds of each chamber of Congress.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 7241, "kind": "focused", "provisions": [
+  {"summary": "Provides FY2027 appropriations for the Department of Agriculture, the Food and Drug Administration and related agencies, including farm, rural development and nutrition programs.", "role": "main_purpose", "axes": []},
+  {"summary": "Includes provisions on the regulation of animal food, liability for donations of pet-related products, and payments for the Arkansas Valley Conduit.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 7081, "kind": "package", "provisions": [
+  {"summary": "Provides FY2026 appropriations through five regular appropriations bills covering Defense; Labor, Health and Human Services, and Education; Transportation and Housing; Financial Services and General Government; and State and related programs.", "role": "major_part", "axes": []},
+  {"summary": "Provides continuing FY2026 appropriations for the Department of Homeland Security through February 13, 2026, mostly at FY2025 levels.", "role": "major_part", "axes": []},
+  {"summary": "Extends several expiring programs and authorities, including the National Flood Insurance Program, cybersecurity authorities, immigration-related programs, trade preferences for Haiti and sub-Saharan Africa, TANF and health care programs.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4635, "kind": "focused", "provisions": [
+  {"summary": "Admits most of the territory of the District of Columbia into the United States as the state of Washington, Douglass Commonwealth, with two Senators and one Representative.", "role": "main_purpose", "axes": []},
+  {"summary": "Keeps a reduced federal district called the Capital as the seat of government and provides expedited consideration of a resolution repealing the Twenty-third Amendment.", "role": "major_part", "axes": []},
+  {"summary": "Continues certain federal authorities during the transition and establishes a Statehood Transition Commission.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 444, "kind": "focused", "provisions": [
+  {"summary": "Tightens SNAP eligibility by restricting categorical eligibility to households receiving cash assistance, raising the heating-assistance threshold for the utility deduction, limiting eligibility for college students, and disqualifying lottery winners and certain convicted felons.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_spending", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Repeals state authority to waive SNAP work requirements, reduces employment and training funding while creating work pilot projects, and lets states drug-test SNAP applicants at their own expense.", "role": "main_purpose", "axes": [
+   {"axis_id": "safety_work", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Changes rules for participating retailers and electronic benefit transfer, including requiring retailers to pay for point-of-sale equipment and stock perishable staple foods.", "role": "major_part", "axes": []},
+  {"summary": "Reauthorizes SNAP appropriations through FY2018 and extends emergency food assistance and community food project funding.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 337, "kind": "focused", "provisions": [
+  {"summary": "Rewrites title I of the Elementary and Secondary Education Act, eliminating the federal adequate yearly progress requirement and its mandated interventions in favor of state-designed accountability systems, and giving states and districts flexibility to transfer funds among consolidated programs.", "role": "main_purpose", "axes": [
+   {"axis_id": "edu_federal", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Prohibits the Secretary of Education from influencing or coercing states to adopt the Common Core or other common standards and assessments.", "role": "major_part", "axes": [
+   {"axis_id": "edu_federal", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Maintains required state academic standards and annual assessments in mathematics, reading and science, and annual report cards on school performance.", "role": "major_part", "axes": []},
+  {"summary": "Eliminates several federal programs, including School Support and Recognition, Comprehensive School Reform, Advanced Placement and School Dropout Prevention, and repeals highly qualified teacher deadlines.", "role": "major_part", "axes": [
+   {"axis_id": "edu_federal", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Requires states to set aside funds for tutoring or public school choice transportation and to designate an ombudsman for equitable services to private school children.", "role": "rider", "axes": []}
+ ]}
+]

@@ -1,0 +1,94 @@
+"""Stated positions from a file of quotes.
+
+The full stage (fetch each campaign site, split it into passages, have a
+model find the passages that take a position) is not built. This loads a
+file of quotes that were already read and placed on axes, checks every quote
+really is on the saved page, and turns them into stated evidence and stated
+positions. Used for the Michigan pilot: see pilot/README.md.
+"""
+
+import hashlib
+import json
+import re
+from collections import defaultdict
+from datetime import date
+from pathlib import Path
+
+import psycopg
+
+from engine.aggregate import Evidence, aggregate
+
+from .label_bills import ANCHOR_VALUES, CONFIDENCE
+
+EXTRACTOR_VERSION = "pilot stated in-session"
+
+
+def squash(text: str) -> str:
+    """Lower-case with all runs of white space made one space, so a quote can
+    be found on a page whatever its line breaks."""
+    return re.sub(r"\s+", " ", text).strip().lower()
+
+
+def missing_quotes(items: list[dict], pages: dict[str, str]) -> list[dict]:
+    """Items whose quote is not word for word on the page it cites."""
+    return [item for item in items
+            if squash(item["quote"]) not in squash(pages.get(item["url"], ""))]
+
+
+def run(conn: psycopg.Connection, path: Path, pages: dict[str, str],
+        today: date | None = None) -> dict:
+    today = today or date.today()
+    data = json.loads(path.read_text())
+    items = data["items"]
+    bad = missing_quotes(items, pages)
+    if bad:
+        raise ValueError(f"{len(bad)} quotes are not on their page: {[b['quote'][:40] for b in bad]}")
+    fetched = date.fromisoformat(data["fetched_on"])
+    axis_version = conn.execute("select max(version) from axis").fetchone()[0]
+    people = sorted({item["person_id"] for item in items})
+    conn.execute("delete from evidence where kind = 'stated' and person_id = any(%s)", (people,))
+    conn.execute("delete from position where kind = 'stated' and person_id = any(%s)", (people,))
+
+    documents: dict[tuple[int, str], int] = {}
+    grouped = defaultdict(list)
+    for item in items:
+        key = (item["person_id"], item["url"])
+        if key not in documents:
+            body = pages[item["url"]]
+            digest = hashlib.sha256(body.encode()).hexdigest()
+            row = conn.execute(
+                "insert into source_document (person_id, kind, url, content_hash, body) "
+                "values (%s, 'campaign_site', %s, %s, %s) "
+                "on conflict (url, content_hash) do update set fetched_at = now() returning id",
+                (key[0], key[1], digest, body)).fetchone()
+            documents[key] = row[0]
+        document_id = documents[key]
+        position = conn.execute(
+            "select coalesce(max(position), -1) + 1 from passage where document_id = %s",
+            (document_id,)).fetchone()[0]
+        passage_id = conn.execute(
+            "insert into passage (document_id, position, body) values (%s, %s, %s) returning id",
+            (document_id, position, item["quote"])).fetchone()[0]
+        value = ANCHOR_VALUES[item["position"] - 1]
+        confidence = CONFIDENCE[item["confidence"]]
+        conn.execute(
+            "insert into evidence (person_id, axis_id, axis_version, kind, source_type, passage_id, "
+            "value, quote, confidence, dated, extractor_version) "
+            "values (%s, %s, %s, 'stated', 'passage', %s, %s, %s, %s, %s, %s)",
+            (item["person_id"], item["axis_id"], axis_version, passage_id, value, item["quote"],
+             confidence, fetched, EXTRACTOR_VERSION))
+        grouped[(item["person_id"], item["axis_id"])].append(Evidence(value, confidence, fetched))
+
+    positions = 0
+    for (person_id, axis_id), evidence in grouped.items():
+        result = aggregate(evidence, "stated", today)
+        if result is None:
+            continue
+        positions += 1
+        conn.execute(
+            "insert into position (person_id, axis_id, axis_version, kind, value, confidence, spread, "
+            "evidence_count, is_mixed, shifted_from) values (%s, %s, %s, 'stated', %s, %s, %s, %s, %s, %s)",
+            (person_id, axis_id, axis_version, result.value, result.confidence, result.spread,
+             result.evidence_count, result.is_mixed, result.shifted_from))
+    conn.commit()
+    return {"quotes": len(items), "people": len(people), "positions": positions}

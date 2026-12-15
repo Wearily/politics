@@ -1,0 +1,76 @@
+[
+ {"bill_id": 1004, "kind": "package", "provisions": [
+  {"summary": "Provides FY2015 appropriations for the Treasury, the Executive Office of the President, the judiciary, the District of Columbia and financial, telecommunications and consumer regulators, raising some agencies and lowering others relative to FY2014.", "role": "main_purpose", "axes": []},
+  {"summary": "Bars the IRS from using funds to implement or enforce the Affordable Care Act requirement that individuals maintain minimum essential health coverage, and bars paying for transfers of funds to the IRS under that Act.", "role": "rider", "axes": [{"axis_id": "health_coverage", "position": 4, "confidence": "medium"}]},
+  {"summary": "Amends Dodd-Frank to limit fees available to the Office of Financial Research to amounts provided in appropriations acts, and includes provisions affecting Dodd-Frank implementation and the funding source of the Consumer Financial Protection Bureau.", "role": "rider", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]},
+  {"summary": "Prohibits the Treasury and IRS from issuing or finalizing regulations on the standards used to determine the tax-exempt status of 501(c)(4) organizations.", "role": "rider", "axes": []},
+  {"summary": "Includes provisions on local District of Columbia policy on marijuana legalization, abortions, needle exchange programs and firearms.", "role": "rider", "axes": []},
+  {"summary": "Bars funds for licensing travel to Cuba for non-academic educational exchanges and bars enforcing Treasury guidance on multilateral development bank support for coal-fired power generation.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 4887, "kind": "package", "provisions": [
+  {"summary": "Provides continuing FY2022 appropriations to federal agencies through February 18, 2022, mostly at FY2021 levels, preventing a government shutdown.", "role": "main_purpose", "axes": []},
+  {"summary": "Provides supplemental appropriations to several departments for activities related to evacuees from Afghanistan.", "role": "major_part", "axes": []},
+  {"summary": "Extends several expiring authorities, including the temporary Schedule I placement of fentanyl-related substances, the Medicaid matching rate for certain territories, and the pay freeze for certain senior officials.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4421, "kind": "package", "provisions": [
+  {"summary": "Provides FY2021 appropriations by combining four regular appropriations bills covering State and foreign operations, agriculture, interior and environment, and military construction and veterans affairs.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 653, "kind": "package", "provisions": [
+  {"summary": "Authorizes or directs conveyances of federal land or federal interests in land to local governments in Florida, Alaska and Nevada.", "role": "major_part", "axes": []},
+  {"summary": "Bars adding land to the Bureau of Land Management inventory until a public database of lands identified as suitable for disposal is available online.", "role": "major_part", "axes": []},
+  {"summary": "Nullifies the off-road vehicle management rule and a consent decree for Cape Hatteras National Seashore and limits further access restrictions for species protection there.", "role": "major_part", "axes": []},
+  {"summary": "Allows the Green Mountain Lookout to be operated and maintained in the Glacier Peak Wilderness and opens rivers and streams in Yellowstone and Grand Teton National Parks to hand-propelled vessels.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 1073, "kind": "focused", "provisions": [
+  {"summary": "Provides supplemental FY2014 appropriations to Homeland Security, Defense, Justice and Health and Human Services to address the rise in unaccompanied children and families at the Southwest Border, offset by rescissions.", "role": "main_purpose", "axes": []},
+  {"summary": "Changes the procedures for processing unaccompanied alien children from certain countries, prioritizes removal proceedings for the most recent arrivals, designates up to 40 additional immigration judges, and makes certain drug-related offenses grounds for ineligibility for asylum.", "role": "main_purpose", "axes": [{"axis_id": "imm_asylum", "position": 4, "confidence": "medium"}]},
+  {"summary": "Requires biometric criminal history checks of proposed custodians of unaccompanied children and bars placement with people convicted of specified sex or trafficking offenses.", "role": "major_part", "axes": []},
+  {"summary": "Permits National Guard support for southern border operations and gives Customs and Border Protection immediate access to federal land within 100 miles of the border, including for roads, barriers and surveillance equipment.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4476, "kind": "package", "provisions": [
+  {"summary": "Provides additional appropriations, modifies existing programs and establishes new programs to address the impact of COVID-19 on the economy, public health, state and local governments, individuals and businesses.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 611, "kind": "focused", "provisions": [
+  {"summary": "Removes the requirement that the EPA review and revise solid waste regulations at least every three years, and limits new Superfund financial responsibility requirements on facilities by requiring prior reports and deference to existing state or federal requirements.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]},
+  {"summary": "Gives states a larger role in Superfund cleanups, including consultation, cost credits and a say over adding sites to the National Priorities List.", "role": "major_part", "axes": []},
+  {"summary": "Requires federal facilities to comply with state hazardous substance response requirements to the same extent as nongovernmental entities and waives sovereign immunity for those requirements.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6971, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Bureau of Land Management rule that made federal coal in the Buffalo Field Office area of Wyoming unavailable for future leasing, restoring the 2015 plan that makes coal available for leasing.", "role": "main_purpose", "axes": [{"axis_id": "energy_fossil", "position": 4, "confidence": "high"}]}
+ ]},
+ {"bill_id": 5342, "kind": "focused", "provisions": [
+  {"summary": "Makes it a crime to import, sell, manufacture, transfer or possess a semiautomatic assault weapon or large capacity ammunition feeding device, while permitting continued possession of grandfathered ones.", "role": "main_purpose", "axes": [{"axis_id": "guns_weapons", "position": 2, "confidence": "high"}]},
+  {"summary": "Requires a licensed dealer to conduct a background check before a private sale or transfer of a grandfathered semiautomatic assault weapon, and requires secure storage.", "role": "major_part", "axes": []},
+  {"summary": "Allows state and local governments to use Byrne grant funds to compensate individuals who surrender such weapons or devices under a buy-back program.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 4240, "kind": "focused", "provisions": [
+  {"summary": "Requires HHS to negotiate maximum prices for insulin and at least 25, later 50, high-spending single-source brand-name drugs, capped by reference to prices in other countries, with penalties for manufacturers that do not comply.", "role": "main_purpose", "axes": [{"axis_id": "health_drug_prices", "position": 4, "confidence": "high"}]},
+  {"summary": "Requires drug manufacturers to pay rebates to Medicare for covered drugs whose prices rise faster than inflation and to report specified price increases.", "role": "major_part", "axes": [{"axis_id": "health_drug_prices", "position": 4, "confidence": "medium"}]},
+  {"summary": "Lowers the Medicare prescription drug out-of-pocket threshold, eliminates cost-sharing above it, and expands premium and cost-sharing subsidies for low-income beneficiaries.", "role": "major_part", "axes": []},
+  {"summary": "Expands Medicare coverage to include dental, hearing and vision services.", "role": "major_part", "axes": []},
+  {"summary": "Provides additional funds for National Institutes of Health and Food and Drug Administration innovation projects, opioid response and community health centers, and makes other health program changes.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 662, "kind": "focused", "provisions": [
+  {"summary": "Suspends the public debt limit through March 15, 2015, and then increases it to cover obligations issued during that period.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 3676, "kind": "focused", "provisions": [
+  {"summary": "Increases from 3 business days to at least 10 business days the time a licensed gun dealer must wait for a completed background check before transferring a firearm to an unlicensed person, with a petition process if the check remains incomplete.", "role": "main_purpose", "axes": [{"axis_id": "guns_purchase", "position": 4, "confidence": "medium"}]},
+  {"summary": "Replaces statutory references to persons adjudicated as a mental defective with updated wording and requires reports on the changes and on protecting victims of domestic violence.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 7027, "kind": "focused", "provisions": [
+  {"summary": "Makes it a federal crime, punishable by up to 10 years in prison, to perform procedures or provide medications to a minor for the purpose of changing their body to correspond to a sex that differs from their biological sex.", "role": "main_purpose", "axes": [{"axis_id": "rights_trans", "position": 1, "confidence": "high"}]},
+  {"summary": "Broadens the existing federal crime of female genital mutilation of a minor to cover facilitation or consent by any person.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 227, "kind": "focused", "provisions": [
+  {"summary": "Makes it a federal crime to perform an abortion when the probable post-fertilization age is 20 weeks or greater, except to save the life of the pregnant woman or in reported cases of rape or incest against a minor.", "role": "main_purpose", "axes": [{"axis_id": "repro_legality", "position": 3, "confidence": "medium"}, {"axis_id": "repro_federal", "position": 4, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 560, "kind": "focused", "provisions": [
+  {"summary": "Requires decisions on onshore drilling permit applications within 30 to 60 days, deems them approved if no decision is made, and sets up permit streamlining offices and limits on environmental review.", "role": "main_purpose", "axes": [{"axis_id": "energy_fossil", "position": 4, "confidence": "high"}]},
+  {"summary": "Requires at least 25% of annually nominated acreage to be offered for oil and gas lease, bars withdrawing or delaying leases and approvals, and voids a 2010 leasing reform memorandum.", "role": "main_purpose", "axes": [{"axis_id": "energy_fossil", "position": 4, "confidence": "high"}]},
+  {"summary": "Directs implementation of the 2008 oil shale regulations and leasing program without further administrative action and requires additional oil shale lease sales.", "role": "major_part", "axes": [{"axis_id": "energy_fossil", "position": 4, "confidence": "medium"}]},
+  {"summary": "Imposes a $5,000 documentation fee on protests of leases, rights of way or drilling permits and sets requirements for judicial review of energy leasing actions.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 746, "kind": "focused", "provisions": [
+  {"summary": "Subjects presidential national monument declarations to National Environmental Policy Act review, limits the President to one declaration per state per four-year term without an Act of Congress, and bars including private property without the owner's written consent.", "role": "main_purpose", "axes": [{"axis_id": "gov_executive", "position": 2, "confidence": "medium"}]}
+ ]}
+]

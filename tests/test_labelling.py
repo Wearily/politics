@@ -66,7 +66,7 @@ def test_disagreeing_about_the_kind_of_bill_means_it_is_not_scored():
 def test_how_votes_become_evidence():
     assert vote_evidence("yea", 0.5, "main_purpose", "passage", False) == (0.5, 1.0, "supported")
     value, weight, reading = vote_evidence("nay", 0.5, "main_purpose", "passage", False)
-    assert (value, reading) == (-0.5, "default") and weight < 1.0          # a no counts for less
+    assert (value, reading) == (-0.25, "default") and weight < 1.0         # a no counts for less, and reaches half as far
     assert vote_evidence("yea", 0.5, "rider", "passage", False)[1] == 0.1  # riders barely count
     assert vote_evidence("yea", 0.5, "main_purpose", "cloture", False)[1] == 0.5
     assert vote_evidence("yea", 0.5, "main_purpose", "passage", True)[1] == 1.5
@@ -142,3 +142,11 @@ def test_backtest_agrees_when_positions_follow_the_outside_score():
     assert axes["flat"]["r"] is None and abs(axes["noise"]["r"]) < 0.3
     assert distance_agreement(positions, outside)["r"] > 0.9
     assert correlation([1, 2], [1, 2]) is None
+
+
+def test_a_quote_must_be_word_for_word_on_its_page():
+    from pipeline.stated import missing_quotes
+    pages = {"https://example.test/plan": "We will\n  cut red tape   and build homes."}
+    good = {"url": "https://example.test/plan", "quote": "cut red tape and build homes"}
+    bad = {"url": "https://example.test/plan", "quote": "cut taxes and build homes"}
+    assert missing_quotes([good, bad], pages) == [bad]

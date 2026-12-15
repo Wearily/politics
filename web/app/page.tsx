@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Landing() {
   return (
     <main className="page landing">
-      <p className="wordmark">Poltics</p>
+      <p className="wordmark">Politics</p>
       <h1>See where you stand, issue by issue.</h1>
       <p className="lede">Thirteen questions, about three minutes. No sign-up, and your answers stay on this device.</p>
       <Link className="primary" href="/quiz">Start</Link>

@@ -22,6 +22,7 @@ EXTRACTOR_VERSION = "record-1"
 ROLE_WEIGHT = {"main_purpose": 1.0, "major_part": 0.5, "rider": 0.1}
 ACTION_WEIGHT = {"sponsorship": 1.5, "cosponsorship": 1.2, "yea": 1.0, "nay": 0.6}
 VOTE_TYPE_WEIGHT = {"passage": 1.0, "cloture": 0.5}
+NAY_REACH = 0.5                      # how far a no vote places someone on the other side
 BROKE_WITH_PARTY_BONUS = 1.5          # a vote against one's own party says more
 
 
@@ -36,10 +37,15 @@ def vote_evidence(vote: str, value: float, role: str, vote_type: str,
         weight *= BROKE_WITH_PARTY_BONUS
     if vote == "yea":
         return value, weight, "supported"
-    return -value, weight, "default"
+    # A no vote shows the person is on the other side of this bill, not that
+    # they hold the mirror image of it: voting against a sweeping bill does
+    # not make someone a supporter of the opposite extreme.
+    return -value * NAY_REACH, weight, "default"
 
 
-def run(conn: psycopg.Connection, today: date | None = None) -> dict:
+def run(conn: psycopg.Connection, today: date | None = None,
+        people: list[int] | None = None) -> dict:
+    """`people` limits scoring to those person ids, for a pilot on one race."""
     today = today or date.today()
     axis_version = conn.execute("select max(version) from axis").fetchone()[0]
     conn.execute("delete from evidence where kind = 'record'")
@@ -53,9 +59,17 @@ def run(conn: psycopg.Connection, today: date | None = None) -> dict:
         join bill b on b.id = bp.bill_id
         where l.runs_agree and b.label_kind = 'focused'
         """).fetchall()
-    by_bill = defaultdict(list)
+    # One label per bill and axis: when several provisions of a bill bear on
+    # the same axis, the most central one speaks for the bill, so a single
+    # vote is never counted two or three times.
+    strongest: dict[tuple[int, str], tuple] = {}
     for bill_id, role, axis_id, value, confidence in labels:
-        by_bill[bill_id].append((role, axis_id, float(value), float(confidence)))
+        current = strongest.get((bill_id, axis_id))
+        if current is None or ROLE_WEIGHT[role] > ROLE_WEIGHT[current[0]]:
+            strongest[(bill_id, axis_id)] = (role, axis_id, float(value), float(confidence))
+    by_bill = defaultdict(list)
+    for (bill_id, _), label in strongest.items():
+        by_bill[bill_id].append(label)
     if not by_bill:
         conn.commit()
         return {"labelled_bills": 0, "evidence": 0, "positions": 0}
@@ -66,8 +80,8 @@ def run(conn: psycopg.Connection, today: date | None = None) -> dict:
         """
         select v.person_id, rc.id, rc.bill_id, v.vote, rc.vote_type, v.broke_with_party, rc.held_on
         from vote_cast v join roll_call rc on rc.id = v.roll_call_id
-        where rc.bill_id = any(%s)
-        """, (bill_ids,)).fetchall()
+        where rc.bill_id = any(%s) and (%s::bigint[] is null or v.person_id = any(%s))
+        """, (bill_ids, people, people)).fetchall()
     for person_id, roll_call_id, bill_id, vote, vote_type, broke, held_on in votes:
         for role, axis_id, value, confidence in by_bill[bill_id]:
             scored = vote_evidence(vote, value, role, vote_type, broke)
@@ -76,8 +90,9 @@ def run(conn: psycopg.Connection, today: date | None = None) -> dict:
                              confidence, scored[1], held_on))
     sponsors = conn.execute(
         "select s.person_id, s.bill_id, s.role, b.introduced_on from bill_sponsor s "
-        "join bill b on b.id = s.bill_id where s.bill_id = any(%s) and b.introduced_on is not null",
-        (bill_ids,)).fetchall()
+        "join bill b on b.id = s.bill_id where s.bill_id = any(%s) and b.introduced_on is not null "
+        "and (%s::bigint[] is null or s.person_id = any(%s))",
+        (bill_ids, people, people)).fetchall()
     for person_id, bill_id, sponsor_role, introduced_on in sponsors:
         source = "sponsorship" if sponsor_role == "sponsor" else "cosponsorship"
         for role, axis_id, value, confidence in by_bill[bill_id]:

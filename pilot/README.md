@@ -1,0 +1,75 @@
+# Michigan pilot of position building
+
+A trial of the two ways this project works out where a candidate stands, on
+one race: the 2026 Michigan Senate race. Run on 2026-12-15.
+
+It is a trial, not the production run. No AI key is connected to the
+pipeline yet, so the reading was done by AI readers inside a working session,
+following the pipeline's own written instructions. Everything the readers
+produced is saved here so it can be checked line by line.
+
+## What was done
+
+**From votes** (`labels/`). 96 bills that Mike Rogers or Haley Stevens voted
+on at final passage, chosen as the most closely divided votes in each
+Congress they sat in for which the pipeline has votes loaded (28 from
+2013-14, 18 from 2019-20, 22 from 2021-22, 28 from 2025-26). Each bill was
+read twice by separate readers who saw only its title and official summary,
+never who sponsored it or how anyone voted. The second reader saw every scale
+back to front. Only labels both agreed on are used. Summaries longer than
+8,000 characters were cut at that point.
+
+**From campaign sites** (`michigan_stated.json`, `pages/`). The policy pages
+of rogersforsenate.com and haleyformi.com, saved as text. Each scored item is
+an exact quote; the loader refuses any quote that is not word for word on the
+saved page.
+
+## What came out
+
+- The two readings agreed on 96 axis labels and disagreed on 5. No label was
+  placed on opposite sides by the two readers. They disagreed three times on
+  whether a bill was a package.
+- 81 bills were judged focused, 13 packages (not scored), 2 not policy.
+  50 focused bills ended with at least one agreed label.
+- Haley Stevens: 17 positions from her record, 1 from her site.
+- Mike Rogers: none from his record, 2 from his site.
+- Abdul El-Sayed, who won: none.
+- Mallory McMorrow: none.
+
+## What the trial showed is wrong or missing
+
+1. **A person who has never voted in Congress gets nothing** unless their
+   site can be read. El-Sayed's site answers automated readers with a
+   human-check page, which was not worked around. The winner of the race has
+   no positions at all. This is the largest gap.
+2. **Old votes fade to nothing.** Rogers last voted in 2014. Votes lose half
+   their weight every six years, and only 2013-14 is loaded for him, so 28
+   bills were not enough to reach the minimum for any axis.
+3. **Campaign sites say little that can be placed.** Stevens's agenda page
+   gave one usable position; "strengthen commonsense gun safety laws" cannot
+   be put on any of the four gun scales.
+4. **A page about an opponent is not a position.** Rogers's site has a page
+   of claims about El-Sayed. It was read and deliberately not used for
+   either man.
+5. **One bill was counted several times** when several of its parts bore on
+   the same scale. Fixed in `pipeline/score_record.py`.
+6. **A no vote was read as the mirror image of the bill.** One vote against a
+   far-reaching bill put Stevens at the far opposite end. A no now reaches
+   half as far. Fixed in `pipeline/score_record.py`.
+7. **One label looks wrong.** The 2021 American Rescue Plan was judged a
+   focused bill by both readers and given a label on race-conscious programs
+   at the far end, which puts Stevens at the far end of that scale on thin
+   evidence. It is better read as a package. Left as the readers gave it, so
+   the miss is visible.
+8. **Almost no 2023-24 bills** have summaries linked to votes (3 of 401), so
+   that Congress is missing from Stevens's record.
+
+## To run it again
+
+    python -m pipeline migrate
+    # load labels/ with pipeline.label_bills.reconcile + store, then
+    # pipeline.score_record.run(conn, people=[50, 343])
+    # pipeline.stated.run(conn, Path("pilot/michigan_stated.json"), pages)
+
+The person ids (50 Rogers, 343 Stevens, 342 El-Sayed) are those of the local
+database the trial ran on.

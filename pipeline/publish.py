@@ -118,6 +118,14 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
         "held": bool(general and (general_runoff or general) < today),
         "results": None,
         "polls": for_race(conn, race_id),
+        # True while this race's positions come from a trial run rather than the full pipeline.
+        "positions_trial": conn.execute(
+            """
+            select exists (select 1 from evidence e join race_candidate rc on rc.person_id = e.person_id
+                           where rc.race_id = %s)
+               and (exists (select 1 from bill where labelled_with like 'pilot%%')
+                    or exists (select 1 from evidence where extractor_version like 'pilot%%'))
+            """, (race_id,)).fetchone()[0],
         "candidates": candidates,
     }
 

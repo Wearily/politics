@@ -14,7 +14,7 @@ export function ProfileView(props: {
   const topics = [...bank.topics].sort((x, y) => Number(important.includes(y.id)) - Number(important.includes(x.id)));
   return (
     <main className="page">
-      <p className="wordmark">Poltics</p>
+      <p className="wordmark">Politics</p>
       <h1 className="h" style={{ marginTop: "1.5rem" }}>Your profile</h1>
       <p className="summary">
         {props.answered} answers. {props.known} of {bank.axes.length} positions estimated.

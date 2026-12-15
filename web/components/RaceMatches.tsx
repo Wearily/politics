@@ -15,7 +15,7 @@ type State =
   | { kind: "loading" }
   | { kind: "no_positions" }
   | { kind: "no_quiz" }
-  | { kind: "matches"; rows: Row[]; bank: Bank };
+  | { kind: "matches"; rows: Row[]; bank: Bank; trial: boolean };
 
 const percent = (share: number) => `${Math.round(share * 100)}%`;
 
@@ -26,7 +26,7 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
     Promise.all([
       fetch(at("/data/bank.json")).then((r) => r.json()),
       fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json()),
-    ]).then(([bank, race]: [Bank, { candidates: Person[] }]) => {
+    ]).then(([bank, race]: [Bank, { candidates: Person[]; positions_trial?: boolean }]) => {
       const scored = race.candidates.filter((person) => Object.keys(person.positions ?? {}).length > 0);
       if (scored.length === 0) return setState({ kind: "no_positions" });
       const saved = load(bank.version);
@@ -36,7 +36,7 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
       const rows = scored.map((person) => ({ person, result: match(profile, person.positions, bank) }));
       // Candidates with a number first, closest at the top; the rest keep their order.
       rows.sort((x, y) => (y.result.score ?? -1) - (x.result.score ?? -1));
-      setState({ kind: "matches", rows, bank });
+      setState({ kind: "matches", rows, bank, trial: Boolean(race.positions_trial) });
     }).catch(() => setState({ kind: "no_positions" }));
   }, [raceId]);
 
@@ -62,6 +62,12 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
   return (
     <section className="matches">
       <h2 className="sub">How you match</h2>
+      {state.trial && (
+        <p className="soft small" style={{ margin: "0 0 0.6rem" }}>
+          Trial run. These positions come from a small sample of votes and a few lines from campaign sites,
+          and have not been checked by a person. Candidates with nothing on file are not compared.
+        </p>
+      )}
       <ol>
         {state.rows.filter(({ person }) => !only || only.includes(person.id)).map(({ person, result }) => (
           <li key={person.id}>

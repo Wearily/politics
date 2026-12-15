@@ -1,0 +1,82 @@
+[
+ {"bill_id": 4464, "kind": "focused", "provisions": [
+  {"summary": "Creates and expands federal grants, financial assistance and programs for energy efficiency, renewable energy, energy storage, grid modernization and clean energy job training.", "role": "main_purpose", "axes": [{"axis_id": "energy_clean", "position": 4, "confidence": "medium"}]},
+  {"summary": "Provides incentives for the nonpower industrial sector to reduce greenhouse gas emissions.", "role": "major_part", "axes": []},
+  {"summary": "Expands Department of Energy research, development and demonstration programs for fossil energy and establishes a program for high-assay low-enriched uranium.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4058, "kind": "focused", "provisions": [
+  {"summary": "Increases the federal minimum wage for regular employees over a 7-year period.", "role": "main_purpose", "axes": [{"axis_id": "econ_labor", "position": 2, "confidence": "high"}]},
+  {"summary": "Eliminates the separate lower minimum wages for tipped employees, newly hired young employees and individuals with disabilities so they are paid the regular minimum wage.", "role": "major_part", "axes": [{"axis_id": "econ_labor", "position": 2, "confidence": "high"}]},
+  {"summary": "Requires Government Accountability Office reports on the Northern Mariana Islands economy and on the impact of the wage increases on businesses.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 6902, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Bureau of Land Management's Central Yukon resource management plan in Alaska, which had designated about 3.6 million acres as areas of critical environmental concern or research natural areas.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 4801, "kind": "focused", "provisions": [
+  {"summary": "Increases the public debt limit by $480 billion.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 5205, "kind": "focused", "provisions": [
+  {"summary": "Prohibits discrimination in credit transactions on the basis of sexual orientation, gender identity, or location by zip code or census tract.", "role": "main_purpose", "axes": [{"axis_id": "rights_discrimination", "position": 2, "confidence": "medium"}]},
+  {"summary": "Provides funding set-asides and expanded support for minority lending and depository institutions, and requires the Federal Reserve Board to act in a manner that supports eliminating racial and ethnic economic disparities.", "role": "main_purpose", "axes": [{"axis_id": "rights_dei", "position": 1, "confidence": "medium"}]},
+  {"summary": "Requires financial institutions to report on diversity policies and lending practices and sets language translation requirements for residential mortgage applications.", "role": "major_part", "axes": [{"axis_id": "econ_regulation", "position": 4, "confidence": "medium"}]},
+  {"summary": "Requires retail businesses to accept cash for sales under $2,000 and prohibits charging cash-paying customers a higher price.", "role": "rider", "axes": [{"axis_id": "econ_regulation", "position": 4, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 3816, "kind": "package", "provisions": [
+  {"summary": "Provides FY2020 appropriations for the Departments of Labor, Health and Human Services, and Education and related agencies.", "role": "major_part", "axes": []},
+  {"summary": "Provides FY2020 appropriations for the Department of Defense.", "role": "major_part", "axes": []},
+  {"summary": "Provides FY2020 appropriations for the Department of State and foreign operations.", "role": "major_part", "axes": []},
+  {"summary": "Provides FY2020 appropriations for energy and water development, including the Department of Energy, Army Corps of Engineers and Bureau of Reclamation.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4304, "kind": "focused", "provisions": [
+  {"summary": "Expands employees' rights to organize and bargain collectively, including permitting secondary strikes, barring replacement of strikers and mandatory anti-union meetings, and broadening who counts as a covered employee.", "role": "main_purpose", "axes": [{"axis_id": "econ_labor", "position": 1, "confidence": "medium"}]},
+  {"summary": "Allows collective-bargaining agreements to require all represented employees to pay fees to the union, notwithstanding state law to the contrary.", "role": "major_part", "axes": [{"axis_id": "econ_labor", "position": 1, "confidence": "medium"}]},
+  {"summary": "Changes union representation election procedures and adds damages, civil penalties, whistleblower protections and a private right of action against employers that violate workers' organizing rights.", "role": "major_part", "axes": [{"axis_id": "econ_labor", "position": 1, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 1074, "kind": "focused", "provisions": [
+  {"summary": "Prohibits using federal funds to consider new or previously denied applications for deferred action for childhood arrivals or to newly authorize deferred action for any class of aliens not lawfully present.", "role": "main_purpose", "axes": [{"axis_id": "imm_status", "position": 2, "confidence": "medium"}]},
+  {"summary": "Prohibits using federal funds to authorize work in the United States for any alien who was not lawfully admitted and is not in lawful status.", "role": "major_part", "axes": [{"axis_id": "imm_status", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 6901, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Bureau of Land Management's Miles City resource management plan amendment, which had made about 1.7 million acres in eastern Montana unavailable for coal leasing, thereby opening that land to coal leasing.", "role": "main_purpose", "axes": [{"axis_id": "energy_fossil", "position": 4, "confidence": "high"}]}
+ ]},
+ {"bill_id": 6749, "kind": "package", "provisions": [
+  {"summary": "Provides continuing FY2025 appropriations to federal agencies for the rest of the fiscal year, mostly at FY2024 levels, preventing a government shutdown.", "role": "major_part", "axes": []},
+  {"summary": "Extends through FY2025 expiring public health programs, Medicare payment adjustments and telehealth flexibilities, and human services programs, and delays reductions to Medicaid disproportionate-share hospital allotments.", "role": "major_part", "axes": []},
+  {"summary": "Extends several other expiring programs and authorities through FY2025.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 231, "kind": "focused", "provisions": [
+  {"summary": "Repeals direct payments, countercyclical payments and the average crop revenue election program and replaces them with price loss coverage or revenue loss coverage for crop years 2014-2018.", "role": "main_purpose", "axes": []},
+  {"summary": "Extends marketing loans and sugar loans, replaces dairy price support programs with dairy margin protection and market stabilization programs, and provides agricultural disaster assistance through 2018.", "role": "main_purpose", "axes": []},
+  {"summary": "Extends and revises conservation programs, including the conservation reserve, conservation stewardship and environmental quality incentives programs, through FY2018.", "role": "major_part", "axes": []},
+  {"summary": "Bars persons or entities with average adjusted gross income above $950,000 from receiving specified agricultural benefits and revises payment limits.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 644, "kind": "focused", "provisions": [
+  {"summary": "Amends the Central Valley Project Improvement Act to replace water dedicated to fish and wildlife for water contractors, expedite water transfers, and reduce the water yield dedicated to fish and wildlife in low-delivery years.", "role": "main_purpose", "axes": []},
+  {"summary": "Removes limits on new Central Valley Project water supply contracts, requires renewal of existing contracts for 40-year terms, and repeals water pricing reform provisions.", "role": "major_part", "axes": []},
+  {"summary": "Repeals the requirement that most Restoration Fund money go to habitat restoration and limits payments that may be required into the Fund.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 3976, "kind": "package", "provisions": [
+  {"summary": "Provides FY2020 appropriations for the Department of the Treasury, the Executive Office of the President, the judiciary, the District of Columbia and numerous independent agencies.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 1156, "kind": "package", "provisions": [
+  {"summary": "Provides FY2015 appropriations for most of the federal government through eleven of the twelve regular appropriations bills, raising total funding for seven and lowering it for four compared with FY2014.", "role": "major_part", "axes": []},
+  {"summary": "Continues funding for the Department of Homeland Security at current levels through February 27, 2015.", "role": "major_part", "axes": []},
+  {"summary": "Provides Overseas Contingency Operations and emergency funding for activities related to the Islamic State and the Ebola virus.", "role": "major_part", "axes": []},
+  {"summary": "Amends the Dodd-Frank Act to expand the permissible derivatives activities of financial institutions receiving federal assistance such as deposit insurance.", "role": "rider", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "high"}]},
+  {"summary": "Increases limits for campaign contributions to national political party committees.", "role": "rider", "axes": [{"axis_id": "gov_money", "position": 4, "confidence": "medium"}]},
+  {"summary": "Permits multiemployer defined benefit pension plans expected to become insolvent to reduce benefits to participants.", "role": "rider", "axes": []},
+  {"summary": "Exempts expatriate health care plans from provisions of the Affordable Care Act.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 6720, "kind": "focused", "provisions": [
+  {"summary": "Allows Congress to disapprove multiple regulations in a single joint resolution if they were submitted for review during a portion of the final year of a President's term.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 4370, "kind": "focused", "provisions": [
+  {"summary": "Provides emergency supplemental appropriations, aid to state, local, tribal and territorial governments, and additional direct payments of up to $1,200 per individual in response to COVID-19.", "role": "main_purpose", "axes": [{"axis_id": "econ_spending", "position": 1, "confidence": "medium"}]},
+  {"summary": "Expands paid sick days, family and medical leave, unemployment compensation, nutrition and food assistance, and several tax credits and deductions.", "role": "major_part", "axes": []},
+  {"summary": "Expands housing assistance and extends and expands the moratorium on certain evictions and foreclosures.", "role": "major_part", "axes": [{"axis_id": "safety_housing", "position": 2, "confidence": "medium"}]},
+  {"summary": "Modifies and expands the Paycheck Protection Program and establishes a fund for grants to employers to provide pandemic premium pay for essential workers.", "role": "major_part", "axes": []},
+  {"summary": "Funds and sets requirements for COVID-19 testing and contact tracing and eliminates cost-sharing for COVID-19 treatments.", "role": "major_part", "axes": []},
+  {"summary": "Requires employers to develop and implement infectious disease exposure control plans.", "role": "rider", "axes": [{"axis_id": "econ_regulation", "position": 4, "confidence": "medium"}]},
+  {"summary": "Modifies a wide range of other programs, including Medicare and Medicaid, immigration, student loans, prisons, the Postal Service and federal elections.", "role": "rider", "axes": []}
+ ]}
+]

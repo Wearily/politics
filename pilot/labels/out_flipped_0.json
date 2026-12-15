@@ -1,0 +1,87 @@
+[
+ {"bill_id": 6903, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Bureau of Land Management's 2025 North Dakota resource management plan, which limited oil and gas development in low-potential areas and limited new coal leasing to areas near existing mines.", "role": "main_purpose", "axes": [
+   {"axis_id": "energy_fossil", "position": 4, "confidence": "high"}
+  ]}
+ ]},
+ {"bill_id": 4630, "kind": "focused", "provisions": [
+  {"summary": "Limits the President's authority to suspend or restrict the entry of aliens, requiring a compelling interest, narrow tailoring, consultation with and reporting to Congress, and allowing lawsuits by those harmed.", "role": "main_purpose", "axes": [
+   {"axis_id": "gov_executive", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Prohibits religious discrimination in immigration-related decisions such as issuing visas, unless there is a statutory basis.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 4291, "kind": "focused", "provisions": [
+  {"summary": "Adds consumer credit protections and new requirements for credit reporting agencies and furnishers, including a revised dispute and appeals process, free credit scores, and CFPB regulation of credit score models, fees and agency registration.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 4, "confidence": "high"}
+  ]},
+  {"summary": "Prohibits or shortens the inclusion of specified adverse information on credit reports, including certain private education loan defaults, arrests without conviction, certain medical debt, and reduces the general reporting period from seven years to four.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 4, "confidence": "high"}
+  ]},
+  {"summary": "Prohibits credit reporting agencies from providing consumer credit information for employment purposes, with limited exceptions.", "role": "major_part", "axes": [
+   {"axis_id": "econ_regulation", "position": 4, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 4070, "kind": "focused", "provisions": [
+  {"summary": "Requires Customs and Border Protection to give health screenings to aliens in custody within set times and to ensure access to water, food, sanitation, hygiene products and shelter meeting set standards.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires unannounced inspector general inspections, a GAO assessment, and quarterly public data on sexual abuse complaints at CBP facilities.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 739, "kind": "focused", "provisions": [
+  {"summary": "Requires state surface coal mining programs to incorporate the December 2008 federal rule on excess spoil, coal mine waste and stream buffers.", "role": "main_purpose", "axes": []},
+  {"summary": "Prohibits issuing any new regulations on stream buffer zones or stream protection until the Interior Department completes a five-year assessment and reports to Congress on the 2008 rule, including ways it inhibits energy production.", "role": "main_purpose", "axes": [
+   {"axis_id": "energy_fossil", "position": 4, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 1118, "kind": "focused", "provisions": [
+  {"summary": "Revises the selection, membership balance, and conflict rules for the EPA Science Advisory Board, including reserving seats for state, local or tribal governments and not excluding experts because of affiliation with interested entities.", "role": "main_purpose", "axes": []},
+  {"summary": "Revises the Board's public participation and transparency requirements, including publishing its advice and making scientific information available to the public.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 869, "kind": "focused", "provisions": [
+  {"summary": "Makes fiscal year 2015 appropriations for the Department of Transportation, the Department of Housing and Urban Development and related agencies.", "role": "main_purpose", "axes": []},
+  {"summary": "Places various restrictions on the use of funds, such as limits on FAA pay and bonuses and a prohibition on approving new tolls on existing federal highway segments in Texas.", "role": "rider", "axes": []},
+  {"summary": "Exempts trucks on certain highway segments in Wisconsin, Idaho and Mississippi from federal weight limits.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 130, "kind": "focused", "provisions": [
+  {"summary": "Repeals the Patient Protection and Affordable Care Act and the health care provisions of the Health Care and Education Reconciliation Act of 2010, restoring the prior law.", "role": "main_purpose", "axes": [
+   {"axis_id": "health_coverage", "position": 5, "confidence": "high"}
+  ]}
+ ]},
+ {"bill_id": 7104, "kind": "focused", "provisions": [
+  {"summary": "Prohibits the Department of Commerce from prohibiting or requiring authorization for undersea fiber optic cable activities in national marine sanctuaries when another state or federal license, lease or permit has been issued.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Authorizes interagency cooperation on federal actions involving undersea cables that are likely to injure sanctuary resources.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4435, "kind": "package", "provisions": [
+  {"summary": "Provides fiscal year 2021 appropriations through six of the twelve regular appropriations bills, covering Defense, Commerce, Justice, science, Energy and Water, Financial Services, Labor, Health and Human Services, Education, Transportation, and Housing and Urban Development.", "role": "major_part", "axes": []},
+  {"summary": "Requires certain statues and busts, such as those depicting Confederate soldiers or officials, to be removed from publicly accessible areas of the U.S. Capitol.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 4090, "kind": "focused", "provisions": [
+  {"summary": "Prohibits the Bureau of Land Management from administering an oil and gas leasing, development and production program in the Coastal Plain of the Arctic National Wildlife Refuge.", "role": "main_purpose", "axes": [
+   {"axis_id": "energy_fossil", "position": 2, "confidence": "high"}
+  ]},
+  {"summary": "Establishes permanent inspection fees collected from operators of offshore oil and gas facilities, deposited in a new Ocean Energy Safety Fund to administer the inspection program.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6846, "kind": "focused", "provisions": [
+  {"summary": "Rescinds specified unobligated funds provided to the State Department, USAID and related agencies for foreign assistance, including contributions to international organizations and peacekeeping, development and disaster assistance, and refugee assistance.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_spending", "position": 4, "confidence": "high"},
+   {"axis_id": "foreign_engagement", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Rescinds funds provided for the Corporation for Public Broadcasting.", "role": "major_part", "axes": [
+   {"axis_id": "econ_spending", "position": 4, "confidence": "high"}
+  ]}
+ ]},
+ {"bill_id": 6801, "kind": "not_policy", "provisions": [
+  {"summary": "Renames the Gulf of Mexico as the Gulf of America and directs federal agencies to update their documents and maps.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 500, "kind": "not_policy", "provisions": [
+  {"summary": "Establishes a 20-member bicameral working group of Members of Congress to recommend discretionary spending levels, changes to the debt limit, and reforms to direct spending programs.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 4937, "kind": "focused", "provisions": [
+  {"summary": "Establishes a State Department Office to Monitor and Combat Islamophobia, headed by a Special Envoy, to monitor and combat Islamophobia in foreign countries.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires existing annual human rights and religious freedom reports to include information about Islamophobia in foreign countries.", "role": "major_part", "axes": []},
+  {"summary": "Bars funds under the bill from being used to promote or endorse a boycott, divestment and sanctions movement against Israel or a Muslim ban.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 536, "kind": "focused", "provisions": [
+  {"summary": "Disapproves of the President's exercise of authority to suspend the debt limit.", "role": "main_purpose", "axes": []}
+ ]}
+]

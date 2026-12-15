@@ -1,4 +1,4 @@
-# poltics
+# Politics
 
 A nonpartisan site for comparing your own beliefs with candidates', topic by
 topic. Start with [PLAN.md](PLAN.md); the detailed design is in [docs/](docs/).

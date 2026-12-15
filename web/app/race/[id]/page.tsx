@@ -8,7 +8,7 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
-  return { title: `${race((await params).id).name} · Poltics` };
+  return { title: `${race((await params).id).name} · Politics` };
 }
 
 // One line on how the winner is decided, from the race's rules.
@@ -26,7 +26,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
   const data = race((await params).id);
   return (
     <main className="page wide">
-      <Link className="wordmark" href="/">Poltics</Link>
+      <Link className="wordmark" href="/">Politics</Link>
       <p className="crumb"><Link href="/races">All races</Link></p>
       <h1 className="h">{STATE_NAMES[data.state]} Senate{data.special && " (special election)"}</h1>
       <dl className="facts">

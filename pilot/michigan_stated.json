@@ -1,0 +1,34 @@
+{
+  "note": "Pilot. Read by hand-off to an AI reader inside a working session on 2026-12-15, not by the production pipeline. Each item is an exact quote from the candidate's own campaign site. Position is 1 to 5 on the axis as listed in the question bank.",
+  "fetched_on": "2026-12-15",
+  "items": [
+    {"person_id": 50, "url": "https://rogersforsenate.com/healthplan", "axis_id": "econ_regulation", "position": 2, "confidence": "high",
+     "quote": "Force insurance companies to publicly report denial rates, approval times, and appeal outcomes. Companies with excessive denials or delays should face penalties."},
+    {"person_id": 50, "url": "https://rogersforsenate.com/healthplan", "axis_id": "econ_regulation", "position": 2, "confidence": "high",
+     "quote": "If hospitals and insurance companies don’t publicly post real prices so patients know what they’re paying before they receive care - the executives should be held accountable. Fines should be imposed."},
+    {"person_id": 50, "url": "https://rogersforsenate.com/housingplan", "axis_id": "econ_regulation", "position": 4, "confidence": "medium",
+     "quote": "Breaks down barriers to homeownership by rolling back overregulation that drove housing costs up with no real benefit"},
+    {"person_id": 50, "url": "https://rogersforsenate.com/healthplan", "axis_id": "health_drug_prices", "position": 2, "confidence": "low",
+     "quote": "Expand access to Trump Rx, which takes advantage of the government’s ability to buy in bulk, force prices down, and pass those savings onto the consumer."},
+    {"person_id": 50, "url": "https://rogersforsenate.com/housingplan", "axis_id": "safety_housing", "position": 2, "confidence": "medium",
+     "quote": "Partners with states to cut red tape, reduce government interference, and expand access to homeownership for young families"},
+    {"person_id": 50, "url": "https://rogersforsenate.com/housingplan", "axis_id": "safety_housing", "position": 2, "confidence": "medium",
+     "quote": "Incentivizes new home construction with residential housing zones where 100% of new construction is tax free"},
+    {"person_id": 50, "url": "https://rogersforsenate.com/home", "axis_id": "safety_retirement", "position": 3, "confidence": "low",
+     "quote": "protecting seniors’ social security & medicare"},
+    {"person_id": 343, "url": "https://haleyformi.com/hopeagenda", "axis_id": "justice_policing", "position": 4, "confidence": "medium",
+     "quote": "Advance fair and accountable policing, invest in community-based violence prevention, and strengthen commonsense gun safety laws to protect families and rebuild trust."},
+    {"person_id": 343, "url": "https://haleyformi.com/hopeagenda", "axis_id": "safety_retirement", "position": 3, "confidence": "low",
+     "quote": "defend Social Security, Medicare, and Medicaid so Michigan families can live with dignity, health, and security."},
+    {"person_id": 343, "url": "https://haleyformi.com/hopeagenda", "axis_id": "health_medicaid", "position": 3, "confidence": "low",
+     "quote": "defend Social Security, Medicare, and Medicaid so Michigan families can live with dignity, health, and security."},
+    {"person_id": 343, "url": "https://haleyformi.com/hopeagenda", "axis_id": "safety_housing", "position": 4, "confidence": "low",
+     "quote": "Increase housing supply, support low-income families, seniors, and people with disabilities, and strengthen pathways to the middle class."}
+  ],
+  "read_but_not_scored": [
+    {"person_id": 50, "url": "https://rogersforsenate.com/what-michiganders-need-to-know", "why": "A page of claims about an opponent. What one candidate says about another is never used as either one's position."},
+    {"person_id": 50, "url": "https://rogersforsenate.com/home", "quote": "prioritizing education not indoctrination", "why": "A slogan; it names no policy that fits a point on any axis."},
+    {"person_id": 343, "url": "https://haleyformi.com/hopeagenda", "quote": "strengthen commonsense gun safety laws", "why": "Does not say which laws, so it cannot be placed on the purchase, weapon-type, carry or red-flag axes."},
+    {"person_id": 342, "url": "https://abdulforsenate.com/", "why": "The site answers automated readers with a human-check page. Nothing was read and nothing was worked around."}
+  ]
+}
