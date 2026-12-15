@@ -17,6 +17,7 @@ import psycopg
 import requests
 
 from . import roster, sources
+from .names import name_tokens
 
 SPARQL = "https://query.wikidata.org/sparql"
 BATCH = 150
@@ -82,7 +83,72 @@ def summarise(rows: list[dict], fec_to_person: dict[str, int],
     return records, conflicts
 
 
+ELECTION_CANDIDATES = """
+SELECT ?election ?electionLabel ?cand ?candLabel WHERE {
+  ?parent wdt:P31/wdt:P279* wd:Q24333627 ; wdt:P585 ?date . FILTER(YEAR(?date) = %d)
+  { ?election wdt:P361 ?parent } UNION { ?parent wdt:P527 ?election }
+  ?election wdt:P726 ?cand .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+"""
+
+
+def same_person(wikidata_name: str, first: str, last: str) -> bool:
+    """Whether a Wikidata name and a filed name can be one person: the same
+    last name, and a given name in common once short forms are evened out
+    ("Ken Paxton" and "Warren Kenneth Paxton")."""
+    theirs = name_tokens(wikidata_name)
+    family = name_tokens(last)
+    return bool(family) and family <= theirs and bool((theirs - family) & name_tokens(first))
+
+
+def election_matches(rows: list[dict], candidates: dict[str, list[tuple[int, str, str]]]) -> dict[int, str]:
+    """person id -> Wikidata id, for people Wikidata lists as a candidate in
+    the same state's election under a matching name. Two independent facts
+    agreeing; anything ambiguous on either side is left alone."""
+    by_state_name = {name.lower(): code for code, name in roster.STATE_NAMES.items()}
+    found: dict[int, set[str]] = {}
+    claimed: dict[str, set[int]] = {}
+    for row in rows:
+        label = row.get("electionLabel", "").lower()
+        state = next((code for name, code in sorted(by_state_name.items(), key=lambda kv: -len(kv[0]))
+                      if label.endswith(f" in {name}")), None)
+        qid = row["cand"].rsplit("/", 1)[-1]
+        for person_id, first, last in candidates.get(state, []):
+            if same_person(row.get("candLabel", ""), first, last):
+                found.setdefault(person_id, set()).add(qid)
+                claimed.setdefault(qid, set()).add(person_id)
+    return {person_id: next(iter(qids)) for person_id, qids in found.items()
+            if len(qids) == 1 and len(claimed[next(iter(qids))]) == 1}
+
+
+def link_by_election(conn: psycopg.Connection, cycle: int = 2026) -> int:
+    """Give a Wikidata id to candidates Wikidata knows only through the
+    election's own entry, not through an FEC id."""
+    response = requests.post(
+        SPARQL, data={"query": ELECTION_CANDIDATES % cycle}, timeout=120,
+        headers={**sources.HEADERS, "Accept": "application/sparql-results+json"})
+    response.raise_for_status()
+    rows = [{k: v["value"] for k, v in b.items()} for b in response.json()["results"]["bindings"]]
+    candidates: dict[str, list] = {}
+    for state, person_id, first, last in conn.execute(
+            """
+            select r.state, p.id, coalesce(p.first_name, ''), p.last_name
+            from race_candidate rc join race r on r.id = rc.race_id join person p on p.id = rc.person_id
+            where r.cycle = %s and rc.is_active and not exists
+                (select 1 from person_external_id x where x.person_id = p.id and x.scheme = 'wikidata')
+            """, (cycle,)):
+        candidates.setdefault(state, []).append((person_id, first, last))
+    matches = election_matches(rows, candidates)
+    for person_id, qid in matches.items():
+        conn.execute(
+            "insert into person_external_id (person_id, scheme, value) values (%s, 'wikidata', %s) "
+            "on conflict (scheme, value) do nothing", (person_id, qid))
+    return len(matches)
+
+
 def run(conn: psycopg.Connection, refresh: bool = False) -> dict:
+    linked_by_election = link_by_election(conn)
     fec_to_person = dict(conn.execute(
         "select value, person_id from person_external_id where scheme = 'fec'").fetchall())
     item_to_person = dict(conn.execute(
@@ -129,6 +195,7 @@ def run(conn: psycopg.Connection, refresh: bool = False) -> dict:
         "and x.scheme = 'wikidata' where rc.is_active").fetchone()[0]
     return {
         "people_found": len(records), "of_filers": total,
+        "linked_through_election_entry": linked_by_election,
         "active_found": active_found, "of_active": active,
         "with_photo": sum("photo_url" in r for r in records.values()),
         "with_website": sum("website" in r for r in records.values()),

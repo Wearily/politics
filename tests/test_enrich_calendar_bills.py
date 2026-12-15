@@ -104,3 +104,21 @@ def test_parse_bill_keeps_amendments_that_got_a_recorded_vote():
         "kind": "HAMDT", "number": "266", "purpose": "Amendment sought to require a report.",
         "sponsor_name": "Rep. Grothman, Glenn [R-WI-6]", "sponsor_bioguide": "G000576",
         "votes": [("House", "2", "276")]}]
+
+
+def test_election_entry_links_only_clear_name_matches():
+    from pipeline import enrich
+    assert enrich.same_person("Ken Paxton", "Warren Kenneth", "Paxton")
+    assert not enrich.same_person("Angela Paxton", "Warren Kenneth", "Paxton")
+    rows = [
+        {"electionLabel": "2026 United States Senate election in Texas",
+         "cand": "http://www.wikidata.org/entity/Q1", "candLabel": "Ken Paxton"},
+        {"electionLabel": "2026 United States Senate election in Texas",
+         "cand": "http://www.wikidata.org/entity/Q2", "candLabel": "John Smith"},
+        {"electionLabel": "2026 United States Senate election in West Virginia",
+         "cand": "http://www.wikidata.org/entity/Q3", "candLabel": "Ken Paxton"},
+    ]
+    people = {"TX": [(1, "Warren Kenneth", "Paxton"), (2, "John", "Smith"), (3, "John Q", "Smith")],
+              "VA": [(4, "Ken", "Paxton")]}
+    # Q2 fits two Texans, so neither is linked; West Virginia is not Virginia.
+    assert enrich.election_matches(rows, people) == {1: "Q1"}
