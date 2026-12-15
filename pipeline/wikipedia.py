@@ -195,11 +195,14 @@ def wikidata_ids(articles: list[str]) -> dict[str, str]:
     found: dict[str, str] = {}
     for start in range(0, len(articles), 50):
         batch = articles[start:start + 50]
-        data = requests.get("https://www.wikidata.org/w/api.php", timeout=120,
-                            headers={"User-Agent": "candidate-data-pipeline/0.1"},
-                            params={"action": "wbgetentities", "sites": "enwiki", "titles": "|".join(batch),
-                                    "props": "sitelinks", "sitefilter": "enwiki",
-                                    "format": "json"}).json()
+        try:
+            data = requests.get("https://www.wikidata.org/w/api.php", timeout=120,
+                                headers={"User-Agent": "candidate-data-pipeline/0.1"},
+                                params={"action": "wbgetentities", "sites": "enwiki", "titles": "|".join(batch),
+                                        "props": "sitelinks", "sitefilter": "enwiki",
+                                        "format": "json"}).json()
+        except ValueError:          # the service answered with something other than data; links can wait
+            continue
         for qid, entity in data.get("entities", {}).items():
             title = entity.get("sitelinks", {}).get("enwiki", {}).get("title")
             if qid.startswith("Q") and title:
@@ -245,10 +248,23 @@ def match_people(lines: list[Line], people: list[tuple], party: str | None = Non
     return {name: ids[0] for name, ids in fits.items() if len(ids) == 1 and taken[ids[0]] == 1}
 
 
+def withdrawn(wikitext: str) -> list[str]:
+    """Names listed under a "Withdrawn" heading anywhere on a race's page.
+    Each entry is a bullet that starts with the person's name."""
+    names = []
+    for section in re.finditer(r"\n=+\s*(?:Withdrawn|Withdrew)\s*=+\n(.*?)(?=\n=+[^=\n]+=+\n|\Z)", wikitext, re.S):
+        for bullet in re.findall(r"^\*\s*(.+)$", section.group(1), re.M):
+            name = plain(re.split(r",|<ref|\{\{|''|\(", bullet, maxsplit=1)[0]).strip()
+            if name and name not in names:
+                names.append(name)
+    return names
+
+
 def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> dict:
     now = datetime.now(timezone.utc)
     report = {"races_with_results": 0, "contests_loaded": 0, "pages_missing": [], "tables_not_placed": [],
-              "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0, "wikidata_links_added": 0}
+              "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0, "wikidata_links_added": 0,
+              "withdrawn": 0, "withdrawn_not_matched": 0}
     articles: dict[int, str] = {}
     for race_id, state, special in conn.execute(
             "select id, state, is_special from race where cycle = %s and office = 'us_senate' order by state", (cycle,)).fetchall():
@@ -268,6 +284,14 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
                 report["campaign_sites"] += conn.execute(
                     "update person set campaign_website = %s where id = %s and campaign_website is null",
                     (url, site_of[name])).rowcount
+        dropped = withdrawn(text)
+        dropped_ids = match_people([Line(name, "", 0, False) for name in dropped], people)
+        conn.execute("update race_candidate set withdrew = false, withdrew_source = null where race_id = %s", (race_id,))
+        for person_id in dropped_ids.values():
+            report["withdrawn"] += conn.execute(
+                "update race_candidate set withdrew = true, withdrew_source = %s where race_id = %s and person_id = %s",
+                (page_url(title), race_id, person_id)).rowcount
+        report["withdrawn_not_matched"] += len(dropped) - len(dropped_ids)
         contests = {(stage, party): (contest_id, held) for contest_id, stage, party, held in conn.execute(
             "select id, stage, party, held_on from contest where race_id = %s", (race_id,))}
         best: dict[tuple, Box] = {}

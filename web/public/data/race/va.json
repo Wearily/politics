@@ -178,7 +178,7 @@
    "miss": null
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 585,
@@ -196,7 +196,38 @@
     "to": null
    },
    "votes_on_record": 5083,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.275,
+      0.601
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.569,
+      0.344
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.25,
+      0.548
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.182,
+      0.381
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.342
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
@@ -207,6 +238,7 @@
    "ballots": [
     "general:"
    ],
+   "withdrew": false,
    "age": 72,
    "money": {
     "as_of": "2026-11-23",
@@ -246,6 +278,7 @@
     "primary:REP",
     "general:"
    ],
+   "withdrew": false,
    "age": 69,
    "money": {
     "as_of": "2026-12-03",
@@ -284,6 +317,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -322,6 +356,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-10-16",
@@ -352,6 +387,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -382,6 +418,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-07-10",
@@ -412,6 +449,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -442,6 +480,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-01-15",
@@ -472,6 +511,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-03-31",
@@ -487,6 +527,60 @@
     },
     "large_in_state_share": null
    }
+  },
+  {
+   "id": 18,
+   "name": "Aldous D Mina",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 592,
+   "name": "Mark Moran",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 587,
+   "name": "Jason Stephen Reynolds",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
   }
  ]
 }

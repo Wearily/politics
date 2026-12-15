@@ -235,7 +235,7 @@
    }
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 3,
@@ -253,7 +253,38 @@
     "to": null
    },
    "votes_on_record": 2605,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.275,
+      0.601
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.569,
+      0.344
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.25,
+      0.548
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.182,
+      0.381
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.342
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
@@ -265,6 +296,7 @@
     "primary:DEM",
     "general:"
    ],
+   "withdrew": false,
    "age": 74,
    "money": {
     "as_of": "2026-11-23",
@@ -304,6 +336,7 @@
     "primary:REP",
     "general:"
    ],
+   "withdrew": false,
    "age": 71,
    "money": {
     "as_of": "2026-12-02",
@@ -342,6 +375,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": 43,
    "money": {
     "as_of": "2026-09-30",
@@ -359,36 +393,6 @@
    }
   },
   {
-   "id": 133,
-   "name": "Robert Chew",
-   "party": "FWD",
-   "party_name": "Forward",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 3803944,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": null,
-   "ballots": [],
-   "age": null,
-   "money": {
-    "as_of": "2026-11-23",
-    "total": 3803944,
-    "sources": {
-     "small": 6194,
-     "large": 55750,
-     "committees": 0,
-     "party": 0,
-     "self": 3730000,
-     "transfers": 0,
-     "other": 12000
-    },
-    "large_in_state_share": null
-   }
-  },
-  {
    "id": 134,
    "name": "Bob Chew",
    "party": "OTH",
@@ -402,6 +406,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -419,6 +424,37 @@
    }
   },
   {
+   "id": 133,
+   "name": "Robert Chew",
+   "party": "FWD",
+   "party_name": "Forward",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3803944,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3803944,
+    "sources": {
+     "small": 6194,
+     "large": 55750,
+     "committees": 0,
+     "party": 0,
+     "self": 3730000,
+     "transfers": 0,
+     "other": 12000
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
    "id": 123,
    "name": "Janak Joshi",
    "party": "REP",
@@ -432,6 +468,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-07-17",
@@ -462,6 +499,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-06-30",
@@ -492,6 +530,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-10-13",
@@ -522,6 +561,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-06-10",
@@ -552,6 +592,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-02-11",
@@ -567,6 +608,60 @@
     },
     "large_in_state_share": 1.0
    }
+  },
+  {
+   "id": 40,
+   "name": "Clinton Roosevelt Dale",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 118,
+   "name": "Joshua William Kuebler",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 120,
+   "name": "Nichole Miner",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
   }
  ]
 }

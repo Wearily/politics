@@ -1429,6 +1429,2862 @@
    "axes": {
     "safety_family": 1
    }
+  },
+  {
+   "id": "far_econ_top_tax_0",
+   "topic": "econ",
+   "core": false,
+   "a": "I support large tax increases on high earners and corporations.",
+   "b": "I support modest tax increases on high earners or corporations.",
+   "axes": {
+    "econ_top_tax": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_econ_top_tax_1",
+   "topic": "econ",
+   "core": false,
+   "a": "I support modest tax increases on high earners or corporations.",
+   "b": "I support keeping current rates.",
+   "axes": {
+    "econ_top_tax": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_econ_top_tax_2",
+   "topic": "econ",
+   "core": false,
+   "a": "I support keeping current rates.",
+   "b": "I support modest tax cuts for high earners or corporations.",
+   "axes": {
+    "econ_top_tax": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_econ_top_tax_3",
+   "topic": "econ",
+   "core": false,
+   "a": "I support modest tax cuts for high earners or corporations.",
+   "b": "I support large tax cuts for high earners and corporations.",
+   "axes": {
+    "econ_top_tax": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_econ_spending_0",
+   "topic": "econ",
+   "core": false,
+   "a": "I support deep cuts across most federal programs.",
+   "b": "I support targeted cuts to federal spending.",
+   "axes": {
+    "econ_spending": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_econ_spending_1",
+   "topic": "econ",
+   "core": false,
+   "a": "I support targeted cuts to federal spending.",
+   "b": "I support holding spending roughly level.",
+   "axes": {
+    "econ_spending": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_econ_spending_2",
+   "topic": "econ",
+   "core": false,
+   "a": "I support holding spending roughly level.",
+   "b": "I support moderate increases for domestic programs.",
+   "axes": {
+    "econ_spending": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_econ_spending_3",
+   "topic": "econ",
+   "core": false,
+   "a": "I support moderate increases for domestic programs.",
+   "b": "I support major new federal spending programs.",
+   "axes": {
+    "econ_spending": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_econ_regulation_0",
+   "topic": "econ",
+   "core": false,
+   "a": "I support much stronger rules on business across industries.",
+   "b": "I support tighter rules in specific industries.",
+   "axes": {
+    "econ_regulation": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_econ_regulation_1",
+   "topic": "econ",
+   "core": false,
+   "a": "I support tighter rules in specific industries.",
+   "b": "I support keeping current rules.",
+   "axes": {
+    "econ_regulation": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_econ_regulation_2",
+   "topic": "econ",
+   "core": false,
+   "a": "I support keeping current rules.",
+   "b": "I support trimming rules in specific industries.",
+   "axes": {
+    "econ_regulation": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_econ_regulation_3",
+   "topic": "econ",
+   "core": false,
+   "a": "I support trimming rules in specific industries.",
+   "b": "I support broad rollback of federal business rules.",
+   "axes": {
+    "econ_regulation": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_econ_trade_0",
+   "topic": "econ",
+   "core": false,
+   "a": "I support removing tariffs and signing new trade agreements.",
+   "b": "I support lowering tariffs, with narrow exceptions.",
+   "axes": {
+    "econ_trade": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_econ_trade_1",
+   "topic": "econ",
+   "core": false,
+   "a": "I support lowering tariffs, with narrow exceptions.",
+   "b": "I support tariffs only on specific goods or countries.",
+   "axes": {
+    "econ_trade": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_econ_trade_2",
+   "topic": "econ",
+   "core": false,
+   "a": "I support tariffs only on specific goods or countries.",
+   "b": "I support broad tariffs on major trading partners.",
+   "axes": {
+    "econ_trade": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_econ_trade_3",
+   "topic": "econ",
+   "core": false,
+   "a": "I support broad tariffs on major trading partners.",
+   "b": "I support high tariffs on most imports.",
+   "axes": {
+    "econ_trade": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_econ_labor_0",
+   "topic": "econ",
+   "core": false,
+   "a": "I support ending the federal minimum wage or national right-to-work.",
+   "b": "I support leaving wages to states and oppose new union rights.",
+   "axes": {
+    "econ_labor": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_econ_labor_1",
+   "topic": "econ",
+   "core": false,
+   "a": "I support leaving wages to states and oppose new union rights.",
+   "b": "I support a small minimum wage increase and current union law.",
+   "axes": {
+    "econ_labor": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_econ_labor_2",
+   "topic": "econ",
+   "core": false,
+   "a": "I support a small minimum wage increase and current union law.",
+   "b": "I support a substantial minimum wage increase or easier union organizing.",
+   "axes": {
+    "econ_labor": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_econ_labor_3",
+   "topic": "econ",
+   "core": false,
+   "a": "I support a substantial minimum wage increase or easier union organizing.",
+   "b": "I support a much higher minimum wage and sweeping new union rights.",
+   "axes": {
+    "econ_labor": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_health_coverage_0",
+   "topic": "health",
+   "core": false,
+   "a": "I support repealing the Affordable Care Act and shrinking government's role.",
+   "b": "I support scaling back Affordable Care Act rules or subsidies.",
+   "axes": {
+    "health_coverage": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_health_coverage_1",
+   "topic": "health",
+   "core": false,
+   "a": "I support scaling back Affordable Care Act rules or subsidies.",
+   "b": "I support keeping the current mix of private and public coverage.",
+   "axes": {
+    "health_coverage": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_health_coverage_2",
+   "topic": "health",
+   "core": false,
+   "a": "I support keeping the current mix of private and public coverage.",
+   "b": "I support a public option or larger insurance subsidies.",
+   "axes": {
+    "health_coverage": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_health_coverage_3",
+   "topic": "health",
+   "core": false,
+   "a": "I support a public option or larger insurance subsidies.",
+   "b": "I support a single government plan covering everyone.",
+   "axes": {
+    "health_coverage": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_health_drug_prices_0",
+   "topic": "health",
+   "core": false,
+   "a": "I support government-set price caps on most drugs.",
+   "b": "I support expanding Medicare negotiation to more drugs.",
+   "axes": {
+    "health_drug_prices": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_health_drug_prices_1",
+   "topic": "health",
+   "core": false,
+   "a": "I support expanding Medicare negotiation to more drugs.",
+   "b": "I support keeping current negotiation as is.",
+   "axes": {
+    "health_drug_prices": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_health_drug_prices_2",
+   "topic": "health",
+   "core": false,
+   "a": "I support keeping current negotiation as is.",
+   "b": "I support narrowing government negotiation.",
+   "axes": {
+    "health_drug_prices": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_health_drug_prices_3",
+   "topic": "health",
+   "core": false,
+   "a": "I support narrowing government negotiation.",
+   "b": "I support ending government drug price negotiation.",
+   "axes": {
+    "health_drug_prices": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_health_medicaid_0",
+   "topic": "health",
+   "core": false,
+   "a": "I support large Medicaid cuts or converting it to capped grants.",
+   "b": "I support work requirements or tighter eligibility checks.",
+   "axes": {
+    "health_medicaid": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_health_medicaid_1",
+   "topic": "health",
+   "core": false,
+   "a": "I support work requirements or tighter eligibility checks.",
+   "b": "I support keeping Medicaid as it is.",
+   "axes": {
+    "health_medicaid": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_health_medicaid_2",
+   "topic": "health",
+   "core": false,
+   "a": "I support keeping Medicaid as it is.",
+   "b": "I support expanding Medicaid in states that have not.",
+   "axes": {
+    "health_medicaid": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_health_medicaid_3",
+   "topic": "health",
+   "core": false,
+   "a": "I support expanding Medicaid in states that have not.",
+   "b": "I support broad expansion of eligibility and benefits nationwide.",
+   "axes": {
+    "health_medicaid": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_imm_enforcement_0",
+   "topic": "imm",
+   "core": false,
+   "a": "I support sharply limiting immigration arrests and deportations.",
+   "b": "I support deporting mainly people convicted of serious crimes.",
+   "axes": {
+    "imm_enforcement": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_imm_enforcement_1",
+   "topic": "imm",
+   "core": false,
+   "a": "I support deporting mainly people convicted of serious crimes.",
+   "b": "I support current enforcement levels.",
+   "axes": {
+    "imm_enforcement": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_imm_enforcement_2",
+   "topic": "imm",
+   "core": false,
+   "a": "I support current enforcement levels.",
+   "b": "I support expanding deportations beyond people with criminal records.",
+   "axes": {
+    "imm_enforcement": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_imm_enforcement_3",
+   "topic": "imm",
+   "core": false,
+   "a": "I support expanding deportations beyond people with criminal records.",
+   "b": "I support deporting all people in the country illegally.",
+   "axes": {
+    "imm_enforcement": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_imm_legal_levels_0",
+   "topic": "imm",
+   "core": false,
+   "a": "I support large cuts to legal immigration.",
+   "b": "I support modest cuts or ending some visa categories.",
+   "axes": {
+    "imm_legal_levels": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_imm_legal_levels_1",
+   "topic": "imm",
+   "core": false,
+   "a": "I support modest cuts or ending some visa categories.",
+   "b": "I support keeping current levels.",
+   "axes": {
+    "imm_legal_levels": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_imm_legal_levels_2",
+   "topic": "imm",
+   "core": false,
+   "a": "I support keeping current levels.",
+   "b": "I support more visas for workers or families.",
+   "axes": {
+    "imm_legal_levels": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_imm_legal_levels_3",
+   "topic": "imm",
+   "core": false,
+   "a": "I support more visas for workers or families.",
+   "b": "I support large increases in legal immigration.",
+   "axes": {
+    "imm_legal_levels": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_imm_status_0",
+   "topic": "imm",
+   "core": false,
+   "a": "I support a path to citizenship for most people here illegally.",
+   "b": "I support citizenship for those brought as children and long-term residents.",
+   "axes": {
+    "imm_status": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_imm_status_1",
+   "topic": "imm",
+   "core": false,
+   "a": "I support citizenship for those brought as children and long-term residents.",
+   "b": "I support legal status without citizenship for some groups.",
+   "axes": {
+    "imm_status": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_imm_status_2",
+   "topic": "imm",
+   "core": false,
+   "a": "I support legal status without citizenship for some groups.",
+   "b": "I oppose legal status, with narrow exceptions.",
+   "axes": {
+    "imm_status": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_imm_status_3",
+   "topic": "imm",
+   "core": false,
+   "a": "I oppose legal status, with narrow exceptions.",
+   "b": "I oppose any legal status for people here illegally.",
+   "axes": {
+    "imm_status": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_imm_asylum_0",
+   "topic": "imm",
+   "core": false,
+   "a": "I support closing the border to most asylum claims.",
+   "b": "I support stricter asylum standards and faster removals.",
+   "axes": {
+    "imm_asylum": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_imm_asylum_1",
+   "topic": "imm",
+   "core": false,
+   "a": "I support stricter asylum standards and faster removals.",
+   "b": "I support current asylum rules with more border staffing.",
+   "axes": {
+    "imm_asylum": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_imm_asylum_2",
+   "topic": "imm",
+   "core": false,
+   "a": "I support current asylum rules with more border staffing.",
+   "b": "I support more capacity to hear claims and fewer restrictions.",
+   "axes": {
+    "imm_asylum": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_imm_asylum_3",
+   "topic": "imm",
+   "core": false,
+   "a": "I support more capacity to hear claims and fewer restrictions.",
+   "b": "I support broadly open access to asylum.",
+   "axes": {
+    "imm_asylum": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_repro_legality_0",
+   "topic": "repro",
+   "core": false,
+   "a": "I support banning abortion in nearly all cases.",
+   "b": "I support a ban early in pregnancy, with exceptions.",
+   "axes": {
+    "repro_legality": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_repro_legality_1",
+   "topic": "repro",
+   "core": false,
+   "a": "I support a ban early in pregnancy, with exceptions.",
+   "b": "I support legal abortion in roughly the first trimester, with later exceptions.",
+   "axes": {
+    "repro_legality": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_repro_legality_2",
+   "topic": "repro",
+   "core": false,
+   "a": "I support legal abortion in roughly the first trimester, with later exceptions.",
+   "b": "I support legal abortion until viability.",
+   "axes": {
+    "repro_legality": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_repro_legality_3",
+   "topic": "repro",
+   "core": false,
+   "a": "I support legal abortion until viability.",
+   "b": "I support few or no legal limits on abortion.",
+   "axes": {
+    "repro_legality": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_repro_federal_0",
+   "topic": "repro",
+   "core": false,
+   "a": "I support a federal law that overrides all state abortion laws.",
+   "b": "I support a federal minimum standard that states can build on.",
+   "axes": {
+    "repro_federal": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_repro_federal_1",
+   "topic": "repro",
+   "core": false,
+   "a": "I support a federal minimum standard that states can build on.",
+   "b": "I have not committed to federal or state control.",
+   "axes": {
+    "repro_federal": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_repro_federal_2",
+   "topic": "repro",
+   "core": false,
+   "a": "I have not committed to federal or state control.",
+   "b": "I prefer state control but am open to limited federal rules.",
+   "axes": {
+    "repro_federal": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_repro_federal_3",
+   "topic": "repro",
+   "core": false,
+   "a": "I prefer state control but am open to limited federal rules.",
+   "b": "I oppose any federal abortion law.",
+   "axes": {
+    "repro_federal": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_repro_access_0",
+   "topic": "repro",
+   "core": false,
+   "a": "I support federal guarantees for abortion pills, IVF and contraception.",
+   "b": "I support federal guarantees for IVF and contraception only.",
+   "axes": {
+    "repro_access": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_repro_access_1",
+   "topic": "repro",
+   "core": false,
+   "a": "I support federal guarantees for IVF and contraception only.",
+   "b": "I support current access without new federal law.",
+   "axes": {
+    "repro_access": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_repro_access_2",
+   "topic": "repro",
+   "core": false,
+   "a": "I support current access without new federal law.",
+   "b": "I support new limits on abortion pills.",
+   "axes": {
+    "repro_access": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_repro_access_3",
+   "topic": "repro",
+   "core": false,
+   "a": "I support new limits on abortion pills.",
+   "b": "I support limits on abortion pills and on some IVF or contraception methods.",
+   "axes": {
+    "repro_access": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_guns_purchase_0",
+   "topic": "guns",
+   "core": false,
+   "a": "I support licensing, waiting periods and checks on all sales.",
+   "b": "I support background checks on all sales.",
+   "axes": {
+    "guns_purchase": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_guns_purchase_1",
+   "topic": "guns",
+   "core": false,
+   "a": "I support background checks on all sales.",
+   "b": "I support current checks at licensed dealers.",
+   "axes": {
+    "guns_purchase": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_guns_purchase_2",
+   "topic": "guns",
+   "core": false,
+   "a": "I support current checks at licensed dealers.",
+   "b": "I oppose new purchase rules.",
+   "axes": {
+    "guns_purchase": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_guns_purchase_3",
+   "topic": "guns",
+   "core": false,
+   "a": "I oppose new purchase rules.",
+   "b": "I support repealing existing federal purchase rules.",
+   "axes": {
+    "guns_purchase": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_guns_weapons_0",
+   "topic": "guns",
+   "core": false,
+   "a": "I support repealing existing limits on firearm types.",
+   "b": "I oppose any new bans on firearm types.",
+   "axes": {
+    "guns_weapons": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_guns_weapons_1",
+   "topic": "guns",
+   "core": false,
+   "a": "I oppose any new bans on firearm types.",
+   "b": "I support limits on accessories only, such as bump stocks.",
+   "axes": {
+    "guns_weapons": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_guns_weapons_2",
+   "topic": "guns",
+   "core": false,
+   "a": "I support limits on accessories only, such as bump stocks.",
+   "b": "I support banning new sales of assault-style weapons.",
+   "axes": {
+    "guns_weapons": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_guns_weapons_3",
+   "topic": "guns",
+   "core": false,
+   "a": "I support banning new sales of assault-style weapons.",
+   "b": "I support banning and buying back assault-style weapons.",
+   "axes": {
+    "guns_weapons": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_guns_carry_0",
+   "topic": "guns",
+   "core": false,
+   "a": "I support strict permit standards and broad gun-free zones.",
+   "b": "I support permits with training requirements.",
+   "axes": {
+    "guns_carry": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_guns_carry_1",
+   "topic": "guns",
+   "core": false,
+   "a": "I support permits with training requirements.",
+   "b": "I support leaving carry rules to each state.",
+   "axes": {
+    "guns_carry": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_guns_carry_2",
+   "topic": "guns",
+   "core": false,
+   "a": "I support leaving carry rules to each state.",
+   "b": "I support requiring states to honor other states' permits.",
+   "axes": {
+    "guns_carry": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_guns_carry_3",
+   "topic": "guns",
+   "core": false,
+   "a": "I support requiring states to honor other states' permits.",
+   "b": "I support nationwide carry without a permit.",
+   "axes": {
+    "guns_carry": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_guns_redflag_0",
+   "topic": "guns",
+   "core": false,
+   "a": "I support a national red-flag law.",
+   "b": "I support federal funding for state red-flag laws.",
+   "axes": {
+    "guns_redflag": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_guns_redflag_1",
+   "topic": "guns",
+   "core": false,
+   "a": "I support federal funding for state red-flag laws.",
+   "b": "I support leaving red-flag laws entirely to states.",
+   "axes": {
+    "guns_redflag": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_guns_redflag_2",
+   "topic": "guns",
+   "core": false,
+   "a": "I support leaving red-flag laws entirely to states.",
+   "b": "I oppose federal support for red-flag laws.",
+   "axes": {
+    "guns_redflag": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_guns_redflag_3",
+   "topic": "guns",
+   "core": false,
+   "a": "I oppose federal support for red-flag laws.",
+   "b": "I support blocking or repealing red-flag laws.",
+   "axes": {
+    "guns_redflag": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_energy_fossil_0",
+   "topic": "energy",
+   "core": false,
+   "a": "I support opening far more land and water to drilling and mining.",
+   "b": "I support faster permits and more production.",
+   "axes": {
+    "energy_fossil": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_energy_fossil_1",
+   "topic": "energy",
+   "core": false,
+   "a": "I support faster permits and more production.",
+   "b": "I support keeping production at current levels.",
+   "axes": {
+    "energy_fossil": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_energy_fossil_2",
+   "topic": "energy",
+   "core": false,
+   "a": "I support keeping production at current levels.",
+   "b": "I support ending new leases on public land.",
+   "axes": {
+    "energy_fossil": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_energy_fossil_3",
+   "topic": "energy",
+   "core": false,
+   "a": "I support ending new leases on public land.",
+   "b": "I support a set timeline to phase out fossil fuels.",
+   "axes": {
+    "energy_fossil": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_energy_clean_0",
+   "topic": "energy",
+   "core": false,
+   "a": "I support large new public investment in clean energy.",
+   "b": "I support keeping or extending current clean energy credits.",
+   "axes": {
+    "energy_clean": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_energy_clean_1",
+   "topic": "energy",
+   "core": false,
+   "a": "I support keeping or extending current clean energy credits.",
+   "b": "I support credits for some technologies only.",
+   "axes": {
+    "energy_clean": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_energy_clean_2",
+   "topic": "energy",
+   "core": false,
+   "a": "I support credits for some technologies only.",
+   "b": "I support phasing out clean energy credits.",
+   "axes": {
+    "energy_clean": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_energy_clean_3",
+   "topic": "energy",
+   "core": false,
+   "a": "I support phasing out clean energy credits.",
+   "b": "I support ending all clean energy subsidies now.",
+   "axes": {
+    "energy_clean": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_energy_emissions_0",
+   "topic": "energy",
+   "core": false,
+   "a": "I support removing federal authority to limit greenhouse gases.",
+   "b": "I support rolling back current emission rules.",
+   "axes": {
+    "energy_emissions": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_energy_emissions_1",
+   "topic": "energy",
+   "core": false,
+   "a": "I support rolling back current emission rules.",
+   "b": "I support keeping current emission rules.",
+   "axes": {
+    "energy_emissions": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_energy_emissions_2",
+   "topic": "energy",
+   "core": false,
+   "a": "I support keeping current emission rules.",
+   "b": "I support tighter rules on vehicles or power plants.",
+   "axes": {
+    "energy_emissions": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_energy_emissions_3",
+   "topic": "energy",
+   "core": false,
+   "a": "I support tighter rules on vehicles or power plants.",
+   "b": "I support binding national targets or a price on carbon.",
+   "axes": {
+    "energy_emissions": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_edu_choice_0",
+   "topic": "edu",
+   "core": false,
+   "a": "I oppose public funding for private or charter schools.",
+   "b": "I oppose vouchers but accept public charter schools.",
+   "axes": {
+    "edu_choice": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_edu_choice_1",
+   "topic": "edu",
+   "core": false,
+   "a": "I oppose vouchers but accept public charter schools.",
+   "b": "I support limited choice programs for low-income students.",
+   "axes": {
+    "edu_choice": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_edu_choice_2",
+   "topic": "edu",
+   "core": false,
+   "a": "I support limited choice programs for low-income students.",
+   "b": "I support broad voucher or tax-credit programs.",
+   "axes": {
+    "edu_choice": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_edu_choice_3",
+   "topic": "edu",
+   "core": false,
+   "a": "I support broad voucher or tax-credit programs.",
+   "b": "I support funding that follows every student to any school.",
+   "axes": {
+    "edu_choice": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_edu_federal_0",
+   "topic": "edu",
+   "core": false,
+   "a": "I support closing the federal Department of Education.",
+   "b": "I support shrinking the federal role and sending funds to states as grants.",
+   "axes": {
+    "edu_federal": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_edu_federal_1",
+   "topic": "edu",
+   "core": false,
+   "a": "I support shrinking the federal role and sending funds to states as grants.",
+   "b": "I support the current federal role.",
+   "axes": {
+    "edu_federal": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_edu_federal_2",
+   "topic": "edu",
+   "core": false,
+   "a": "I support the current federal role.",
+   "b": "I support more federal funding for schools.",
+   "axes": {
+    "edu_federal": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_edu_federal_3",
+   "topic": "edu",
+   "core": false,
+   "a": "I support more federal funding for schools.",
+   "b": "I support much more federal funding with national standards.",
+   "axes": {
+    "edu_federal": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_edu_college_0",
+   "topic": "edu",
+   "core": false,
+   "a": "I support broad debt cancellation and tuition-free public college.",
+   "b": "I support targeted forgiveness and larger grants.",
+   "axes": {
+    "edu_college": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_edu_college_1",
+   "topic": "edu",
+   "core": false,
+   "a": "I support targeted forgiveness and larger grants.",
+   "b": "I support income-based repayment as it exists.",
+   "axes": {
+    "edu_college": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_edu_college_2",
+   "topic": "edu",
+   "core": false,
+   "a": "I support income-based repayment as it exists.",
+   "b": "I oppose forgiveness and support limits on federal lending.",
+   "axes": {
+    "edu_college": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_edu_college_3",
+   "topic": "edu",
+   "core": false,
+   "a": "I oppose forgiveness and support limits on federal lending.",
+   "b": "I support ending federal forgiveness programs and reducing federal loans.",
+   "axes": {
+    "edu_college": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_edu_curriculum_0",
+   "topic": "edu",
+   "core": false,
+   "a": "I support laws restricting teaching on race and gender, and parent removal of books.",
+   "b": "I support parent review and opt-outs.",
+   "axes": {
+    "edu_curriculum": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_edu_curriculum_1",
+   "topic": "edu",
+   "core": false,
+   "a": "I support parent review and opt-outs.",
+   "b": "I support local school board control.",
+   "axes": {
+    "edu_curriculum": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_edu_curriculum_2",
+   "topic": "edu",
+   "core": false,
+   "a": "I support local school board control.",
+   "b": "I oppose state laws restricting topics or books.",
+   "axes": {
+    "edu_curriculum": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_edu_curriculum_3",
+   "topic": "edu",
+   "core": false,
+   "a": "I oppose state laws restricting topics or books.",
+   "b": "I support federal protection against curriculum and book restrictions.",
+   "axes": {
+    "edu_curriculum": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_foreign_defense_0",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support large cuts to the military budget.",
+   "b": "I support modest cuts to the military budget.",
+   "axes": {
+    "foreign_defense": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_foreign_defense_1",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support modest cuts to the military budget.",
+   "b": "I support keeping the military budget level.",
+   "axes": {
+    "foreign_defense": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_foreign_defense_2",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support keeping the military budget level.",
+   "b": "I support modest increases to the military budget.",
+   "axes": {
+    "foreign_defense": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_foreign_defense_3",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support modest increases to the military budget.",
+   "b": "I support large increases to the military budget.",
+   "axes": {
+    "foreign_defense": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_foreign_engagement_0",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support expanding alliances and commitments abroad.",
+   "b": "I support keeping current alliances such as NATO.",
+   "axes": {
+    "foreign_engagement": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_foreign_engagement_1",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support keeping current alliances such as NATO.",
+   "b": "I support alliances if allies pay more.",
+   "axes": {
+    "foreign_engagement": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_foreign_engagement_2",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support alliances if allies pay more.",
+   "b": "I support reducing troops and commitments abroad.",
+   "axes": {
+    "foreign_engagement": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_foreign_engagement_3",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support reducing troops and commitments abroad.",
+   "b": "I support leaving major alliances.",
+   "axes": {
+    "foreign_engagement": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_foreign_ukraine_0",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support more military aid until Russia withdraws.",
+   "b": "I support continuing aid at current levels.",
+   "axes": {
+    "foreign_ukraine": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_foreign_ukraine_1",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support continuing aid at current levels.",
+   "b": "I support aid tied to conditions or negotiations.",
+   "axes": {
+    "foreign_ukraine": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_foreign_ukraine_2",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support aid tied to conditions or negotiations.",
+   "b": "I support reducing aid and pressing for a settlement.",
+   "axes": {
+    "foreign_ukraine": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_foreign_ukraine_3",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support reducing aid and pressing for a settlement.",
+   "b": "I support ending aid to Ukraine.",
+   "axes": {
+    "foreign_ukraine": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_foreign_israel_0",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support ending military aid to Israel.",
+   "b": "I support conditions on military aid to Israel.",
+   "axes": {
+    "foreign_israel": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_foreign_israel_1",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support conditions on military aid to Israel.",
+   "b": "I support aid alongside pressure for a two-state outcome.",
+   "axes": {
+    "foreign_israel": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_foreign_israel_2",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support aid alongside pressure for a two-state outcome.",
+   "b": "I support aid without conditions.",
+   "axes": {
+    "foreign_israel": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_foreign_israel_3",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support aid without conditions.",
+   "b": "I support increased aid and oppose pressure on Israeli policy.",
+   "axes": {
+    "foreign_israel": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_foreign_china_0",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support closer economic ties and cooperation with China.",
+   "b": "I support keeping trade with limits on sensitive technology.",
+   "axes": {
+    "foreign_china": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_foreign_china_1",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support keeping trade with limits on sensitive technology.",
+   "b": "I support targeted tariffs and export controls.",
+   "axes": {
+    "foreign_china": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_foreign_china_2",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support targeted tariffs and export controls.",
+   "b": "I support broad tariffs and investment limits.",
+   "axes": {
+    "foreign_china": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_foreign_china_3",
+   "topic": "foreign",
+   "core": false,
+   "a": "I support broad tariffs and investment limits.",
+   "b": "I support separating the two economies as far as possible.",
+   "axes": {
+    "foreign_china": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_justice_policing_0",
+   "topic": "justice",
+   "core": false,
+   "a": "I support much more police funding and fewer limits on police.",
+   "b": "I support more police funding.",
+   "axes": {
+    "justice_policing": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_justice_policing_1",
+   "topic": "justice",
+   "core": false,
+   "a": "I support more police funding.",
+   "b": "I support current funding with some new oversight.",
+   "axes": {
+    "justice_policing": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_justice_policing_2",
+   "topic": "justice",
+   "core": false,
+   "a": "I support current funding with some new oversight.",
+   "b": "I support stronger accountability rules, such as limits on legal immunity.",
+   "axes": {
+    "justice_policing": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_justice_policing_3",
+   "topic": "justice",
+   "core": false,
+   "a": "I support stronger accountability rules, such as limits on legal immunity.",
+   "b": "I support moving funds from police to other services.",
+   "axes": {
+    "justice_policing": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_justice_sentencing_0",
+   "topic": "justice",
+   "core": false,
+   "a": "I support ending mandatory minimums and broad sentence reductions.",
+   "b": "I support shorter sentences for nonviolent offenses.",
+   "axes": {
+    "justice_sentencing": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_justice_sentencing_1",
+   "topic": "justice",
+   "core": false,
+   "a": "I support shorter sentences for nonviolent offenses.",
+   "b": "I support current sentencing law.",
+   "axes": {
+    "justice_sentencing": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_justice_sentencing_2",
+   "topic": "justice",
+   "core": false,
+   "a": "I support current sentencing law.",
+   "b": "I support longer sentences for violent or repeat offenses.",
+   "axes": {
+    "justice_sentencing": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_justice_sentencing_3",
+   "topic": "justice",
+   "core": false,
+   "a": "I support longer sentences for violent or repeat offenses.",
+   "b": "I support new mandatory minimums and longer sentences broadly.",
+   "axes": {
+    "justice_sentencing": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_justice_drugs_0",
+   "topic": "justice",
+   "core": false,
+   "a": "I support stricter enforcement of all federal drug laws.",
+   "b": "I oppose federal marijuana legalization.",
+   "axes": {
+    "justice_drugs": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_justice_drugs_1",
+   "topic": "justice",
+   "core": false,
+   "a": "I oppose federal marijuana legalization.",
+   "b": "I support leaving marijuana to states or easing its federal classification.",
+   "axes": {
+    "justice_drugs": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_justice_drugs_2",
+   "topic": "justice",
+   "core": false,
+   "a": "I support leaving marijuana to states or easing its federal classification.",
+   "b": "I support federal marijuana legalization.",
+   "axes": {
+    "justice_drugs": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_justice_drugs_3",
+   "topic": "justice",
+   "core": false,
+   "a": "I support federal marijuana legalization.",
+   "b": "I support legal marijuana and removing criminal penalties for drug possession.",
+   "axes": {
+    "justice_drugs": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_justice_death_0",
+   "topic": "justice",
+   "core": false,
+   "a": "I support abolishing the death penalty.",
+   "b": "I support a pause on federal executions.",
+   "axes": {
+    "justice_death": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_justice_death_1",
+   "topic": "justice",
+   "core": false,
+   "a": "I support a pause on federal executions.",
+   "b": "I support keeping it for the most serious crimes.",
+   "axes": {
+    "justice_death": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_justice_death_2",
+   "topic": "justice",
+   "core": false,
+   "a": "I support keeping it for the most serious crimes.",
+   "b": "I support resuming and speeding up federal executions.",
+   "axes": {
+    "justice_death": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_justice_death_3",
+   "topic": "justice",
+   "core": false,
+   "a": "I support resuming and speeding up federal executions.",
+   "b": "I support extending it to more crimes.",
+   "axes": {
+    "justice_death": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_rights_trans_0",
+   "topic": "rights",
+   "core": false,
+   "a": "I support federal protection for gender identity in sports, facilities and medical care.",
+   "b": "I support protections with case-by-case rules for sports.",
+   "axes": {
+    "rights_trans": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_rights_trans_1",
+   "topic": "rights",
+   "core": false,
+   "a": "I support protections with case-by-case rules for sports.",
+   "b": "I support leaving these questions to states or local bodies.",
+   "axes": {
+    "rights_trans": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_rights_trans_2",
+   "topic": "rights",
+   "core": false,
+   "a": "I support leaving these questions to states or local bodies.",
+   "b": "I support sex-at-birth rules for school sports.",
+   "axes": {
+    "rights_trans": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_rights_trans_3",
+   "topic": "rights",
+   "core": false,
+   "a": "I support sex-at-birth rules for school sports.",
+   "b": "I support sex-at-birth rules for sports and facilities, and limits on youth medical transition.",
+   "axes": {
+    "rights_trans": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_rights_discrimination_0",
+   "topic": "rights",
+   "core": false,
+   "a": "I support broad religious exemptions from anti-discrimination law.",
+   "b": "I support exemptions for religious organizations and small businesses.",
+   "axes": {
+    "rights_discrimination": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_rights_discrimination_1",
+   "topic": "rights",
+   "core": false,
+   "a": "I support exemptions for religious organizations and small businesses.",
+   "b": "I support current law.",
+   "axes": {
+    "rights_discrimination": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_rights_discrimination_2",
+   "topic": "rights",
+   "core": false,
+   "a": "I support current law.",
+   "b": "I support a federal LGBTQ anti-discrimination law with narrow exemptions.",
+   "axes": {
+    "rights_discrimination": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_rights_discrimination_3",
+   "topic": "rights",
+   "core": false,
+   "a": "I support a federal LGBTQ anti-discrimination law with narrow exemptions.",
+   "b": "I support a federal LGBTQ anti-discrimination law without religious exemptions.",
+   "axes": {
+    "rights_discrimination": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_rights_dei_0",
+   "topic": "rights",
+   "core": false,
+   "a": "I support banning race-conscious and diversity programs in government and funded institutions.",
+   "b": "I support ending them in federal agencies.",
+   "axes": {
+    "rights_dei": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_rights_dei_1",
+   "topic": "rights",
+   "core": false,
+   "a": "I support ending them in federal agencies.",
+   "b": "I support programs based on income, not race.",
+   "axes": {
+    "rights_dei": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_rights_dei_2",
+   "topic": "rights",
+   "core": false,
+   "a": "I support programs based on income, not race.",
+   "b": "I support keeping current diversity programs.",
+   "axes": {
+    "rights_dei": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_rights_dei_3",
+   "topic": "rights",
+   "core": false,
+   "a": "I support keeping current diversity programs.",
+   "b": "I support expanding race-conscious programs.",
+   "axes": {
+    "rights_dei": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_gov_voting_0",
+   "topic": "gov",
+   "core": false,
+   "a": "I support automatic registration and national mail and early voting standards.",
+   "b": "I support expanding early or mail voting.",
+   "axes": {
+    "gov_voting": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_gov_voting_1",
+   "topic": "gov",
+   "core": false,
+   "a": "I support expanding early or mail voting.",
+   "b": "I support leaving rules to states.",
+   "axes": {
+    "gov_voting": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_gov_voting_2",
+   "topic": "gov",
+   "core": false,
+   "a": "I support leaving rules to states.",
+   "b": "I support photo ID requirements.",
+   "axes": {
+    "gov_voting": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_gov_voting_3",
+   "topic": "gov",
+   "core": false,
+   "a": "I support photo ID requirements.",
+   "b": "I support proof of citizenship to register and tight limits on mail voting.",
+   "axes": {
+    "gov_voting": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_gov_money_0",
+   "topic": "gov",
+   "core": false,
+   "a": "I support removing limits on political contributions.",
+   "b": "I oppose new limits or disclosure rules.",
+   "axes": {
+    "gov_money": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_gov_money_1",
+   "topic": "gov",
+   "core": false,
+   "a": "I oppose new limits or disclosure rules.",
+   "b": "I support current law.",
+   "axes": {
+    "gov_money": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_gov_money_2",
+   "topic": "gov",
+   "core": false,
+   "a": "I support current law.",
+   "b": "I support required disclosure of large donors.",
+   "axes": {
+    "gov_money": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_gov_money_3",
+   "topic": "gov",
+   "core": false,
+   "a": "I support required disclosure of large donors.",
+   "b": "I support a constitutional amendment to limit political spending.",
+   "axes": {
+    "gov_money": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_gov_executive_0",
+   "topic": "gov",
+   "core": false,
+   "a": "I support presidential power to dismiss officials and redirect spending at will.",
+   "b": "I support more presidential control over agencies.",
+   "axes": {
+    "gov_executive": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_gov_executive_1",
+   "topic": "gov",
+   "core": false,
+   "a": "I support more presidential control over agencies.",
+   "b": "I support the current balance.",
+   "axes": {
+    "gov_executive": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_gov_executive_2",
+   "topic": "gov",
+   "core": false,
+   "a": "I support the current balance.",
+   "b": "I support new limits on emergency powers or dismissals.",
+   "axes": {
+    "gov_executive": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_gov_executive_3",
+   "topic": "gov",
+   "core": false,
+   "a": "I support new limits on emergency powers or dismissals.",
+   "b": "I support strong new limits on presidential power and independent agencies.",
+   "axes": {
+    "gov_executive": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_gov_filibuster_0",
+   "topic": "gov",
+   "core": false,
+   "a": "I support ending the filibuster.",
+   "b": "I support exceptions for certain bills.",
+   "axes": {
+    "gov_filibuster": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_gov_filibuster_1",
+   "topic": "gov",
+   "core": false,
+   "a": "I support exceptions for certain bills.",
+   "b": "I support requiring senators to hold the floor to block a bill.",
+   "axes": {
+    "gov_filibuster": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_gov_filibuster_2",
+   "topic": "gov",
+   "core": false,
+   "a": "I support requiring senators to hold the floor to block a bill.",
+   "b": "I support keeping it as is.",
+   "axes": {
+    "gov_filibuster": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_gov_filibuster_3",
+   "topic": "gov",
+   "core": false,
+   "a": "I support keeping it as is.",
+   "b": "I support writing the 60-vote rule into law.",
+   "axes": {
+    "gov_filibuster": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_gov_courts_0",
+   "topic": "gov",
+   "core": false,
+   "a": "I oppose any change to the Court.",
+   "b": "I oppose structural change but accept a voluntary ethics code.",
+   "axes": {
+    "gov_courts": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_gov_courts_1",
+   "topic": "gov",
+   "core": false,
+   "a": "I oppose structural change but accept a voluntary ethics code.",
+   "b": "I support a binding ethics code only.",
+   "axes": {
+    "gov_courts": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_gov_courts_2",
+   "topic": "gov",
+   "core": false,
+   "a": "I support a binding ethics code only.",
+   "b": "I support term limits for justices.",
+   "axes": {
+    "gov_courts": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_gov_courts_3",
+   "topic": "gov",
+   "core": false,
+   "a": "I support term limits for justices.",
+   "b": "I support adding seats to the Court.",
+   "axes": {
+    "gov_courts": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_tech_ai_0",
+   "topic": "tech",
+   "core": false,
+   "a": "I support licensing or pre-release testing of advanced AI.",
+   "b": "I support binding safety and transparency rules.",
+   "axes": {
+    "tech_ai": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_tech_ai_1",
+   "topic": "tech",
+   "core": false,
+   "a": "I support binding safety and transparency rules.",
+   "b": "I support voluntary standards.",
+   "axes": {
+    "tech_ai": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_tech_ai_2",
+   "topic": "tech",
+   "core": false,
+   "a": "I support voluntary standards.",
+   "b": "I oppose new federal AI rules.",
+   "axes": {
+    "tech_ai": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_tech_ai_3",
+   "topic": "tech",
+   "core": false,
+   "a": "I oppose new federal AI rules.",
+   "b": "I support blocking states from regulating AI.",
+   "axes": {
+    "tech_ai": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_tech_antitrust_0",
+   "topic": "tech",
+   "core": false,
+   "a": "I oppose antitrust action against tech companies.",
+   "b": "I support enforcing current law case by case.",
+   "axes": {
+    "tech_antitrust": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_tech_antitrust_1",
+   "topic": "tech",
+   "core": false,
+   "a": "I support enforcing current law case by case.",
+   "b": "I support closer review of mergers.",
+   "axes": {
+    "tech_antitrust": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_tech_antitrust_2",
+   "topic": "tech",
+   "core": false,
+   "a": "I support closer review of mergers.",
+   "b": "I support new laws limiting how platforms favor their own products.",
+   "axes": {
+    "tech_antitrust": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_tech_antitrust_3",
+   "topic": "tech",
+   "core": false,
+   "a": "I support new laws limiting how platforms favor their own products.",
+   "b": "I support breaking up the largest tech companies.",
+   "axes": {
+    "tech_antitrust": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_tech_privacy_0",
+   "topic": "tech",
+   "core": false,
+   "a": "I support expanding surveillance powers.",
+   "b": "I support renewing current surveillance powers unchanged.",
+   "axes": {
+    "tech_privacy": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_tech_privacy_1",
+   "topic": "tech",
+   "core": false,
+   "a": "I support renewing current surveillance powers unchanged.",
+   "b": "I support renewal with added oversight.",
+   "axes": {
+    "tech_privacy": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_tech_privacy_2",
+   "topic": "tech",
+   "core": false,
+   "a": "I support renewal with added oversight.",
+   "b": "I support requiring warrants to search Americans' data.",
+   "axes": {
+    "tech_privacy": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_tech_privacy_3",
+   "topic": "tech",
+   "core": false,
+   "a": "I support requiring warrants to search Americans' data.",
+   "b": "I support ending bulk collection and a strict national privacy law.",
+   "axes": {
+    "tech_privacy": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_tech_speech_0",
+   "topic": "tech",
+   "core": false,
+   "a": "I support making platforms legally liable for harmful content.",
+   "b": "I support required moderation standards for the largest platforms.",
+   "axes": {
+    "tech_speech": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_tech_speech_1",
+   "topic": "tech",
+   "core": false,
+   "a": "I support required moderation standards for the largest platforms.",
+   "b": "I support leaving moderation to platforms.",
+   "axes": {
+    "tech_speech": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_tech_speech_2",
+   "topic": "tech",
+   "core": false,
+   "a": "I support leaving moderation to platforms.",
+   "b": "I support limits on platforms removing lawful speech.",
+   "axes": {
+    "tech_speech": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_tech_speech_3",
+   "topic": "tech",
+   "core": false,
+   "a": "I support limits on platforms removing lawful speech.",
+   "b": "I support treating platforms as carriers that must host all lawful speech.",
+   "axes": {
+    "tech_speech": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_safety_retirement_0",
+   "topic": "safety",
+   "core": false,
+   "a": "I support higher payroll taxes on high earners to expand benefits.",
+   "b": "I support higher taxes to keep current benefits.",
+   "axes": {
+    "safety_retirement": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_safety_retirement_1",
+   "topic": "safety",
+   "core": false,
+   "a": "I support higher taxes to keep current benefits.",
+   "b": "I support no changes to taxes or benefits.",
+   "axes": {
+    "safety_retirement": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_safety_retirement_2",
+   "topic": "safety",
+   "core": false,
+   "a": "I support no changes to taxes or benefits.",
+   "b": "I support raising the retirement age or slowing benefit growth for future retirees.",
+   "axes": {
+    "safety_retirement": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_safety_retirement_3",
+   "topic": "safety",
+   "core": false,
+   "a": "I support raising the retirement age or slowing benefit growth for future retirees.",
+   "b": "I support private accounts or major restructuring.",
+   "axes": {
+    "safety_retirement": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_safety_work_0",
+   "topic": "safety",
+   "core": false,
+   "a": "I support removing work requirements and increasing benefits.",
+   "b": "I support easing current work requirements.",
+   "axes": {
+    "safety_work": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_safety_work_1",
+   "topic": "safety",
+   "core": false,
+   "a": "I support easing current work requirements.",
+   "b": "I support current rules.",
+   "axes": {
+    "safety_work": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_safety_work_2",
+   "topic": "safety",
+   "core": false,
+   "a": "I support current rules.",
+   "b": "I support adding work requirements to more programs.",
+   "axes": {
+    "safety_work": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_safety_work_3",
+   "topic": "safety",
+   "core": false,
+   "a": "I support adding work requirements to more programs.",
+   "b": "I support strict work requirements and time limits across aid programs.",
+   "axes": {
+    "safety_work": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_safety_housing_0",
+   "topic": "safety",
+   "core": false,
+   "a": "I support cutting federal housing programs and relying on private building.",
+   "b": "I support incentives for looser local building rules, with no new spending.",
+   "axes": {
+    "safety_housing": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_safety_housing_1",
+   "topic": "safety",
+   "core": false,
+   "a": "I support incentives for looser local building rules, with no new spending.",
+   "b": "I support both looser rules and current funding.",
+   "axes": {
+    "safety_housing": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_safety_housing_2",
+   "topic": "safety",
+   "core": false,
+   "a": "I support both looser rules and current funding.",
+   "b": "I support more funding for rent help and affordable housing.",
+   "axes": {
+    "safety_housing": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_safety_housing_3",
+   "topic": "safety",
+   "core": false,
+   "a": "I support more funding for rent help and affordable housing.",
+   "b": "I support large public housing investment or national limits on rent increases.",
+   "axes": {
+    "safety_housing": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "id": "far_safety_family_0",
+   "topic": "safety",
+   "core": false,
+   "a": "I support monthly child payments to all families and federal paid leave.",
+   "b": "I support a larger child tax credit that includes non-earning families.",
+   "axes": {
+    "safety_family": 1
+   },
+   "span": [
+    -1.0,
+    -0.5
+   ]
+  },
+  {
+   "id": "far_safety_family_1",
+   "topic": "safety",
+   "core": false,
+   "a": "I support a larger child tax credit that includes non-earning families.",
+   "b": "I support the current child tax credit.",
+   "axes": {
+    "safety_family": 1
+   },
+   "span": [
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "id": "far_safety_family_2",
+   "topic": "safety",
+   "core": false,
+   "a": "I support the current child tax credit.",
+   "b": "I support credits only for working taxpayers and employer incentives for leave.",
+   "axes": {
+    "safety_family": 1
+   },
+   "span": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "id": "far_safety_family_3",
+   "topic": "safety",
+   "core": false,
+   "a": "I support credits only for working taxpayers and employer incentives for leave.",
+   "b": "I oppose expanding family credits or creating paid leave.",
+   "axes": {
+    "safety_family": 1
+   },
+   "span": [
+    0.5,
+    1.0
+   ]
   }
  ]
 }

@@ -12,6 +12,7 @@ export type Candidate = {
   id: number; name: string; party: string | null; party_name: string; incumbent: boolean;
   photo: string | null; website: string | null; raised: number | null;
   ballots?: string[];
+  withdrew?: boolean;
   age?: number | null;
   money?: MoneySummary | null;
   reached?: { stage: string; party: string | null; votes: number | null; share: number | null; outcome: string | null } | null;

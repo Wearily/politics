@@ -73,3 +73,22 @@ saved page.
 
 The person ids (50 Rogers, 343 Stevens, 342 El-Sayed) are those of the local
 database the trial ran on.
+
+## Second pass, same day
+
+- **More of Rogers's votes.** The other 117 closely divided 2013-14 bills he
+  voted on were labelled the same way (90 labels agreed, 4 did not, one of
+  them on opposite sides and so not used). He now has 6 positions from his
+  record.
+- **Everyone who voted on the 213 labelled bills is scored**, not only the
+  Michigan candidates: 58 candidates across the 2026 races now have trial
+  positions. Every race they are in is marked as a trial run on the site.
+- **El-Sayed and McMorrow** have positions taken from the "Political
+  positions" section of their Wikipedia articles (`pages/*_wiki.txt`). These
+  are sentences about the candidate, not the candidate's own words, so they
+  are marked `reported` and count for three quarters as much. Only the
+  plainly stated ones are strong enough to give a position: 5 for El-Sayed,
+  2 for McMorrow.
+- **A match now shows a percentage when three or more issues are in common**,
+  with the number of issues beside it. Before, a candidate needed positions on
+  a quarter of all 51 scales, which hid everyone but Stevens.

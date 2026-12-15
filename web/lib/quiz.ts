@@ -7,12 +7,16 @@ export type Axis = { id: string; topic: string; name: string; a: string; b: stri
 export type Question = {
   id: string; topic: string; core: boolean; a: string; b: string;
   axes: Record<string, number>;   // 1: statement a sits at the axis's pole a; -1: at pole b
+  span?: [number, number];        // a "how far" question: where its two statements sit on the axis
 };
 export type Bank = { version: number; topics: Topic[]; axes: Axis[]; questions: Question[] };
 
 export const PRIOR_VARIANCE = 2.0;
 const NOISE_SHARP = 0.25;
 const NOISE_BROAD = 0.35;
+const NOISE_NARROW = 0.12;
+const NARROW_READY = 0.45;
+const NARROW_REACH = 0.2;
 const ASSUMED_LINK = 0.3;
 export const IMPORTANT = 3.0;
 export const NORMAL = 1.0;
@@ -84,7 +88,7 @@ function gain(profile: Profile, question: Question, h: number[]): [number[], num
   });
   let variance = 0;
   for (let i = 0; i < h.length; i++) if (h[i]) variance += h[i] * covH[i];
-  return [covH, variance + (question.core ? NOISE_BROAD : NOISE_SHARP)];
+  return [covH, variance + (question.core ? NOISE_BROAD : question.span ? NOISE_NARROW : NOISE_SHARP)];
 }
 
 export function recordAnswer(profile: Profile, question: Question, answer: Answer): void {
@@ -98,7 +102,8 @@ export function recordAnswer(profile: Profile, question: Question, answer: Answe
   const [covH, readingVariance] = gain(profile, question, h);
   let expected = 0;
   for (let i = 0; i < h.length; i++) if (h[i]) expected += h[i] * profile.mean[i];
-  const surprise = ANSWERS[answer] - expected;
+  const [low, high] = question.span ?? [-1, 1];
+  const surprise = (low + high) / 2 + (ANSWERS[answer] * (high - low)) / 2 - expected;
   const n = profile.order.length;
   for (let i = 0; i < n; i++) {
     const k = covH[i] / readingVariance;
@@ -126,6 +131,14 @@ function score(profile: Profile, question: Question, topicOf: Map<string, string
   return total;
 }
 
+// A "how far" question waits until the person's general position on its axis
+// is known and lies near the two positions it compares.
+function readyToNarrow(profile: Profile, question: Question): boolean {
+  const estimate = axisEstimate(profile, Object.keys(question.axes)[0]);
+  const [low, high] = question.span!;
+  return estimate.variance <= NARROW_READY && low - NARROW_REACH <= estimate.mean && estimate.mean <= high + NARROW_REACH;
+}
+
 export function coreQuestions(bank: Bank): Question[] {
   return bank.questions.filter((question) => question.core);
 }
@@ -140,8 +153,9 @@ export function nextQuestion(profile: Profile, bank: Bank, minimumScore = 0.02,
   for (const question of bank.questions) {
     if (question.core || asked.has(question.id)) continue;
     if (Object.keys(question.axes).every((axisId) => profile.ignored.has(axisId))) continue;
+    if (question.span && !readyToNarrow(profile, question)) continue;
     const value = score(profile, question, topicOf, spread);
-    if (value > bestScore) { best = question; bestScore = value; }
+    if (best === null || value > bestScore + 1e-9) { best = question; bestScore = value; }
   }
   return best !== null && bestScore >= minimumScore ? best : null;
 }

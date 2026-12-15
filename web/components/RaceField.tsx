@@ -25,11 +25,13 @@ function groupsFor(candidates: Candidate[], byParty: boolean): Group[] {
   const contests = [...new Set(candidates.flatMap((person) => person.ballots ?? []))];
   if (contests.length > 0) {
     contests.sort((x, y) => STAGES.indexOf(x.split(":")[0]) - STAGES.indexOf(y.split(":")[0]) || x.localeCompare(y));
-    return [EVERYONE, ...contests.map((contest) => {
+    const dropped: Group[] = candidates.some((person) => person.withdrew)
+      ? [{ id: "dropped", label: "Dropped out", has: (person: Candidate) => Boolean(person.withdrew) }] : [];
+    return [EVERYONE, ...dropped, ...contests.map((contest) => {
       const [stage, party] = contest.split(":");
       const words = `${PARTY[party] ?? `${party} `}${STAGE_LABEL[stage]}`;
       return { id: contest, label: words.charAt(0).toUpperCase() + words.slice(1), has: (person: Candidate) => (person.ballots ?? []).includes(contest) };
-    })];
+    })].sort((x, y) => Number(x.id === "dropped") - Number(y.id === "dropped"));
   }
   if (!byParty) return [];
   const of = (parties: string[]) => (person: Candidate) => parties.includes(person.party ?? "");
@@ -94,6 +96,7 @@ const STAGE: Record<string, string> = { primary: "primary", primary_runoff: "pri
 // How the race ended for this person, from the last contest they were in.
 function fate(person: Candidate): string | null {
   const reached = person.reached;
+  if (person.withdrew) return reached ? `Dropped out, stayed on the ${STAGE[reached.stage]} ballot` : "Dropped out";
   if (!reached) return null;
   const share = reached.share === null ? "" : `, ${(reached.share * 100).toFixed(1)}%`;
   if (reached.outcome === "won") return `Won${share}`;

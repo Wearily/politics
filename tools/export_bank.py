@@ -30,12 +30,15 @@ def bank_json() -> dict:
                  for t in axis_data["topics"] for a in t["axes"]],
         "questions": [{"id": q["id"], "topic": q["topic"], "core": bool(q.get("core")),
                        "a": q["a"], "b": q["b"], "axes": q["axes"]}
-                      for q in question_data["questions"]],
+                      for q in question_data["questions"]]
+                     + [{"id": q.id, "topic": q.topic, "core": False, "a": q.a, "b": q.b,
+                         "axes": dict(q.loadings), "span": list(q.span)}
+                        for q in bank_module.load().questions.values() if q.narrows],
     }
 
 
 def example() -> dict:
-    """A fixed run through the quiz: every core question, then fifteen chosen
+    """A fixed run through the quiz: every core question, then up to seventy chosen
     by the engine. The browser code must pick the same questions and reach the
     same numbers."""
     bank = bank_module.load()
@@ -48,8 +51,10 @@ def example() -> dict:
         quiz.record_answer(profile, question, answer)
         answers.append([question.id, answer])
     profile.importance = importance
-    for i in range(15):
+    for i in range(70):                 # far enough to reach the "how far" questions
         question = quiz.next_question(profile, bank)
+        if question is None:
+            break
         answer = cycle[(i * 2 + 1) % len(cycle)]
         quiz.record_answer(profile, question, answer)
         answers.append([question.id, answer])

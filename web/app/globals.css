@@ -254,3 +254,18 @@ details[open] .votetitle { display: block; }
 .trend .line-b { fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-dasharray: 4 2.5; }
 .trend .dot-a { fill: var(--ink); opacity: 0.35; }
 .trend .dot-b { fill: var(--paper); stroke: var(--ink); stroke-width: 0.6; opacity: 0.6; }
+
+/* The site name is always a way home. */
+a.wordmark { display: inline-block; padding: 0.35rem 0; color: inherit; }
+.page > a.wordmark:first-child { margin-bottom: 0.75rem; }
+
+/* Belief map */
+.beliefmap { margin-top: 2rem; }
+.beliefmap svg { display: block; width: 100%; max-width: 26rem; margin: 0.75rem auto; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+.beliefmap circle.far { fill: #b9b4a8; }
+.beliefmap circle.near { fill: #55524b; }
+.beliefmap circle.you { fill: var(--accent); stroke: #fff; stroke-width: 2; }
+.beliefmap text { font: 600 11px var(--sans); fill: #55524b; }
+.beliefmap text.youlabel { fill: var(--accent); font-size: 12px; }
+.beliefmap .nearest { margin: 0.5rem 0 0.75rem 1.25rem; padding: 0; }
+.beliefmap .nearest li { margin: 0.3rem 0; }

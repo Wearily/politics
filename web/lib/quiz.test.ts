@@ -66,3 +66,14 @@ test("the race quiz asks about what separates the candidates", () => {
   for (const [axisId, want] of Object.entries<number>(example.spread)) close(spread[axisId], want, `spread ${axisId}`);
   assert.equal(nextQuestion(profile, bank, 0.02, spread)?.id ?? null, example.race_question);
 });
+
+test("the belief map keeps people the right distance apart", async () => {
+  const { gap, gaps, layout } = await import("./map.ts");
+  assert.equal(gap({ a: 1, b: 0 }, { a: 0, b: 0 }), null);                 // too few shared axes to compare
+  const people = [{ a: -1, b: -1, c: -1 }, { a: 0, b: 0, c: 0 }, { a: 1, b: 1, c: 1 }, { a: -1, b: 1, c: 0 }];
+  const distance = gaps(people);
+  const points = layout(distance);
+  const flat = (i: number, j: number) => Math.hypot(points[i][0] - points[j][0], points[i][1] - points[j][1]);
+  assert.ok(Math.abs(flat(0, 2) - 2) < 0.05 && Math.abs(flat(0, 1) - 1) < 0.1);    // the far pair stays far, the near pair near
+  assert.ok(flat(3, 1) > 0.3);                                                    // the fourth is off that line
+});

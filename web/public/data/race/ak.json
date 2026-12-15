@@ -875,7 +875,7 @@
    }
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 88,
@@ -905,6 +905,7 @@
     "primary:",
     "general:"
    ],
+   "withdrew": false,
    "age": 53,
    "money": {
     "as_of": "2026-11-23",
@@ -937,7 +938,50 @@
     "to": null
    },
    "votes_on_record": 4426,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.492,
+      0.83
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.257
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.332
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.734
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.654,
+      0.433
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.502
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
@@ -949,6 +993,7 @@
     "primary:",
     "general:"
    ],
+   "withdrew": false,
    "age": 62,
    "money": {
     "as_of": "2026-11-23",
@@ -979,6 +1024,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -994,6 +1040,42 @@
     },
     "large_in_state_share": 0.79
    }
+  },
+  {
+   "id": 85,
+   "name": "Ann Diener",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 86,
+   "name": "Christopher Miklos",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
   }
  ]
 }

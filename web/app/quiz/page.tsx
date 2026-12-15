@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { IMPORTANT, axisEstimate, coreQuestions, nextQuestion, replay } from "../../lib/quiz";
 import type { Answer, Bank, Question } from "../../lib/quiz";
@@ -74,8 +75,22 @@ export default function QuizPage() {
 
   // In a race quiz, the race page is where you land once the questions run out.
   if (race && !inCore && saved.importanceDone && !question) {
-    window.location.replace(at(`/race/${race.id}/`));
-    return <main className="page" aria-busy="true" />;
+    if (raceAsked > 0) {
+      window.location.replace(at(`/race/${race.id}/`));
+      return <main className="page" aria-busy="true" />;
+    }
+    // Nothing was asked: say so, instead of bouncing straight back to the race.
+    return (
+      <main className="page">
+      <Link className="wordmark" href="/">Politics</Link>
+        <h1 className="h">Nothing more to ask for this race</h1>
+        <p className="soft">You have already answered every question that separates these candidates, or too little is on file for them yet.</p>
+        <div className="actions">
+          <a className="primary" href={at(`/race/${race.id}/`)}>Back to the race</a>
+          <a className="secondary" href={at("/quiz/")}>Go deeper on everything</a>
+        </div>
+      </main>
+    );
   }
 
   const answer = (question: Question, value: Answer) =>
@@ -104,6 +119,7 @@ export default function QuizPage() {
   if (!saved.importanceDone) {
     return (
       <main className="page">
+      <Link className="wordmark" href="/">Politics</Link>
         <h1 className="h">What matters most to you?</h1>
         <p className="soft">Pick any that do. They count for more when you are compared with candidates.</p>
         <div className="chips">
@@ -167,6 +183,7 @@ function QuestionScreen(props: {
 
   return (
     <main className="page">
+      <Link className="wordmark" href="/">Politics</Link>
       <div className="bar">
         <div className="track" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(props.progress * 100)}>
           <i style={{ width: `${props.progress * 100}%` }} />

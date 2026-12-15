@@ -153,8 +153,8 @@ def test_topics_the_person_cares_about_count_for_more():
     assert run({"econ": IMPORTANT}) > run({}) > run({"guns": IMPORTANT})
 
 
-def test_low_coverage_is_labelled_and_very_low_coverage_shows_no_number():
-    profile = answered(q_econ_trade="strong_a")
+def test_low_coverage_is_labelled_and_too_few_shared_issues_shows_no_number():
+    profile = answered(q_econ_core="a", q_econ_trade="strong_a", q_guns_carry="b", q_health_coverage="a")
     one_axis = {"econ_trade": {"stated": (-1.0, 0.8)}}
     half = {axis: {"stated": (0.0, 0.8)} for i, axis in enumerate(BANK.axes) if i % 3 == 0} | one_axis
     result = match(profile, one_axis, BANK)

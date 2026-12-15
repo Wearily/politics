@@ -5,7 +5,8 @@ import type { Bank, Profile } from "./quiz.ts";
 
 const RECORD_MIN_CONFIDENCE = 0.5;   // below this the stated position is used instead
 const LIMITED_COVERAGE = 0.5;        // below this the match is labelled "limited information"
-const NO_SCORE_COVERAGE = 0.25;      // below this no percentage is shown
+const MIN_COMPARED = 3;               // with fewer issues in common than this, no percentage is shown
+const ONE_SIDED = 0.15;              // race-quiz weight of an axis only one candidate has a position on      // below this no percentage is shown
 
 // One candidate: axis id -> [value, confidence] for what they did and what they say.
 export type AxisData = { record?: [number, number]; stated?: [number, number] };
@@ -59,7 +60,7 @@ export function match(profile: Profile, candidate: Positions, bank: Bank): Match
   }
 
   const coverage = possible ? covered / possible : 0;
-  const score = weightTotal && coverage >= NO_SCORE_COVERAGE ? weightedScore / weightTotal : null;
+  const score = weightTotal && used.record + used.stated >= MIN_COMPARED ? weightedScore / weightTotal : null;
   return { score, coverage, limited: coverage < LIMITED_COVERAGE, topics, usedRecord: used.record, usedStated: used.stated };
 }
 
@@ -68,7 +69,8 @@ export function candidateSpread(candidates: Positions[], bank: Bank): Record<str
   const spread: Record<string, number> = {};
   for (const axis of bank.axes) {
     const values = candidates.map((c) => effectivePosition(c[axis.id])).filter((p) => p !== null).map((p) => p.value);
-    if (values.length < 2) { spread[axis.id] = 0; continue; }
+    // With one candidate on file an answer still moves that match, so the axis is worth a little.
+    if (values.length < 2) { spread[axis.id] = values.length ? ONE_SIDED : 0; continue; }
     const mean = values.reduce((a, b) => a + b, 0) / values.length;
     spread[axis.id] = Math.sqrt(values.reduce((a, b) => a + (b - mean) ** 2, 0) / values.length);
   }

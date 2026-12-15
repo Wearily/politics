@@ -1173,7 +1173,7 @@
    }
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 360,
@@ -1198,6 +1198,7 @@
     "primary:DEM",
     "general:"
    ],
+   "withdrew": false,
    "age": 47,
    "money": {
     "as_of": "2026-11-23",
@@ -1237,6 +1238,7 @@
     "primary:REP",
     "general:"
    ],
+   "withdrew": false,
    "age": 61,
    "money": null
   },
@@ -1256,7 +1258,104 @@
     "to": null
    },
    "votes_on_record": 3898,
-   "positions": {},
+   "positions": {
+    "guns_purchase": {
+     "record": [
+      -0.5,
+      0.416
+     ]
+    },
+    "econ_labor": {
+     "record": [
+      0.811,
+      0.414
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.322,
+      0.67
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.368
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.4,
+      0.939
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.661,
+      0.615
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      1.0,
+      0.267
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.5,
+      0.414
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.72,
+      0.7
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.464
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.5,
+      0.44
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.335
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.5,
+      0.224
+     ]
+    }
+   },
    "reached": {
     "stage": "primary",
     "party": "DEM",
@@ -1267,6 +1366,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": 54,
    "money": {
     "as_of": "2026-09-30",
@@ -1305,6 +1405,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1343,6 +1444,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": 35,
    "money": {
     "as_of": "2026-09-30",
@@ -1381,6 +1483,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1411,6 +1514,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2025-07-15",
@@ -1441,6 +1545,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1471,6 +1576,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -1503,9 +1609,29 @@
     "to": null
    },
    "votes_on_record": 3599,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.296,
+      0.394
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.25,
+      0.548
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.182,
+      0.381
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": 68,
    "money": null
   }

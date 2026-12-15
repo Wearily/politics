@@ -136,7 +136,7 @@
    "miss": null
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 488,
@@ -154,7 +154,62 @@
     "to": null
    },
    "votes_on_record": 3981,
-   "positions": {},
+   "positions": {
+    "energy_fossil": {
+     "record": [
+      -0.484,
+      0.754
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.444,
+      0.963
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.644
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.771,
+      0.499
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      1.0,
+      0.593
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
@@ -166,6 +221,7 @@
     "primary:REP",
     "general:"
    ],
+   "withdrew": false,
    "age": 65,
    "money": {
     "as_of": "2026-11-23",
@@ -206,6 +262,7 @@
     "primary_runoff:DEM",
     "general:"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -244,6 +301,7 @@
    "ballots": [
     "general:"
    ],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-10-14",
@@ -283,6 +341,7 @@
     "primary:DEM",
     "primary_runoff:DEM"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-10-14",
@@ -321,6 +380,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": 63,
    "money": {
     "as_of": "2026-06-30",
@@ -359,6 +419,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -397,6 +458,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-10-19",
@@ -435,6 +497,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-07-15",
@@ -467,9 +530,83 @@
     "to": 2026
    },
    "votes_on_record": 7093,
-   "positions": {},
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.382,
+      0.227
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.592,
+      0.898
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.478,
+      0.972
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.153,
+      0.259
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.612
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.621,
+      0.703
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      0.061,
+      0.331
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.168,
+      0.386
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.327,
+      0.378
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.46,
+      0.325
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.417,
+      0.456
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.257
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": 49,
    "money": {
     "as_of": "2026-09-30",
@@ -485,6 +622,42 @@
     },
     "large_in_state_share": 0.183
    }
+  },
+  {
+   "id": 478,
+   "name": "Tammy Swearengin",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 486,
+   "name": "Wayne Lonny Washington",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
   }
  ]
 }

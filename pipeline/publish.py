@@ -78,11 +78,11 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
         reached[person_id] = {"stage": stage, "party": party, "votes": ballot_votes,
                               "share": float(share) if share is not None else None, "outcome": outcome}
     candidates = []
-    for person_id, full_name, display_name, photo, website, party, incumbency, receipts, born in conn.execute(
+    for person_id, full_name, display_name, photo, website, party, incumbency, receipts, born, withdrew in conn.execute(
             """
-            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency, rc.receipts, p.birth_date
+            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency, rc.receipts, p.birth_date, rc.withdrew
             from race_candidate rc join person p on p.id = rc.person_id
-            where rc.race_id = %s and rc.is_active
+            where rc.race_id = %s and (rc.is_active or rc.withdrew)
             order by rc.receipts desc nulls last, p.last_name
             """, (race_id,)):
         candidates.append({
@@ -99,6 +99,7 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
             "positions": positions(conn, person_id),
             "reached": reached.get(person_id),
             "ballots": ballots.get(person_id, []),
+            "withdrew": withdrew,
             # age on the day this file was made
             "age": born and today.year - born.year - ((today.month, today.day) < (born.month, born.day)),
             "money": money_summary(conn, race_id, person_id),
@@ -284,6 +285,9 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today, ra
             "positions": person["positions"]}
 
 
+MAP_MIN_POSITIONS = 4
+
+
 def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
     today = conn.execute("select current_date").fetchone()[0]
     races = conn.execute(
@@ -294,8 +298,14 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         shutil.rmtree(OUT / folder, ignore_errors=True)
         (OUT / folder).mkdir(parents=True)
     index = []
+    people_on_map, race_trial = [], {}
     for race in races:
         data = race_file(conn, race, today)
+        race_trial[data["id"]] = data["positions_trial"]
+        # The belief map draws everyone with enough positions to be placed.
+        people_on_map += [{"id": c["id"], "name": c["name"], "party_name": c["party_name"], "state": data["state"],
+                           "race": data["id"], "positions": c["positions"]}
+                          for c in data["candidates"] if len(c["positions"]) >= MAP_MIN_POSITIONS]
         (OUT / "race" / f"{data['id']}.json").write_text(json.dumps(data, indent=1) + "\n")
         for person in data["candidates"]:
             (OUT / "candidate" / f"{person['id']}.json").write_text(
@@ -306,5 +316,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
                       "candidates": len(data["candidates"]),
                       "winner": next(({"name": c["name"], "party": c["party"], "party_name": c["party_name"]}
                                       for c in data["candidates"] if (c["reached"] or {}).get("outcome") == "won"), None)})
+    (OUT / "people.json").write_text(json.dumps({
+        "trial": any(race_trial.values()),
+        "people": sorted(people_on_map, key=lambda person: person["id"])}, indent=1) + "\n")
     (OUT / "races.json").write_text(json.dumps({"cycle": cycle, "races": index}, indent=1) + "\n")
     return {"races": len(index), "candidates": sum(r["candidates"] for r in index)}

@@ -17,6 +17,13 @@ from .bank import Bank, Question
 PRIOR_VARIANCE = 2.0          # "unknown": wide compared with the -1..+1 scale
 NOISE_SHARP = 0.25            # a question about one axis
 NOISE_BROAD = 0.35            # a core question: a reading of several axes at once
+NOISE_NARROW = 0.12           # a "how far" question between two neighbouring positions
+
+# A "how far" question is only worth asking once the person's general position
+# on its axis is known and lies near the two positions it compares.
+NARROW_READY = 0.45           # the axis's variance must be at or below this
+TIE = 1e-9
+NARROW_REACH = 0.2            # how far outside the two positions the estimate may sit
 
 # How strongly views on two axes bundled by a topic's core question are assumed
 # to go together before any data says otherwise. An assumption: to be replaced
@@ -96,7 +103,7 @@ def _gain(profile: Profile, question: Question) -> tuple[list[float], float]:
     """(cov x h, expected variance of the reading) for a question."""
     h = _reading_weights(profile, question)
     cov_h = [sum(row[j] * h[j] for j in range(len(h)) if h[j]) for row in profile.cov]
-    noise = NOISE_BROAD if question.core else NOISE_SHARP
+    noise = NOISE_BROAD if question.core else NOISE_NARROW if question.narrows else NOISE_SHARP
     return cov_h, sum(h[i] * cov_h[i] for i in range(len(h)) if h[i]) + noise
 
 
@@ -110,7 +117,9 @@ def record_answer(profile: Profile, question: Question, answer: str) -> None:
         return
     h = _reading_weights(profile, question)
     cov_h, reading_variance = _gain(profile, question)
-    surprise = ANSWERS[answer] - sum(h[i] * profile.mean[i] for i in range(len(h)) if h[i])
+    low, high = question.span
+    reading = (low + high) / 2 + ANSWERS[answer] * (high - low) / 2
+    surprise = reading - sum(h[i] * profile.mean[i] for i in range(len(h)) if h[i])
     n = len(profile.order)
     for i in range(n):
         k = cov_h[i] / reading_variance
@@ -141,6 +150,13 @@ def score(profile: Profile, question: Question, spread: dict[str, float] | None 
     return total
 
 
+def ready_to_narrow(profile: Profile, question: Question) -> bool:
+    estimate = profile.axis(question.axes[0])
+    low, high = question.span
+    return (estimate.variance <= NARROW_READY
+            and low - NARROW_REACH <= estimate.mean <= high + NARROW_REACH)
+
+
 def core_questions(bank: Bank) -> list[Question]:
     return [q for q in bank.questions.values() if q.core]
 
@@ -150,8 +166,14 @@ def next_question(profile: Profile, bank: Bank, spread: dict[str, float] | None 
     """The best unasked non-core question, or None when nothing is worth asking."""
     asked = set(profile.asked)
     scored = [(score(profile, q, spread, bank), q) for q in bank.questions.values()
-              if not q.core and q.id not in asked and not set(q.axes) <= profile.ignored]
+              if not q.core and q.id not in asked and not set(q.axes) <= profile.ignored
+              and (not q.narrows or ready_to_narrow(profile, q))]
     if not scored:
         return None
-    best_score, best = max(scored, key=lambda pair: pair[0])
+    # The first of any questions that tie, with a margin so that rounding in a
+    # different order (the browser's copy of this code) cannot change the pick.
+    best_score, best = scored[0]
+    for value, question in scored[1:]:
+        if value > best_score + TIE:
+            best_score, best = value, question
     return best if best_score >= minimum_score else None

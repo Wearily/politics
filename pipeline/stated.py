@@ -21,6 +21,7 @@ from engine.aggregate import Evidence, aggregate
 from .label_bills import ANCHOR_VALUES, CONFIDENCE
 
 EXTRACTOR_VERSION = "pilot stated in-session"
+REPORTED_WEIGHT = 0.75       # a sentence about the candidate counts for less than their own words
 
 
 def squash(text: str) -> str:
@@ -58,9 +59,9 @@ def run(conn: psycopg.Connection, path: Path, pages: dict[str, str],
             digest = hashlib.sha256(body.encode()).hexdigest()
             row = conn.execute(
                 "insert into source_document (person_id, kind, url, content_hash, body) "
-                "values (%s, 'campaign_site', %s, %s, %s) "
+                "values (%s, %s, %s, %s, %s) "
                 "on conflict (url, content_hash) do update set fetched_at = now() returning id",
-                (key[0], key[1], digest, body)).fetchone()
+                (key[0], "other" if item.get("reported") else "campaign_site", key[1], digest, body)).fetchone()
             documents[key] = row[0]
         document_id = documents[key]
         position = conn.execute(
@@ -71,13 +72,15 @@ def run(conn: psycopg.Connection, path: Path, pages: dict[str, str],
             (document_id, position, item["quote"])).fetchone()[0]
         value = ANCHOR_VALUES[item["position"] - 1]
         confidence = CONFIDENCE[item["confidence"]]
+        weight = REPORTED_WEIGHT if item.get("reported") else 1.0
         conn.execute(
             "insert into evidence (person_id, axis_id, axis_version, kind, source_type, passage_id, "
-            "value, quote, confidence, dated, extractor_version) "
-            "values (%s, %s, %s, 'stated', 'passage', %s, %s, %s, %s, %s, %s)",
+            "value, quote, confidence, specificity, dated, extractor_version) "
+            "values (%s, %s, %s, 'stated', 'passage', %s, %s, %s, %s, %s, %s, %s)",
             (item["person_id"], item["axis_id"], axis_version, passage_id, value, item["quote"],
-             confidence, fetched, EXTRACTOR_VERSION))
-        grouped[(item["person_id"], item["axis_id"])].append(Evidence(value, confidence, fetched))
+             confidence, weight, fetched, EXTRACTOR_VERSION))
+        grouped[(item["person_id"], item["axis_id"])].append(
+            Evidence(value, confidence, fetched, specificity=weight))
 
     positions = 0
     for (person_id, axis_id), evidence in grouped.items():

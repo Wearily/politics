@@ -1,5 +1,7 @@
+import Link from "next/link";
 import { axisEstimate } from "../../lib/quiz";
 import type { Axis, Bank, Profile } from "../../lib/quiz";
+import { BeliefMap } from "../../components/BeliefMap";
 
 // How sure an estimate has to be before it is drawn as settled.
 const CLEAR = 0.7;
@@ -14,7 +16,7 @@ export function ProfileView(props: {
   const topics = [...bank.topics].sort((x, y) => Number(important.includes(y.id)) - Number(important.includes(x.id)));
   return (
     <main className="page">
-      <p className="wordmark">Politics</p>
+      <Link className="wordmark" href="/">Politics</Link>
       <h1 className="h" style={{ marginTop: "1.5rem" }}>Your profile</h1>
       <p className="summary">
         {props.answered} answers. {props.known} of {bank.axes.length} positions estimated.
@@ -42,10 +44,7 @@ export function ProfileView(props: {
         </section>
       ))}
 
-      <div className="notice">
-        <h3>Compared with senators</h3>
-        <p className="soft small">Not available yet. Senators’ positions are still being worked out from their votes.</p>
-      </div>
+      <BeliefMap bank={bank} profile={profile} />
       <p className="soft small">Your answers are stored only on this device.</p>
       <div className="quizfoot"><button className="textlink" onClick={() => { if (confirm("Erase your answers and start again?")) props.onRestart(); }}>Start over</button></div>
     </main>

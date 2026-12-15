@@ -1,0 +1,65 @@
+[
+ {"bill_id": 709, "kind": "focused", "provisions": [
+  {"summary": "Streamlines environmental review and permitting under NEPA for federally reviewed or funded construction projects, limiting each project to one environmental impact statement and one environmental assessment and letting agencies adopt state or earlier documents.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]},
+  {"summary": "Sets one-year and two-year deadlines for environmental reviews and deems a project approved if an agency fails to act on a permit within the deadlines.", "role": "major_part", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]},
+  {"summary": "Prohibits the lead agency from using the social cost of carbon in any environmental review or decision making process.", "role": "rider", "axes": []},
+  {"summary": "Limits claims seeking judicial review of permits, licenses or approvals for actions subject to NEPA.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 193, "kind": "focused", "provisions": [
+  {"summary": "Directs the SEC and CFTC to jointly issue identical rules on how U.S. swaps requirements apply to cross-border swaps transactions.", "role": "main_purpose", "axes": []},
+  {"summary": "Directs the Commissions to exempt from U.S. swaps requirements non-U.S. persons that comply with the swaps rules of any of the nine largest foreign swap markets, unless those rules are jointly found not broadly equivalent.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 945, "kind": "focused", "provisions": [
+  {"summary": "Replaces the Presidential permit for cross-border oil and gas pipelines and electric transmission facilities with a certificate of crossing that must be issued within 120 days of final NEPA action unless not in the public interest.", "role": "main_purpose", "axes": [{"axis_id": "energy_fossil", "position": 4, "confidence": "medium"}, {"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]},
+  {"summary": "Removes the requirement for a FERC order to import or export natural gas to or from Canada or Mexico and repeals the requirement for prior authorization to transmit electricity to a foreign country.", "role": "major_part", "axes": [{"axis_id": "energy_fossil", "position": 4, "confidence": "medium"}]},
+  {"summary": "Provides that no certificate or permit is required for modifications to existing cross-border pipelines or transmission facilities.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 266, "kind": "focused", "provisions": [
+  {"summary": "Authorizes the Secretary of the Interior to implement agreements for managing transboundary hydrocarbon reservoirs and approves the 2012 agreement with Mexico on oil and gas reservoirs in the Gulf of Mexico.", "role": "main_purpose", "axes": [{"axis_id": "energy_fossil", "position": 4, "confidence": "medium"}]},
+  {"summary": "Exempts actions taken by a public company under a transboundary hydrocarbon agreement from resource extraction reporting requirements under the Securities Exchange Act.", "role": "rider", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 1098, "kind": "focused", "provisions": [
+  {"summary": "Ratifies the Secretary of the Interior's taking of specified land into trust for the Match-E-Be-Nash-She-Wish Band of Pottawatomi Indians and bars federal court actions relating to that land.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 506, "kind": "focused", "provisions": [
+  {"summary": "Continues FY2014 appropriations at the FY2013 post-sequestration rate for Customs and Border Protection, Immigration and Customs Enforcement, the Coast Guard, biometric identity management and Citizenship and Immigration Services until December 15, 2013 or enactment of regular appropriations.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 105, "kind": "focused", "provisions": [
+  {"summary": "Authorizes the Secretary of Transportation to transfer FY2013 funds from airport improvement grants or other FAA programs to FAA accounts such as air traffic control operations, notwithstanding sequestration.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 913, "kind": "focused", "provisions": [
+  {"summary": "Provides regular FY2015 appropriations for the Department of Defense, increasing operation and maintenance above FY2014 levels and decreasing military personnel, procurement, research and overseas contingency operations funding below FY2014 levels.", "role": "main_purpose", "axes": []},
+  {"summary": "Provides funding for overseas contingency operations to support the Global War on Terrorism.", "role": "major_part", "axes": []},
+  {"summary": "Sets general restrictions on the use of defense funds, including a requirement that steel plate be melted and rolled in the United States or Canada and revocation of Buy American waivers for countries that discriminate against U.S. products.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 406, "kind": "focused", "provisions": [
+  {"summary": "Prohibits certain discretionary payments and performance awards to federal employees during any period of sequestration, with waivers.", "role": "main_purpose", "axes": []},
+  {"summary": "Sets investigative leave rules for federal employees, including leave without pay for flagrant intentional misconduct, and allows agency heads to remove Senior Executive Service employees for serious neglect of duty, misappropriation of funds or malfeasance, with notice and appeal rights.", "role": "main_purpose", "axes": []},
+  {"summary": "Grants individuals who are the target of executive agency enforcement actions the right to record in-person and telephone interactions with agency employees.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 1097, "kind": "focused", "provisions": [
+  {"summary": "Provides that federal banking agencies need not apply Dodd-Frank minimum leverage and risk-based capital requirements to regulated insurance entities.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]},
+  {"summary": "Prevents the Volcker Rule from requiring banks to divest debt securities of certain collateralized loan obligations before July 21, 2017 and narrows when a bank is treated as having an ownership interest in one.", "role": "major_part", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]},
+  {"summary": "Changes the definition of points and fees in mortgage transactions under the Truth in Lending Act, excluding insurance escrow and certain charges retained by affiliates.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]},
+  {"summary": "Exempts swaps with non-financial commercial end users and certain cooperatives from margin requirements for uncleared swaps.", "role": "major_part", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 826, "kind": "focused", "provisions": [
+  {"summary": "Requires FBI applications and FISA court orders for the production of business records to be based on a specific selection term, prohibiting collection of tangible things without one.", "role": "main_purpose", "axes": [{"axis_id": "tech_privacy", "position": 2, "confidence": "medium"}]},
+  {"summary": "Creates a framework for daily production of call detail records that requires reasonable articulable suspicion, limits orders to 180 days and two hops, and requires prompt destruction of records that are not foreign intelligence information.", "role": "main_purpose", "axes": [{"axis_id": "tech_privacy", "position": 2, "confidence": "medium"}]},
+  {"summary": "Authorizes the Attorney General to require emergency production of tangible things without a prior court order, subject to application to a FISA judge within seven days and limits on use if the application is denied.", "role": "major_part", "axes": []},
+  {"summary": "Extends liability protections to persons who provide information, facilities or technical assistance for the production of tangible things.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 839, "kind": "package", "provisions": [
+  {"summary": "Makes FY2015 appropriations for the Department of Commerce and its agencies.", "role": "major_part", "axes": []},
+  {"summary": "Makes FY2015 appropriations for the Department of Justice, including the FBI, DEA, ATF, the federal prison system and state and local law enforcement assistance.", "role": "major_part", "axes": []},
+  {"summary": "Makes FY2015 appropriations for science agencies, including NASA and the National Science Foundation, and for related agencies such as the EEOC and the Legal Services Corporation.", "role": "major_part", "axes": []},
+  {"summary": "Prohibits use of Justice Department funds to pay for an abortion except where the mother's life is endangered or in the case of rape, or to require any person to perform or facilitate an abortion.", "role": "rider", "axes": []},
+  {"summary": "Sets general restrictions on the use of funds, including on promoting tobacco exports, justifying torture, licensing certain firearms component exports to Canada and including certain provisions in new trade agreements.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 754, "kind": "focused", "provisions": [
+  {"summary": "Redefines full-time employee for the Affordable Care Act's employer health coverage mandate as one who works on average at least 40 hours a week instead of 30.", "role": "main_purpose", "axes": [{"axis_id": "health_coverage", "position": 4, "confidence": "high"}]}
+ ]},
+ {"bill_id": 669, "kind": "focused", "provisions": [
+  {"summary": "Requires the IRS to apply the standards in effect on January 1, 2010 for determining tax-exempt social welfare organization status and bars Treasury from issuing or finalizing new regulations or guidance on those standards for one year.", "role": "main_purpose", "axes": [{"axis_id": "gov_money", "position": 4, "confidence": "medium"}]}
+ ]}
+]

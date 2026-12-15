@@ -66,7 +66,7 @@
    "miss": null
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 4,
@@ -84,7 +84,26 @@
     "to": null
    },
    "votes_on_record": 5083,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.283,
+      0.508
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.569,
+      0.344
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.25,
+      0.548
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
@@ -96,6 +115,7 @@
     "primary:DEM",
     "general:"
    ],
+   "withdrew": false,
    "age": 63,
    "money": {
     "as_of": "2026-11-23",
@@ -135,6 +155,7 @@
     "primary:REP",
     "general:"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -173,6 +194,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -203,6 +225,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2025-12-31",

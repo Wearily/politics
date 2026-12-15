@@ -276,3 +276,28 @@ the chosen contest:
 Tables of match-ups that never happened are skipped (a table must include the
 two who finished first). Not built: ranked-choice round polls (Alaska, Maine),
 pollster track records, and any forecast, which this site will not make.
+
+## Added after the Michigan pilot
+
+- **Dropped out.** Candidates listed as withdrawn on a race's Wikipedia page
+  are marked (`race_candidate.withdrew`), tagged on their card, and can be
+  picked out with a "Dropped out" chip. Someone who withdrew too late to come
+  off the ballot keeps their result.
+- **Match list.** Shows a percentage with three or more issues in common and
+  says how many; names the candidates with nothing on file.
+- **Race quiz.** An issue only one candidate has a position on now counts a
+  little, so there is something to ask when records are thin. If there is
+  nothing to ask, the page says so.
+- **"How far" questions** (`engine/bank.py`, `how_far_questions`). Four per
+  scale, each setting two neighbouring positions against each other in the
+  positions' own fixed wording. One is asked only once the reader's general
+  place on that scale is known and lies near those two positions, so the
+  first questions stay broad and later ones narrow. The bank goes from 64 to
+  268 questions.
+- **Belief map** (`web/lib/map.ts`, `web/components/BeliefMap.tsx`). On the
+  profile page: the reader and every candidate with at least four positions,
+  placed so that people who agree on more sit closer (classical
+  multidimensional scaling on the average gap over shared scales). The five
+  closest are named with links. Directions on the map have no meaning and
+  the page says so. No party colours.
+- **The site name** is a link home on every page, including during the quiz.

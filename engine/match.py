@@ -12,7 +12,7 @@ from .quiz import Profile
 
 RECORD_MIN_CONFIDENCE = 0.5   # below this the stated position is used instead
 LIMITED_COVERAGE = 0.5        # below this the match is labelled "limited information"
-NO_SCORE_COVERAGE = 0.25      # below this no percentage is shown
+MIN_COMPARED = 3              # with fewer issues in common than this, no percentage is shown
 
 
 @dataclass(frozen=True)
@@ -87,8 +87,12 @@ def match(profile: Profile, candidate: CandidateData, bank: Bank) -> Match:
             weight_total += importance
 
     coverage = covered / possible if possible else 0.0
-    score = weighted_score / weight_total if weight_total and coverage >= NO_SCORE_COVERAGE else None
+    compared = used["record"] + used["stated"]
+    score = weighted_score / weight_total if weight_total and compared >= MIN_COMPARED else None
     return Match(score, coverage, coverage < LIMITED_COVERAGE, topics, used["record"], used["stated"])
+
+
+ONE_SIDED = 0.15      # race-quiz weight of an axis only one candidate has a position on
 
 
 def candidate_spread(candidates: list[CandidateData], bank: Bank) -> dict[str, float]:
@@ -97,5 +101,6 @@ def candidate_spread(candidates: list[CandidateData], bank: Bank) -> dict[str, f
     spread = {}
     for axis_id in bank.axes:
         values = [p.value for p in (effective_position(c.get(axis_id)) for c in candidates) if p]
-        spread[axis_id] = pstdev(values) if len(values) > 1 else 0.0
+        # With one candidate on file an answer still moves that match, so the axis is worth a little.
+        spread[axis_id] = pstdev(values) if len(values) > 1 else (ONE_SIDED if values else 0.0)
     return spread

@@ -15,7 +15,7 @@ type State =
   | { kind: "loading" }
   | { kind: "no_positions" }
   | { kind: "no_quiz" }
-  | { kind: "matches"; rows: Row[]; bank: Bank; trial: boolean };
+  | { kind: "matches"; rows: Row[]; bank: Bank; blank: Person[]; trial: boolean };
 
 const percent = (share: number) => `${Math.round(share * 100)}%`;
 
@@ -29,6 +29,7 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
     ]).then(([bank, race]: [Bank, { candidates: Person[]; positions_trial?: boolean }]) => {
       const scored = race.candidates.filter((person) => Object.keys(person.positions ?? {}).length > 0);
       if (scored.length === 0) return setState({ kind: "no_positions" });
+      const blank = race.candidates.filter((person) => !scored.includes(person));
       const saved = load(bank.version);
       if (saved.answers.length < coreQuestions(bank).length) return setState({ kind: "no_quiz" });
       const importance = Object.fromEntries(saved.important.map((topic) => [topic, IMPORTANT]));
@@ -36,7 +37,7 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
       const rows = scored.map((person) => ({ person, result: match(profile, person.positions, bank) }));
       // Candidates with a number first, closest at the top; the rest keep their order.
       rows.sort((x, y) => (y.result.score ?? -1) - (x.result.score ?? -1));
-      setState({ kind: "matches", rows, bank, trial: Boolean(race.positions_trial) });
+      setState({ kind: "matches", rows, bank, blank, trial: Boolean(race.positions_trial) });
     }).catch(() => setState({ kind: "no_positions" }));
   }, [raceId]);
 
@@ -64,8 +65,8 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
       <h2 className="sub">How you match</h2>
       {state.trial && (
         <p className="soft small" style={{ margin: "0 0 0.6rem" }}>
-          Trial run. These positions come from a small sample of votes and a few lines from campaign sites,
-          and have not been checked by a person. Candidates with nothing on file are not compared.
+          Trial run. These positions come from a sample of votes and a few lines from or about each campaign,
+          and have not been checked by a person.
         </p>
       )}
       <ol>
@@ -77,8 +78,8 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
                 <span>
                   <Link className="matchname" href={`/candidate/${person.id}`}>{person.name}</Link>
                   <span className="soft small matchnote">
-                    {person.party_name} · {result.score === null ? "Not enough information to compare"
-                      : result.limited ? "Limited information" : basis(result)}
+                    {person.party_name} · {result.score === null ? "Too few issues in common to compare"
+                      : result.limited ? `Limited: ${basis(result).toLowerCase()}, ${count(result)}` : `${basis(result)}, ${count(result)}`}
                   </span>
                   <span className="topicrow" aria-hidden="true">
                     {state.bank.topics.map((topic) => <Square key={topic.id} score={result.topics[topic.id].score} />)}
@@ -101,11 +102,26 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
           </li>
         ))}
       </ol>
+      {(() => {
+        const missing = state.blank.filter((person) => !only || only.includes(person.id));
+        if (missing.length === 0) return null;
+        const shown = missing.slice(0, 4).map((person) => person.name).join(", ");
+        return (
+          <p className="soft small" style={{ margin: "0 0 0.6rem" }}>
+            Nothing on file yet for {shown}{missing.length > 4 ? ` and ${missing.length - 4} more` : ""}, so they cannot be compared.
+          </p>
+        );
+      })()}
       <p className="soft small">Agreement on the issues you answered, counted more where you said it matters. Tap a candidate for topics.</p>
       <div className="actions"><Link className="secondary" href={`/quiz?race=${raceId}`}>Sharpen for this race</Link></div>
     </section>
   );
 }
+
+const count = (result: Match) => {
+  const issues = result.usedRecord + result.usedStated;
+  return `${issues} ${issues === 1 ? "issue" : "issues"}`;
+};
 
 function basis(result: Match): string {
   if (result.usedStated === 0) return "Based on their record";

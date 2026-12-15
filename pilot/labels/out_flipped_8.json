@@ -1,0 +1,104 @@
+[
+ {"bill_id": 158, "kind": "focused", "provisions": [
+  {"summary": "Sets interest rates on new federal Direct student loans at the 10-year Treasury note rate plus a fixed margin, with caps, fixed for the life of each loan.", "role": "main_purpose", "axes": []},
+  {"summary": "Directs GAO to study the actual cost to the federal government of the federal student loan programs.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 385, "kind": "focused", "provisions": [
+  {"summary": "Authorizes states to adopt and implement coal combustion residuals permit programs meeting minimum requirements set by the Act, with EPA implementing a program only where a state declines or fails to remedy deficiencies.", "role": "main_purpose", "axes": []},
+  {"summary": "Sets criteria for structures receiving coal combustion residuals, including engineering certification, inspections, groundwater monitoring, corrective action and closure requirements.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 692, "kind": "focused", "provisions": [
+  {"summary": "Repeals the prohibition on extending flood insurance premium subsidies to newly insured or newly purchased properties and restores grandfathered rates, with refunds of excess premiums.", "role": "main_purpose", "axes": []},
+  {"summary": "Limits annual flood insurance premium rate increases and adds an annual premium surcharge deposited in the Reserve Fund.", "role": "major_part", "axes": []},
+  {"summary": "Requires an affordability framework and study, mapping program review, and other administrative changes to the National Flood Insurance Program.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 22, "kind": "focused", "provisions": [
+  {"summary": "Suspends the public debt limit through May 18, 2013, and then automatically increases it to cover obligations issued during the suspension.", "role": "main_purpose", "axes": []},
+  {"summary": "Holds the pay of Members of Congress in escrow if their chamber has not agreed to a FY2014 budget resolution by April 15, 2013.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 503, "kind": "focused", "provisions": [
+  {"summary": "Makes continuing appropriations for the Federal Aviation Administration for FY2014 at the FY2013 rate of operations, until December 15, 2013 or enactment of regular appropriations.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 514, "kind": "focused", "provisions": [
+  {"summary": "Makes continuing appropriations for the Bureau of Indian Affairs, Bureau of Indian Education and Indian Health Service for FY2014 at the FY2013 rate of operations, until December 15, 2013 or enactment of regular appropriations.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 773, "kind": "focused", "provisions": [
+  {"summary": "Exempts expatriate health plans, their employer sponsors and their issuers from the health coverage requirements of the Affordable Care Act, while deeming such coverage minimum essential coverage.", "role": "main_purpose", "axes": [
+   {"axis_id": "health_coverage", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Excludes qualified expatriates from the count of U.S. health risks used to assess the annual fee on health insurance providers.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 905, "kind": "focused", "provisions": [
+  {"summary": "Makes permanent the reduced five-year period during which built-in gains of S corporations are subject to tax.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_top_tax", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Makes permanent the basis adjustment rule for stock of an S corporation that makes deductible contributions of appreciated property.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 5, "kind": "focused", "provisions": [
+  {"summary": "Increases FEMA's borrowing authority for the National Flood Insurance Program from $20.725 billion to $30.425 billion, designated as an emergency requirement.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 1107, "kind": "package", "provisions": [
+  {"summary": "Redefines full-time employee for the employer health coverage mandate as one working at least 40 hours a week instead of 30.", "role": "major_part", "axes": [
+   {"axis_id": "health_coverage", "position": 4, "confidence": "high"}
+  ]},
+  {"summary": "Lets employers exclude employees covered by Department of Defense or VA health programs when determining whether they are large employers subject to the coverage mandate.", "role": "major_part", "axes": [
+   {"axis_id": "health_coverage", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Revises the tax credit for research expenses and makes it permanent.", "role": "major_part", "axes": [
+   {"axis_id": "econ_top_tax", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Makes permanent the increased $500,000 expensing allowance for depreciable business property and related expensing rules.", "role": "major_part", "axes": [
+   {"axis_id": "econ_top_tax", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Makes permanent the reduced built-in gains tax period and a charitable contribution basis rule for S corporations.", "role": "major_part", "axes": [
+   {"axis_id": "econ_top_tax", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Makes permanent the additional 50% bonus depreciation allowance for qualified business property.", "role": "major_part", "axes": [
+   {"axis_id": "econ_top_tax", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Repeals the excise tax on medical devices.", "role": "major_part", "axes": [
+   {"axis_id": "econ_top_tax", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Exempts private equity fund investment advisers below a leverage threshold from statutory registration and reporting requirements.", "role": "major_part", "axes": [
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "high"}
+  ]},
+  {"summary": "Exempts certain merger and acquisition brokers from Securities Exchange Act registration requirements.", "role": "major_part", "axes": [
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "high"}
+  ]},
+  {"summary": "Expands unfunded mandate reporting and cost analysis requirements to independent regulatory agencies and private sector mandates, requiring agencies to select the least costly or burdensome regulatory option.", "role": "major_part", "axes": [
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 9, "kind": "focused", "provisions": [
+  {"summary": "Makes supplemental appropriations for FY2013 to federal agencies and programs for expenses related to the consequences of Hurricane Sandy.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires agency internal control plans and oversight to detect waste, fraud and abuse in the use of the disaster funds.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 731, "kind": "focused", "provisions": [
+  {"summary": "Prohibits the Interior and Agriculture Secretaries from conditioning permits, leases or other land use agreements on the transfer of water rights to the United States or requiring users to apply for water rights in the name of the United States.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 1137, "kind": "focused", "provisions": [
+  {"summary": "Extends through 2014 a set of expiring individual tax provisions, such as deductions for teacher expenses, mortgage insurance premiums, state and local sales taxes and tuition.", "role": "main_purpose", "axes": []},
+  {"summary": "Extends through 2014 a set of expiring business tax provisions, including the research credit, bonus depreciation, increased expensing and rules for foreign income of controlled corporations.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_top_tax", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Extends through 2014 energy tax credits, including the credit for producing electricity from wind and other renewable sources, biofuel credits and energy efficiency incentives.", "role": "major_part", "axes": [
+   {"axis_id": "energy_clean", "position": 4, "confidence": "high"}
+  ]},
+  {"summary": "Extends through 2015 amortization and funding rules for multiemployer defined benefit pension plans.", "role": "rider", "axes": []},
+  {"summary": "Makes technical corrections to prior tax laws.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 281, "kind": "focused", "provisions": [
+  {"summary": "Denies the Public Company Accounting Oversight Board authority to require that public company audits be conducted by specific firms or by different firms on a rotating basis.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "high"}
+  ]},
+  {"summary": "Directs GAO to update its study of the potential effects of mandatory audit firm rotation.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 702, "kind": "focused", "provisions": [
+  {"summary": "Prohibits EPA from issuing or enforcing greenhouse gas performance standards for new fossil fuel-fired power plants unless the standard has already been achieved commercially by several existing U.S. units, and nullifies specified proposed rules.", "role": "main_purpose", "axes": [
+   {"axis_id": "energy_emissions", "position": 4, "confidence": "high"}
+  ]},
+  {"summary": "Prevents any EPA greenhouse gas rule for existing, modified or reconstructed fossil fuel-fired power plants from taking effect unless a federal law is enacted specifying an effective date.", "role": "major_part", "axes": [
+   {"axis_id": "energy_emissions", "position": 4, "confidence": "high"}
+  ]}
+ ]}
+]

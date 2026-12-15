@@ -2611,7 +2611,38 @@
    "raised": 71769165,
    "office": null,
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "health_coverage": {
+     "stated": [
+      1.0,
+      0.231
+     ]
+    },
+    "foreign_israel": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "imm_enforcement": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "econ_labor": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "tech_ai": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
@@ -2623,6 +2654,7 @@
     "primary:DEM",
     "general:"
    ],
+   "withdrew": false,
    "age": 42,
    "money": {
     "as_of": "2026-12-03",
@@ -2656,10 +2688,44 @@
    },
    "votes_on_record": 1202,
    "positions": {
+    "tech_privacy": {
+     "record": [
+      -0.185,
+      0.281
+     ]
+    },
     "econ_regulation": {
+     "record": [
+      0.517,
+      0.909
+     ],
      "stated": [
       -0.231,
       0.727
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.579,
+      0.74
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.562,
+      0.668
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.306
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.281
      ]
     },
     "safety_housing": {
@@ -2680,6 +2746,7 @@
     "primary:REP",
     "general:"
    ],
+   "withdrew": false,
    "age": 63,
    "money": {
     "as_of": "2026-11-23",
@@ -2718,6 +2785,7 @@
    "ballots": [
     "general:"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -2751,16 +2819,6 @@
    },
    "votes_on_record": 3898,
    "positions": {
-    "justice_policing": {
-     "stated": [
-      0.5,
-      0.295
-     ],
-     "record": [
-      0.5,
-      0.414
-     ]
-    },
     "guns_purchase": {
      "record": [
       -0.5,
@@ -2777,12 +2835,6 @@
      "record": [
       0.322,
       0.67
-     ]
-    },
-    "health_drug_prices": {
-     "record": [
-      -0.5,
-      0.368
      ]
     },
     "econ_regulation": {
@@ -2803,6 +2855,28 @@
       0.267
      ]
     },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.328
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.368
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.5,
+      0.414
+     ],
+     "stated": [
+      0.5,
+      0.295
+     ]
+    },
     "gov_voting": {
      "record": [
       -0.72,
@@ -2815,16 +2889,16 @@
       0.464
      ]
     },
-    "repro_legality": {
-     "record": [
-      0.5,
-      0.571
-     ]
-    },
     "repro_federal": {
      "record": [
       -0.916,
       0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
      ]
     },
     "repro_access": {
@@ -2837,12 +2911,6 @@
      "record": [
       0.5,
       0.44
-     ]
-    },
-    "gov_executive": {
-     "record": [
-      0.5,
-      0.328
      ]
     },
     "energy_emissions": {
@@ -2868,6 +2936,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": 43,
    "money": {
     "as_of": "2026-09-30",
@@ -2895,7 +2964,20 @@
    "raised": 11405912,
    "office": null,
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "health_coverage": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "foreign_israel": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "primary",
     "party": "DEM",
@@ -2906,6 +2988,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": true,
    "age": 40,
    "money": {
     "as_of": "2026-09-30",
@@ -2938,9 +3021,59 @@
     "to": null
    },
    "votes_on_record": 5628,
-   "positions": {},
+   "positions": {
+    "energy_fossil": {
+     "record": [
+      0.216,
+      0.782
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.089,
+      0.936
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.351,
+      0.247
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.514,
+      0.399
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.363,
+      0.661
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.24
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.447
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.182,
+      0.381
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": 68,
    "money": null
   },
@@ -2958,6 +3091,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2025-09-30",
@@ -2988,6 +3122,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-12-31",
@@ -3018,6 +3153,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -3048,6 +3184,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2025-09-30",
@@ -3078,6 +3215,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2025-05-03",

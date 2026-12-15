@@ -861,7 +861,7 @@
    }
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 154,
@@ -879,7 +879,50 @@
     "to": null
    },
    "votes_on_record": 957,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.5,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.257
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.332
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.734
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.811,
+      0.645
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.502
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
@@ -891,6 +934,7 @@
     "primary:REP",
     "general:"
    ],
+   "withdrew": false,
    "age": 51,
    "money": {
     "as_of": "2026-12-03",
@@ -930,6 +974,7 @@
     "primary:DEM",
     "general:"
    ],
+   "withdrew": false,
    "age": 42,
    "money": {
     "as_of": "2026-11-23",
@@ -968,6 +1013,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": 51,
    "money": {
     "as_of": "2026-09-30",
@@ -1006,6 +1052,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1044,6 +1091,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1074,6 +1122,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2025-09-30",
@@ -1104,6 +1153,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -1134,6 +1184,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1166,9 +1217,35 @@
     "to": 2017
    },
    "votes_on_record": 2524,
-   "positions": {},
+   "positions": {
+    "energy_fossil": {
+     "record": [
+      0.298,
+      0.484
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.254,
+      0.712
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.148,
+      0.237
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.288,
+      0.414
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": 68,
    "money": {
     "as_of": "2026-09-30",
@@ -1199,6 +1276,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1229,6 +1307,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-03-31",
@@ -1259,6 +1338,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -1289,6 +1369,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",

@@ -611,7 +611,7 @@
    }
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 513,
@@ -636,6 +636,7 @@
     "primary:DEM",
     "general:"
    ],
+   "withdrew": false,
    "age": 46,
    "money": {
     "as_of": "2026-11-23",
@@ -679,6 +680,7 @@
    "ballots": [
     "general:"
    ],
+   "withdrew": false,
    "age": 62,
    "money": {
     "as_of": "2026-11-23",
@@ -717,6 +719,7 @@
    "ballots": [
     "general:"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-10-14",
@@ -755,6 +758,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -793,6 +797,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-05-20",
@@ -825,9 +830,47 @@
     "to": 2026
    },
    "votes_on_record": 4969,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.481,
+      0.521
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.4
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.257
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.734
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.654,
+      0.433
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.56
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": 71,
    "money": {
     "as_of": "2026-09-30",
@@ -858,6 +901,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -890,9 +934,65 @@
     "to": null
    },
    "votes_on_record": 4783,
-   "positions": {},
+   "positions": {
+    "energy_fossil": {
+     "record": [
+      -0.484,
+      0.754
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.429,
+      0.926
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.23,
+      0.248
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.644
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.771,
+      0.499
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.494
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      1.0,
+      0.593
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": 73,
    "money": {
     "as_of": "2026-09-30",
@@ -925,9 +1025,59 @@
     "to": null
    },
    "votes_on_record": 1950,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.5,
+      0.889
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.731
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.35
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.494
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      1.0,
+      0.345
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": 41,
    "money": {
     "as_of": "2026-09-30",
@@ -958,6 +1108,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -988,6 +1139,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2025-12-31",
@@ -1020,9 +1172,41 @@
     "to": 2019
    },
    "votes_on_record": 3585,
-   "positions": {},
+   "positions": {
+    "energy_fossil": {
+     "record": [
+      -0.248,
+      0.656
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.509,
+      0.878
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.515,
+      0.586
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.245
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": 66,
    "money": {
     "as_of": "2026-09-30",
@@ -1053,6 +1237,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": null,
    "money": {
     "as_of": "2025-12-01",
@@ -1083,6 +1268,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1113,6 +1299,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1143,6 +1330,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1173,6 +1361,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1203,6 +1392,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1233,6 +1423,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1248,6 +1439,24 @@
     },
     "large_in_state_share": null
    }
+  },
+  {
+   "id": 508,
+   "name": "Ethan Clay Holliman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
   }
  ]
 }

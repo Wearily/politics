@@ -629,7 +629,7 @@
    }
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 388,
@@ -654,6 +654,7 @@
     "primary:REP",
     "general:"
    ],
+   "withdrew": false,
    "age": 60,
    "money": {
     "as_of": "2026-11-23",
@@ -692,6 +693,7 @@
    "ballots": [
     "general:"
    ],
+   "withdrew": false,
    "age": 47,
    "money": {
     "as_of": "2026-11-23",
@@ -731,6 +733,7 @@
     "primary:DEM",
     "general:"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -769,6 +772,7 @@
    "ballots": [
     "general:"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -807,6 +811,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": 53,
    "money": {
     "as_of": "2026-10-14",
@@ -845,6 +850,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-06-05",
@@ -883,6 +889,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -915,9 +922,71 @@
     "to": null
    },
    "votes_on_record": 5628,
-   "positions": {},
+   "positions": {
+    "energy_fossil": {
+     "record": [
+      -0.562,
+      0.93
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.506,
+      0.987
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.047,
+      0.253
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.482
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.613,
+      0.729
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.306
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.607
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.341
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.257
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
+   "withdrew": true,
    "age": 64,
    "money": null
   },
@@ -935,6 +1004,7 @@
    "positions": {},
    "reached": null,
    "ballots": [],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-03-31",

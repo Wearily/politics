@@ -18,329 +18,6 @@
  "held": true,
  "results": null,
  "polls": {
-  "primary_runoff:REP": {
-   "held": null,
-   "candidates": [
-    {
-     "id": 103,
-     "name": "Barry Moore"
-    },
-    {
-     "id": 100,
-     "name": "Jared Hudson"
-    }
-   ],
-   "polls": [
-    {
-     "pollster": "Strategy Management",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 1300,
-     "population": "LV",
-     "moe": 2.7,
-     "undecided": 20.0,
-     "url": "https://yellowhammernews.com/new-independent-poll-with-large-sample-shows-hudson-leading-moore-by-4-in-u-s-senate-runoff/",
-     "values": {
-      "100": 42.0,
-      "103": 37.0
-     },
-     "start": "2026-05-29",
-     "end": "2026-06-04",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "co/efficient",
-     "partisan": "R",
-     "sponsor": null,
-     "sample": 600,
-     "population": "LV",
-     "moe": 4.0,
-     "undecided": 17.0,
-     "url": "https://coefficient.org/our-work/al-runoff-2026/",
-     "values": {
-      "100": 37.0,
-      "103": 46.0
-     },
-     "start": "2026-06-03",
-     "end": "2026-06-04",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "The Alabama Poll",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 600,
-     "population": "LV",
-     "moe": 4.0,
-     "undecided": 12.0,
-     "url": "https://1819news.com/news/item/alabama-poll-hudson-robertson-allen-hill-leading-in-gop-runoffs-other-candidates-dispute-bogus-suppression-poll",
-     "values": {
-      "100": 49.0,
-      "103": 39.0
-     },
-     "start": "2026-05-28",
-     "end": "2026-05-28",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Remington Research Group",
-     "partisan": "R",
-     "sponsor": "Poll commissioned by the Alabama Conservatives PAC, which supports Hudson",
-     "sample": 722,
-     "population": "LV",
-     "moe": 4.0,
-     "undecided": 19.0,
-     "url": "https://1819news.com/news/item/alabama-conservatives-pac-poll-jared-hudson-has-slight-edge-over-barry-moore",
-     "values": {
-      "100": 41.0,
-      "103": 40.0
-     },
-     "start": "2026-05-21",
-     "end": "2026-05-22",
-     "paid_by_a_side": true
-    },
-    {
-     "pollster": "Pulse Decision Science",
-     "partisan": "R",
-     "sponsor": null,
-     "sample": 518,
-     "population": "LV",
-     "moe": 4.4,
-     "undecided": 11.0,
-     "url": "https://www.clubforgrowth.org/new-al-sen-poll-rep-barry-moore-leads-by-17-points/",
-     "values": {
-      "100": 36.0,
-      "103": 53.0
-     },
-     "start": "2026-05-17",
-     "end": "2026-05-18",
-     "paid_by_a_side": false
-    }
-   ],
-   "trackers": [],
-   "average": {
-    "polls": 4,
-    "from": "2026-05-18",
-    "to": "2026-06-04",
-    "values": {
-     "100": 41.0,
-     "103": 43.8
-    }
-   },
-   "average_independent": {
-    "polls": 2,
-    "from": "2026-05-28",
-    "to": "2026-06-04",
-    "values": {
-     "100": 45.5,
-     "103": 38.0
-    }
-   },
-   "trend": [
-    {
-     "date": "2026-06-04",
-     "values": {
-      "100": 41.0,
-      "103": 43.8
-     },
-     "polls": 4
-    }
-   ],
-   "result": {
-    "103": 55.8,
-    "100": 44.2
-   },
-   "miss": {
-    "winner": 103,
-    "runner_up": 100,
-    "polled_margin": 2.8,
-    "actual_margin": 11.6,
-    "difference": 8.8
-   }
-  },
-  "general:": {
-   "held": "2026-11-03",
-   "candidates": [
-    {
-     "id": 103,
-     "name": "Barry Moore"
-    },
-    {
-     "id": 107,
-     "name": "Everett Wess"
-    }
-   ],
-   "polls": [
-    {
-     "pollster": "Blueprint Polling",
-     "partisan": "D",
-     "sponsor": null,
-     "sample": 695,
-     "population": "LV",
-     "moe": 3.7,
-     "undecided": 12.0,
-     "url": "https://cdn.prod.website-files.com/6931cd6da26b553260b5e813/6ae260db146d9884d704fa9e_bluepnt006%20Report.pdf",
-     "values": {
-      "103": 48.0,
-      "107": 40.0
-     },
-     "start": "2026-10-22",
-     "end": "2026-10-24",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Cygnal",
-     "partisan": "R",
-     "sponsor": "Poll conducted for Alabama Daily News and Gray Media Alabama",
-     "sample": 500,
-     "population": "LV",
-     "moe": 4.38,
-     "undecided": 15.0,
-     "url": "https://aldailynews.com/poll-barry-moore-leads-everett-wess-in-u-s-senate-race/",
-     "values": {
-      "103": 50.0,
-      "107": 35.0
-     },
-     "start": "2026-10-16",
-     "end": "2026-10-17",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "The Alabama Poll",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 600,
-     "population": "LV",
-     "moe": null,
-     "undecided": 9.0,
-     "url": "https://www.al.com/politics/2026/10/gop-faces-election-downturn-but-theres-no-blue-wave-for-alabama-democrats-poll-shows.html",
-     "values": {
-      "103": 56.0,
-      "107": 35.0
-     },
-     "start": "2026-10-15",
-     "end": "2026-10-16",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "RMG Research",
-     "partisan": "R",
-     "sponsor": "Poll conducted for Alabama Policy Action",
-     "sample": 800,
-     "population": "RV",
-     "moe": 3.5,
-     "undecided": 13.0,
-     "url": "https://yellowhammernews.com/report-doug-jones-is-polling-worse-than-2020-blowout-election/",
-     "values": {
-      "103": 54.0,
-      "107": 33.0
-     },
-     "start": "2026-09-21",
-     "end": "2026-09-25",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "yes. every kid.",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 601,
-     "population": "LV",
-     "moe": 4.0,
-     "undecided": 20.0,
-     "url": "https://yeseverykidfoundation.org/alabama-likely-voters-support-fully-funding-the-choose-act/",
-     "values": {
-      "103": 47.0,
-      "107": 32.0
-     },
-     "start": "2026-07-08",
-     "end": "2026-07-11",
-     "paid_by_a_side": false
-    }
-   ],
-   "trackers": [
-    {
-     "pollster": "270toWin",
-     "partisan": null,
-     "sponsor": null,
-     "sample": null,
-     "population": null,
-     "moe": null,
-     "undecided": 11.3,
-     "url": "https://www.270towin.com/2026-senate-polls/alabama",
-     "values": {
-      "103": 52.7,
-      "107": 36.0
-     },
-     "start": "2026-10-15",
-     "end": "2026-10-24",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Silver Bulletin",
-     "partisan": null,
-     "sponsor": null,
-     "sample": null,
-     "population": null,
-     "moe": null,
-     "undecided": 11.9,
-     "url": null,
-     "values": {
-      "103": 51.0,
-      "107": 37.1
-     },
-     "start": "2026-10-24",
-     "end": "2026-10-24",
-     "paid_by_a_side": false
-    }
-   ],
-   "average": {
-    "polls": 3,
-    "from": "2026-10-16",
-    "to": "2026-10-24",
-    "values": {
-     "107": 36.7,
-     "103": 51.3
-    }
-   },
-   "average_independent": {
-    "polls": 1,
-    "from": "2026-10-16",
-    "to": "2026-10-16",
-    "values": {
-     "107": 35.0,
-     "103": 56.0
-    }
-   },
-   "trend": [
-    {
-     "date": "2026-10-27",
-     "values": {
-      "107": 36.7,
-      "103": 51.3
-     },
-     "polls": 3
-    },
-    {
-     "date": "2026-11-03",
-     "values": {
-      "107": 36.7,
-      "103": 51.3
-     },
-     "polls": 3
-    }
-   ],
-   "result": {
-    "103": 54.7,
-    "107": 45.2
-   },
-   "miss": {
-    "winner": 103,
-    "runner_up": 107,
-    "polled_margin": 14.6,
-    "actual_margin": 9.5,
-    "difference": -5.1
-   }
-  },
   "primary:REP": {
    "held": "2026-05-19",
    "candidates": [
@@ -711,9 +388,332 @@
     "actual_margin": 13.6,
     "difference": 11.9
    }
+  },
+  "primary_runoff:REP": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 103,
+     "name": "Barry Moore"
+    },
+    {
+     "id": 100,
+     "name": "Jared Hudson"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Strategy Management",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1300,
+     "population": "LV",
+     "moe": 2.7,
+     "undecided": 20.0,
+     "url": "https://yellowhammernews.com/new-independent-poll-with-large-sample-shows-hudson-leading-moore-by-4-in-u-s-senate-runoff/",
+     "values": {
+      "100": 42.0,
+      "103": 37.0
+     },
+     "start": "2026-05-29",
+     "end": "2026-06-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 17.0,
+     "url": "https://coefficient.org/our-work/al-runoff-2026/",
+     "values": {
+      "100": 37.0,
+      "103": 46.0
+     },
+     "start": "2026-06-03",
+     "end": "2026-06-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Alabama Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 12.0,
+     "url": "https://1819news.com/news/item/alabama-poll-hudson-robertson-allen-hill-leading-in-gop-runoffs-other-candidates-dispute-bogus-suppression-poll",
+     "values": {
+      "100": 49.0,
+      "103": 39.0
+     },
+     "start": "2026-05-28",
+     "end": "2026-05-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Remington Research Group",
+     "partisan": "R",
+     "sponsor": "Poll commissioned by the Alabama Conservatives PAC, which supports Hudson",
+     "sample": 722,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 19.0,
+     "url": "https://1819news.com/news/item/alabama-conservatives-pac-poll-jared-hudson-has-slight-edge-over-barry-moore",
+     "values": {
+      "100": 41.0,
+      "103": 40.0
+     },
+     "start": "2026-05-21",
+     "end": "2026-05-22",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 518,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 11.0,
+     "url": "https://www.clubforgrowth.org/new-al-sen-poll-rep-barry-moore-leads-by-17-points/",
+     "values": {
+      "100": 36.0,
+      "103": 53.0
+     },
+     "start": "2026-05-17",
+     "end": "2026-05-18",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 4,
+    "from": "2026-05-18",
+    "to": "2026-06-04",
+    "values": {
+     "100": 41.0,
+     "103": 43.8
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-05-28",
+    "to": "2026-06-04",
+    "values": {
+     "100": 45.5,
+     "103": 38.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-06-04",
+     "values": {
+      "100": 41.0,
+      "103": 43.8
+     },
+     "polls": 4
+    }
+   ],
+   "result": {
+    "103": 55.8,
+    "100": 44.2
+   },
+   "miss": {
+    "winner": 103,
+    "runner_up": 100,
+    "polled_margin": 2.8,
+    "actual_margin": 11.6,
+    "difference": 8.8
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 103,
+     "name": "Barry Moore"
+    },
+    {
+     "id": 107,
+     "name": "Everett Wess"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Blueprint Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 695,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 12.0,
+     "url": "https://cdn.prod.website-files.com/6931cd6da26b553260b5e813/6ae260db146d9884d704fa9e_bluepnt006%20Report.pdf",
+     "values": {
+      "103": 48.0,
+      "107": 40.0
+     },
+     "start": "2026-10-22",
+     "end": "2026-10-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Alabama Daily News and Gray Media Alabama",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.38,
+     "undecided": 15.0,
+     "url": "https://aldailynews.com/poll-barry-moore-leads-everett-wess-in-u-s-senate-race/",
+     "values": {
+      "103": 50.0,
+      "107": 35.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Alabama Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": null,
+     "undecided": 9.0,
+     "url": "https://www.al.com/politics/2026/10/gop-faces-election-downturn-but-theres-no-blue-wave-for-alabama-democrats-poll-shows.html",
+     "values": {
+      "103": 56.0,
+      "107": 35.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RMG Research",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Alabama Policy Action",
+     "sample": 800,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 13.0,
+     "url": "https://yellowhammernews.com/report-doug-jones-is-polling-worse-than-2020-blowout-election/",
+     "values": {
+      "103": 54.0,
+      "107": 33.0
+     },
+     "start": "2026-09-21",
+     "end": "2026-09-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "yes. every kid.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 601,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 20.0,
+     "url": "https://yeseverykidfoundation.org/alabama-likely-voters-support-fully-funding-the-choose-act/",
+     "values": {
+      "103": 47.0,
+      "107": 32.0
+     },
+     "start": "2026-07-08",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 11.3,
+     "url": "https://www.270towin.com/2026-senate-polls/alabama",
+     "values": {
+      "103": 52.7,
+      "107": 36.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 11.9,
+     "url": null,
+     "values": {
+      "103": 51.0,
+      "107": 37.1
+     },
+     "start": "2026-10-24",
+     "end": "2026-10-24",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 3,
+    "from": "2026-10-16",
+    "to": "2026-10-24",
+    "values": {
+     "107": 36.7,
+     "103": 51.3
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-10-16",
+    "to": "2026-10-16",
+    "values": {
+     "107": 35.0,
+     "103": 56.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-10-27",
+     "values": {
+      "107": 36.7,
+      "103": 51.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "107": 36.7,
+      "103": 51.3
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "103": 54.7,
+    "107": 45.2
+   },
+   "miss": {
+    "winner": 103,
+    "runner_up": 107,
+    "polled_margin": 14.6,
+    "actual_margin": 9.5,
+    "difference": -5.1
+   }
   }
  },
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 103,
@@ -731,7 +731,62 @@
     "to": null
    },
    "votes_on_record": 2946,
-   "positions": {},
+   "positions": {
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.608
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.771,
+      0.499
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.453,
+      0.899
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.731
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.494
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      1.0,
+      0.593
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
@@ -744,6 +799,7 @@
     "primary_runoff:REP",
     "general:"
    ],
+   "withdrew": false,
    "age": 60,
    "money": {
     "as_of": "2026-11-23",
@@ -784,6 +840,7 @@
     "primary_runoff:DEM",
     "general:"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-12-01",
@@ -823,6 +880,7 @@
     "primary:REP",
     "primary_runoff:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-10-15",
@@ -862,6 +920,7 @@
     "primary:DEM",
     "primary_runoff:DEM"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -900,6 +959,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": 62,
    "money": {
     "as_of": "2026-06-30",
@@ -938,6 +998,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-04-29",
@@ -976,6 +1037,7 @@
    "ballots": [
     "primary:DEM"
    ],
+   "withdrew": false,
    "age": 37,
    "money": {
     "as_of": "2026-09-30",
@@ -1014,6 +1076,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-06-30",
@@ -1052,6 +1115,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": false,
    "age": null,
    "money": {
     "as_of": "2026-06-04",
@@ -1090,6 +1154,7 @@
    "ballots": [
     "primary:REP"
    ],
+   "withdrew": true,
    "age": 54,
    "money": {
     "as_of": "2026-09-30",
@@ -1122,10 +1187,72 @@
     "to": null
    },
    "votes_on_record": 2605,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.49,
+      0.761
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.4
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.257
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.734
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.654,
+      0.433
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.502
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 72,
+   "money": null
+  },
+  {
+   "id": 97,
+   "name": "James Gregory Howard Jr.",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
    "positions": {},
    "reached": null,
    "ballots": [],
-   "age": 72,
+   "withdrew": true,
+   "age": null,
    "money": null
   }
  ]
