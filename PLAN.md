@@ -210,3 +210,6 @@ not feel right, the rest does not matter.
   flow, question bank, adaptive logic, match formula, privacy.
 - [3. Features, one by one](docs/3-features.md): each page and back-end
   feature with its requirements and finish line.
+- [4. Axis list and question bank, draft 1](docs/4-axes-and-questions.md):
+  every topic, axis, position label and quiz question. Generated from
+  `data/axes.yaml` and `data/questions.yaml`.

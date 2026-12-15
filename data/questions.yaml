@@ -1,0 +1,370 @@
+# Question bank, draft 1.
+#
+# Every question is a pair of statements. The person picks which is closer to
+# their view on a five-step scale (strongly A, A, in between, B, strongly B),
+# or "not sure", or "don't care". Which statement is shown first is random.
+#
+# axes: the axes a question informs. 1 means statement "a" sits at the axis's
+# pole a; -1 means statement "a" sits at pole b.
+# core: true marks the one broad question per topic asked of everyone first.
+version: 1
+
+questions:
+  # ---- Economy and taxes
+  - id: q_econ_core
+    topic: econ
+    core: true
+    a: Government should do more to regulate business and narrow the gap between rich and poor.
+    b: Government should tax and regulate less and let the economy grow.
+    axes: {econ_top_tax: 1, econ_regulation: 1, econ_spending: -1, econ_labor: -1}
+  - id: q_econ_top_tax
+    topic: econ
+    a: High earners and large companies should pay more in taxes.
+    b: Lower taxes on high earners and companies lead to more jobs and investment.
+    axes: {econ_top_tax: 1}
+  - id: q_econ_spending
+    topic: econ
+    a: The federal government spends too much and should cut back, even on popular programs.
+    b: The federal government should spend more on things like health, schools and roads.
+    axes: {econ_spending: 1}
+  - id: q_econ_regulation
+    topic: econ
+    a: Businesses need stronger rules to protect workers, customers and the environment.
+    b: Businesses face too many rules, which raises prices and costs jobs.
+    axes: {econ_regulation: 1}
+  - id: q_econ_trade
+    topic: econ
+    a: Free trade lowers prices and should be expanded.
+    b: Tariffs on imports are worth higher prices to protect American jobs.
+    axes: {econ_trade: 1}
+  - id: q_econ_labor
+    topic: econ
+    a: Wages should be set by employers, workers and states, not by Washington.
+    b: Washington should raise the minimum wage and make it easier to join a union.
+    axes: {econ_labor: 1}
+
+  # ---- Healthcare
+  - id: q_health_core
+    topic: health
+    core: true
+    a: Government should make sure everyone has health coverage, even if taxes rise.
+    b: People should choose and pay for their own coverage, with less government involvement.
+    axes: {health_coverage: -1, health_medicaid: -1}
+  - id: q_health_coverage
+    topic: health
+    a: Competing private insurers serve patients better than a government plan would.
+    b: One government plan for everyone would serve patients better than private insurers.
+    axes: {health_coverage: 1}
+  - id: q_health_drug_prices
+    topic: health
+    a: Government should limit what drug companies can charge.
+    b: Limiting drug prices would mean fewer new medicines.
+    axes: {health_drug_prices: 1}
+  - id: q_health_medicaid
+    topic: health
+    a: Adults who can work should have to work or train to keep Medicaid.
+    b: Medicaid should cover more low-income people, without work conditions.
+    axes: {health_medicaid: 1}
+
+  # ---- Immigration
+  - id: q_imm_core
+    topic: imm
+    core: true
+    a: Immigration strengthens the country overall and should be made easier.
+    b: Immigration is too high and the laws should be enforced more strictly.
+    axes: {imm_enforcement: 1, imm_status: 1, imm_legal_levels: -1, imm_asylum: -1}
+  - id: q_imm_enforcement
+    topic: imm
+    a: Deportation should focus on people who have committed serious crimes.
+    b: Anyone in the country illegally should be subject to deportation.
+    axes: {imm_enforcement: 1}
+  - id: q_imm_legal_levels
+    topic: imm
+    a: The country should admit fewer legal immigrants each year.
+    b: The country should admit more legal immigrants each year.
+    axes: {imm_legal_levels: 1}
+  - id: q_imm_status
+    topic: imm
+    a: People who have lived here illegally for years should be able to earn citizenship.
+    b: People who came illegally should not be given legal status.
+    axes: {imm_status: 1}
+  - id: q_imm_asylum
+    topic: imm
+    a: Most people who cross the border to claim asylum should be turned back quickly.
+    b: People who reach the border should get a full hearing on their asylum claim.
+    axes: {imm_asylum: 1}
+
+  # ---- Abortion and reproductive health
+  - id: q_repro_core
+    topic: repro
+    core: true
+    a: Abortion should be illegal in most or all cases.
+    b: Abortion should be legal in most or all cases.
+    axes: {repro_legality: 1}
+  - id: q_repro_legality
+    topic: repro
+    a: Abortion should be banned early in pregnancy, with limited exceptions.
+    b: Abortion should stay legal at least until a fetus could survive outside the womb.
+    axes: {repro_legality: 1}
+  - id: q_repro_federal
+    topic: repro
+    a: Abortion law should be the same in every state.
+    b: Each state should set its own abortion law.
+    axes: {repro_federal: 1}
+  - id: q_repro_access
+    topic: repro
+    a: Federal law should guarantee access to abortion pills, IVF and birth control.
+    b: States should be able to limit abortion pills and regulate fertility treatment.
+    axes: {repro_access: 1}
+
+  # ---- Guns
+  - id: q_guns_core
+    topic: guns
+    core: true
+    a: Reducing gun violence requires stricter gun laws.
+    b: Protecting the right to own guns matters more than adding restrictions.
+    axes: {guns_purchase: 1, guns_carry: 1, guns_redflag: 1, guns_weapons: -1}
+  - id: q_guns_purchase
+    topic: guns
+    a: Every gun sale, including private ones, should require a background check.
+    b: Law-abiding adults should be able to buy guns without more federal steps.
+    axes: {guns_purchase: 1}
+  - id: q_guns_weapons
+    topic: guns
+    a: Adults should be free to own semi-automatic rifles such as the AR-15.
+    b: Sales of semi-automatic rifles such as the AR-15 should be banned.
+    axes: {guns_weapons: 1}
+  - id: q_guns_carry
+    topic: guns
+    a: Carrying a gun in public should require a permit and training.
+    b: Adults who can legally own a gun should be able to carry it without a permit.
+    axes: {guns_carry: 1}
+  - id: q_guns_redflag
+    topic: guns
+    a: A judge should be able to temporarily take guns from someone shown to be dangerous.
+    b: Nobody should lose their guns without being convicted of a crime.
+    axes: {guns_redflag: 1}
+
+  # ---- Climate and energy
+  - id: q_energy_core
+    topic: energy
+    core: true
+    a: Affordable, reliable energy should come first, including more oil and gas.
+    b: Cutting emissions should come first, even if energy costs more for a while.
+    axes: {energy_fossil: 1, energy_emissions: 1, energy_clean: -1}
+  - id: q_energy_fossil
+    topic: energy
+    a: The country should produce more oil and gas.
+    b: The country should wind down oil and gas production over time.
+    axes: {energy_fossil: 1}
+  - id: q_energy_clean
+    topic: energy
+    a: Government should invest heavily in wind, solar and electric vehicles.
+    b: Government should not subsidize any kind of energy.
+    axes: {energy_clean: 1}
+  - id: q_energy_emissions
+    topic: energy
+    a: Pollution limits on cars and power plants cost too much and should be eased.
+    b: Pollution limits on cars and power plants should be tightened.
+    axes: {energy_emissions: 1}
+
+  # ---- Education
+  - id: q_edu_core
+    topic: edu
+    core: true
+    a: Public money should go toward strengthening public schools.
+    b: Families should be able to use public money at the school they choose.
+    axes: {edu_choice: 1}
+  - id: q_edu_choice
+    topic: edu
+    a: Vouchers for private school take money that public schools need.
+    b: Vouchers for private school give families a way out of schools that fail them.
+    axes: {edu_choice: 1}
+  - id: q_edu_federal
+    topic: edu
+    a: Schools should be run by states and towns, with little federal involvement.
+    b: The federal government should fund schools more and hold them to shared standards.
+    axes: {edu_federal: 1}
+  - id: q_edu_college
+    topic: edu
+    a: Government should cancel student debt and make public college tuition-free.
+    b: People who borrowed for college should repay it, without taxpayer help.
+    axes: {edu_college: 1}
+  - id: q_edu_curriculum
+    topic: edu
+    a: Parents and lawmakers should be able to keep certain topics and books out of schools.
+    b: Teachers and librarians should decide what is taught and what is on the shelves.
+    axes: {edu_curriculum: 1}
+
+  # ---- Foreign policy and defense
+  - id: q_foreign_core
+    topic: foreign
+    core: true
+    a: The country is safer when it leads abroad and stands by its allies.
+    b: The country should pull back from foreign commitments and focus on problems at home.
+    axes: {foreign_engagement: 1, foreign_ukraine: 1}
+  - id: q_foreign_defense
+    topic: foreign
+    a: The military budget is too large and should be reduced.
+    b: The military budget should grow to meet rising threats.
+    axes: {foreign_defense: 1}
+  - id: q_foreign_engagement
+    topic: foreign
+    a: Alliances like NATO are worth what they cost.
+    b: Allies rely on America too much, and commitments like NATO should be reduced.
+    axes: {foreign_engagement: 1}
+  - id: q_foreign_ukraine
+    topic: foreign
+    a: America should keep arming Ukraine against Russia.
+    b: America should stop arming Ukraine and push both sides to settle.
+    axes: {foreign_ukraine: 1}
+  - id: q_foreign_israel
+    topic: foreign
+    a: Military aid to Israel should depend on how Israel treats Palestinians.
+    b: Military aid to Israel should continue without conditions.
+    axes: {foreign_israel: 1}
+  - id: q_foreign_china
+    topic: foreign
+    a: Trade with China benefits Americans and should mostly continue.
+    b: America should cut economic ties with China, even if prices rise.
+    axes: {foreign_china: 1}
+
+  # ---- Crime and justice
+  - id: q_justice_core
+    topic: justice
+    core: true
+    a: The best way to reduce crime is more police and tougher penalties.
+    b: The best way to reduce crime is prevention, treatment and a fairer system.
+    axes: {justice_policing: 1, justice_sentencing: -1}
+  - id: q_justice_policing
+    topic: justice
+    a: Police need more officers, funding and freedom to do their jobs.
+    b: Police need more oversight, and some of their work should go to other services.
+    axes: {justice_policing: 1}
+  - id: q_justice_sentencing
+    topic: justice
+    a: Too many people are in prison for too long.
+    b: Sentences are too light and should be longer.
+    axes: {justice_sentencing: 1}
+  - id: q_justice_drugs
+    topic: justice
+    a: Marijuana should stay illegal under federal law.
+    b: Marijuana should be legal nationwide.
+    axes: {justice_drugs: 1}
+  - id: q_justice_death
+    topic: justice
+    a: The death penalty should be abolished.
+    b: The death penalty should be kept for the worst crimes.
+    axes: {justice_death: 1}
+
+  # ---- Civil rights and identity
+  - id: q_rights_core
+    topic: rights
+    core: true
+    a: Laws should do more to protect LGBTQ people and racial minorities from unequal treatment.
+    b: Laws should treat everyone the same and protect freedom of belief.
+    axes: {rights_trans: 1, rights_discrimination: -1, rights_dei: -1}
+  - id: q_rights_trans
+    topic: rights
+    a: Transgender people should be treated according to their gender identity in sports and facilities.
+    b: Sports teams and facilities should be separated by sex at birth.
+    axes: {rights_trans: 1}
+  - id: q_rights_discrimination
+    topic: rights
+    a: Business owners should be able to decline work that conflicts with their religious beliefs.
+    b: Businesses open to the public should have to serve LGBTQ customers the same as anyone.
+    axes: {rights_discrimination: 1}
+  - id: q_rights_dei
+    topic: rights
+    a: Hiring and admissions should never take race into account.
+    b: Hiring and admissions may consider race to make up for unequal opportunity.
+    axes: {rights_dei: 1}
+
+  # ---- Democracy and government
+  - id: q_gov_core
+    topic: gov
+    core: true
+    a: The bigger problem in elections is that eligible people find it hard to vote.
+    b: The bigger problem in elections is weak safeguards against ineligible voting.
+    axes: {gov_voting: 1}
+  - id: q_gov_voting
+    topic: gov
+    a: Every voter should be able to vote by mail or early without giving a reason.
+    b: Voters should show photo ID, and mail voting should be limited.
+    axes: {gov_voting: 1}
+  - id: q_gov_money
+    topic: gov
+    a: Spending money to support a candidate is free speech and should not be capped.
+    b: Political spending should be capped and every large donor made public.
+    axes: {gov_money: 1}
+  - id: q_gov_executive
+    topic: gov
+    a: A president needs full control over federal agencies to carry out what voters chose.
+    b: Congress and the courts should keep tight limits on what any president can do.
+    axes: {gov_executive: 1}
+  - id: q_gov_filibuster
+    topic: gov
+    a: A simple majority should be enough to pass bills in the Senate.
+    b: Most bills should still need 60 Senate votes, so both parties have a say.
+    axes: {gov_filibuster: 1}
+  - id: q_gov_courts
+    topic: gov
+    a: The Supreme Court should be left as it is.
+    b: Supreme Court justices should have term limits.
+    axes: {gov_courts: 1}
+
+  # ---- Technology and privacy
+  - id: q_tech_core
+    topic: tech
+    core: true
+    a: Government should set firm rules for tech companies and AI.
+    b: Government rules would slow innovation, and companies should mostly govern themselves.
+    axes: {tech_ai: 1, tech_antitrust: -1}
+  - id: q_tech_ai
+    topic: tech
+    a: Powerful AI systems should pass safety checks required by law before release.
+    b: New AI laws would let other countries take the lead.
+    axes: {tech_ai: 1}
+  - id: q_tech_antitrust
+    topic: tech
+    a: Big tech companies earned their size by making products people want.
+    b: Big tech companies have too much power and some should be broken up.
+    axes: {tech_antitrust: 1}
+  - id: q_tech_privacy
+    topic: tech
+    a: Security agencies need broad access to communications data to stop threats.
+    b: Agencies should need a warrant before looking at any American's data.
+    axes: {tech_privacy: 1}
+  - id: q_tech_speech
+    topic: tech
+    a: Social media companies should be required to take down harmful and false content.
+    b: Social media companies should not remove posts that are legal.
+    axes: {tech_speech: 1}
+
+  # ---- Safety net and families
+  - id: q_safety_core
+    topic: safety
+    core: true
+    a: Government should do more to help people afford housing, food and childcare.
+    b: Aid programs are large enough, and the focus should be on work and self-reliance.
+    axes: {safety_work: 1, safety_family: 1, safety_housing: -1}
+  - id: q_safety_retirement
+    topic: safety
+    a: Keep Social Security benefits as promised by raising taxes on high earners.
+    b: Keep Social Security solvent by raising the retirement age for younger workers.
+    axes: {safety_retirement: 1}
+  - id: q_safety_work
+    topic: safety
+    a: Food and cash aid should go to people in need, whether or not they work.
+    b: Adults who can work should have to work or train to receive aid.
+    axes: {safety_work: 1}
+  - id: q_safety_housing
+    topic: safety
+    a: Housing gets cheaper when rules are cut and builders can build more.
+    b: Housing gets cheaper when government funds affordable homes and helps with rent.
+    axes: {safety_housing: 1}
+  - id: q_safety_family
+    topic: safety
+    a: Every family with children should get a monthly payment, working or not.
+    b: Tax breaks for children should go to parents who work.
+    axes: {safety_family: 1}
