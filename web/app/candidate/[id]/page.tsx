@@ -1,0 +1,123 @@
+import Link from "next/link";
+import { STATE_NAMES, candidate, longDate, money, races, race, years } from "../../../lib/data";
+import type { Vote } from "../../../lib/data";
+
+export function generateStaticParams() {
+  return races().flatMap((item) => race(item.id).candidates.map((person) => ({ id: String(person.id) })));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
+  return { title: `${candidate((await params).id).name} · Poltics` };
+}
+
+const PARTY_PLURAL: Record<string, string> = { DEM: "Democrats", REP: "Republicans", IND: "Independents" };
+const VOTE_KIND: Record<string, string> = { passage: "Vote to pass", cloture: "Vote to end debate", amendment: "Vote on an amendment" };
+const percent = (share: number) => `${Math.round(share * 100)}%`;
+
+export default async function CandidatePage({ params }: { params: Promise<{ id: string }> }) {
+  const person = candidate((await params).id);
+  const record = person.record;
+  return (
+    <main className="page">
+      <Link className="wordmark" href="/">Poltics</Link>
+      <p className="crumb">
+        <Link href={`/race/${person.race.id}`}>{STATE_NAMES[person.race.state]} Senate{person.race.special && " (special)"}</Link>
+      </p>
+      <header className="who">
+        {person.photo
+          ? <img className="face big" src={`${person.photo}?width=240`} alt="" width={96} height={96} />
+          : <span className="face big none" aria-hidden="true" />}
+        <div>
+          <h1 className="h">{person.name}</h1>
+          <p className="partyline">
+            <span className={`party p-${(person.party ?? "").toLowerCase()}`}>{person.party_name}</span>
+            {person.incumbent && <span className="tag">Incumbent</span>}
+          </p>
+        </div>
+      </header>
+
+      <dl className="facts">
+        {person.offices.map((office) => (
+          <div key={office.title + office.state}><dt>{office.title}, {office.state}</dt><dd>{years(office)}</dd></div>
+        ))}
+        {person.offices.length === 0 && <div><dt>Congress</dt><dd>Has not served</dd></div>}
+        <div><dt>Raised for this race</dt><dd>{money(person.raised)}</dd></div>
+        {person.website && <div><dt>Website</dt><dd><a href={person.website}>{new URL(person.website).hostname.replace(/^www\./, "")}</a></dd></div>}
+      </dl>
+      {person.photo && <p className="credit"><a href={person.photo}>Photo: Wikimedia Commons</a></p>}
+
+      <div className="notice">
+        <h3>Positions by topic</h3>
+        <p className="soft small">Not available yet. Positions are worked out from votes and statements, and that step has not run.</p>
+      </div>
+
+      <h2 className="sub">Voting record</h2>
+      {!record && <p className="soft" style={{ marginTop: "0.75rem" }}>{person.offices.length ? "No votes loaded. Votes are loaded from 2013 on." : "No voting record in Congress."}</p>}
+      {record && (
+        <>
+          <div className="stats">
+            <div><b>{record.votes.toLocaleString("en-US")}</b><span>votes, {record.from.slice(0, 4)}–{record.to.slice(0, 4)}</span></div>
+            {record.with_party !== null && <div><b>{percent(record.with_party)}</b><span>with most of their party</span></div>}
+            <div><b>{percent(record.missed)}</b><span>missed</span></div>
+          </div>
+          <VoteList title="Latest breaks from party" votes={record.breaks} empty="None on record." />
+          <VoteList title="Latest votes on bills" votes={record.recent} empty="None on record." />
+          <p className="soft small" style={{ marginTop: "1.5rem" }}>
+            Votes come from Voteview and the House and Senate clerks; bill summaries are the official ones from the Congressional Research Service.
+            “With their party” counts votes where the member sided with most of their own party.
+          </p>
+        </>
+      )}
+    </main>
+  );
+}
+
+function VoteList({ title, votes, empty }: { title: string; votes: Vote[]; empty: string }) {
+  return (
+    <section>
+      <h3 className="listhead">{title}</h3>
+      {votes.length === 0 && <p className="soft small">{empty}</p>}
+      <ul className="votes">{votes.map((vote, index) => <VoteRow key={index} vote={vote} />)}</ul>
+    </section>
+  );
+}
+
+function VoteRow({ vote }: { vote: Vote }) {
+  const yes = vote.vote === "yea";
+  return (
+    <li>
+      <details>
+        <summary>
+          <span className={`mark2 ${yes ? "yes" : "no"}`} aria-hidden="true">{yes ? "✓" : "✕"}</span>
+          <span>
+            <span className="votetitle">{vote.title ?? vote.question}</span>
+            <span className="soft small votemeta">
+              Voted {yes ? "yes" : "no"} · {longDate(vote.date)}
+              {vote.broke_with_party && <span className="tag">Broke with party</span>}
+            </span>
+          </span>
+        </summary>
+        <div className="context">
+          <p className="small"><b>{VOTE_KIND[vote.type] ?? "Vote"}</b>{vote.bill && ` · ${vote.bill}`}{vote.area && ` · ${vote.area}`}</p>
+          {vote.summary
+            ? <p className="small"><span className="soft">Official summary: </span>{vote.summary}</p>
+            : <p className="small soft">No official summary for this measure.</p>}
+          {vote.type === "amendment" && <p className="small soft">This vote was on an amendment; the summary describes the whole bill, not the amendment.</p>}
+          <p className="small">
+            <span className="soft">{vote.chamber} result: </span>{vote.result ?? "not recorded"}
+            {vote.yeas !== null && vote.nays !== null && `, ${vote.yeas} yes to ${vote.nays} no`}
+          </p>
+          {vote.split && (
+            <p className="small soft">
+              {Object.entries(vote.split).map(([party, count]) => `${PARTY_PLURAL[party] ?? party} ${count.yea}–${count.nay}`).join(" · ")}
+            </p>
+          )}
+          <p className="small links">
+            {vote.source && <a href={vote.source}>Roll call</a>}
+            {vote.bill_source && <a href={vote.bill_source}>Bill</a>}
+          </p>
+        </div>
+      </details>
+    </li>
+  );
+}

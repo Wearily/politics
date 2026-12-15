@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { STATE_NAMES, longDate, race, races } from "../../../lib/data";
+import { STATE_NAMES, longDate, money, race, races, years } from "../../../lib/data";
 import type { Candidate, Race } from "../../../lib/data";
 
 export function generateStaticParams() {
@@ -22,11 +22,6 @@ function method(data: Race): string {
   if (primary_method === "majority_runoff") return "Party primaries go to a runoff if nobody clears the threshold; most votes wins the general.";
   return "Party primaries, then a general won by whoever gets the most votes.";
 }
-
-const money = (amount: number | null) =>
-  amount === null ? "Not reported"
-    : amount >= 1e6 ? `$${(amount / 1e6).toFixed(1)} million`
-    : amount >= 1e3 ? `$${Math.round(amount / 1e3)},000` : `$${amount}`;
 
 export default async function RacePage({ params }: { params: Promise<{ id: string }> }) {
   const data = race((await params).id);
@@ -75,13 +70,13 @@ function Card({ person }: { person: Candidate }) {
         ? <img className="face" src={`${person.photo}?width=160`} alt="" loading="lazy" width={64} height={64} />
         : <span className="face none" aria-hidden="true">{initials}</span>}
       <div>
-        <h3>{person.name}</h3>
+        <h3><Link href={`/candidate/${person.id}`}>{person.name}</Link></h3>
         <p className="partyline">
           <span className={`party p-${(person.party ?? "").toLowerCase()}`}>{person.party_name}</span>
           {person.incumbent && <span className="tag">Incumbent</span>}
         </p>
         <p className="soft small">
-          {office ? `${office.title}, ${office.state}, ${office.from}–${office.to ?? "now"}` : "Has not served in Congress"}
+          {office ? `${office.title}, ${office.state}, ${years(office)}` : "Has not served in Congress"}
         </p>
         <p className="soft small">
           {person.votes_on_record > 0 ? `${person.votes_on_record.toLocaleString("en-US")} votes on record` : office ? "No votes loaded (served before 2013)" : "No voting record"}

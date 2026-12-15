@@ -6,6 +6,7 @@ results, positions) is left out, and the page says it is missing.
 """
 
 import json
+import shutil
 from pathlib import Path
 
 import psycopg
@@ -24,7 +25,12 @@ def slug(state: str, special: bool) -> str:
     return state.lower() + ("-special" if special else "")
 
 
-def last_office(conn: psycopg.Connection, person_id: int) -> dict | None:
+def _left(end, today) -> int | None:
+    """The year someone left an office; None while they still hold it."""
+    return end.year if end and end <= today else None
+
+
+def last_office(conn: psycopg.Connection, person_id: int, today) -> dict | None:
     row = conn.execute(
         "select office, state, start_date, end_date from office_term where person_id = %s "
         "order by coalesce(end_date, 'infinity') desc, start_date desc limit 1", (person_id,)).fetchone()
@@ -33,7 +39,7 @@ def last_office(conn: psycopg.Connection, person_id: int) -> dict | None:
     first = conn.execute("select min(start_date) from office_term where person_id = %s and office = %s",
                          (person_id, row[0])).fetchone()[0]
     return {"title": OFFICE_NAMES.get(row[0], row[0]), "state": row[1],
-            "from": first.year, "to": row[3].year if row[3] else None}
+            "from": first.year, "to": _left(row[3], today)}
 
 
 def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
@@ -64,7 +70,7 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
             "photo": photo,
             "website": website,
             "raised": round(float(receipts)) if receipts is not None else None,
-            "office": last_office(conn, person_id),
+            "office": last_office(conn, person_id, today),
             "votes_on_record": votes.get(person_id, 0),
         })
     return {
@@ -82,17 +88,99 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     }
 
 
+BILL_PREFIX = {"hr": "H.R.", "s": "S.", "hjres": "H.J.Res.", "sjres": "S.J.Res.", "hconres": "H.Con.Res.",
+               "sconres": "S.Con.Res.", "hres": "H.Res.", "sres": "S.Res.", "treatydoc": "Treaty Doc."}
+VOTE_TYPES = ("passage", "cloture", "amendment")       # votes about a bill's content
+VOTES_SHOWN = 20
+
+
+def bill_label(number: str) -> str:
+    kind = number.rstrip("0123456789")
+    return f"{BILL_PREFIX.get(kind, kind.upper())} {number[len(kind):]}"
+
+
+def summary_excerpt(summary: str | None, title: str | None, limit: int = 260) -> str | None:
+    """The opening of the official summary, cut at a word. The first line of a
+    summary usually repeats the title, so it is skipped."""
+    if not summary:
+        return None
+    lines = [line.strip() for line in summary.splitlines() if line.strip()]
+    if len(lines) > 1 and title and lines[0].lower().rstrip(".") == title.lower().rstrip("."):
+        lines = lines[1:]
+    text = " ".join(" ".join(lines).split())
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> list[dict]:
+    rows = conn.execute(
+        f"""
+        select rc.held_on, rc.chamber, rc.question, rc.vote_type, rc.description, rc.result, rc.yeas, rc.nays,
+               rc.party_split, rc.source_url, vc.vote, vc.broke_with_party,
+               b.number, b.title, b.summary, b.source_url, b.policy_area
+        from vote_cast vc join roll_call rc on rc.id = vc.roll_call_id
+        left join bill b on b.id = rc.bill_id
+        where vc.person_id = %s and vc.vote in ('yea', 'nay') and rc.vote_type = any(%s)
+          {"and vc.broke_with_party" if only_breaks else ""}
+        order by rc.held_on desc, rc.number desc limit %s
+        """, (person_id, list(VOTE_TYPES), VOTES_SHOWN)).fetchall()
+    return [{
+        "date": held.isoformat(), "chamber": "Senate" if chamber == "us_senate" else "House",
+        "question": question, "type": vote_type, "vote": vote, "broke_with_party": bool(broke),
+        "result": result, "yeas": yeas, "nays": nays, "split": split,
+        "source": source,
+        "bill": bill_label(number) if number else None,
+        "title": title or description,
+        "summary": summary_excerpt(summary, title),
+        "bill_source": bill_source, "area": area,
+    } for (held, chamber, question, vote_type, description, result, yeas, nays, split, source, vote, broke,
+           number, title, summary, bill_source, area) in rows]
+
+
+def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today) -> dict:
+    person_id = person["id"]
+    offices = [{"title": OFFICE_NAMES.get(office, office), "state": state, "from": start.year,
+                "to": _left(end, today)}
+               for office, state, start, end in conn.execute(
+                   "select office, state, min(start_date), nullif(max(coalesce(end_date, 'infinity')), 'infinity') "
+                   "from office_term where person_id = %s group by office, state order by 3 desc", (person_id,))]
+    total, counted, breaks, absent = conn.execute(
+        "select count(*), count(*) filter (where broke_with_party is not null), "
+        "count(*) filter (where broke_with_party), count(*) filter (where vote = 'absent') "
+        "from vote_cast where person_id = %s", (person_id,)).fetchone()
+    first, last = conn.execute(
+        "select min(rc.held_on), max(rc.held_on) from vote_cast vc join roll_call rc on rc.id = vc.roll_call_id "
+        "where vc.person_id = %s", (person_id,)).fetchone()
+    record = None
+    if total:
+        record = {"votes": total, "from": first.isoformat(), "to": last.isoformat(),
+                  "with_party": round(1 - breaks / counted, 3) if counted else None,
+                  "missed": round(absent / total, 3),
+                  "breaks": vote_rows(conn, person_id, only_breaks=True),
+                  "recent": vote_rows(conn, person_id, only_breaks=False)}
+    return {**{k: person[k] for k in ("id", "name", "party", "party_name", "incumbent", "photo", "website", "raised")},
+            "race": {"id": race["id"], "state": race["state"], "special": race["special"]},
+            "offices": offices, "record": record,
+            "positions": None}          # filled in once bills are labelled
+
+
 def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
     today = conn.execute("select current_date").fetchone()[0]
     races = conn.execute(
         "select id, state, is_special, name, primary_type, primary_method, general_method, "
         "primary_runoff_date, general_runoff_date, rules_verified from race "
         "where cycle = %s and office = 'us_senate' order by state, is_special", (cycle,)).fetchall()
-    (OUT / "race").mkdir(parents=True, exist_ok=True)
+    for folder in ("race", "candidate"):          # start clean so nobody dropped from the roster lingers
+        shutil.rmtree(OUT / folder, ignore_errors=True)
+        (OUT / folder).mkdir(parents=True)
     index = []
     for race in races:
         data = race_file(conn, race, today)
         (OUT / "race" / f"{data['id']}.json").write_text(json.dumps(data, indent=1) + "\n")
+        for person in data["candidates"]:
+            (OUT / "candidate" / f"{person['id']}.json").write_text(
+                json.dumps(candidate_file(conn, person, data, today), indent=1) + "\n")
         index.append({"id": data["id"], "state": data["state"], "name": data["name"],
                       "special": data["special"], "general": data["dates"]["general"],
                       "held": data["held"], "has_results": data["results"] is not None,

@@ -120,3 +120,11 @@ def test_two_registrations_sharing_a_campaign_are_one_person():
     ]
     entries = build_entries(filings, [], {"KY"})
     assert sorted(sorted(f.fec_id for f in e.filings) for e in entries) == [["S1", "S2"], ["S3"], ["S4"], ["S5"]]
+
+
+def test_vote_context_helpers():
+    from pipeline.publish import bill_label, summary_excerpt
+    assert bill_label("hr11270") == "H.R. 11270" and bill_label("sjres4") == "S.J.Res. 4"
+    assert summary_excerpt(None, "T") is None
+    text = summary_excerpt("Farm Act of 2026\nThis bill reauthorizes programs. " + "More words here. " * 40, "Farm Act of 2026")
+    assert text.startswith("This bill reauthorizes") and text.endswith("…") and len(text) <= 261

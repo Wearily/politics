@@ -69,6 +69,14 @@ Needs: candidate file, evidence on demand.
 Done when: every marker opens to at least one evidence item with a working
 link.
 
+Built: a page per candidate with header facts, offices held, how often they
+vote with most of their party, and their latest party breaks and latest votes
+on bills. Each vote opens to its context: what kind of vote it was, the
+official summary of the bill, the result, the split by party, and links to
+the roll call and the bill. Not built yet: positions by topic with record and
+stated markers (they need labelled bills and statements), and the member's
+own explanation of a vote.
+
 ## 3.5 Quiz
 
 **Goal**: a trustworthy result quickly; depth for those who want it.

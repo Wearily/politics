@@ -20,9 +20,30 @@ export type Race = {
   held: boolean; results: null; candidates: Candidate[];
 };
 
+export type Vote = {
+  date: string; chamber: string; question: string; type: string; vote: "yea" | "nay"; broke_with_party: boolean;
+  result: string | null; yeas: number | null; nays: number | null;
+  split: Record<string, { yea: number; nay: number }> | null; source: string | null;
+  bill: string | null; title: string | null; summary: string | null; bill_source: string | null; area: string | null;
+};
+export type Office = { title: string; state: string; from: number; to: number | null };
+export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_name" | "incumbent" | "photo" | "website" | "raised"> & {
+  race: { id: string; state: string; special: boolean };
+  offices: Office[];
+  record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; breaks: Vote[]; recent: Vote[] };
+  positions: null;
+};
+
 const read = (file: string) => JSON.parse(readFileSync(path.join(process.cwd(), "public", "data", file), "utf8"));
 export const races = (): RaceSummary[] => read("races.json").races;
 export const race = (id: string): Race => read(`race/${id}.json`);
+export const candidate = (id: string): CandidateDetail => read(`candidate/${id}.json`);
+
+export const money = (amount: number | null) =>
+  amount === null ? "Not reported"
+    : amount >= 1e6 ? `$${(amount / 1e6).toFixed(1)} million`
+    : amount >= 1e3 ? `$${Math.round(amount / 1e3)},000` : `$${amount}`;
+export const years = (office: Office) => (office.to ? `${office.from}–${office.to}` : `since ${office.from}`);
 
 export const STATE_NAMES: Record<string, string> = {
   AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut",
