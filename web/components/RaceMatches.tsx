@@ -18,7 +18,7 @@ type State =
 
 const percent = (share: number) => `${Math.round(share * 100)}%`;
 
-export function RaceMatches({ raceId }: { raceId: string }) {
+export function RaceMatches({ raceId, only = null }: { raceId: string; only?: number[] | null }) {
   const [state, setState] = useState<State>({ kind: "loading" });
 
   useEffect(() => {
@@ -62,7 +62,7 @@ export function RaceMatches({ raceId }: { raceId: string }) {
     <section className="matches">
       <h2 className="sub">How you match</h2>
       <ol>
-        {state.rows.map(({ person, result }) => (
+        {state.rows.filter(({ person }) => !only || only.includes(person.id)).map(({ person, result }) => (
           <li key={person.id}>
             <details>
               <summary>

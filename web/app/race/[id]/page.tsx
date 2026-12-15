@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { STATE_NAMES, longDate, money, race, races, years } from "../../../lib/data";
-import type { Candidate, Race } from "../../../lib/data";
-import { RaceMatches } from "../../../components/RaceMatches";
+import { STATE_NAMES, longDate, race, races } from "../../../lib/data";
+import type { Race } from "../../../lib/data";
+import { RaceField } from "../../../components/RaceField";
 import { RaceResults } from "../../../components/RaceResults";
 
 export function generateStaticParams() {
@@ -11,8 +11,6 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   return { title: `${race((await params).id).name} · Poltics` };
 }
-
-const FIRST = 6;     // candidates shown before "show all"
 
 // One line on how the winner is decided, from the race's rules.
 function method(data: Race): string {
@@ -27,7 +25,6 @@ function method(data: Race): string {
 
 export default async function RacePage({ params }: { params: Promise<{ id: string }> }) {
   const data = race((await params).id);
-  const first = data.candidates.slice(0, FIRST), rest = data.candidates.slice(FIRST);
   return (
     <main className="page">
       <Link className="wordmark" href="/">Poltics</Link>
@@ -43,47 +40,11 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
 
       <RaceResults raceId={data.id} />
 
-      <RaceMatches raceId={data.id} />
-
-      <h2 className="sub">{data.candidates.length} candidates</h2>
-      <ul className="cards">{first.map((person) => <Card key={person.id} person={person} />)}</ul>
-      {rest.length > 0 && (
-        <details className="more">
-          <summary>Show {rest.length} more</summary>
-          <ul className="cards">{rest.map((person) => <Card key={person.id} person={person} />)}</ul>
-        </details>
-      )}
+      <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} />
       <p className="soft small" style={{ marginTop: "1.5rem" }}>
         Listed: everyone who registered with the Federal Election Commission for this seat and raised or spent at least $5,000,
         ordered by money raised. Who appeared on a ballot is not loaded yet.
       </p>
     </main>
-  );
-}
-
-function Card({ person }: { person: Candidate }) {
-  const initials = person.name.split(/\s+/).map((part) => part[0]).filter((c) => /[A-Z]/.test(c ?? "")).slice(0, 2).join("");
-  const office = person.office;
-  return (
-    <li className="card">
-      {person.photo
-        ? <img className="face" src={`${person.photo}?width=160`} alt="" loading="lazy" width={64} height={64} />
-        : <span className="face none" aria-hidden="true">{initials}</span>}
-      <div>
-        <h3><Link href={`/candidate/${person.id}`}>{person.name}</Link></h3>
-        <p className="partyline">
-          <span className={`party p-${(person.party ?? "").toLowerCase()}`}>{person.party_name}</span>
-          {person.incumbent && <span className="tag">Incumbent</span>}
-        </p>
-        <p className="soft small">
-          {office ? `${office.title}, ${office.state}, ${years(office)}` : "Has not served in Congress"}
-        </p>
-        <p className="soft small">
-          {person.votes_on_record > 0 ? `${person.votes_on_record.toLocaleString("en-US")} votes on record` : office ? "No votes loaded (served before 2013)" : "No voting record"}
-          {" · "}Raised {money(person.raised)}
-        </p>
-        {person.photo && <p className="credit"><a href={person.photo}>Photo: Wikimedia Commons</a></p>}
-      </div>
-    </li>
   );
 }

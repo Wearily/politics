@@ -40,11 +40,7 @@ export const races = (): RaceSummary[] => read("races.json").races;
 export const race = (id: string): Race => read(`race/${id}.json`);
 export const candidate = (id: string): CandidateDetail => read(`candidate/${id}.json`);
 
-export const money = (amount: number | null) =>
-  amount === null ? "Not reported"
-    : amount >= 1e6 ? `$${(amount / 1e6).toFixed(1)} million`
-    : amount >= 1e3 ? `$${Math.round(amount / 1e3)},000` : `$${amount}`;
-export const years = (office: Office) => (office.to ? `${office.from}–${office.to}` : `since ${office.from}`);
+export { money, years } from "./format";
 
 export const STATE_NAMES: Record<string, string> = {
   AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut",

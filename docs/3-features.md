@@ -111,7 +111,8 @@ Built (`python -m pipeline publish`, then `web/`): the publish step writes an
 index of races and one file per race; the site shows a map of state squares
 with a list underneath, and a page per race with its dates, how it is decided,
 and each candidate's photo, party, last office, votes on record and money
-raised. Not built yet: match numbers and topic icons (they need positions),
+raised; in a state with party primaries the page can be narrowed to one
+party's primary, and the match list narrows with it. Not built yet: match numbers and topic icons (they need positions),
 status colours and results (no results feed yet), ballot status, and the
 candidate page.
 
