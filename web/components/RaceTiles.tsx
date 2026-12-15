@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { at } from "../lib/base";
 
 type Tile = { state: string; column: number; row: number; name: string; raceId: string | null; label: string };
 type Status = "counting" | "projected" | "final";
@@ -15,7 +16,7 @@ export function RaceTiles({ tiles }: { tiles: Tile[] }) {
 
   useEffect(() => {
     let stopped = false;
-    const load = () => fetch("/data/results/index.json", { cache: "no-store" })
+    const load = () => fetch(at("/data/results/index.json"), { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => { if (!stopped && data) setStatus(data.races); })
       .catch(() => {});

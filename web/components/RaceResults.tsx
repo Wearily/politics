@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { at } from "../lib/base";
 
 type Line = { id: number | null; name: string; party: string | null; votes: number; share: number; outcome?: string | null };
 type Projection = { outlet: string; candidate: number; name: string | null; called_at: string; source: string };
@@ -23,7 +24,7 @@ export function RaceResults({ raceId, focus = null }: { raceId: string; focus?: 
 
   useEffect(() => {
     let stopped = false;
-    const load = () => fetch(`/data/results/${raceId}.json`, { cache: "no-store" })
+    const load = () => fetch(at(`/data/results/${raceId}.json`), { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => { if (!stopped) setContests(data?.contests ?? "none"); })
       .catch(() => { if (!stopped) setContests((old) => old ?? "none"); });

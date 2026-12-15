@@ -7,6 +7,7 @@ import type { Match, Positions } from "../lib/match";
 import { IMPORTANT, coreQuestions, replay } from "../lib/quiz";
 import type { Bank } from "../lib/quiz";
 import { load } from "../lib/store";
+import { at } from "../lib/base";
 
 type Person = { id: number; name: string; party_name: string; positions: Positions };
 type Row = { person: Person; result: Match };
@@ -23,8 +24,8 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
 
   useEffect(() => {
     Promise.all([
-      fetch("/data/bank.json").then((r) => r.json()),
-      fetch(`/data/race/${raceId}.json`).then((r) => r.json()),
+      fetch(at("/data/bank.json")).then((r) => r.json()),
+      fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json()),
     ]).then(([bank, race]: [Bank, { candidates: Person[] }]) => {
       const scored = race.candidates.filter((person) => Object.keys(person.positions ?? {}).length > 0);
       if (scored.length === 0) return setState({ kind: "no_positions" });

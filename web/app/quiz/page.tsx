@@ -8,6 +8,7 @@ import type { Positions } from "../../lib/match";
 import { fresh, load, save } from "../../lib/store";
 import type { Saved } from "../../lib/store";
 import { ProfileView } from "./profile";
+import { at } from "../../lib/base";
 
 const DEEPER_TARGET = 25;      // the "about 25 more" the profile screen promises
 const RACE_QUESTIONS = 6;      // a race quiz is short
@@ -32,11 +33,11 @@ export default function QuizPage() {
 
   useEffect(() => {
     const raceId = new URLSearchParams(window.location.search).get("race");
-    fetch("/data/bank.json").then((r) => r.json()).then(async (loaded: Bank) => {
+    fetch(at("/data/bank.json")).then((r) => r.json()).then(async (loaded: Bank) => {
       const state = load(loaded.version);
       if (raceId && /^[a-z-]+$/.test(raceId)) {
         try {
-          const file: { candidates: { positions: Positions }[] } = await fetch(`/data/race/${raceId}.json`).then((r) => r.json());
+          const file: { candidates: { positions: Positions }[] } = await fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json());
           setRace({ id: raceId, spread: candidateSpread(file.candidates.map((c) => c.positions ?? {}), loaded), start: state.answers.length });
           state.view = "quiz";
         } catch { /* unknown race: carry on with the base quiz */ }
@@ -73,7 +74,7 @@ export default function QuizPage() {
 
   // In a race quiz, the race page is where you land once the questions run out.
   if (race && !inCore && saved.importanceDone && !question) {
-    window.location.replace(`/race/${race.id}`);
+    window.location.replace(at(`/race/${race.id}/`));
     return <main className="page" aria-busy="true" />;
   }
 
@@ -94,7 +95,7 @@ export default function QuizPage() {
         progress={inCore ? saved.answers.length / core.length : race ? raceAsked / RACE_QUESTIONS : Math.min(1, deeper / DEEPER_TARGET)}
         onAnswer={(value) => answer(question, value)}
         onBack={saved.answers.length > 0 ? back : undefined}
-        onStop={inCore ? undefined : race ? () => { window.location.href = `/race/${race.id}`; } : () => update((old) => ({ ...old, view: "profile" }))}
+        onStop={inCore ? undefined : race ? () => { window.location.href = at(`/race/${race.id}/`); } : () => update((old) => ({ ...old, view: "profile" }))}
         stopLabel={race ? "Back to the race" : "See my profile"}
       />
     );
