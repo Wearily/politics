@@ -65,7 +65,7 @@ def test_parse_bill_takes_latest_summary_and_skips_withdrawn_cosponsors():
         "introduced_on": "2025-03-11",
         "source_url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/36",
         "policy_area": "Finance and Financial Sector", "subjects": ["Consumer credit"],
-        "sponsors": ["A000001"], "cosponsors": ["B000002"],
+        "sponsors": ["A000001"], "cosponsors": ["B000002"], "amendments": [],
     }
     assert parse_bill(b"<billStatus/>") is None
 
@@ -84,3 +84,23 @@ def test_parse_bill_reads_the_older_file_layout():
 def test_louisiana_december_date_is_not_a_senate_runoff():
     from pipeline import election_calendar
     assert "GR" in election_calendar.corrections(2026)["LA"]
+
+
+def test_parse_bill_keeps_amendments_that_got_a_recorded_vote():
+    from pipeline.bills import parse_bill
+    xml = b"""<billStatus><bill><type>HR</type><number>8800</number><congress>119</congress>
+      <amendments>
+        <amendment><number>266</number><type>HAMDT</type>
+          <purpose>Amendment sought to require a report.</purpose>
+          <sponsors><item><bioguideId>G000576</bioguideId><fullName>Rep. Grothman, Glenn [R-WI-6]</fullName></item></sponsors>
+          <actions><actions>
+            <item><recordedVotes><recordedVote><rollNumber>276</rollNumber><chamber>House</chamber><sessionNumber>2</sessionNumber></recordedVote></recordedVotes></item>
+            <item><recordedVotes><recordedVote><rollNumber>276</rollNumber><chamber>House</chamber><sessionNumber>2</sessionNumber></recordedVote></recordedVotes></item>
+          </actions></actions>
+        </amendment>
+        <amendment><number>267</number><type>HAMDT</type><purpose>Agreed to by voice.</purpose></amendment>
+      </amendments></bill></billStatus>"""
+    assert parse_bill(xml)["amendments"] == [{
+        "kind": "HAMDT", "number": "266", "purpose": "Amendment sought to require a report.",
+        "sponsor_name": "Rep. Grothman, Glenn [R-WI-6]", "sponsor_bioguide": "G000576",
+        "votes": [("House", "2", "276")]}]

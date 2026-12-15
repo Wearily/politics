@@ -250,8 +250,12 @@ if there is one. Votes that were shown but not scored say so and say why.
 - Evidence rows for sponsorships, cosponsorships, and yes and no votes, then
   record positions through the aggregation in stage F.
 
-Not built yet: layer 3 (the person's stated reason), amendment votes (the
-summary describes the bill, not the amendment), and the flag for a no vote that
+Amendments: what each voted amendment was for and who offered it are loaded
+from the bill files and linked to the roll call (3,146 of 3,229 amendment
+votes). They are shown as vote context but not yet labelled or scored.
+
+Not built yet: layer 3 (the person's stated reason), labelling amendment
+votes, and the flag for a no vote that
 contradicts the person's own sponsorships. No labelling run has happened yet,
 because it needs an AI model key. The model call sits behind one small layer
 (`pipeline/model.py`) that works with an OpenAI or an Anthropic key; each label
