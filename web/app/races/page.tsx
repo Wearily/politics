@@ -25,7 +25,9 @@ export default function Races() {
           <li key={item.id}>
             <Link href={`/race/${item.id}`}>
               <span className="racename">{STATE_NAMES[item.state]}{item.special && " (special)"}</span>
-              <span className="soft small">{item.candidates} candidates · {longDate(item.general)}</span>
+              {item.winner
+                ? <span className="small">Won by <span className={`party p-${(item.winner.party ?? "").toLowerCase()}`}>{item.winner.name}</span></span>
+                : <span className="soft small">{item.candidates} candidates · {longDate(item.general)}</span>}
             </Link>
           </li>
         ))}

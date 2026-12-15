@@ -42,8 +42,9 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
 
       <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} />
       <p className="soft small" style={{ marginTop: "1.5rem" }}>
-        Listed: everyone who registered with the Federal Election Commission for this seat and raised or spent at least $5,000,
-        ordered by money raised. Who appeared on a ballot is not loaded yet.
+        Listed: everyone who registered with the Federal Election Commission for this seat and raised or spent at least $5,000.
+        Those who reached a ballot come first, by votes; the rest by money raised. Results are the finished counts as given on
+        Wikipedia, which cites each state’s election office.
       </p>
     </main>
   );

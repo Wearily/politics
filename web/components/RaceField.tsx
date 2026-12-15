@@ -55,6 +55,18 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
   );
 }
 
+const STAGE: Record<string, string> = { primary: "primary", primary_runoff: "primary runoff", general: "general election", general_runoff: "general runoff" };
+
+// How the race ended for this person, from the last contest they were in.
+function fate(person: Candidate): string | null {
+  const reached = person.reached;
+  if (!reached) return null;
+  const share = reached.share === null ? "" : `, ${(reached.share * 100).toFixed(1)}%`;
+  if (reached.outcome === "won") return `Won${share}`;
+  if (reached.outcome === "advanced") return `Won the ${STAGE[reached.stage]}`;
+  return `Lost the ${STAGE[reached.stage]}${share}`;
+}
+
 function Card({ person }: { person: Candidate }) {
   const initials = person.name.split(/\s+/).map((part) => part[0]).filter((c) => /[A-Z]/.test(c ?? "")).slice(0, 2).join("");
   const office = person.office;
@@ -68,6 +80,7 @@ function Card({ person }: { person: Candidate }) {
         <p className="partyline">
           <span className={`party p-${(person.party ?? "").toLowerCase()}`}>{person.party_name}</span>
           {person.incumbent && <span className="tag">Incumbent</span>}
+          {fate(person) && <span className="tag">{fate(person)}</span>}
         </p>
         <p className="soft small">
           {office ? `${office.title}, ${office.state}, ${years(office)}` : "Has not served in Congress"}

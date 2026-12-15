@@ -29,7 +29,14 @@
    "raised": 33255647,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 379629,
+    "share": 0.5282,
+    "outcome": "won"
+   }
   },
   {
    "id": 316,
@@ -47,7 +54,14 @@
     "to": null
    },
    "votes_on_record": 5083,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 338596,
+    "share": 0.4711,
+    "outcome": "lost"
+   }
   },
   {
    "id": 326,
@@ -60,20 +74,14 @@
    "raised": 21690182,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 322,
-   "name": "Jordan Wood",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 6391430,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 156084,
+    "share": 0.7213,
+    "outcome": "advanced"
+   }
   },
   {
    "id": 329,
@@ -86,72 +94,14 @@
    "raised": 6115222,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 327,
-   "name": "Dan Kleban",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 535804,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 337,
-   "name": "Saundra Pelletier",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 426560,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 334,
-   "name": "Shenna Bellows",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 381371,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 333,
-   "name": "Nirav Shah",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 280757,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 325,
-   "name": "Daira Rodriguez",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 242582,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 41644,
+    "share": 0.1924,
+    "outcome": "lost"
+   }
   },
   {
    "id": 47,
@@ -164,59 +114,14 @@
    "raised": 154377,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 332,
-   "name": "Paige Loud",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 61919,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 317,
-   "name": "Phillip Rench",
-   "party": "IND",
-   "party_name": "Independent",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 55500,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 321,
-   "name": "Carmen Vincent Calabrese",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 17760,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 320,
-   "name": "Carmem Vincent Calabrese",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 17760,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 17560,
+    "share": 0.0811,
+    "outcome": "lost"
+   }
   },
   {
    "id": 323,
@@ -229,7 +134,154 @@
    "raised": 16922,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1114,
+    "share": 0.0051,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 322,
+   "name": "Jordan Wood",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6391430,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 327,
+   "name": "Dan Kleban",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 535804,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 337,
+   "name": "Saundra Pelletier",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 426560,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 334,
+   "name": "Shenna Bellows",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 381371,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 333,
+   "name": "Nirav Shah",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 280757,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 325,
+   "name": "Daira Rodriguez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 242582,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 332,
+   "name": "Paige Loud",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 61919,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 317,
+   "name": "Phillip Rench",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 55500,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 321,
+   "name": "Carmen Vincent Calabrese",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17760,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 320,
+   "name": "Carmem Vincent Calabrese",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17760,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
   },
   {
    "id": 324,
@@ -242,7 +294,8 @@
    "raised": 13599,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 328,
@@ -255,7 +308,8 @@
    "raised": 6437,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   }
  ]
 }

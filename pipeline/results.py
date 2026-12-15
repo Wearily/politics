@@ -76,6 +76,8 @@ def race_results(conn: psycopg.Connection, race_id: int, as_of: datetime) -> dic
             for outlet, person_id, called_at, url in conn.execute(
                 "select outlet, person_id, called_at, source_url from projection "
                 "where contest_id = %s and called_at <= %s order by called_at", (contest_id, as_of))]
+        outcomes = dict(conn.execute(
+            "select person_id, outcome from candidacy where contest_id = %s and outcome is not null", (contest_id,)).fetchall())
         contests.append({
             "stage": stage, "party": party, "method": method,
             # certified by the state / at least one outlet has projected / still counting
@@ -86,11 +88,13 @@ def race_results(conn: psycopg.Connection, race_id: int, as_of: datetime) -> dic
             "total_votes": total_votes,
             "candidates": sorted(
                 ({"id": person_id, "name": names.get(person_id, "Other candidates"), "party": parties.get(person_id),
+                  "outcome": outcomes.get(person_id),
                   "votes": votes, "share": round(votes / total_votes, 4) if total_votes else 0.0}
                  for person_id, votes in totals.items()),
                 key=lambda c: -c["votes"]),
             "projections": projections,
             "simulated": state["sources"] == ["simulation"],
+            "sources": [source for source in state["sources"] if source.startswith("http")],
         })
     if not contests:
         return None

@@ -34,7 +34,14 @@
     "to": null
    },
    "votes_on_record": 4426,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 184590,
+    "share": 0.605,
+    "outcome": "won"
+   }
   },
   {
    "id": 538,
@@ -47,20 +54,14 @@
    "raised": 2128992,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 539,
-   "name": "Julian C Beaudion",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 247596,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 120513,
+    "share": 0.395,
+    "outcome": "lost"
+   }
   },
   {
    "id": 540,
@@ -73,7 +74,28 @@
    "raised": 10993,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 32341,
+    "share": 0.242,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 539,
+   "name": "Julian C Beaudion",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 247596,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
   }
  ]
 }

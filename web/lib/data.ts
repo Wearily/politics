@@ -6,10 +6,12 @@ import path from "node:path";
 export type RaceSummary = {
   id: string; state: string; name: string; special: boolean; general: string | null;
   held: boolean; has_results: boolean; candidates: number;
+  winner?: { name: string; party: string | null; party_name: string } | null;
 };
 export type Candidate = {
   id: number; name: string; party: string | null; party_name: string; incumbent: boolean;
   photo: string | null; website: string | null; raised: number | null;
+  reached?: { stage: string; party: string | null; votes: number | null; share: number | null; outcome: string | null } | null;
   office: { title: string; state: string; from: number; to: number | null } | null;
   votes_on_record: number;
 };
@@ -28,7 +30,7 @@ export type Vote = {
   amendment: { label: string | null; purpose: string | null; sponsor: string | null; own: boolean } | null;
 };
 export type Office = { title: string; state: string; from: number; to: number | null };
-export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_name" | "incumbent" | "photo" | "website" | "raised"> & {
+export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_name" | "incumbent" | "photo" | "website" | "raised" | "reached"> & {
   race: { id: string; state: string; special: boolean };
   offices: Office[];
   record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; breaks: Vote[]; recent: Vote[] };

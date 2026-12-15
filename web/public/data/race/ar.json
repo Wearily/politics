@@ -34,7 +34,14 @@
     "to": null
    },
    "votes_on_record": 5628,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 481495,
+    "share": 0.5421,
+    "outcome": "won"
+   }
   },
   {
    "id": 114,
@@ -47,20 +54,14 @@
    "raised": 4432211,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 116,
-   "name": "Jeb Little",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 92532,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 377108,
+    "share": 0.4246,
+    "outcome": "lost"
+   }
   },
   {
    "id": 117,
@@ -73,20 +74,14 @@
    "raised": 90076,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 115,
-   "name": "Micah Ashby",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 41162,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 29539,
+    "share": 0.0333,
+    "outcome": "lost"
+   }
   },
   {
    "id": 112,
@@ -99,7 +94,54 @@
    "raised": 17462,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 28394,
+    "share": 0.2173,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 115,
+   "name": "Micah Ashby",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 41162,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 26040,
+    "share": 0.0923,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 116,
+   "name": "Jeb Little",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 92532,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 25724,
+    "share": 0.0912,
+    "outcome": "lost"
+   }
   }
  ]
 }

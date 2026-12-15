@@ -153,8 +153,18 @@ its source, refreshing every 30 seconds; the map marks races as counting or
 projected. `tools/simulate_night.py` writes a made-up night, tagged as
 simulated and shown with a banner, to rehearse all of this.
 
-Not built yet: any adapter for a real results source, so no real results are
-loaded. Wikidata was checked and has winners for only 4 of the 35 races.
+Real finished counts (`pipeline/wikipedia.py`, `python -m pipeline wiki-results`):
+the primary, primary runoff and general tables from Wikipedia's page for each
+of the 35 races, 108 contests in all, each stored with the page it came from.
+Names in a table are matched to registered candidates (married names,
+nicknames and middle initials handled; anything ambiguous is left in "Other
+candidates"), which also records who was on which ballot and how far they got.
+A contest is marked final when the table names a winner; that rests on
+Wikipedia citing the state's count, not on a check of certification by this
+project. Not built yet: counts as they came in on the night (no free source
+keeps them, so replay still runs only on the made-up night), the rounds of a
+ranked-choice count, and candidates who were on a ballot but never registered
+with the FEC above $5,000 (they are counted under "Other candidates").
 
 ## 3.8 Ask a question
 

@@ -11,6 +11,7 @@ matches alone are still never applied.
 """
 
 import json
+import re
 from collections import defaultdict
 
 import psycopg
@@ -99,7 +100,13 @@ def same_person(wikidata_name: str, first: str, last: str) -> bool:
     ("Ken Paxton" and "Warren Kenneth Paxton")."""
     theirs = name_tokens(wikidata_name)
     family = name_tokens(last)
-    return bool(family) and family <= theirs and bool((theirs - family) & name_tokens(first))
+    if family and family <= theirs and (theirs - family) & name_tokens(first):
+        return True
+    # Someone who files under a married or double surname but runs under an
+    # earlier one ("Arenholz, Ashley Hinson" on the ballot as "Ashley Hinson").
+    words = [w for w in re.sub(r"[^\w ]", " ", wikidata_name).split() if len(w) > 1]
+    surname = name_tokens(words[-1]) if words else set()
+    return bool(surname) and surname <= name_tokens(first) and len(theirs & name_tokens(first, last)) >= 2
 
 
 def election_matches(rows: list[dict], candidates: dict[str, list[tuple[int, str, str]]]) -> dict[int, str]:

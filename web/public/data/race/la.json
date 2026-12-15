@@ -19,37 +19,6 @@
  "results": null,
  "candidates": [
   {
-   "id": 284,
-   "name": "John Fleming",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Fleming%2C%20official%20portrait%2C%20112th%20Congress.jpg",
-   "website": "http://fleming.house.gov",
-   "raised": 12340603,
-   "office": {
-    "title": "U.S. Representative",
-    "state": "LA",
-    "from": 2009,
-    "to": 2017
-   },
-   "votes_on_record": 2524,
-   "positions": {}
-  },
-  {
-   "id": 290,
-   "name": "Blake Miguez",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 8284362,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
    "id": 302,
    "name": "Julia Letlow",
    "party": "REP",
@@ -65,7 +34,79 @@
     "to": null
    },
    "votes_on_record": 2849,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 746466,
+    "share": 0.5088,
+    "outcome": "won"
+   }
+  },
+  {
+   "id": 297,
+   "name": "Jamie Davis",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5019888,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 720516,
+    "share": 0.4912,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 284,
+   "name": "John Fleming",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Fleming%2C%20official%20portrait%2C%20112th%20Congress.jpg",
+   "website": "http://fleming.house.gov",
+   "raised": 12340603,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "LA",
+    "from": 2009,
+    "to": 2017
+   },
+   "votes_on_record": 2524,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 136591,
+    "share": 0.4314,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 304,
+   "name": "Gary Crockett",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 350000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "DEM",
+    "votes": 39423,
+    "share": 0.2009,
+    "outcome": "lost"
+   }
   },
   {
    "id": 45,
@@ -83,72 +124,14 @@
     "to": null
    },
    "votes_on_record": 5628,
-   "positions": {}
-  },
-  {
-   "id": 297,
-   "name": "Jamie Davis",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 5019888,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 293,
-   "name": "Kathy W Seiden",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 1202191,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 294,
-   "name": "Julie Cathryn Emerson",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 728875,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 304,
-   "name": "Gary Crockett",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 350000,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 289,
-   "name": "Samuel Lee Wyatt",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 299615,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 99496,
+    "share": 0.248,
+    "outcome": "lost"
+   }
   },
   {
    "id": 306,
@@ -161,20 +144,14 @@
    "raised": 143284,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 303,
-   "name": "Eric Skrmetta",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 67750,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 90498,
+    "share": 0.2624,
+    "outcome": "lost"
+   }
   },
   {
    "id": 305,
@@ -187,7 +164,84 @@
    "raised": 5421,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8338,
+    "share": 0.0208,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 290,
+   "name": "Blake Miguez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8284362,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 293,
+   "name": "Kathy W Seiden",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1202191,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 294,
+   "name": "Julie Cathryn Emerson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 728875,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 289,
+   "name": "Samuel Lee Wyatt",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 299615,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 303,
+   "name": "Eric Skrmetta",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 67750,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
   }
  ]
 }

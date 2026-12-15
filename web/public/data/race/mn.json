@@ -19,6 +19,26 @@
  "results": null,
  "candidates": [
   {
+   "id": 360,
+   "name": "Peggy Flanagan",
+   "party": "DFL",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/2026PeggyFlanagan%20%28newcropped%29.jpg",
+   "website": "https://peggyflanagan.com/",
+   "raised": 13248622,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1521835,
+    "share": 0.5372,
+    "outcome": "won"
+   }
+  },
+  {
    "id": 371,
    "name": "Michele Tafoya",
    "party": "REP",
@@ -29,7 +49,14 @@
    "raised": 16766693,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1233592,
+    "share": 0.4355,
+    "outcome": "lost"
+   }
   },
   {
    "id": 365,
@@ -47,20 +74,14 @@
     "to": null
    },
    "votes_on_record": 3898,
-   "positions": {}
-  },
-  {
-   "id": 360,
-   "name": "Peggy Flanagan",
-   "party": "DFL",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/2026PeggyFlanagan%20%28newcropped%29.jpg",
-   "website": "https://peggyflanagan.com/",
-   "raised": 13248622,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 274920,
+    "share": 0.3939,
+    "outcome": "lost"
+   }
   },
   {
    "id": 361,
@@ -73,7 +94,14 @@
    "raised": 1502705,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 97470,
+    "share": 0.2396,
+    "outcome": "lost"
+   }
   },
   {
    "id": 52,
@@ -86,20 +114,14 @@
    "raised": 734725,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 362,
-   "name": "Melisa Lopez Franzen",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 299376,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 45374,
+    "share": 0.1115,
+    "outcome": "lost"
+   }
   },
   {
    "id": 367,
@@ -112,7 +134,28 @@
    "raised": 220904,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 24247,
+    "share": 0.0596,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 362,
+   "name": "Melisa Lopez Franzen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 299376,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
   },
   {
    "id": 369,
@@ -125,7 +168,8 @@
    "raised": 133465,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 370,
@@ -138,7 +182,8 @@
    "raised": 74787,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 618,
@@ -156,7 +201,8 @@
     "to": null
    },
    "votes_on_record": 3599,
-   "positions": {}
+   "positions": {},
+   "reached": null
   }
  ]
 }

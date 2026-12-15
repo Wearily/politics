@@ -24,7 +24,7 @@ export function RaceTiles({ tiles }: { tiles: Tile[] }) {
     return () => { stopped = true; clearInterval(timer); };
   }, []);
 
-  const live = Object.keys(status).length > 0;
+  const seen = new Set(Object.values(status));
   return (
     <>
       <div className="tiles" role="group" aria-label="Map of states with a Senate race">
@@ -40,8 +40,8 @@ export function RaceTiles({ tiles }: { tiles: Tile[] }) {
       </div>
       <div className="key">
         <span><b className="swatch on" /> Senate race in 2026</span>
-        {live && <span><b className="swatch on t-counting" /> Counting</span>}
-        {live && <span><b className="swatch on t-projected" /> Projected</span>}
+        {seen.has("counting") && <span><b className="swatch on t-counting" /> Counting</span>}
+        {seen.has("projected") && <span><b className="swatch on t-projected" /> Projected</span>}
         <span><b className="swatch" /> No race</span>
       </div>
     </>

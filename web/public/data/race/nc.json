@@ -29,7 +29,14 @@
    "raised": 51963885,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2480649,
+    "share": 0.5875,
+    "outcome": "won"
+   }
   },
   {
    "id": 400,
@@ -42,7 +49,134 @@
    "raised": 14195260,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1648867,
+    "share": 0.3905,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 413,
+   "name": "Michael Louis Dublin Jr.",
+   "party": "GRE",
+   "party_name": "Green",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 29506,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 36713,
+    "share": 0.0087,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 396,
+   "name": "Don Brown",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 224689,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 97891,
+    "share": 0.156,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 407,
+   "name": "Thomas Lee Johnson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6720,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 35534,
+    "share": 0.0566,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 409,
+   "name": "Michele Morrow",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13014,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 35065,
+    "share": 0.0559,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 620,
+   "name": "Marcus W Williams",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5656,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 20336,
+    "share": 0.0246,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 403,
+   "name": "Margot Dupre",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 120000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 14886,
+    "share": 0.0237,
+    "outcome": "lost"
+   }
   },
   {
    "id": 57,
@@ -60,7 +194,8 @@
     "to": null
    },
    "votes_on_record": 4426,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 393,
@@ -78,33 +213,8 @@
     "to": 2025
    },
    "votes_on_record": 1235,
-   "positions": {}
-  },
-  {
-   "id": 396,
-   "name": "Don Brown",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 224689,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 403,
-   "name": "Margot Dupre",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 120000,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 405,
@@ -117,59 +227,8 @@
    "raised": 72695,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 413,
-   "name": "Michael Louis Dublin Jr.",
-   "party": "GRE",
-   "party_name": "Green",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 29506,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 409,
-   "name": "Michele Morrow",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 13014,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 407,
-   "name": "Thomas Lee Johnson",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 6720,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 620,
-   "name": "Marcus W Williams",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 5656,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   }
  ]
 }

@@ -99,6 +99,8 @@ NICKNAMES = {
     "sam": "samuel", "pete": "peter", "liz": "elizabeth", "beth": "elizabeth", "kathy": "katherine",
     "kate": "katherine", "sue": "susan", "debbie": "deborah", "cindy": "cynthia", "chuck": "charles",
     "charlie": "charles", "larry": "lawrence", "jerry": "gerald", "jack": "john", "will": "william",
+    "angie": "angela", "alex": "alexander", "peggy": "margaret", "jeff": "jeffrey", "jeffery": "jeffrey",
+    "zach": "zachary", "russ": "russell", "debb": "deborah", "brad": "bradley",
 }
 
 

@@ -29,7 +29,14 @@
    "raised": 29215914,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 688613,
+    "share": 0.5051,
+    "outcome": "won"
+   }
   },
   {
    "id": 210,
@@ -47,7 +54,34 @@
     "to": null
    },
    "votes_on_record": 2946,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 631276,
+    "share": 0.463,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 200,
+   "name": "Thomas Raymond Laehn",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 62030,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 41829,
+    "share": 0.0307,
+    "outcome": "lost"
+   }
   },
   {
    "id": 206,
@@ -60,7 +94,34 @@
    "raised": 3949258,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 71663,
+    "share": 0.3733,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 203,
+   "name": "James Carlin",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 494420,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 53196,
+    "share": 0.2579,
+    "outcome": "lost"
+   }
   },
   {
    "id": 44,
@@ -78,7 +139,8 @@
     "to": null
    },
    "votes_on_record": 4426,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 204,
@@ -91,20 +153,8 @@
    "raised": 1433544,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 203,
-   "name": "James Carlin",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 494420,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 207,
@@ -117,7 +167,8 @@
    "raised": 363563,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 205,
@@ -130,20 +181,8 @@
    "raised": 213415,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 200,
-   "name": "Thomas Raymond Laehn",
-   "party": "LIB",
-   "party_name": "Libertarian",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 62030,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   }
  ]
 }

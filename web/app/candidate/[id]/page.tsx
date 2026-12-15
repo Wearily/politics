@@ -41,6 +41,16 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           <div key={office.title + office.state}><dt>{office.title}, {office.state}</dt><dd>{years(office)}</dd></div>
         ))}
         {person.offices.length === 0 && <div><dt>Congress</dt><dd>Has not served</dd></div>}
+        {person.reached && (
+          <div>
+            <dt>2026 result</dt>
+            <dd>
+              {person.reached.outcome === "won" ? "Won" : person.reached.outcome === "advanced" ? "Won the" : "Lost the"}
+              {person.reached.outcome !== "won" && ` ${person.reached.stage.replace("_", " ").replace("general", "general election").replace("election runoff", "runoff")}`}
+              {person.reached.share !== null && `, ${(person.reached.share * 100).toFixed(1)}%`}
+            </dd>
+          </div>
+        )}
         <div><dt>Raised for this race</dt><dd>{money(person.raised)}</dd></div>
         {person.website && <div><dt>Website</dt><dd><a href={person.website}>{new URL(person.website).hostname.replace(/^www\./, "")}</a></dd></div>}
       </dl>

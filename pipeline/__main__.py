@@ -9,6 +9,7 @@
     python -m pipeline bills             load bill titles, summaries and sponsors
     python -m pipeline label-bills       AI: what each bill means for each axis (costs money)
     python -m pipeline score-record      labelled votes and sponsorships -> record positions
+    python -m pipeline wiki-results      final results and who was on each ballot, from Wikipedia's race pages
     python -m pipeline websites          campaign websites from FEC committee registrations (slow without a key)
     python -m pipeline results ...       publish the count as of a time, replay a night, record a projection
     python -m pipeline backtest          compare record positions with Voteview's scores
@@ -23,7 +24,7 @@ import argparse
 import json
 from datetime import datetime, timedelta
 
-from . import backtest, bills, db, label_bills, publish, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
+from . import wikipedia, backtest, bills, db, label_bills, publish, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
 
 
 def main() -> None:
@@ -60,6 +61,7 @@ def main() -> None:
     results_cmd.add_argument("--candidate", type=int)
     results_cmd.add_argument("--url")
     results_cmd.add_argument("--at")
+    commands.add_parser("wiki-results").add_argument("--refresh", action="store_true")
     commands.add_parser("websites").add_argument("--limit", type=int, default=None)
     commands.add_parser("publish").add_argument("--cycle", type=int, default=2026)
     review_cmd = commands.add_parser("review")
@@ -94,6 +96,8 @@ def main() -> None:
             else:
                 result = results.add_projection(conn, args.race, args.stage, args.outlet, args.candidate,
                                                 args.url, when(args.at))
+        elif args.command == "wiki-results":
+            result = wikipedia.run(conn, refresh=args.refresh)
         elif args.command == "websites":
             result = websites.run(conn, limit=args.limit)
         elif args.command == "backtest":

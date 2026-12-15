@@ -29,7 +29,14 @@
    "raised": 173348832,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 5469631,
+    "share": 0.5508,
+    "outcome": "won"
+   }
   },
   {
    "id": 559,
@@ -42,25 +49,14 @@
    "raised": 25937308,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 574,
-   "name": "Jasmine Crockett",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Jasmine%20Crockett%20-%20118th%20Congress.jpg",
-   "website": "https://www.jasmineforus.com/",
-   "raised": 11096966,
-   "office": {
-    "title": "U.S. Representative",
-    "state": "TX",
-    "from": 2023,
-    "to": null
-   },
-   "votes_on_record": 1950,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 4264317,
+    "share": 0.4294,
+    "outcome": "lost"
+   }
   },
   {
    "id": 36,
@@ -78,25 +74,39 @@
     "to": null
    },
    "votes_on_record": 5083,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 503438,
+    "share": 0.3618,
+    "outcome": "lost"
+   }
   },
   {
-   "id": 76,
-   "name": "Colin Allred",
+   "id": 574,
+   "name": "Jasmine Crockett",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Colin%20Allred%2C%20official%20portrait%2C%20116th%20Congress.jpg",
-   "website": "https://colinallred.com/",
-   "raised": 7630708,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Jasmine%20Crockett%20-%20118th%20Congress.jpg",
+   "website": "https://www.jasmineforus.com/",
+   "raised": 11096966,
    "office": {
     "title": "U.S. Representative",
     "state": "TX",
-    "from": 2019,
-    "to": 2025
+    "from": 2023,
+    "to": null
    },
-   "votes_on_record": 3183,
-   "positions": {}
+   "votes_on_record": 1950,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1071900,
+    "share": 0.4622,
+    "outcome": "lost"
+   }
   },
   {
    "id": 570,
@@ -114,137 +124,14 @@
     "to": null
    },
    "votes_on_record": 1950,
-   "positions": {}
-  },
-  {
-   "id": 562,
-   "name": "Terry Virts",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 666754,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 555,
-   "name": "Barrett Anthony McNabb",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 404277,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 551,
-   "name": "Keith Allen",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 156627,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 568,
-   "name": "Jade Simmons",
-   "party": "IND",
-   "party_name": "Independent",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 28350,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 78,
-   "name": "Theodore E Brown Jr.",
-   "party": "LIB",
-   "party_name": "Libertarian",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 18016,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 577,
-   "name": "Daniel M Sims",
-   "party": "LIB",
-   "party_name": "Libertarian",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 11666,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 557,
-   "name": "Gulrez Khan",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 10793,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 17,
-   "name": "Virgil Bierschwale",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 9988,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 560,
-   "name": "Michael Swanson",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 6991,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 580,
-   "name": "Bradford Winston Hall",
-   "party": "W",
-   "party_name": "W",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 5430,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 293250,
+    "share": 0.1353,
+    "outcome": "lost"
+   }
   },
   {
    "id": 573,
@@ -257,7 +144,185 @@
    "raised": 770,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 26355,
+    "share": 0.0122,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 557,
+   "name": "Gulrez Khan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10793,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 15873,
+    "share": 0.0073,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 17,
+   "name": "Virgil Bierschwale",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9988,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 9035,
+    "share": 0.0042,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 76,
+   "name": "Colin Allred",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Colin%20Allred%2C%20official%20portrait%2C%20116th%20Congress.jpg",
+   "website": "https://colinallred.com/",
+   "raised": 7630708,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2019,
+    "to": 2025
+   },
+   "votes_on_record": 3183,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 562,
+   "name": "Terry Virts",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 666754,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 555,
+   "name": "Barrett Anthony McNabb",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 404277,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 551,
+   "name": "Keith Allen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 156627,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 568,
+   "name": "Jade Simmons",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 28350,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 78,
+   "name": "Theodore E Brown Jr.",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 18016,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 577,
+   "name": "Daniel M Sims",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 11666,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 560,
+   "name": "Michael Swanson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6991,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 580,
+   "name": "Bradford Winston Hall",
+   "party": "W",
+   "party_name": "W",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5430,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
   }
  ]
 }

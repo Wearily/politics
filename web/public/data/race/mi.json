@@ -29,7 +29,14 @@
    "raised": 71769165,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2521908,
+    "share": 0.5256,
+    "outcome": "won"
+   }
   },
   {
    "id": 50,
@@ -47,7 +54,34 @@
     "to": 2015
    },
    "votes_on_record": 1202,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2180444,
+    "share": 0.4544,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 345,
+   "name": "Lydia Lynn Christensen",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7698,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 49699,
+    "share": 0.0104,
+    "outcome": "lost"
+   }
   },
   {
    "id": 343,
@@ -65,7 +99,14 @@
     "to": null
    },
    "votes_on_record": 3898,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 731160,
+    "share": 0.4755,
+    "outcome": "lost"
+   }
   },
   {
    "id": 340,
@@ -78,7 +119,14 @@
    "raised": 11405912,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 61516,
+    "share": 0.04,
+    "outcome": "lost"
+   }
   },
   {
    "id": 48,
@@ -96,7 +144,8 @@
     "to": null
    },
    "votes_on_record": 5628,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 346,
@@ -109,7 +158,8 @@
    "raised": 243636,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 344,
@@ -122,7 +172,8 @@
    "raised": 83079,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 352,
@@ -135,7 +186,8 @@
    "raised": 77255,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 347,
@@ -148,7 +200,8 @@
    "raised": 10937,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 339,
@@ -161,20 +214,8 @@
    "raised": 10059,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 345,
-   "name": "Lydia Lynn Christensen",
-   "party": "LIB",
-   "party_name": "Libertarian",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 7698,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   }
  ]
 }

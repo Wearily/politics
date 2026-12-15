@@ -63,6 +63,16 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     votes = dict(conn.execute(
         "select vc.person_id, count(*) from vote_cast vc join race_candidate rc on rc.person_id = vc.person_id "
         "where rc.race_id = %s group by 1", (race_id,)).fetchall())
+    # How far each person got: their last contest, in order of the calendar.
+    reached: dict[int, dict] = {}
+    for person_id, stage, party, ballot_votes, share, outcome in conn.execute(
+            """
+            select cd.person_id, c.stage, c.party, cd.votes, cd.vote_share, cd.outcome
+            from candidacy cd join contest c on c.id = cd.contest_id where c.race_id = %s
+            order by array_position(array['primary', 'primary_runoff', 'general', 'general_runoff'], c.stage)
+            """, (race_id,)):
+        reached[person_id] = {"stage": stage, "party": party, "votes": ballot_votes,
+                              "share": float(share) if share is not None else None, "outcome": outcome}
     candidates = []
     for person_id, full_name, display_name, photo, website, party, incumbency, receipts in conn.execute(
             """
@@ -83,7 +93,11 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
             "office": last_office(conn, person_id, today),
             "votes_on_record": votes.get(person_id, 0),
             "positions": positions(conn, person_id),
+            "reached": reached.get(person_id),
         })
+    # Whoever went furthest comes first; people who never reached a ballot keep the money order.
+    stage_rank = {"general_runoff": 0, "general": 1, "primary_runoff": 2, "primary": 3}
+    candidates.sort(key=lambda c: (stage_rank[c["reached"]["stage"]], -(c["reached"]["votes"] or 0)) if c["reached"] else (9, 0))
     return {
         "id": slug(state, special), "state": state, "name": name, "special": special,
         "dates": {"primary": primary and primary.isoformat(),
@@ -177,7 +191,7 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today) ->
                   "missed": round(absent / total, 3),
                   "breaks": vote_rows(conn, person_id, only_breaks=True),
                   "recent": vote_rows(conn, person_id, only_breaks=False)}
-    return {**{k: person[k] for k in ("id", "name", "party", "party_name", "incumbent", "photo", "website", "raised")},
+    return {**{k: person[k] for k in ("id", "name", "party", "party_name", "incumbent", "photo", "website", "raised", "reached")},
             "race": {"id": race["id"], "state": race["state"], "special": race["special"]},
             "offices": offices, "record": record,
             "positions": person["positions"]}
@@ -202,6 +216,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         index.append({"id": data["id"], "state": data["state"], "name": data["name"],
                       "special": data["special"], "general": data["dates"]["general"],
                       "held": data["held"], "has_results": data["results"] is not None,
-                      "candidates": len(data["candidates"])})
+                      "candidates": len(data["candidates"]),
+                      "winner": next(({"name": c["name"], "party": c["party"], "party_name": c["party_name"]}
+                                      for c in data["candidates"] if (c["reached"] or {}).get("outcome") == "won"), None)})
     (OUT / "races.json").write_text(json.dumps({"cycle": cycle, "races": index}, indent=1) + "\n")
     return {"races": len(index), "candidates": sum(r["candidates"] for r in index)}

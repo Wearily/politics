@@ -34,7 +34,14 @@
     "to": null
    },
    "votes_on_record": 3898,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 356425,
+    "share": 0.5587,
+    "outcome": "won"
+   }
   },
   {
    "id": 436,
@@ -52,20 +59,14 @@
     "to": 2009
    },
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 432,
-   "name": "Scott P Brown",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 2255700,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 268682,
+    "share": 0.4211,
+    "outcome": "lost"
+   }
   },
   {
    "id": 434,
@@ -78,7 +79,34 @@
    "raised": 558788,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 50321,
+    "share": 0.327,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 432,
+   "name": "Scott P Brown",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2255700,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 29517,
+    "share": 0.2661,
+    "outcome": "lost"
+   }
   },
   {
    "id": 9,
@@ -96,7 +124,8 @@
     "to": null
    },
    "votes_on_record": 5083,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 435,
@@ -109,7 +138,8 @@
    "raised": 100112,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 433,
@@ -122,7 +152,8 @@
    "raised": 48503,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   }
  ]
 }

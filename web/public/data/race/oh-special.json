@@ -34,7 +34,14 @@
     "to": 2025
    },
    "votes_on_record": 4118,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2354302,
+    "share": 0.5024,
+    "outcome": "won"
+   }
   },
   {
    "id": 464,
@@ -52,33 +59,14 @@
     "to": 2026
    },
    "votes_on_record": 957,
-   "positions": {}
-  },
-  {
-   "id": 471,
-   "name": "Frederick J Ode",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 5001939,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 472,
-   "name": "Gregory Lee Levy",
-   "party": "IND",
-   "party_name": "Independent",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 138772,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2104029,
+    "share": 0.449,
+    "outcome": "lost"
+   }
   },
   {
    "id": 475,
@@ -91,7 +79,34 @@
    "raised": 59271,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 130892,
+    "share": 0.0279,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 472,
+   "name": "Gregory Lee Levy",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 138772,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 96506,
+    "share": 0.0206,
+    "outcome": "lost"
+   }
   },
   {
    "id": 470,
@@ -104,7 +119,28 @@
    "raised": 46809,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 84405,
+    "share": 0.106,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 471,
+   "name": "Frederick J Ode",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5001939,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
   }
  ]
 }

@@ -1,0 +1,301 @@
+"""Final results from Wikipedia's page for each race.
+
+Wikipedia is not an election office, but its result tables cite one, and it is
+the only free source that covers every state's primaries, runoffs and general
+in one format. Each table is stored with the page it came from and the source
+the table itself cites, so a number can always be traced. This is the finished
+count only: nothing here says what the count looked like on the night.
+
+    python -m pipeline wiki-results [--refresh]
+"""
+
+import json
+import re
+import time
+from dataclasses import dataclass, field
+from datetime import datetime, timezone
+from pathlib import Path
+
+import psycopg
+import requests
+
+from . import roster
+from .enrich import same_person
+from .publish import slug
+
+API = "https://en.wikipedia.org/w/api.php"
+CACHE = Path(".cache/wikipedia")
+MAJOR = {"republican": "REP", "democratic": "DEM"}
+
+
+def page_title(state: str, special: bool, cycle: int = 2026) -> str:
+    return f"{cycle} United States Senate {'special ' if special else ''}election in {roster.STATE_NAMES[state]}"
+
+
+def page_url(title: str) -> str:
+    return "https://en.wikipedia.org/wiki/" + title.replace(" ", "_")
+
+
+def fetch(title: str, refresh: bool = False) -> str | None:
+    """The page's source text, or None if there is no such page."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path = CACHE / (re.sub(r"[^a-z0-9]+", "-", title.lower()) + ".json")
+    if refresh or not path.exists():
+        for attempt in range(5):
+            response = requests.get(API, timeout=120, headers={"User-Agent": "candidate-data-pipeline/0.1"}, params={
+                "action": "parse", "page": title, "prop": "wikitext", "redirects": 1,
+                "format": "json", "formatversion": 2})
+            if response.status_code != 429:
+                break
+            time.sleep(int(response.headers.get("Retry-After", 0)) or 30 * (attempt + 1))
+        response.raise_for_status()
+        path.write_text(response.text)
+        time.sleep(6)
+    return json.loads(path.read_text()).get("parse", {}).get("wikitext")
+
+
+@dataclass
+class Line:
+    name: str
+    party: str
+    votes: int
+    winner: bool
+
+
+@dataclass
+class Box:
+    headings: list[str]             # the section the table sits in, outermost first
+    title: str
+    cited: str | None               # the first link the table gives as its source
+    lines: list[Line] = field(default_factory=list)
+    other_votes: int = 0            # write-ins and lines with no name
+
+    @property
+    def total(self) -> int:
+        return sum(line.votes for line in self.lines) + self.other_votes
+
+
+def plain(text: str) -> str:
+    """Wiki markup down to the words a reader sees."""
+    text = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", text, flags=re.S)
+    text = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", text)
+    text = re.sub(r"\{\{[^{}]*\}\}", "", text)
+    text = re.sub(r"\((?:incumbent|write-in|withdrawn)[^)]*\)", "", text, flags=re.I)
+    return re.sub(r"\s+", " ", text.replace("'''", "").replace("''", "")).strip()
+
+
+def _fields(template: str) -> dict[str, str]:
+    """`| key = value` pairs of one template, split only at the top level."""
+    depth, parts, current = 0, [], ""
+    for token in re.split(r"(\{\{|\}\}|\[\[|\]\]|\|)", template):
+        if token in ("{{", "[["):
+            depth += 1
+        elif token in ("}}", "]]"):
+            depth -= 1
+        if token == "|" and depth == 0:
+            parts.append(current)
+            current = ""
+        else:
+            current += token
+    parts.append(current)
+    return {k.strip().lower(): v.strip() for k, v in (p.split("=", 1) for p in parts if "=" in p)}
+
+
+def _templates(text: str):
+    """Every top-level `{{Election box ...}}` in order, as (start, name, body)."""
+    for match in re.finditer(r"\{\{\s*[Ee]lection box ", text):
+        depth, i = 0, match.start()
+        while i < len(text):
+            if text.startswith("{{", i):
+                depth += 1
+                i += 2
+            elif text.startswith("}}", i):
+                depth -= 1
+                i += 2
+                if depth == 0:
+                    break
+            else:
+                i += 1
+        inner = text[match.start() + 2:i - 2]
+        name = re.split(r"[|\n]", inner, maxsplit=1)[0].strip().lower()
+        yield match.start(), name, inner[len(re.split(r"[|\n]", inner, maxsplit=1)[0]):]
+
+
+def _number(text: str) -> int | None:
+    digits = re.sub(r"[^0-9]", "", plain(text))
+    return int(digits) if digits else None
+
+
+def parse_boxes(wikitext: str) -> list[Box]:
+    headings = [(m.start(), len(m.group(1)), plain(m.group(2)))
+                for m in re.finditer(r"^(==+)\s*(.*?)\s*=+\s*$", wikitext, re.M)]
+    boxes, box = [], None
+    for start, name, body in _templates(wikitext):
+        values = _fields(body)
+        if name.startswith("election box begin"):
+            path: dict[int, str] = {}
+            for position, level, text in headings:
+                if position > start:
+                    break
+                path = {k: v for k, v in path.items() if k < level} | {level: text}
+            title = values.get("title", "")
+            link = re.search(r"https?://[^\s|\]}<]+", title)
+            box = Box([path[k] for k in sorted(path)], plain(title), link and link.group(0))
+            boxes.append(box)
+        elif box is None or name.startswith("election box end"):
+            box = None if name.startswith("election box end") else box
+        elif "candidate" in name or "write-in" in name:
+            votes = _number(values.get("votes", ""))
+            if votes is None:
+                continue
+            person = plain(values.get("candidate", ""))
+            if "write-in" in name or not person or person.lower() in ("write-in", "write-ins", "other", "others", "scattering"):
+                box.other_votes += votes
+            else:
+                box.lines.append(Line(person, plain(values.get("party", "")), votes, "winning" in name))
+    return [b for b in boxes if b.lines]
+
+
+def classify(box: Box) -> tuple[str, str | None] | None:
+    """Which contest a table reports: (stage, party), or None when it is not
+    one this project tracks (county tables, conventions, minor-party primaries)."""
+    top = box.headings[0].lower() if box.headings else ""
+    where = " ".join(box.headings).lower() + " " + box.title.lower()
+    if any(word in where for word in ("by county", "by congressional", "by region", "convention", "caucus", "poll")):
+        return None
+    runoff = "runoff" in " ".join(box.headings[1:]).lower() or "runoff" in box.title.lower()
+    if top.startswith("general election"):
+        return ("general_runoff" if runoff else "general"), None
+    if top in ("runoff", "general runoff", "runoff election"):
+        return "general_runoff", None
+    for word, code in MAJOR.items():
+        if top.startswith(word) and "primary" in top:
+            return ("primary_runoff" if runoff else "primary"), code
+    if top in ("primary election", "primary", "nonpartisan primary", "blanket primary", "top-four primary",
+               "nonpartisan blanket primary"):
+        return "primary", None
+    return None
+
+
+def party_code(text: str | None) -> str | None:
+    text = (text or "").lower()
+    return next((code for word, code in MAJOR.items() if word in text), None)
+
+
+def _initials(name: str) -> set[str]:
+    return {word[0].lower() for word in re.sub(r"[^\w ]", " ", name).split() if len(word) == 1}
+
+
+def match_people(lines: list[Line], people: list[tuple], party: str | None = None) -> dict[str, int]:
+    """Table name -> person id. `people` are (id, first name, last name, party)
+    for everyone registered in the race. A name is matched when exactly one
+    person fits it and that person fits no other name in the table. Someone
+    who goes by a name they did not file under ("Buddy Carter", filed as Earl)
+    is matched on last name and party when both are the only one in the race."""
+    people = [tuple(person) + (None,) * (4 - len(person)) for person in people]
+    fits: dict[str, list[int]] = {}
+    for line in lines:
+        found = [p for p in people if same_person(line.name, p[1], p[2])]
+        if len(found) > 1 and _initials(line.name):          # "Dan S. Sullivan" is not "Daniel J Sullivan"
+            agreeing = [p for p in found if not _initials(p[1]) or _initials(p[1]) & _initials(line.name)]
+            found = agreeing or found
+        if not found:
+            surname = line.name.split()[-1].lower()
+            side = party or party_code(line.party)
+            same_surname = [p for p in people if p[2].lower() == surname]
+            others = [l for l in lines if l is not line and l.name.split()[-1].lower() == surname]
+            if len(same_surname) == 1 and not others and side and same_surname[0][3] == side:
+                found = same_surname
+        fits[line.name] = [p[0] for p in found]
+    taken: dict[int, int] = {}
+    for ids in fits.values():
+        if len(ids) == 1:
+            taken[ids[0]] = taken.get(ids[0], 0) + 1
+    return {name: ids[0] for name, ids in fits.items() if len(ids) == 1 and taken[ids[0]] == 1}
+
+
+def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> dict:
+    now = datetime.now(timezone.utc)
+    report = {"races_with_results": 0, "contests_loaded": 0, "pages_missing": [], "tables_not_placed": [],
+              "unmatched_with_5_percent": [], "candidates_placed": 0}
+    for race_id, state, special in conn.execute(
+            "select id, state, is_special from race where cycle = %s and office = 'us_senate' order by state", (cycle,)).fetchall():
+        title = page_title(state, special, cycle)
+        text = fetch(title, refresh)
+        if not text:
+            report["pages_missing"].append(title)
+            continue
+        people = conn.execute(
+            "select p.id, coalesce(p.first_name, ''), p.last_name, "
+            "case when rc.party_code = 'DFL' then 'DEM' else rc.party_code end from race_candidate rc "
+            "join person p on p.id = rc.person_id where rc.race_id = %s", (race_id,)).fetchall()
+        contests = {(stage, party): (contest_id, held) for contest_id, stage, party, held in conn.execute(
+            "select id, stage, party, held_on from contest where race_id = %s", (race_id,))}
+        best: dict[tuple, Box] = {}
+        for box in parse_boxes(text):
+            key = classify(box)
+            if key is None:
+                continue
+            if key not in best or box.total > best[key].total:      # a page may repeat a table in a summary
+                best[key] = box
+        loaded = 0
+        for (stage, party), box in best.items():
+            if (stage, party) not in contests:
+                if stage.endswith("runoff"):
+                    base = contests.get((stage.removesuffix("_runoff"), party))
+                    if base is None:
+                        report["tables_not_placed"].append(f"{slug(state, special)}: {box.title}")
+                        continue
+                    contest_id = conn.execute(
+                        "insert into contest (race_id, stage, party, method, date_source) "
+                        "values (%s, %s, %s, 'plurality', 'wikipedia') returning id", (race_id, stage, party)).fetchone()[0]
+                    contests[(stage, party)] = (contest_id, None)
+                else:
+                    report["tables_not_placed"].append(f"{slug(state, special)}: {box.title}")
+                    continue
+            contest_id = contests[(stage, party)][0]
+            matched = match_people(box.lines, people, party)
+            votes: dict[int | None, int] = {None: box.other_votes}
+            for line in box.lines:
+                person_id = matched.get(line.name)
+                votes[person_id] = votes.get(person_id, 0) + line.votes
+                if person_id is None and box.total and line.votes / box.total >= 0.05:
+                    report["unmatched_with_5_percent"].append(f"{slug(state, special)} {stage} {party or ''}: {line.name}")
+            source = page_url(title)
+            latest = dict(conn.execute(
+                "select distinct on (person_id) person_id, votes from result_snapshot "
+                "where contest_id = %s and source = %s and area = 'state' order by person_id, reported_at desc",
+                (contest_id, source)).fetchall())
+            current = {k: v for k, v in votes.items() if v or k is not None}
+            if latest != current:
+                # A finished count carries no history, so a corrected table replaces the earlier copy.
+                conn.execute("delete from result_snapshot where contest_id = %s and source = %s", (contest_id, source))
+                conn.execute("delete from candidacy where contest_id = %s", (contest_id,))
+                for person_id, count in current.items():
+                    conn.execute(
+                        "insert into result_snapshot (contest_id, reported_at, area, round, person_id, votes, "
+                        "expected_share_counted, source) values (%s, %s, 'state', 1, %s, %s, 1, %s)",
+                        (contest_id, now, person_id, count, source))
+            decided = any(line.winner for line in box.lines)
+            if decided:
+                conn.execute("update contest set status = 'final' where id = %s", (contest_id,))
+            last_stage = stage in ("general", "general_runoff")
+            for line in box.lines:
+                person_id = matched.get(line.name)
+                if person_id is None:
+                    continue
+                outcome = ("won" if last_stage and len([l for l in box.lines if l.winner]) == 1 else "advanced") \
+                    if line.winner else ("lost" if decided else None)
+                conn.execute(
+                    "insert into candidacy (contest_id, person_id, party_code, ballot_name, votes, vote_share, outcome) "
+                    "values (%s, %s, %s, %s, %s, %s, %s) on conflict (contest_id, person_id) do update set "
+                    "ballot_name = excluded.ballot_name, votes = excluded.votes, vote_share = excluded.vote_share, "
+                    "outcome = excluded.outcome",
+                    (contest_id, person_id, party, line.name, line.votes,
+                     round(line.votes / box.total, 4) if box.total else None, outcome))
+                report["candidates_placed"] += 1
+            loaded += 1
+        report["contests_loaded"] += loaded
+        report["races_with_results"] += bool(loaded)
+    conn.commit()
+    return report

@@ -34,46 +34,14 @@
     "to": null
    },
    "votes_on_record": 5628,
-   "positions": {}
-  },
-  {
-   "id": 596,
-   "name": "Derrick Evans",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Derrick%20Evans.jpg",
-   "website": "https://evansforwv.com/",
-   "raised": 1224178,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 598,
-   "name": "Thomas Edward Willis II",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 641739,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 81,
-   "name": "Zachary C Shrewsbury",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 512059,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 266772,
+    "share": 0.583,
+    "outcome": "won"
+   }
   },
   {
    "id": 600,
@@ -86,7 +54,14 @@
    "raised": 177573,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 173656,
+    "share": 0.3795,
+    "outcome": "lost"
+   }
   },
   {
    "id": 602,
@@ -99,7 +74,54 @@
    "raised": 102864,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 17183,
+    "share": 0.0375,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 598,
+   "name": "Thomas Edward Willis II",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 641739,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 22829,
+    "share": 0.1888,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 81,
+   "name": "Zachary C Shrewsbury",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 512059,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 15076,
+    "share": 0.1616,
+    "outcome": "lost"
+   }
   },
   {
    "id": 599,
@@ -112,7 +134,14 @@
    "raised": 13776,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 10237,
+    "share": 0.1097,
+    "outcome": "lost"
+   }
   },
   {
    "id": 83,
@@ -125,7 +154,28 @@
    "raised": 6880,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2597,
+    "share": 0.0215,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 596,
+   "name": "Derrick Evans",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Derrick%20Evans.jpg",
+   "website": "https://evansforwv.com/",
+   "raised": 1224178,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
   }
  ]
 }

@@ -34,7 +34,14 @@
     "to": null
    },
    "votes_on_record": 2603,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2469059,
+    "share": 0.5902,
+    "outcome": "won"
+   }
   },
   {
    "id": 192,
@@ -52,7 +59,34 @@
     "to": null
    },
    "votes_on_record": 1950,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1713673,
+    "share": 0.4096,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 193,
+   "name": "Derek Dooley",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4737379,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 312339,
+    "share": 0.4446,
+    "outcome": "lost"
+   }
   },
   {
    "id": 190,
@@ -70,46 +104,14 @@
     "to": null
    },
    "votes_on_record": 6427,
-   "positions": {}
-  },
-  {
-   "id": 193,
-   "name": "Derek Dooley",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 4737379,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 191,
-   "name": "John King",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 563078,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 182,
-   "name": "Reagan Box",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 82286,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 229223,
+    "share": 0.2511,
+    "outcome": "lost"
+   }
   },
   {
    "id": 23,
@@ -122,7 +124,42 @@
    "raised": 36144,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 28447,
+    "share": 0.0312,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 191,
+   "name": "John King",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 563078,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
+  },
+  {
+   "id": 182,
+   "name": "Reagan Box",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 82286,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null
   }
  ]
 }

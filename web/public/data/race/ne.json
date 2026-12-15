@@ -34,7 +34,14 @@
     "to": null
    },
    "votes_on_record": 1656,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 382401,
+    "share": 0.4984,
+    "outcome": "won"
+   }
   },
   {
    "id": 59,
@@ -47,7 +54,74 @@
    "raised": 12776130,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 338741,
+    "share": 0.4415,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 423,
+   "name": "Mike Marvin",
+   "party": "OTH",
+   "party_name": "Other party",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 27750,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 16737,
+    "share": 0.0218,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 427,
+   "name": "Charles Conboy",
+   "party": "OTH",
+   "party_name": "Other party",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7200,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 9278,
+    "share": 0.0121,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 422,
+   "name": "Cindy Burbank",
+   "party": "DE",
+   "party_name": "DE",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 48610,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 110210,
+    "share": 0.8955,
+    "outcome": "advanced"
+   }
   },
   {
    "id": 58,
@@ -65,46 +139,8 @@
     "to": 2023
    },
    "votes_on_record": 2770,
-   "positions": {}
-  },
-  {
-   "id": 422,
-   "name": "Cindy Burbank",
-   "party": "DE",
-   "party_name": "DE",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 48610,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 423,
-   "name": "Mike Marvin",
-   "party": "OTH",
-   "party_name": "Other party",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 27750,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 427,
-   "name": "Charles Conboy",
-   "party": "OTH",
-   "party_name": "Other party",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 7200,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   }
  ]
 }

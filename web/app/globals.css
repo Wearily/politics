@@ -128,6 +128,7 @@ a.wordmark { text-decoration: none; }
 .party::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 2px; margin-right: 0.35rem; background: #8d897f; }
 .party.p-dem::before, .party.p-dfl::before { background: #2f6fb5; }
 .party.p-rep::before { background: #c0392b; }
+.tallyname .tag { margin-left: 0.5rem; }
 .tag { border: 1.5px solid var(--ink); border-radius: 2rem; padding: 0 0.5rem; font-size: 0.75rem; font-weight: 600; }
 .credit { font-size: 0.7rem; color: var(--soft); margin-top: 0.2rem; }
 .more summary { padding: 0.9rem 0; font-weight: 600; cursor: pointer; }
@@ -190,7 +191,7 @@ details[open] .votetitle { display: block; }
 .check { width: 1.3rem; height: 1.3rem; display: inline-grid; place-items: center; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 0.75rem; font-weight: 700; }
 /* Map status: counting is striped, projected carries a dot. Shape, not colour. */
 .tile.t-counting, .swatch.t-counting { background: repeating-linear-gradient(135deg, var(--ink) 0 4px, #6b675f 4px 8px); }
-.tile.t-projected, .tile.t-final { position: relative; }
-.tile.t-projected::after, .tile.t-final::after, .swatch.t-projected::after { content: ""; position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: var(--paper); }
+.tile.t-projected { position: relative; }
+.tile.t-projected::after, .swatch.t-projected::after { content: ""; position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: var(--paper); }
 .swatch { position: relative; display: inline-block; }
 .swatch.t-projected::after { top: 1px; right: 1px; width: 4px; height: 4px; }

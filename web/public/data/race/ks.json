@@ -29,7 +29,14 @@
    "raised": 24935818,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 572401,
+    "share": 0.5117,
+    "outcome": "won"
+   }
   },
   {
    "id": 6,
@@ -47,59 +54,14 @@
     "to": null
    },
    "votes_on_record": 4764,
-   "positions": {}
-  },
-  {
-   "id": 257,
-   "name": "Sandy Spidel Neumann",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 411754,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 259,
-   "name": "Patrick Schmidt",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 256046,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 258,
-   "name": "Erik Murray",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 212503,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 260,
-   "name": "Noah Taylor",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 199388,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 512385,
+    "share": 0.458,
+    "outcome": "lost"
+   }
   },
   {
    "id": 255,
@@ -112,33 +74,34 @@
    "raised": 194388,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 31857,
+    "share": 0.1422,
+    "outcome": "lost"
+   }
   },
   {
-   "id": 261,
-   "name": "Jason Hart",
+   "id": 260,
+   "name": "Noah Taylor",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
    "photo": null,
    "website": null,
-   "raised": 52236,
+   "raised": 199388,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 263,
-   "name": "Kevin Latz",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 40954,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 30362,
+    "share": 0.1355,
+    "outcome": "lost"
+   }
   },
   {
    "id": 254,
@@ -151,7 +114,114 @@
    "raised": 33220,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 16836,
+    "share": 0.0751,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 258,
+   "name": "Erik Murray",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 212503,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 15177,
+    "share": 0.0677,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 259,
+   "name": "Patrick Schmidt",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 256046,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 13403,
+    "share": 0.0598,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 257,
+   "name": "Sandy Spidel Neumann",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 411754,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 12717,
+    "share": 0.0568,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 261,
+   "name": "Jason Hart",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 52236,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 12412,
+    "share": 0.0554,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 263,
+   "name": "Kevin Latz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 40954,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4110,
+    "share": 0.0183,
+    "outcome": "lost"
+   }
   }
  ]
 }

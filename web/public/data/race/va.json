@@ -34,7 +34,14 @@
     "to": null
    },
    "votes_on_record": 5083,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2251718,
+    "share": 0.616,
+    "outcome": "won"
+   }
   },
   {
    "id": 623,
@@ -47,20 +54,14 @@
    "raised": 1398311,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 586,
-   "name": "Kim Farington",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 152101,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1393864,
+    "share": 0.3813,
+    "outcome": "lost"
+   }
   },
   {
    "id": 591,
@@ -73,7 +74,34 @@
    "raised": 109555,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 69725,
+    "share": 0.2889,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 586,
+   "name": "Kim Farington",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 152101,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 47357,
+    "share": 0.1962,
+    "outcome": "lost"
+   }
   },
   {
    "id": 588,
@@ -86,7 +114,8 @@
    "raised": 106324,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 589,
@@ -99,7 +128,8 @@
    "raised": 57160,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 79,
@@ -112,7 +142,8 @@
    "raised": 45715,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 590,
@@ -125,7 +156,8 @@
    "raised": 5698,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 593,
@@ -138,7 +170,8 @@
    "raised": 5675,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   }
  ]
 }

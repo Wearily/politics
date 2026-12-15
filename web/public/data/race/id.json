@@ -34,7 +34,14 @@
     "to": null
    },
    "votes_on_record": 5083,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 402983,
+    "share": 0.565,
+    "outcome": "won"
+   }
   },
   {
    "id": 213,
@@ -47,20 +54,14 @@
    "raised": 2160640,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 215,
-   "name": "Denny Lave",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 170735,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 239422,
+    "share": 0.3357,
+    "outcome": "lost"
+   }
   },
   {
    "id": 214,
@@ -73,20 +74,14 @@
    "raised": 57586,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 212,
-   "name": "David Jordan Roth",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 14627,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 33188,
+    "share": 0.143,
+    "outcome": "lost"
+   }
   },
   {
    "id": 211,
@@ -99,7 +94,54 @@
    "raised": 7741,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 32636,
+    "share": 0.1406,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 212,
+   "name": "David Jordan Roth",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 14627,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 29534,
+    "share": 0.6186,
+    "outcome": "advanced"
+   }
+  },
+  {
+   "id": 215,
+   "name": "Denny Lave",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 170735,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 10182,
+    "share": 0.0439,
+    "outcome": "lost"
+   }
   }
  ]
 }

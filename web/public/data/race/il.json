@@ -19,6 +19,66 @@
  "results": null,
  "candidates": [
   {
+   "id": 225,
+   "name": "Juliana Stratton",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Juliana%20Stratton%202026.jpg",
+   "website": "https://www.julianastratton.com/",
+   "raised": 7536213,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2627752,
+    "share": 0.6207,
+    "outcome": "won"
+   }
+  },
+  {
+   "id": 239,
+   "name": "Don Tracy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5729859,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1538203,
+    "share": 0.3633,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 246,
+   "name": "Whitfield Harrington Jr.",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 143382,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 67622,
+    "share": 0.016,
+    "outcome": "lost"
+   }
+  },
+  {
    "id": 228,
    "name": "Raja Krishnamoorthi",
    "party": "DEM",
@@ -34,33 +94,14 @@
     "to": null
    },
    "votes_on_record": 5105,
-   "positions": {}
-  },
-  {
-   "id": 225,
-   "name": "Juliana Stratton",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Juliana%20Stratton%202026.jpg",
-   "website": "https://www.julianastratton.com/",
-   "raised": 7536213,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 239,
-   "name": "Don Tracy",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 5729859,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 411150,
+    "share": 0.3271,
+    "outcome": "lost"
+   }
   },
   {
    "id": 227,
@@ -78,7 +119,14 @@
     "to": null
    },
    "votes_on_record": 7533,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 229788,
+    "share": 0.1828,
+    "outcome": "lost"
+   }
   },
   {
    "id": 245,
@@ -91,46 +139,14 @@
    "raised": 1308510,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 243,
-   "name": "Steve Botsford",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 372718,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 226,
-   "name": "Casimer Chlebek",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 202000,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 246,
-   "name": "Whitfield Harrington Jr.",
-   "party": "IND",
-   "party_name": "Independent",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 143382,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 122840,
+    "share": 0.2278,
+    "outcome": "lost"
+   }
   },
   {
    "id": 236,
@@ -143,7 +159,154 @@
    "raised": 139011,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 61914,
+    "share": 0.0493,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 226,
+   "name": "Casimer Chlebek",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 202000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 60222,
+    "share": 0.1117,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 229,
+   "name": "R Cary Capparelli",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13472,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 56907,
+    "share": 0.1055,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 232,
+   "name": "Pamela Long",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 24715,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 53810,
+    "share": 0.0998,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 242,
+   "name": "Bryan Maxwell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 21976,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 10070,
+    "share": 0.008,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 250,
+   "name": "Sean Amedee Brown",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10217,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 8122,
+    "share": 0.0065,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 234,
+   "name": "Awisi Bustos",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 42029,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 8020,
+    "share": 0.0064,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 220,
+   "name": "Christopher Alexander Swann",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17643,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7896,
+    "share": 0.0063,
+    "outcome": "lost"
+   }
   },
   {
    "id": 240,
@@ -156,7 +319,34 @@
    "raised": 123854,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6762,
+    "share": 0.0054,
+    "outcome": "lost"
+   }
+  },
+  {
+   "id": 243,
+   "name": "Steve Botsford",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 372718,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 5411,
+    "share": 0.0043,
+    "outcome": "lost"
+   }
   },
   {
    "id": 218,
@@ -174,7 +364,8 @@
     "to": null
    },
    "votes_on_record": 5083,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 238,
@@ -187,20 +378,8 @@
    "raised": 59061,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 234,
-   "name": "Awisi Bustos",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 42029,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 222,
@@ -213,72 +392,8 @@
    "raised": 28555,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 232,
-   "name": "Pamela Long",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 24715,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 242,
-   "name": "Bryan Maxwell",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 21976,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 220,
-   "name": "Christopher Alexander Swann",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 17643,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 229,
-   "name": "R Cary Capparelli",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 13472,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
-  },
-  {
-   "id": 250,
-   "name": "Sean Amedee Brown",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 10217,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 247,
@@ -291,7 +406,8 @@
    "raised": 6021,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   },
   {
    "id": 237,
@@ -304,7 +420,8 @@
    "raised": 4167,
    "office": null,
    "votes_on_record": 0,
-   "positions": {}
+   "positions": {},
+   "reached": null
   }
  ]
 }
