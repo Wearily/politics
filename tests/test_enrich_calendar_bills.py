@@ -122,3 +122,11 @@ def test_election_entry_links_only_clear_name_matches():
               "VA": [(4, "Ken", "Paxton")]}
     # Q2 fits two Texans, so neither is linked; West Virginia is not Virginia.
     assert enrich.election_matches(rows, people) == {1: "Q1"}
+
+
+def test_parse_bill_reads_a_summary_in_the_newer_layout():
+    xml = b"""<billStatus><bill><type>HR</type><number>2</number><congress>118</congress>
+      <summaries><summary><actionDate>2023-05-02</actionDate>
+        <cdata><text>&lt;p&gt;This bill addresses border security.&lt;/p&gt;</text></cdata>
+      </summary></summaries></bill></billStatus>"""
+    assert parse_bill(xml)["summary"] == "This bill addresses border security."

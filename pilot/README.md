@@ -92,3 +92,7 @@ database the trial ran on.
 - **A match now shows a percentage when three or more issues are in common**,
   with the number of issues beside it. Before, a candidate needed positions on
   a quarter of all 51 scales, which hid everyone but Stevens.
+- **The 2023-24 gap is closed.** Summaries in the newer file layout were being
+  skipped (point 8 above). Fixed in `pipeline/bills.py`: 400 of 401 House
+  bills voted on in that Congress now have a summary. None of them has been
+  labelled yet, so Stevens's record still has no 2023-24 votes in it.

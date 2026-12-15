@@ -70,7 +70,8 @@ def parse_bill(xml_bytes: bytes) -> dict | None:
         "number": f"{bill_type.lower()}{number}",
         "session": bill.findtext("congress"),
         "title": bill.findtext("title"),
-        "summary": strip_html(latest.findtext("text")) if latest is not None else None,
+        # Newer files wrap the text one level deeper.
+        "summary": strip_html(latest.findtext("text") or latest.findtext("cdata/text")) if latest is not None else None,
         "introduced_on": bill.findtext("introducedDate"),
         "source_url": bill.findtext("legislationUrl"),
         "policy_area": bill.findtext("policyArea/name"),
