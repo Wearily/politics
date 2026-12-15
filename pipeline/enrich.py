@@ -23,11 +23,12 @@ from .names import name_tokens
 SPARQL = "https://query.wikidata.org/sparql"
 BATCH = 150
 QUERY = """
-SELECT ?item ?itemLabel ?fec ?image ?website ?bioguide WHERE {
+SELECT ?item ?itemLabel ?fec ?image ?website ?bioguide ?birth WHERE {
   %s
   OPTIONAL { ?item wdt:P18 ?image }
   OPTIONAL { ?item wdt:P856 ?website }
   OPTIONAL { ?item wdt:P1157 ?bioguide }
+  OPTIONAL { ?item wdt:P569 ?birth }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 """
@@ -78,6 +79,8 @@ def summarise(rows: list[dict], fec_to_person: dict[str, int],
             record.setdefault("website", row["website"])
         if row.get("bioguide"):
             record.setdefault("bioguide", row["bioguide"])
+        if re.match(r"\d{4}-\d{2}-\d{2}T", row.get("birth", "")) and not row["birth"].endswith("-01-01T00:00:00Z"):
+            record.setdefault("birth_date", row["birth"][:10])       # 1 January usually means only the year is known
     conflicts = {person_id: qids for person_id, qids in items.items() if len(qids) > 1}
     for person_id in conflicts:
         del records[person_id]
@@ -174,8 +177,10 @@ def run(conn: psycopg.Connection, refresh: bool = False) -> dict:
             "on conflict (scheme, value) do nothing", (person_id, record["wikidata"]))
         conn.execute(
             "update person set display_name = coalesce(%s, display_name), "
-            "photo_url = coalesce(%s, photo_url), website = coalesce(%s, website) where id = %s",
-            (record.get("display_name"), record.get("photo_url"), record.get("website"), person_id))
+            "photo_url = coalesce(%s, photo_url), website = coalesce(%s, website), "
+            "birth_date = coalesce(birth_date, %s) where id = %s",
+            (record.get("display_name"), record.get("photo_url"), record.get("website"),
+             record.get("birth_date"), person_id))
 
         bioguide = record.get("bioguide")
         if bioguide and person_id not in has_bioguide and bioguide in by_bioguide:

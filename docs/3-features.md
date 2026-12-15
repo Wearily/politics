@@ -225,3 +225,29 @@ Unchanged from the main plan, with one addition at the front:
 6. Primaries.
 7. Election night and replay.
 8. Question box, chat refinement, deal-breakers.
+
+## Money (added after the first plan)
+
+Built (`pipeline/money.py`, `python -m pipeline money`, `web/components/Money.tsx`).
+The candidate page has a Money section, all from FEC bulk files:
+
+- **Sources.** The campaign's own totals split into small donors (people who
+  gave $200 or less in total), larger donors, PACs, party, the candidate's own
+  money, joint fundraising and other. One bar and one row each.
+- **PAC money by kind of group.** Each committee that gave is put in a group
+  from how it registered with the FEC: company, industry association, labor
+  union, membership group, cooperative, another politician's PAC, another
+  candidate's campaign, party, issue and ideology. The ten biggest givers are
+  listed with the organisation behind them.
+- **Outside groups.** Independent spending to help and against, party spending
+  agreed with the campaign, and the ten biggest spenders with which way.
+
+The page says who gave and what kind of group they are. It does not say what
+a giver wanted; nothing in the filings states that, and guessing would not be
+neutral. Not built yet: a plain description of each large group taken from
+its own words, with a link (needs the AI step); where larger donors live and
+work (the itemized donations file, 2.7 GB).
+
+Race cards show age when known (110 of 309) and the share of money from small
+donors. The race page shows one panel at a time on a phone (Results, Your
+match, Candidates) and columns on a wide screen.

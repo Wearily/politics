@@ -25,7 +25,7 @@
    "party_name": "Democrat",
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jon%20Ossoff%20Senate%20Portrait%202021.jpg",
-   "website": "https://electjon.com/",
+   "website": "https://electjon.com",
    "raised": 123841219,
    "office": {
     "title": "U.S. Senator",
@@ -45,7 +45,22 @@
    "ballots": [
     "primary:DEM",
     "general:"
-   ]
+   ],
+   "age": 39,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 123841219,
+    "sources": {
+     "small": 59252513,
+     "large": 50417383,
+     "committees": 1131217,
+     "party": 11000,
+     "self": 0,
+     "transfers": 12065928,
+     "other": 963177
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 192,
@@ -75,7 +90,22 @@
     "primary:REP",
     "primary_runoff:REP",
     "general:"
-   ]
+   ],
+   "age": 59,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 11673454,
+    "sources": {
+     "small": 3189384,
+     "large": 4400516,
+     "committees": 739417,
+     "party": 0,
+     "self": 351941,
+     "transfers": 2920575,
+     "other": 71620
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 193,
@@ -83,7 +113,7 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Derekdooleyorangewhite.jpg",
    "website": null,
    "raised": 4737379,
    "office": null,
@@ -99,7 +129,9 @@
    "ballots": [
     "primary:REP",
     "primary_runoff:REP"
-   ]
+   ],
+   "age": 58,
+   "money": null
   },
   {
    "id": 190,
@@ -127,7 +159,22 @@
    },
    "ballots": [
     "primary:REP"
-   ]
+   ],
+   "age": 69,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 7323301,
+    "sources": {
+     "small": 490394,
+     "large": 1453955,
+     "committees": 1114775,
+     "party": 0,
+     "self": 3500000,
+     "transfers": 635277,
+     "other": 128900
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 23,
@@ -150,7 +197,22 @@
    },
    "ballots": [
     "primary:REP"
-   ]
+   ],
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 36144,
+    "sources": {
+     "small": 3634,
+     "large": 2509,
+     "committees": 0,
+     "party": 0,
+     "self": 30000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 191,
@@ -165,7 +227,22 @@
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
-   "ballots": []
+   "ballots": [],
+   "age": null,
+   "money": {
+    "as_of": "2026-01-31",
+    "total": 563078,
+    "sources": {
+     "small": 27721,
+     "large": 523624,
+     "committees": 11500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 233
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 182,
@@ -180,7 +257,22 @@
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
-   "ballots": []
+   "ballots": [],
+   "age": null,
+   "money": {
+    "as_of": "2026-05-04",
+    "total": 82286,
+    "sources": {
+     "small": 19559,
+     "large": 62728,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
   }
  ]
 }

@@ -12,6 +12,8 @@ export type Candidate = {
   id: number; name: string; party: string | null; party_name: string; incumbent: boolean;
   photo: string | null; website: string | null; raised: number | null;
   ballots?: string[];
+  age?: number | null;
+  money?: MoneySummary | null;
   reached?: { stage: string; party: string | null; votes: number | null; share: number | null; outcome: string | null } | null;
   office: { title: string; state: string; from: number; to: number | null } | null;
   votes_on_record: number;
@@ -31,7 +33,8 @@ export type Vote = {
   amendment: { label: string | null; purpose: string | null; sponsor: string | null; own: boolean } | null;
 };
 export type Office = { title: string; state: string; from: number; to: number | null };
-export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_name" | "incumbent" | "photo" | "website" | "raised" | "reached"> & {
+export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_name" | "incumbent" | "photo" | "website" | "raised" | "reached" | "age"> & {
+  money: MoneyDetail | null;
   race: { id: string; state: string; special: boolean };
   offices: Office[];
   record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; breaks: Vote[]; recent: Vote[] };
@@ -72,3 +75,16 @@ export function longDate(iso: string | null): string {
   if (!iso) return "Date not known";
   return new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 }
+
+export type MoneySummary = {
+  as_of: string | null; total: number; large_in_state_share: number | null;
+  sources: { small: number; large: number; committees: number; party: number; self: number; transfers: number; other: number };
+};
+export type MoneyDetail = {
+  summary: MoneySummary | null;
+  pac_groups: { category: string; label: string; amount: number; count: number }[];
+  pac_givers: { name: string; org: string | null; label: string; amount: number }[];
+  outside: { for: number; against: number; party_with_campaign: number;
+             spenders: { name: string; label: string; supports: boolean; coordinated: boolean; amount: number }[] };
+  employers: { name: string; amount: number; donors: number }[];
+};

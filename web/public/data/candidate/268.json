@@ -4,7 +4,7 @@
  "party": "REP",
  "party_name": "Republican",
  "incumbent": false,
- "photo": null,
+ "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Attorney%20General%20Daniel%20Cameron%20-%20Official%20Portrait.jpg",
  "website": null,
  "raised": 2254149,
  "reached": {
@@ -13,6 +13,86 @@
   "votes": 144592,
   "share": 0.3082,
   "outcome": "lost"
+ },
+ "age": 41,
+ "money": {
+  "summary": {
+   "as_of": "2026-11-23",
+   "total": 2254149,
+   "sources": {
+    "small": 556419,
+    "large": 1692223,
+    "committees": 4700,
+    "party": 0,
+    "self": 0,
+    "transfers": 0,
+    "other": 806
+   },
+   "large_in_state_share": null
+  },
+  "pac_groups": [
+   {
+    "category": "issue",
+    "label": "Issue and ideology PACs",
+    "amount": 2000,
+    "count": 2
+   },
+   {
+    "category": "membership",
+    "label": "Membership group PACs",
+    "amount": 2000,
+    "count": 1
+   }
+  ],
+  "pac_givers": [
+   {
+    "name": "National Association for GUN Rights INC PAC",
+    "org": "THE National Association for GUN Rights",
+    "label": "Membership group PAC",
+    "amount": 2000
+   },
+   {
+    "name": "Justice Freedom & Liberty PAC",
+    "org": null,
+    "label": "Issue and ideology PAC",
+    "amount": 1000
+   },
+   {
+    "name": "RED State PAC",
+    "org": "None",
+    "label": "Issue and ideology PAC",
+    "amount": 1000
+   }
+  ],
+  "outside": {
+   "for": 349934,
+   "against": 3943594,
+   "party_with_campaign": 0,
+   "spenders": [
+    {
+     "name": "KY PAC",
+     "label": "Super PAC",
+     "supports": false,
+     "coordinated": false,
+     "amount": 3943594
+    },
+    {
+     "name": "Protect and Serve PAC",
+     "label": "Issue and ideology PAC",
+     "supports": true,
+     "coordinated": false,
+     "amount": 244935
+    },
+    {
+     "name": "Kentucky First Action",
+     "label": "Super PAC",
+     "supports": true,
+     "coordinated": false,
+     "amount": 104999
+    }
+   ]
+  },
+  "employers": []
  },
  "race": {
   "id": "ky",

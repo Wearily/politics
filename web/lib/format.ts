@@ -6,3 +6,6 @@ export const money = (amount: number | null) =>
     : amount >= 1e6 ? `$${(amount / 1e6).toFixed(1)} million`
     : amount >= 1e3 ? `$${Math.round(amount / 1e3)},000` : `$${amount}`;
 export const years = (office: Office) => (office.to ? `${office.from}–${office.to}` : `since ${office.from}`);
+// The same amount in the fewest characters, for big figures set side by side.
+export const moneyShort = (amount: number) =>
+  amount >= 1e6 ? `$${(amount / 1e6).toFixed(1)}M` : amount >= 1e3 ? `$${Math.round(amount / 1e3)}K` : `$${amount}`;

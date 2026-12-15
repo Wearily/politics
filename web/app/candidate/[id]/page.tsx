@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { STATE_NAMES, candidate, longDate, money, races, race, years } from "../../../lib/data";
 import type { Vote } from "../../../lib/data";
+import { Money } from "../../../components/Money";
 
 export function generateStaticParams() {
   return races().flatMap((item) => race(item.id).candidates.map((person) => ({ id: String(person.id) })));
@@ -51,6 +52,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
             </dd>
           </div>
         )}
+        {person.age != null && <div><dt>Age</dt><dd>{person.age}</dd></div>}
         <div><dt>Raised for this race</dt><dd>{money(person.raised)}</dd></div>
         {person.website && <div><dt>Website</dt><dd><a href={person.website}>{new URL(person.website).hostname.replace(/^www\./, "")}</a></dd></div>}
       </dl>
@@ -60,6 +62,8 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         <h3>Positions by topic</h3>
         <p className="soft small">Not available yet. Positions are worked out from votes and statements, and that step has not run.</p>
       </div>
+
+      <Money data={person.money} />
 
       <h2 className="sub">Voting record</h2>
       {!record && <p className="soft" style={{ marginTop: "0.75rem" }}>{person.offices.length ? "No votes loaded. Votes are loaded from 2013 on." : "No voting record in Congress."}</p>}

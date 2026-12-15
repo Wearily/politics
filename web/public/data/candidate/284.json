@@ -14,6 +14,80 @@
   "share": 0.4314,
   "outcome": "lost"
  },
+ "age": 75,
+ "money": {
+  "summary": {
+   "as_of": "2026-11-23",
+   "total": 12340603,
+   "sources": {
+    "small": 58292,
+    "large": 692079,
+    "committees": 8000,
+    "party": 0,
+    "self": 11580686,
+    "transfers": 0,
+    "other": 1546
+   },
+   "large_in_state_share": null
+  },
+  "pac_groups": [
+   {
+    "category": "issue",
+    "label": "Issue and ideology PACs",
+    "amount": 1000,
+    "count": 1
+   },
+   {
+    "category": "membership",
+    "label": "Membership group PACs",
+    "amount": 1000,
+    "count": 1
+   }
+  ],
+  "pac_givers": [
+   {
+    "name": "College of American Pathologists Political Action Committee",
+    "org": "College of American Pathologists",
+    "label": "Membership group PAC",
+    "amount": 1000
+   },
+   {
+    "name": "Elbert Guillory's America",
+    "org": "None",
+    "label": "Issue and ideology PAC",
+    "amount": 1000
+   }
+  ],
+  "outside": {
+   "for": 18133,
+   "against": 700000,
+   "party_with_campaign": 0,
+   "spenders": [
+    {
+     "name": "Conservatives for a Better Tomorrow Inc.",
+     "label": "Super PAC",
+     "supports": false,
+     "coordinated": false,
+     "amount": 700000
+    },
+    {
+     "name": "RED Bayou PAC",
+     "label": "Super PAC",
+     "supports": true,
+     "coordinated": false,
+     "amount": 14015
+    },
+    {
+     "name": "Elbert Guillory's America",
+     "label": "Issue and ideology PAC",
+     "supports": true,
+     "coordinated": false,
+     "amount": 4118
+    }
+   ]
+  },
+  "employers": []
+ },
  "race": {
   "id": "la",
   "state": "LA",

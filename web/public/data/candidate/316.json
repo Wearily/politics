@@ -14,6 +14,219 @@
   "share": 0.4711,
   "outcome": "lost"
  },
+ "age": 74,
+ "money": {
+  "summary": {
+   "as_of": "2026-11-23",
+   "total": 24288261,
+   "sources": {
+    "small": 3031471,
+    "large": 13719990,
+    "committees": 1728204,
+    "party": 62000,
+    "self": 0,
+    "transfers": 5608141,
+    "other": 138456
+   },
+   "large_in_state_share": null
+  },
+  "pac_groups": [
+   {
+    "category": "company",
+    "label": "Company PACs",
+    "amount": 1194363,
+    "count": 261
+   },
+   {
+    "category": "trade",
+    "label": "Industry association PACs",
+    "amount": 584000,
+    "count": 99
+   },
+   {
+    "category": "leadership",
+    "label": "Other politicians' PACs",
+    "amount": 411000,
+    "count": 49
+   },
+   {
+    "category": "issue",
+    "label": "Issue and ideology PACs",
+    "amount": 293900,
+    "count": 57
+   },
+   {
+    "category": "membership",
+    "label": "Membership group PACs",
+    "amount": 202216,
+    "count": 42
+   },
+   {
+    "category": "party",
+    "label": "Party committees",
+    "amount": 63000,
+    "count": 2
+   },
+   {
+    "category": "labor",
+    "label": "Labor union PACs",
+    "amount": 39500,
+    "count": 10
+   },
+   {
+    "category": "campaign",
+    "label": "Other candidates' campaigns",
+    "amount": 4000,
+    "count": 2
+   },
+   {
+    "category": "cooperative",
+    "label": "Cooperative PACs",
+    "amount": 3500,
+    "count": 2
+   }
+  ],
+  "pac_givers": [
+   {
+    "name": "NRSC",
+    "org": "Young Victory Committee",
+    "label": "Party committee",
+    "amount": 62000
+   },
+   {
+    "name": "Republican Jewish Coalition Political Action Committee (rjc-Pac)",
+    "org": "Republican Jewish Coalition",
+    "label": "Membership group PAC",
+    "amount": 14372
+   },
+   {
+    "name": "National Association of Broadcasters Political Action Committee (nabpac)",
+    "org": "National Association of Broadcasters",
+    "label": "Industry association PAC",
+    "amount": 12000
+   },
+   {
+    "name": "1890 PAC",
+    "org": "Hageman Victory Fund",
+    "label": "Other politicians' PAC",
+    "amount": 10000
+   },
+   {
+    "name": "Abbott Laboratories Employee Political Action Committee",
+    "org": "Abbott Laboratories",
+    "label": "Company PAC",
+    "amount": 10000
+   },
+   {
+    "name": "Abbvie Political Action Committee",
+    "org": "Abbvie",
+    "label": "Company PAC",
+    "amount": 10000
+   },
+   {
+    "name": "AIR Line Pilots Association PAC",
+    "org": "AIR Line Pilots Association",
+    "label": "Labor union PAC",
+    "amount": 10000
+   },
+   {
+    "name": "Akin Gump Strauss Hauer & Feld LLP Civic Action Committee (aka Akin Gump Pac)",
+    "org": "None",
+    "label": "Issue and ideology PAC",
+    "amount": 10000
+   },
+   {
+    "name": "Alzheimers Impact Movement Political Action Committee",
+    "org": "Alzheimer's Impact Movement",
+    "label": "Membership group PAC",
+    "amount": 10000
+   },
+   {
+    "name": "AM General LLC Political Action Committee (AM General Pac)",
+    "org": "AM General LLC",
+    "label": "Company PAC",
+    "amount": 10000
+   }
+  ],
+  "outside": {
+   "for": 4680304,
+   "against": 12445414,
+   "party_with_campaign": 6755138,
+   "spenders": [
+    {
+     "name": "Winsenate",
+     "label": "Super PAC",
+     "supports": false,
+     "coordinated": false,
+     "amount": 9713183
+    },
+    {
+     "name": "NRSC",
+     "label": "Party committee",
+     "supports": true,
+     "coordinated": true,
+     "amount": 6755138
+    },
+    {
+     "name": "Stronger Maine",
+     "label": "Super PAC",
+     "supports": true,
+     "coordinated": false,
+     "amount": 1129505
+    },
+    {
+     "name": "END Citizens United Action Fund",
+     "label": "Super PAC",
+     "supports": false,
+     "coordinated": false,
+     "amount": 1012808
+    },
+    {
+     "name": "Lead Maine Committee, Inc.",
+     "label": "Super PAC",
+     "supports": true,
+     "coordinated": false,
+     "amount": 1008584
+    },
+    {
+     "name": "America's Credit Unions",
+     "label": "Super PAC",
+     "supports": true,
+     "coordinated": false,
+     "amount": 803332
+    },
+    {
+     "name": "Planned Parenthood Votes",
+     "label": "Super PAC",
+     "supports": false,
+     "coordinated": false,
+     "amount": 763048
+    },
+    {
+     "name": "SLF PAC",
+     "label": "Super PAC",
+     "supports": true,
+     "coordinated": false,
+     "amount": 625938
+    },
+    {
+     "name": "Clearpath Action Fund, Inc.",
+     "label": "Super PAC",
+     "supports": true,
+     "coordinated": false,
+     "amount": 616447
+    },
+    {
+     "name": "Government That Works PAC",
+     "label": "Issue and ideology PAC",
+     "supports": false,
+     "coordinated": false,
+     "amount": 350957
+    }
+   ]
+  },
+  "employers": []
+ },
  "race": {
   "id": "me",
   "state": "ME",

@@ -17,6 +17,7 @@ const MAJOR = ["DEM", "DFL", "REP"];
 const PARTY: Record<string, string> = { DEM: "Democratic ", REP: "Republican ", "": "" };
 const STAGES = ["general_runoff", "general", "primary_runoff", "primary"];
 const STAGE_LABEL: Record<string, string> = { primary: "primary", primary_runoff: "primary runoff", general: "General election", general_runoff: "General runoff" };
+const TABS = [{ id: "results", label: "Results" }, { id: "match", label: "Your match" }, { id: "people", label: "Candidates" }];
 const EVERYONE: Group = { id: "all", label: "Everyone", has: () => true };
 
 function groupsFor(candidates: Candidate[], byParty: boolean): Group[] {
@@ -41,6 +42,7 @@ function groupsFor(candidates: Candidate[], byParty: boolean): Group[] {
 
 export function RaceField(props: { raceId: string; candidates: Candidate[]; byParty: boolean }) {
   const [chosen, setChosen] = useState("all");
+  const [tab, setTab] = useState("results");
   const groups = groupsFor(props.candidates, props.byParty);
   const group = groups.find((item) => item.id === chosen) ?? EVERYONE;
   const people = props.candidates.filter(group.has);
@@ -55,18 +57,30 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
         </div>
       )}
 
-      <RaceResults raceId={props.raceId} focus={group.id.includes(":") ? group.id : null} />
-
-      <RaceMatches raceId={props.raceId} only={group.id === "all" ? null : people.map((person) => person.id)} />
-
-      <h2 className="sub">{people.length} {people.length === 1 ? "candidate" : "candidates"}</h2>
-      <ul className="cards">{first.map((person) => <Card key={person.id} person={person} />)}</ul>
-      {rest.length > 0 && (
-        <details className="more" key={group.id}>
-          <summary>Show {rest.length} more</summary>
-          <ul className="cards">{rest.map((person) => <Card key={person.id} person={person} />)}</ul>
-        </details>
-      )}
+      {/* On a phone one panel shows at a time; on a wide screen they sit side by side. */}
+      <div className="tabs" role="tablist" aria-label="Sections">
+        {TABS.map((item) => (
+          <button key={item.id} role="tab" aria-selected={tab === item.id} onClick={() => setTab(item.id)}>{item.label}</button>
+        ))}
+      </div>
+      <div className="racegrid" data-tab={tab}>
+        <div className="panel p-results">
+          <RaceResults raceId={props.raceId} focus={group.id.includes(":") ? group.id : null} />
+        </div>
+        <div className="panel p-match">
+          <RaceMatches raceId={props.raceId} only={group.id === "all" ? null : people.map((person) => person.id)} />
+        </div>
+        <div className="panel p-people">
+          <h2 className="sub">{people.length} {people.length === 1 ? "candidate" : "candidates"}</h2>
+          <ul className="cards">{first.map((person) => <Card key={person.id} person={person} />)}</ul>
+          {rest.length > 0 && (
+            <details className="more" key={group.id}>
+              <summary>Show {rest.length} more</summary>
+              <ul className="cards">{rest.map((person) => <Card key={person.id} person={person} />)}</ul>
+            </details>
+          )}
+        </div>
+      </div>
     </>
   );
 }
@@ -81,6 +95,12 @@ function fate(person: Candidate): string | null {
   if (reached.outcome === "won") return `Won${share}`;
   if (reached.outcome === "advanced") return `Won the ${STAGE[reached.stage]}`;
   return `Lost the ${STAGE[reached.stage]}${share}`;
+}
+
+// Share of the campaign's money that came from people giving $200 or less.
+function smallShare(person: Candidate): number | null {
+  const money = person.money;
+  return money && money.total > 0 ? Math.round((money.sources.small / money.total) * 100) : null;
 }
 
 function Card({ person }: { person: Candidate }) {
@@ -99,11 +119,13 @@ function Card({ person }: { person: Candidate }) {
           {fate(person) && <span className="tag">{fate(person)}</span>}
         </p>
         <p className="soft small">
+          {person.age != null && `Age ${person.age} · `}
           {office ? `${office.title}, ${office.state}, ${years(office)}` : "Has not served in Congress"}
         </p>
         <p className="soft small">
           {person.votes_on_record > 0 ? `${person.votes_on_record.toLocaleString("en-US")} votes on record` : office ? "No votes loaded (served before 2013)" : "No voting record"}
           {" · "}Raised {money(person.raised)}
+          {smallShare(person) !== null && ` · ${smallShare(person)}% from small donors`}
         </p>
         {person.photo && <p className="credit"><a href={person.photo}>Photo: Wikimedia Commons</a></p>}
       </div>

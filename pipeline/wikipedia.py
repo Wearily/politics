@@ -60,6 +60,7 @@ class Line:
     party: str
     votes: int
     winner: bool
+    article: str | None = None      # the Wikipedia article about the person, when the table links one
 
 
 @dataclass
@@ -152,7 +153,9 @@ def parse_boxes(wikitext: str) -> list[Box]:
             if "write-in" in name or not person or person.lower() in ("write-in", "write-ins", "other", "others", "scattering"):
                 box.other_votes += votes
             else:
-                box.lines.append(Line(person, plain(values.get("party", "")), votes, "winning" in name))
+                link = re.search(r"\[\[([^\]|#]+)", values.get("candidate", ""))
+                box.lines.append(Line(person, plain(values.get("party", "")), votes, "winning" in name,
+                                      link and link.group(1).strip()))
     return [b for b in boxes if b.lines]
 
 
@@ -185,6 +188,24 @@ def campaign_sites(wikitext: str) -> list[tuple[str, str]]:
     return [(plain(name), url) for url, name in
             re.findall(r"^\*\s*\[(https?://\S+)\s+([^\]]+)\]", wikitext[start:], re.M)
             if not re.match(r"https?://[^/]*\.gov(/|$)", url)]          # an office's site is not a campaign's
+
+
+def wikidata_ids(articles: list[str]) -> dict[str, str]:
+    """Wikipedia article title -> Wikidata id, following redirects."""
+    found: dict[str, str] = {}
+    for start in range(0, len(articles), 50):
+        batch = articles[start:start + 50]
+        data = requests.get("https://www.wikidata.org/w/api.php", timeout=120,
+                            headers={"User-Agent": "candidate-data-pipeline/0.1"},
+                            params={"action": "wbgetentities", "sites": "enwiki", "titles": "|".join(batch),
+                                    "props": "sitelinks", "sitefilter": "enwiki",
+                                    "format": "json"}).json()
+        for qid, entity in data.get("entities", {}).items():
+            title = entity.get("sitelinks", {}).get("enwiki", {}).get("title")
+            if qid.startswith("Q") and title:
+                found[title] = qid
+        time.sleep(1)
+    return found
 
 
 def party_code(text: str | None) -> str | None:
@@ -227,7 +248,8 @@ def match_people(lines: list[Line], people: list[tuple], party: str | None = Non
 def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> dict:
     now = datetime.now(timezone.utc)
     report = {"races_with_results": 0, "contests_loaded": 0, "pages_missing": [], "tables_not_placed": [],
-              "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0}
+              "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0, "wikidata_links_added": 0}
+    articles: dict[int, str] = {}
     for race_id, state, special in conn.execute(
             "select id, state, is_special from race where cycle = %s and office = 'us_senate' order by state", (cycle,)).fetchall():
         title = page_title(state, special, cycle)
@@ -311,9 +333,20 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
                     (contest_id, person_id, party, line.name, line.votes,
                      round(line.votes / box.total, 4) if box.total else None, outcome))
                 report["candidates_placed"] += 1
+                if line.article:
+                    articles[person_id] = line.article.replace("_", " ")
             loaded += 1
         report["contests_loaded"] += loaded
         report["races_with_results"] += bool(loaded)
+    # A table that links a person's article gives their Wikidata entry, and with it a photo and a birth date.
+    linked = {row[0] for row in conn.execute("select person_id from person_external_id where scheme = 'wikidata'")}
+    wanted = {person_id: title for person_id, title in articles.items() if person_id not in linked}
+    ids = wikidata_ids(sorted(set(wanted.values())))
+    for person_id, title in wanted.items():
+        if title in ids:
+            report["wikidata_links_added"] += conn.execute(
+                "insert into person_external_id (person_id, scheme, value) values (%s, 'wikidata', %s) "
+                "on conflict (scheme, value) do nothing", (person_id, ids[title])).rowcount
     # The name on the ballot is the name people know a candidate by.
     report["names_taken_from_ballot"] = conn.execute(
         """

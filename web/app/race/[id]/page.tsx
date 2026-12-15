@@ -25,7 +25,7 @@ function method(data: Race): string {
 export default async function RacePage({ params }: { params: Promise<{ id: string }> }) {
   const data = race((await params).id);
   return (
-    <main className="page">
+    <main className="page wide">
       <Link className="wordmark" href="/">Poltics</Link>
       <p className="crumb"><Link href="/races">All races</Link></p>
       <h1 className="h">{STATE_NAMES[data.state]} Senate{data.special && " (special election)"}</h1>

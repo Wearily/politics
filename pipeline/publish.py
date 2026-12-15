@@ -6,6 +6,7 @@ results, positions) is left out, and the page says it is missing.
 """
 
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -76,9 +77,9 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
         reached[person_id] = {"stage": stage, "party": party, "votes": ballot_votes,
                               "share": float(share) if share is not None else None, "outcome": outcome}
     candidates = []
-    for person_id, full_name, display_name, photo, website, party, incumbency, receipts in conn.execute(
+    for person_id, full_name, display_name, photo, website, party, incumbency, receipts, born in conn.execute(
             """
-            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency, rc.receipts
+            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency, rc.receipts, p.birth_date
             from race_candidate rc join person p on p.id = rc.person_id
             where rc.race_id = %s and rc.is_active
             order by rc.receipts desc nulls last, p.last_name
@@ -97,6 +98,9 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
             "positions": positions(conn, person_id),
             "reached": reached.get(person_id),
             "ballots": ballots.get(person_id, []),
+            # age on the day this file was made
+            "age": born and today.year - born.year - ((today.month, today.day) < (born.month, born.day)),
+            "money": money_summary(conn, race_id, person_id),
         })
     # Whoever went furthest comes first; people who never reached a ballot keep the money order.
     stage_rank = {"general_runoff": 0, "general": 1, "primary_runoff": 2, "primary": 3}
@@ -173,7 +177,76 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> li
            number, title, summary, bill_source, area, a_kind, a_number, a_purpose, a_sponsor, a_own) in rows]
 
 
-def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today) -> dict:
+KEEP_CAPITALS = {"AIPAC", "ACLU", "AFSCME", "NARAL", "IBEW", "USAA", "AFLAC"}
+SMALL_WORDS = {"of", "for", "the", "and", "to", "in", "on", "a", "an"}
+
+
+def tidy_name(name: str) -> str:
+    """FEC names come in capitals. Words are set in ordinary case; very short
+    ones and ones without a vowel are left alone because they are usually
+    initials (PAC, AFL, DSCC)."""
+    words = []
+    for index, word in enumerate(name.split()):
+        if word.lower() in SMALL_WORDS and index:
+            words.append(word.lower())
+        elif word.isupper() and word not in KEEP_CAPITALS and len(word) > 3 and re.search(r"[AEIOUY]", word):
+            words.append("-".join(part.capitalize() for part in word.split("-")))
+        else:
+            words.append(word)
+    return " ".join(words)
+
+
+def money_summary(conn: psycopg.Connection, race_id: int, person_id: int) -> dict | None:
+    """The campaign's own totals by kind of source."""
+    row = conn.execute(
+        "select as_of, total_receipts, individual_small, individual_large, committees, party, candidate_self, "
+        "transfers, other, large_in_state, large_out_state from finance_summary where race_id = %s and person_id = %s",
+        (race_id, person_id)).fetchone()
+    if row is None:
+        return None
+    keys = ("small", "large", "committees", "party", "self", "transfers", "other")
+    in_state, out_state = row[9], row[10]
+    return {"as_of": row[0] and row[0].isoformat(), "total": round(float(row[1])),
+            "sources": {key: round(float(value)) for key, value in zip(keys, row[2:9])},
+            "large_in_state_share": round(float(in_state / (in_state + out_state)), 3)
+            if in_state is not None and in_state + out_state > 0 else None}
+
+
+def money_detail(conn: psycopg.Connection, race_id: int, person_id: int) -> dict | None:
+    """Everything the money section of a candidate page shows."""
+    from .money import CATEGORIES
+    summary = money_summary(conn, race_id, person_id)
+    key = (race_id, person_id)
+    groups = [{"category": category, "label": CATEGORIES[category], "amount": round(float(amount)), "count": count}
+              for category, amount, count in conn.execute(
+                  "select category, sum(amount), count(*) from committee_gift where race_id = %s and person_id = %s "
+                  "group by 1 order by 2 desc", key)]
+    givers = [{"name": tidy_name(name), "org": org and tidy_name(org), "label": CATEGORIES[category][:-1],
+               "amount": round(float(amount))}
+              for name, org, category, amount in conn.execute(
+                  "select committee_name, connected_org, category, amount from committee_gift "
+                  "where race_id = %s and person_id = %s order by amount desc, committee_name limit 10", key)]
+    totals = {(supports, coordinated): round(float(amount)) for supports, coordinated, amount in conn.execute(
+        "select supports, coordinated, sum(amount) from outside_spending where race_id = %s and person_id = %s "
+        "group by 1, 2", key)}
+    spenders = [{"name": tidy_name(name), "label": CATEGORIES[category][:-1], "supports": supports,
+                 "coordinated": coordinated, "amount": round(float(amount))}
+                for name, category, supports, coordinated, amount in conn.execute(
+                    "select spender_name, category, supports, coordinated, amount from outside_spending "
+                    "where race_id = %s and person_id = %s order by amount desc limit 10", key)]
+    employers = [{"name": tidy_name(name), "amount": round(float(amount)), "donors": donors}
+                 for name, amount, donors in conn.execute(
+                     "select employer, amount, donors from donor_employer where race_id = %s and person_id = %s "
+                     "order by amount desc limit 10", key)]
+    if summary is None and not givers and not spenders:
+        return None
+    return {"summary": summary, "pac_groups": groups, "pac_givers": givers,
+            "outside": {"for": totals.get((True, False), 0), "against": totals.get((False, False), 0),
+                        "party_with_campaign": totals.get((True, True), 0), "spenders": spenders},
+            "employers": employers}
+
+
+def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today, race_id: int) -> dict:
     person_id = person["id"]
     offices = [{"title": OFFICE_NAMES.get(office, office), "state": state, "from": start.year,
                 "to": _left(end, today)}
@@ -194,7 +267,8 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today) ->
                   "missed": round(absent / total, 3),
                   "breaks": vote_rows(conn, person_id, only_breaks=True),
                   "recent": vote_rows(conn, person_id, only_breaks=False)}
-    return {**{k: person[k] for k in ("id", "name", "party", "party_name", "incumbent", "photo", "website", "raised", "reached")},
+    return {**{k: person[k] for k in ("id", "name", "party", "party_name", "incumbent", "photo", "website", "raised", "reached", "age")},
+            "money": money_detail(conn, race_id, person_id),
             "race": {"id": race["id"], "state": race["state"], "special": race["special"]},
             "offices": offices, "record": record,
             "positions": person["positions"]}
@@ -215,7 +289,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         (OUT / "race" / f"{data['id']}.json").write_text(json.dumps(data, indent=1) + "\n")
         for person in data["candidates"]:
             (OUT / "candidate" / f"{person['id']}.json").write_text(
-                json.dumps(candidate_file(conn, person, data, today), indent=1) + "\n")
+                json.dumps(candidate_file(conn, person, data, today, race[0]), indent=1) + "\n")
         index.append({"id": data["id"], "state": data["state"], "name": data["name"],
                       "special": data["special"], "general": data["dates"]["general"],
                       "held": data["held"], "has_results": data["results"] is not None,

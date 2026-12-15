@@ -45,15 +45,30 @@
    "ballots": [
     "primary:REP",
     "general:"
-   ]
+   ],
+   "age": 64,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3083741,
+    "sources": {
+     "small": 636872,
+     "large": 930912,
+     "committees": 728946,
+     "party": 62000,
+     "self": 0,
+     "transfers": 674319,
+     "other": 50691
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 606,
-   "name": "James Byrd",
+   "name": "James W. Byrd",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20W.%20Byrd%20at%20Campbell%20County%20League%20of%20Women%20Voters%27%20General%20Election%20Candidates%27%20Forum%20in%20Gillette%2C%20Wyoming.jpg",
    "website": "https://www.byrdforsenate.com/",
    "raised": 58714,
    "office": null,
@@ -69,7 +84,22 @@
    "ballots": [
     "primary:DEM",
     "general:"
-   ]
+   ],
+   "age": 72,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 58714,
+    "sources": {
+     "small": 23491,
+     "large": 29223,
+     "committees": 5000,
+     "party": 0,
+     "self": 1000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 607,
@@ -92,7 +122,22 @@
    },
    "ballots": [
     "primary:REP"
-   ]
+   ],
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 299347,
+    "sources": {
+     "small": 14876,
+     "large": 169820,
+     "committees": 500,
+     "party": 0,
+     "self": 114151,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 604,
@@ -115,7 +160,22 @@
    },
    "ballots": [
     "primary:REP"
-   ]
+   ],
+   "age": null,
+   "money": {
+    "as_of": "2026-10-02",
+    "total": 11059,
+    "sources": {
+     "small": 782,
+     "large": 4265,
+     "committees": 0,
+     "party": 0,
+     "self": 5988,
+     "transfers": 0,
+     "other": 24
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 84,
@@ -130,7 +190,9 @@
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
-   "ballots": []
+   "ballots": [],
+   "age": null,
+   "money": null
   },
   {
    "id": 19,
@@ -150,7 +212,22 @@
    "votes_on_record": 5129,
    "positions": {},
    "reached": null,
-   "ballots": []
+   "ballots": [],
+   "age": 72,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1493104,
+    "sources": {
+     "small": 82210,
+     "large": 320351,
+     "committees": 697132,
+     "party": 62000,
+     "self": 0,
+     "transfers": 331333,
+     "other": 77
+    },
+    "large_in_state_share": null
+   }
   }
  ]
 }

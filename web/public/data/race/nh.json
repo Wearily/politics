@@ -45,7 +45,22 @@
    "ballots": [
     "primary:DEM",
     "general:"
-   ]
+   ],
+   "age": 46,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 26373742,
+    "sources": {
+     "small": 8112706,
+     "large": 15291490,
+     "committees": 1460942,
+     "party": 64750,
+     "self": 0,
+     "transfers": 1440682,
+     "other": 3172
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 436,
@@ -74,7 +89,22 @@
    "ballots": [
     "primary:REP",
     "general:"
-   ]
+   ],
+   "age": 62,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6074375,
+    "sources": {
+     "small": 699870,
+     "large": 2793554,
+     "committees": 634000,
+     "party": 62000,
+     "self": 0,
+     "transfers": 1880885,
+     "other": 4067
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 434,
@@ -97,7 +127,22 @@
    },
    "ballots": [
     "primary:DEM"
-   ]
+   ],
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 558788,
+    "sources": {
+     "small": 153964,
+     "large": 379137,
+     "committees": 250,
+     "party": 0,
+     "self": 25000,
+     "transfers": 0,
+     "other": 437
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 432,
@@ -105,10 +150,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sbrownofficial.jpg",
+   "website": "https://www.scottbrown.com/",
    "raised": 2255700,
-   "office": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "MA",
+    "from": 2010,
+    "to": 2013
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -120,7 +170,22 @@
    },
    "ballots": [
     "primary:REP"
-   ]
+   ],
+   "age": 67,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 2255700,
+    "sources": {
+     "small": 667669,
+     "large": 826216,
+     "committees": 130733,
+     "party": 0,
+     "self": 0,
+     "transfers": 628338,
+     "other": 2743
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 9,
@@ -140,7 +205,9 @@
    "votes_on_record": 5083,
    "positions": {},
    "reached": null,
-   "ballots": []
+   "ballots": [],
+   "age": 79,
+   "money": null
   },
   {
    "id": 435,
@@ -155,7 +222,22 @@
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
-   "ballots": []
+   "ballots": [],
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 100112,
+    "sources": {
+     "small": 13837,
+     "large": 73175,
+     "committees": 0,
+     "party": 0,
+     "self": 13100,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
   },
   {
    "id": 433,
@@ -170,7 +252,22 @@
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
-   "ballots": []
+   "ballots": [],
+   "age": null,
+   "money": {
+    "as_of": "2026-01-25",
+    "total": 48503,
+    "sources": {
+     "small": 2116,
+     "large": 46387,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
   }
  ]
 }
