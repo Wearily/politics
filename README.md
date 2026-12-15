@@ -45,4 +45,4 @@ python -m pytest
 
 The roster step downloads the FEC's candidate files and the
 congress-legislators data into `.cache/` on first run. The votes step
-downloads Voteview's files (about 250 MB) and needs the roster to have run.
+downloads Voteview's files (about 100 MB) and needs the roster to have run.
