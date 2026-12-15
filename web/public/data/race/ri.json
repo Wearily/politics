@@ -1,0 +1,75 @@
+{
+ "id": "ri",
+ "state": "RI",
+ "name": "Rhode Island Senate 2026",
+ "special": false,
+ "dates": {
+  "primary": "2026-09-09",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "candidates": [
+  {
+   "id": 500,
+   "name": "Jack Reed",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack%20Reed%2C%20official%20portrait%2C%20112th%20Congress.jpg",
+   "website": "https://www.reed.senate.gov",
+   "raised": 3922010,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "RI",
+    "from": 1997,
+    "to": 2027
+   },
+   "votes_on_record": 5083
+  },
+  {
+   "id": 69,
+   "name": "Raymond Tyler McKay",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 215661,
+   "office": null,
+   "votes_on_record": 0
+  },
+  {
+   "id": 504,
+   "name": "Michael Bahry",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 125221,
+   "office": null,
+   "votes_on_record": 0
+  },
+  {
+   "id": 503,
+   "name": "Connor Burbridge",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 26856,
+   "office": null,
+   "votes_on_record": 0
+  }
+ ]
+}

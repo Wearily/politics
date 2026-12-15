@@ -87,3 +87,8 @@ def test_suggestions_see_through_legal_names_and_short_forms_but_not_ancient_mem
         legislators, {"IA", "MI", "GA"})
     matches = roster.member_name_matches(entries, legislators)
     assert sorted((e.state, p["id"]["bioguide"]) for e, p in matches) == [("IA", "H000003"), ("MI", "R000002")]
+
+
+def test_published_race_ids():
+    from pipeline.publish import slug
+    assert slug("TX", False) == "tx" and slug("OH", True) == "oh-special"

@@ -7,6 +7,7 @@ export default function Landing() {
       <h1>See where you stand, issue by issue.</h1>
       <p className="lede">Thirteen questions, about three minutes. No sign-up, and your answers stay on this device.</p>
       <Link className="primary" href="/quiz">Start</Link>
+      <Link className="secondary" href="/races">Browse the 2026 Senate races</Link>
     </main>
   );
 }

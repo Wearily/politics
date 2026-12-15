@@ -1,0 +1,53 @@
+// Reads the files written by `python -m pipeline publish`. Used at build time
+// only: every page is plain HTML by the time it is served.
+import { readFileSync } from "node:fs";
+import path from "node:path";
+
+export type RaceSummary = {
+  id: string; state: string; name: string; special: boolean; general: string | null;
+  held: boolean; has_results: boolean; candidates: number;
+};
+export type Candidate = {
+  id: number; name: string; party: string | null; party_name: string; incumbent: boolean;
+  photo: string | null; website: string | null; raised: number | null;
+  office: { title: string; state: string; from: number; to: number | null } | null;
+  votes_on_record: number;
+};
+export type Race = {
+  id: string; state: string; name: string; special: boolean;
+  dates: { primary: string | null; primary_runoff: string | null; general: string | null; general_runoff: string | null };
+  rules: { primary_type: string; primary_method: string; general_method: string; verified: boolean };
+  held: boolean; results: null; candidates: Candidate[];
+};
+
+const read = (file: string) => JSON.parse(readFileSync(path.join(process.cwd(), "public", "data", file), "utf8"));
+export const races = (): RaceSummary[] => read("races.json").races;
+export const race = (id: string): Race => read(`race/${id}.json`);
+
+export const STATE_NAMES: Record<string, string> = {
+  AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut",
+  DE: "Delaware", FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa",
+  KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan",
+  MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire",
+  NJ: "New Jersey", NM: "New Mexico", NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio",
+  OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota",
+  TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont", VA: "Virginia", WA: "Washington", WV: "West Virginia",
+  WI: "Wisconsin", WY: "Wyoming",
+};
+
+// Each state as one square, placed roughly where it sits: [column, row].
+export const TILES: Record<string, [number, number]> = {
+  AK: [0, 0], ME: [10, 0],
+  VT: [9, 1], NH: [10, 1],
+  WA: [0, 2], ID: [1, 2], MT: [2, 2], ND: [3, 2], MN: [4, 2], IL: [5, 2], WI: [6, 2], MI: [7, 2], NY: [8, 2], RI: [9, 2], MA: [10, 2],
+  OR: [0, 3], NV: [1, 3], WY: [2, 3], SD: [3, 3], IA: [4, 3], IN: [5, 3], OH: [6, 3], PA: [7, 3], NJ: [8, 3], CT: [9, 3],
+  CA: [0, 4], UT: [1, 4], CO: [2, 4], NE: [3, 4], MO: [4, 4], KY: [5, 4], WV: [6, 4], VA: [7, 4], MD: [8, 4], DE: [9, 4],
+  AZ: [1, 5], NM: [2, 5], KS: [3, 5], AR: [4, 5], TN: [5, 5], NC: [6, 5], SC: [7, 5],
+  OK: [3, 6], LA: [4, 6], MS: [5, 6], AL: [6, 6], GA: [7, 6],
+  HI: [0, 7], TX: [3, 7], FL: [8, 7],
+};
+
+export function longDate(iso: string | null): string {
+  if (!iso) return "Date not known";
+  return new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+}

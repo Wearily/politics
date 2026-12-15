@@ -92,3 +92,34 @@ h1, h2, h3, p { margin: 0; }
 .key span { display: inline-flex; align-items: center; gap: 0.4rem; }
 .key i { width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 2px solid var(--ink); background: var(--ink); }
 .key i.rough { background: var(--paper); }
+
+/* Races */
+a { color: inherit; }
+a.wordmark { text-decoration: none; }
+.crumb { margin: 1.25rem 0 0.4rem; font-size: 0.875rem; color: var(--soft); }
+.sub { font: 600 1.05rem var(--sans); margin: 1.75rem 0 0.25rem; padding-bottom: 0.4rem; border-bottom: 1.5px solid var(--ink); }
+.tiles { display: grid; grid-template-columns: repeat(11, 1fr); gap: 3px; margin: 1rem 0 0.25rem; }
+.tile { aspect-ratio: 1; display: grid; place-items: center; font-size: 0.68rem; font-weight: 600; border-radius: 4px; color: #a8a398; border: 1.5px solid var(--line); text-decoration: none; }
+.tile.on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.swatch { width: 0.8rem; height: 0.8rem; border-radius: 3px; border: 1.5px solid var(--line); }
+.swatch.on { background: var(--ink); border-color: var(--ink); }
+.racelist { list-style: none; padding: 0; margin: 1.5rem 0; border-top: 1px solid var(--line); }
+.racelist a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.racename { font-weight: 600; }
+.facts { margin: 0.75rem 0; display: grid; gap: 0.3rem; }
+.facts div { display: flex; justify-content: space-between; gap: 1rem; }
+.facts dt { color: var(--soft); }
+.facts dd { margin: 0; font-weight: 600; text-align: right; }
+.cards { list-style: none; margin: 0; padding: 0; }
+.card { display: flex; gap: 0.9rem; padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+.card h3 { font: 500 1.2rem/1.2 var(--serif); }
+.face { flex: none; width: 4rem; height: 4rem; border-radius: 50%; object-fit: cover; object-position: top; background: var(--line); }
+.face.none { display: grid; place-items: center; font-weight: 600; color: var(--soft); background: transparent; border: 1.5px dashed var(--line); }
+.partyline { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.2rem 0; font-size: 0.875rem; }
+/* Party colours appear only here, on the party label. */
+.party::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 2px; margin-right: 0.35rem; background: #8d897f; }
+.party.p-dem::before, .party.p-dfl::before { background: #2f6fb5; }
+.party.p-rep::before { background: #c0392b; }
+.tag { border: 1.5px solid var(--ink); border-radius: 2rem; padding: 0 0.5rem; font-size: 0.75rem; font-weight: 600; }
+.credit { font-size: 0.7rem; color: var(--soft); margin-top: 0.2rem; }
+.more summary { padding: 0.9rem 0; font-weight: 600; cursor: pointer; }

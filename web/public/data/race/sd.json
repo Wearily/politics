@@ -1,0 +1,63 @@
+{
+ "id": "sd",
+ "state": "SD",
+ "name": "South Dakota Senate 2026",
+ "special": false,
+ "dates": {
+  "primary": "2026-06-02",
+  "primary_runoff": "2026-07-28",
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "candidates": [
+  {
+   "id": 71,
+   "name": "Mike Rounds",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Rounds%20official%20Senate%20portrait.jpg",
+   "website": "http://www.rounds.senate.gov",
+   "raised": 4009215,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "SD",
+    "from": 2015,
+    "to": 2027
+   },
+   "votes_on_record": 4426
+  },
+  {
+   "id": 539,
+   "name": "Julian C Beaudion",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 247596,
+   "office": null,
+   "votes_on_record": 0
+  },
+  {
+   "id": 540,
+   "name": "Justin S McNeal",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10993,
+   "office": null,
+   "votes_on_record": 0
+  }
+ ]
+}

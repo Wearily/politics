@@ -1,0 +1,68 @@
+{
+ "id": "ak",
+ "state": "AK",
+ "name": "Alaska Senate 2026",
+ "special": false,
+ "dates": {
+  "primary": "2026-08-18",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_four",
+  "primary_method": "plurality",
+  "general_method": "ranked_choice",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "candidates": [
+  {
+   "id": 88,
+   "name": "Mary Peltola",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Peltola%20Congressional%20Member%20Portrait%20%282%29.jpeg",
+   "website": "https://www.marypeltola.com/",
+   "raised": 45768692,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AK",
+    "from": 2022,
+    "to": 2025
+   },
+   "votes_on_record": 1364
+  },
+  {
+   "id": 37,
+   "name": "Dan Sullivan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Senator%20Dan%20Sullivan%20official.jpg",
+   "website": "http://www.sullivan.senate.gov/",
+   "raised": 12321496,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "AK",
+    "from": 2015,
+    "to": 2027
+   },
+   "votes_on_record": 4426
+  },
+  {
+   "id": 93,
+   "name": "Daniel J Sullivan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 49653,
+   "office": null,
+   "votes_on_record": 0
+  }
+ ]
+}

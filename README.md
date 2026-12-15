@@ -78,5 +78,6 @@ python tools/export_bank.py
 cd web && npm install && npm test && npm run build
 ```
 
-`export_bank.py` publishes the axis list and question bank to
+`python -m pipeline publish` writes the race files the site reads into
+`web/public/data/`; run it after the roster stages. `export_bank.py` publishes the axis list and question bank to
 `web/public/data/bank.json`; run it again after editing the files in `data/`.

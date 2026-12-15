@@ -1,0 +1,104 @@
+{
+ "id": "oh-special",
+ "state": "OH",
+ "name": "Ohio Senate 2026 (special)",
+ "special": true,
+ "dates": {
+  "primary": "2026-05-05",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "candidates": [
+  {
+   "id": 463,
+   "name": "Sherrod Brown",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sherrod%20Brown%20113th%20Congress.jpg",
+   "website": "https://www.sherrodbrown.com/",
+   "raised": 77242027,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "OH",
+    "from": 2007,
+    "to": 2025
+   },
+   "votes_on_record": 4118
+  },
+  {
+   "id": 464,
+   "name": "Jon Husted",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sen.%20Jon%20Husted%20official%20portrait%2C%20119th%20Congress.jpg",
+   "website": "https://husted.senate.gov",
+   "raised": 21314582,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "OH",
+    "from": 2025,
+    "to": 2026
+   },
+   "votes_on_record": 957
+  },
+  {
+   "id": 471,
+   "name": "Frederick J Ode",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5001939,
+   "office": null,
+   "votes_on_record": 0
+  },
+  {
+   "id": 472,
+   "name": "Gregory Lee Levy",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 138772,
+   "office": null,
+   "votes_on_record": 0
+  },
+  {
+   "id": 475,
+   "name": "William Redpath",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 59271,
+   "office": null,
+   "votes_on_record": 0
+  },
+  {
+   "id": 470,
+   "name": "Ronald E Kincaid Jr.",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 46809,
+   "office": null,
+   "votes_on_record": 0
+  }
+ ]
+}

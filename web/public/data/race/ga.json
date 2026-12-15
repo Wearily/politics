@@ -1,0 +1,109 @@
+{
+ "id": "ga",
+ "state": "GA",
+ "name": "Georgia Senate 2026",
+ "special": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": "2026-06-16",
+  "general": "2026-11-03",
+  "general_runoff": "2026-12-01"
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "majority_runoff",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "candidates": [
+  {
+   "id": 613,
+   "name": "Jon Ossoff",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jon%20Ossoff%20Senate%20Portrait%202021.jpg",
+   "website": "https://www.ossoff.senate.gov/",
+   "raised": 123841219,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "GA",
+    "from": 2021,
+    "to": 2027
+   },
+   "votes_on_record": 2603
+  },
+  {
+   "id": 192,
+   "name": "Mike Collins",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Mike%20Collins%20official%20photo%2C%20118th%20Congress.jpg",
+   "website": null,
+   "raised": 11673454,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "GA",
+    "from": 2023,
+    "to": 2027
+   },
+   "votes_on_record": 1950
+  },
+  {
+   "id": 190,
+   "name": "Buddy Carter",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Buddy%20Carter%2C%20Official%20Portrait%2C%20114th%20Congress.jpg",
+   "website": "http://www.buddycarterforcongress.com/",
+   "raised": 7323301,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "GA",
+    "from": 2015,
+    "to": 2027
+   },
+   "votes_on_record": 6427
+  },
+  {
+   "id": 191,
+   "name": "John King",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 563078,
+   "office": null,
+   "votes_on_record": 0
+  },
+  {
+   "id": 182,
+   "name": "Reagan Box",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 82286,
+   "office": null,
+   "votes_on_record": 0
+  },
+  {
+   "id": 23,
+   "name": "Jonathan McColumn",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 36144,
+   "office": null,
+   "votes_on_record": 0
+  }
+ ]
+}
