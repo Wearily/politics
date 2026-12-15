@@ -128,3 +128,12 @@ def test_vote_context_helpers():
     assert summary_excerpt(None, "T") is None
     text = summary_excerpt("Farm Act of 2026\nThis bill reauthorizes programs. " + "More words here. " * 40, "Farm Act of 2026")
     assert text.startswith("This bill reauthorizes") and text.endswith("…") and len(text) <= 261
+
+
+def test_campaign_website_addresses_are_cleaned():
+    from pipeline.websites import clean_url
+    assert clean_url("WWW.JaneForSenate.com/") == "https://www.janeforsenate.com"
+    assert clean_url("http://jane.org/issues") == "https://jane.org/issues"
+    assert clean_url("https:/jane.org") == "https://jane.org"
+    for junk in (None, "", "none", "N/A", "jane@campaign.com", "coming soon", "janeforsenate"):
+        assert clean_url(junk) is None

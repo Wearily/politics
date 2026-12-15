@@ -53,6 +53,7 @@ class FecCandidate:
     receipts: float | None = None
     disbursements: float | None = None
     finance_as_of: date | None = None
+    committee_id: str | None = None     # the campaign committee, for looking up its website
 
 
 def converted_committee_money(links: list[list[str]], committees: list[list[str]],
@@ -91,10 +92,14 @@ def fec_senate_candidates(cycle: int, refresh: bool = False) -> list[FecCandidat
         as_of = datetime.strptime(row[27], "%m/%d/%Y").date() if row[27] else None
         money[row[0]] = (float(row[5] or 0), float(row[7] or 0), as_of)
 
+    links = _zip_lines(fetch(f"{FEC_BULK}/{cycle}/ccl{yy}.zip", f"ccl{yy}.zip", refresh))
+    committees = _zip_lines(fetch(f"{FEC_BULK}/{cycle}/cm{yy}.zip", f"cm{yy}.zip", refresh))
     converted = converted_committee_money(
-        _zip_lines(fetch(f"{FEC_BULK}/{cycle}/ccl{yy}.zip", f"ccl{yy}.zip", refresh)),
-        _zip_lines(fetch(f"{FEC_BULK}/{cycle}/cm{yy}.zip", f"cm{yy}.zip", refresh)),
+        links, committees,
         _zip_lines(fetch(f"{FEC_BULK}/{cycle}/webk{yy}.zip", f"webk{yy}.zip", refresh)), cycle)
+    names_candidate = {row[0]: row[14] for row in committees}
+    own_committee = {row[0]: row[3] for row in links
+                     if row[2] == str(cycle) and names_candidate.get(row[3]) == row[0]}
     for fec_id, totals in converted.items():
         money.setdefault(fec_id, totals)
 
@@ -108,6 +113,7 @@ def fec_senate_candidates(cycle: int, refresh: bool = False) -> list[FecCandidat
             fec_id=fec_id, name=name, party=party or None, state=state,
             incumbency=INCUMBENCY.get(row[7]),
             receipts=receipts, disbursements=disbursements, finance_as_of=as_of,
+            committee_id=row[9] or own_committee.get(fec_id),
         ))
     return candidates
 

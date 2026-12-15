@@ -283,16 +283,16 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
         conn.execute(
             """
             insert into race_candidate (race_id, person_id, party_code, fec_candidate_id, incumbency,
-                                        receipts, disbursements, finance_as_of, is_active)
-            values (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+                                        receipts, disbursements, finance_as_of, is_active, committee_id)
+            values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
             on conflict (race_id, person_id) do update set
                 party_code = excluded.party_code, fec_candidate_id = excluded.fec_candidate_id,
                 incumbency = excluded.incumbency, receipts = excluded.receipts,
                 disbursements = excluded.disbursements, finance_as_of = excluded.finance_as_of,
-                is_active = excluded.is_active
+                is_active = excluded.is_active, committee_id = excluded.committee_id
             """,
             (race_ids[entry.state], person_id, lead.party, lead.fec_id, lead.incumbency,
-             lead.receipts, lead.disbursements, lead.finance_as_of, entry.is_active),
+             lead.receipts, lead.disbursements, lead.finance_as_of, entry.is_active, lead.committee_id),
         )
 
     # A person merged into another this run no longer stands in the race.
