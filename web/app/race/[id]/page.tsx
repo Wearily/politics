@@ -2,7 +2,6 @@ import Link from "next/link";
 import { STATE_NAMES, longDate, race, races } from "../../../lib/data";
 import type { Race } from "../../../lib/data";
 import { RaceField } from "../../../components/RaceField";
-import { RaceResults } from "../../../components/RaceResults";
 
 export function generateStaticParams() {
   return races().map((item) => ({ id: item.id }));
@@ -37,8 +36,6 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
         {data.dates.general_runoff && <div><dt>General runoff, if needed</dt><dd>{longDate(data.dates.general_runoff)}</dd></div>}
       </dl>
       <p className="soft small">{method(data)}{!data.rules.verified && " (Rule not yet checked against the state’s election office.)"}</p>
-
-      <RaceResults raceId={data.id} />
 
       <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} />
       <p className="soft small" style={{ marginTop: "1.5rem" }}>

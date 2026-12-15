@@ -65,12 +65,14 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
         "where rc.race_id = %s group by 1", (race_id,)).fetchall())
     # How far each person got: their last contest, in order of the calendar.
     reached: dict[int, dict] = {}
+    ballots: dict[int, list[str]] = {}       # every contest the person was on the ballot for
     for person_id, stage, party, ballot_votes, share, outcome in conn.execute(
             """
             select cd.person_id, c.stage, c.party, cd.votes, cd.vote_share, cd.outcome
             from candidacy cd join contest c on c.id = cd.contest_id where c.race_id = %s
             order by array_position(array['primary', 'primary_runoff', 'general', 'general_runoff'], c.stage)
             """, (race_id,)):
+        ballots.setdefault(person_id, []).append(f"{stage}:{party or ''}")
         reached[person_id] = {"stage": stage, "party": party, "votes": ballot_votes,
                               "share": float(share) if share is not None else None, "outcome": outcome}
     candidates = []
@@ -94,6 +96,7 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
             "votes_on_record": votes.get(person_id, 0),
             "positions": positions(conn, person_id),
             "reached": reached.get(person_id),
+            "ballots": ballots.get(person_id, []),
         })
     # Whoever went furthest comes first; people who never reached a ballot keep the money order.
     stage_rank = {"general_runoff": 0, "general": 1, "primary_runoff": 2, "primary": 3}

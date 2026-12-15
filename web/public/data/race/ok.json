@@ -41,7 +41,11 @@
     "votes": 639860,
     "share": 0.572,
     "outcome": "won"
-   }
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ]
   },
   {
    "id": 480,
@@ -61,7 +65,12 @@
     "votes": 439522,
     "share": 0.3929,
     "outcome": "lost"
-   }
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM",
+    "general:"
+   ]
   },
   {
    "id": 484,
@@ -81,7 +90,10 @@
     "votes": 14504,
     "share": 0.013,
     "outcome": "lost"
-   }
+   },
+   "ballots": [
+    "general:"
+   ]
   },
   {
    "id": 483,
@@ -101,7 +113,11 @@
     "votes": 50249,
     "share": 0.3881,
     "outcome": "lost"
-   }
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM"
+   ]
   },
   {
    "id": 492,
@@ -121,7 +137,10 @@
     "votes": 51875,
     "share": 0.1354,
     "outcome": "lost"
-   }
+   },
+   "ballots": [
+    "primary:REP"
+   ]
   },
   {
    "id": 481,
@@ -141,7 +160,10 @@
     "votes": 33492,
     "share": 0.1983,
     "outcome": "lost"
-   }
+   },
+   "ballots": [
+    "primary:DEM"
+   ]
   },
   {
    "id": 490,
@@ -161,7 +183,10 @@
     "votes": 22478,
     "share": 0.0587,
     "outcome": "lost"
-   }
+   },
+   "ballots": [
+    "primary:REP"
+   ]
   },
   {
    "id": 491,
@@ -181,7 +206,10 @@
     "votes": 11363,
     "share": 0.0673,
     "outcome": "lost"
-   }
+   },
+   "ballots": [
+    "primary:DEM"
+   ]
   },
   {
    "id": 33,
@@ -200,7 +228,8 @@
    },
    "votes_on_record": 7093,
    "positions": {},
-   "reached": null
+   "reached": null,
+   "ballots": []
   }
  ]
 }

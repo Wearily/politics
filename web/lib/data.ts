@@ -11,6 +11,7 @@ export type RaceSummary = {
 export type Candidate = {
   id: number; name: string; party: string | null; party_name: string; incumbent: boolean;
   photo: string | null; website: string | null; raised: number | null;
+  ballots?: string[];
   reached?: { stage: string; party: string | null; votes: number | null; share: number | null; outcome: string | null } | null;
   office: { title: string; state: string; from: number; to: number | null } | null;
   votes_on_record: number;

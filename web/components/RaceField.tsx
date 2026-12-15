@@ -5,31 +5,45 @@ import { useState } from "react";
 import { money, years } from "../lib/format";
 import type { Candidate } from "../lib/data";
 import { RaceMatches } from "./RaceMatches";
+import { RaceResults } from "./RaceResults";
 
 const FIRST = 6;     // candidates shown before "show all"
 
-// In a state with party primaries the first choice a voter faces is inside
-// one party, so the field can be narrowed to that primary. Where everyone
-// runs in one primary there is nothing to narrow.
-const GROUPS = [
-  { id: "all", label: "Everyone", parties: null },
-  { id: "dem", label: "Democratic primary", parties: ["DEM", "DFL"] },
-  { id: "rep", label: "Republican primary", parties: ["REP"] },
-  { id: "other", label: "Other parties and independents", parties: [] },
-] as const;
+// A race is a series of contests, and the field is different in each: a
+// party's primary, a runoff, the general. When the ballots are known the
+// page can be narrowed to any one of them; before that, to a party.
+type Group = { id: string; label: string; has: (person: Candidate) => boolean };
 const MAJOR = ["DEM", "DFL", "REP"];
+const PARTY: Record<string, string> = { DEM: "Democratic ", REP: "Republican ", "": "" };
+const STAGES = ["general_runoff", "general", "primary_runoff", "primary"];
+const STAGE_LABEL: Record<string, string> = { primary: "primary", primary_runoff: "primary runoff", general: "General election", general_runoff: "General runoff" };
+const EVERYONE: Group = { id: "all", label: "Everyone", has: () => true };
 
-function inGroup(person: Candidate, group: (typeof GROUPS)[number]): boolean {
-  if (group.parties === null) return true;
-  const party = person.party ?? "";
-  return group.parties.length ? (group.parties as readonly string[]).includes(party) : !MAJOR.includes(party);
+function groupsFor(candidates: Candidate[], byParty: boolean): Group[] {
+  const contests = [...new Set(candidates.flatMap((person) => person.ballots ?? []))];
+  if (contests.length > 0) {
+    contests.sort((x, y) => STAGES.indexOf(x.split(":")[0]) - STAGES.indexOf(y.split(":")[0]) || x.localeCompare(y));
+    return [EVERYONE, ...contests.map((contest) => {
+      const [stage, party] = contest.split(":");
+      const words = `${PARTY[party] ?? `${party} `}${STAGE_LABEL[stage]}`;
+      return { id: contest, label: words.charAt(0).toUpperCase() + words.slice(1), has: (person: Candidate) => (person.ballots ?? []).includes(contest) };
+    })];
+  }
+  if (!byParty) return [];
+  const of = (parties: string[]) => (person: Candidate) => parties.includes(person.party ?? "");
+  return [
+    EVERYONE,
+    { id: "dem", label: "Democratic primary", has: of(["DEM", "DFL"]) },
+    { id: "rep", label: "Republican primary", has: of(["REP"]) },
+    { id: "other", label: "Other parties and independents", has: (person: Candidate) => !MAJOR.includes(person.party ?? "") },
+  ].filter((group) => candidates.some(group.has));
 }
 
 export function RaceField(props: { raceId: string; candidates: Candidate[]; byParty: boolean }) {
   const [chosen, setChosen] = useState("all");
-  const groups = props.byParty ? GROUPS.filter((group) => props.candidates.some((person) => inGroup(person, group))) : [];
-  const group = groups.find((item) => item.id === chosen) ?? GROUPS[0];
-  const people = props.candidates.filter((person) => inGroup(person, group));
+  const groups = groupsFor(props.candidates, props.byParty);
+  const group = groups.find((item) => item.id === chosen) ?? EVERYONE;
+  const people = props.candidates.filter(group.has);
   const first = people.slice(0, FIRST), rest = people.slice(FIRST);
   return (
     <>
@@ -41,7 +55,9 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
         </div>
       )}
 
-      <RaceMatches raceId={props.raceId} only={group.parties === null ? null : people.map((person) => person.id)} />
+      <RaceResults raceId={props.raceId} focus={group.id.includes(":") ? group.id : null} />
+
+      <RaceMatches raceId={props.raceId} only={group.id === "all" ? null : people.map((person) => person.id)} />
 
       <h2 className="sub">{people.length} {people.length === 1 ? "candidate" : "candidates"}</h2>
       <ul className="cards">{first.map((person) => <Card key={person.id} person={person} />)}</ul>

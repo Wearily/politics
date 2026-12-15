@@ -18,7 +18,7 @@ const percent = (share: number) => `${(share * 100).toFixed(1)}%`;
 
 // The count for a race, refreshed while the page is open. This panel only
 // reports: the "projected" word appears when a named outlet has made a call.
-export function RaceResults({ raceId }: { raceId: string }) {
+export function RaceResults({ raceId, focus = null }: { raceId: string; focus?: string | null }) {
   const [contests, setContests] = useState<Contest[] | null | "none">(null);
 
   useEffect(() => {
@@ -34,7 +34,10 @@ export function RaceResults({ raceId }: { raceId: string }) {
 
   if (contests === null) return null;
   if (contests === "none") return <p className="soft small results-none">Results are not loaded yet.</p>;
-  const latest = contests[contests.length - 1], earlier = contests.slice(0, -1).reverse();
+  // The contest the reader picked, if any; otherwise the latest stage.
+  const picked = contests.find((contest) => `${contest.stage}:${contest.party ?? ""}` === focus);
+  const latest = picked ?? contests[contests.length - 1];
+  const earlier = picked ? [] : contests.slice(0, -1).reverse();
   return (
     <section className="results" aria-live="polite">
       <h2 className="sub">Results</h2>
