@@ -79,3 +79,8 @@ def test_parse_bill_reads_the_older_file_layout():
     </bill></billStatus>"""
     bill = parse_bill(xml)
     assert (bill["number"], bill["session"], bill["summary"]) == ("hr4200", "113", "Old layout.")
+
+
+def test_louisiana_december_date_is_not_a_senate_runoff():
+    from pipeline import election_calendar
+    assert "GR" in election_calendar.corrections(2026)["LA"]

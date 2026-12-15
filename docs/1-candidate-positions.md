@@ -101,8 +101,10 @@ Built (`python -m pipeline roster`):
 
 5. **Dates** (`python -m pipeline calendar`): primary, runoff and general
    dates from the FEC's official calendar, which is also checked against the
-   rules in the race file. It currently reports one disagreement: the calendar
-   lists a general runoff for Louisiana and the race file does not.
+   rules in the race file. Where the calendar lists a date that does not apply to the
+   Senate race, the race file says so with its source and the date is left
+   out (Louisiana's December 12 was the U.S. House general, per the state's
+   own calendar). No disagreements remain.
 6. **Details** (`python -m pipeline enrich`): everyday names, portraits and
    websites from Wikidata, looked up by FEC id. When Wikidata ties a filer's
    FEC id to the same member of Congress a name match suggested, two

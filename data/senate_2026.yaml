@@ -1,6 +1,6 @@
 # The 2026 US Senate races and the rules each state uses.
 #
-# NOT YET VERIFIED. The seat list and rules below were written from general
+# NOT YET VERIFIED, except where a race says otherwise. The seat list and rules below were written from general
 # knowledge and need checking against each state's election office before they
 # are relied on. Primary and runoff dates are deliberately absent: they will be
 # loaded from an official calendar, not typed in.
@@ -30,7 +30,16 @@ races:
   - {state: IA}
   - {state: KS}
   - {state: KY}
-  - {state: LA, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  # Verified 2026-12-15 against the Louisiana Secretary of State's 2026 election
+  # calendar (revised 07/2026) and its closed party primary page: party primary
+  # May 16, second party primary June 27 if no majority, general November 3
+  # decided by most votes with no majority required. December 12 was the
+  # general for U.S. House seats, which went back to the open system for 2026.
+  - state: LA
+    primary_method: majority_runoff
+    primary_runoff_threshold: 0.5
+    calendar_not_senate:
+      - {event: GR, reason: "December 12 was the U.S. House general, not a Senate runoff (Louisiana Secretary of State 2026 calendar)"}
   - {state: ME, primary_method: ranked_choice, general_method: ranked_choice}
   - {state: MA}
   - {state: MI}

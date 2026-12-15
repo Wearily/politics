@@ -45,8 +45,16 @@ def rule_mismatches(race: dict, event_types: set[str]) -> list[str]:
     return problems
 
 
+def corrections(cycle: int) -> dict[str, dict[str, str]]:
+    """Calendar events the race file says do not apply to the Senate race,
+    with the reason: state -> {event code: reason}."""
+    return {spec["state"]: {item["event"]: item["reason"] for item in spec["calendar_not_senate"]}
+            for spec in sources.race_file(cycle)["races"] if spec.get("calendar_not_senate")}
+
+
 def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> dict:
     events = fetch_events(cycle, refresh)
+    not_senate = corrections(cycle)
     races = {row[1]: {"id": row[0], "primary_method": row[2], "general_method": row[3]}
              for row in conn.execute(
                  "select id, state, primary_method, general_method from race "
@@ -58,7 +66,10 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
 
     mismatches, contests_dated = {}, 0
     for state, race in sorted(races.items()):
-        listed = by_state.get(state, [])
+        skipped = not_senate.get(state, {})
+        for code in skipped:
+            conn.execute("delete from election_calendar where race_id = %s and event_type = %s", (race["id"], code))
+        listed = [event for event in by_state.get(state, []) if event["election_type_id"] not in skipped]
         for event in listed:
             conn.execute(
                 "insert into election_calendar (race_id, event_type, event_name, held_on, party, notes, source) "
