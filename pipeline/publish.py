@@ -66,7 +66,7 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     candidates = []
     for person_id, full_name, display_name, photo, website, party, incumbency, receipts in conn.execute(
             """
-            select p.id, p.full_name, p.display_name, p.photo_url, p.website, rc.party_code, rc.incumbency, rc.receipts
+            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency, rc.receipts
             from race_candidate rc join person p on p.id = rc.person_id
             where rc.race_id = %s and rc.is_active
             order by rc.receipts desc nulls last, p.last_name

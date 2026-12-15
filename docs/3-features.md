@@ -91,7 +91,8 @@ in document 2 pass.
 
 Built (`web/`): landing, the 13 core questions, "what matters to you", the
 topic-by-topic profile, and the go-deeper questions, with answers kept on the
-device. Not built yet: the map and closest senators (they need senators'
+device; the profile opens with the positions held most firmly and those in
+the middle, from direct answers only. Not built yet: the map and closest senators (they need senators'
 positions), the race quiz, and saving to an account.
 
 ## 3.6 Map

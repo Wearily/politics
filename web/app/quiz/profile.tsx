@@ -26,13 +26,15 @@ export function ProfileView(props: {
           </button>
         </div>
       )}
+      <Headlines bank={bank} profile={profile} />
+
       <div className="key">
         <span><i /> From a direct answer</span>
         <span><i className="rough" /> Rough, from a broad answer</span>
       </div>
 
       {topics.map((topic) => (
-        <section className="topicblock" key={topic.id}>
+        <section className="topicblock" id={`topic-${topic.id}`} key={topic.id}>
           <h2>{topic.name}{important.includes(topic.id) && <span>Matters most to you</span>}</h2>
           {bank.axes.filter((axis) => axis.topic === topic.id).map((axis) => (
             <AxisRow key={axis.id} axis={axis} profile={profile} />
@@ -47,6 +49,52 @@ export function ProfileView(props: {
       <p className="soft small">Your answers are stored only on this device.</p>
       <div className="quizfoot"><button className="textlink" onClick={() => { if (confirm("Erase your answers and start again?")) props.onRestart(); }}>Start over</button></div>
     </main>
+  );
+}
+
+// The short version of the profile: the positions the person holds most
+// firmly and the ones where they sit in the middle, in the same wording used
+// for candidates. Only direct answers count; nothing here is a label.
+const FIRM = 0.75;
+const MIDDLE = 0.2;
+const SHOWN = 5;
+
+function Headlines({ bank, profile }: { bank: Bank; profile: Profile }) {
+  const settled = bank.axes
+    .map((axis) => ({ axis, estimate: axisEstimate(profile, axis.id) }))
+    .filter(({ estimate }) => !estimate.ignored && estimate.certainty >= CLEAR);
+  const firm = settled.filter(({ estimate }) => Math.abs(estimate.mean) >= FIRM)
+    .sort((x, y) => Math.abs(y.estimate.mean) - Math.abs(x.estimate.mean)).slice(0, SHOWN);
+  const middle = settled.filter(({ estimate }) => Math.abs(estimate.mean) <= MIDDLE).slice(0, SHOWN);
+  if (!firm.length && !middle.length) return null;
+  const topicOf = (axis: Axis) => bank.topics.find((topic) => topic.id === axis.topic);
+  const anchorOf = (axis: Axis, mean: number) => axis.anchors[Math.round((Math.max(-1, Math.min(1, mean)) + 1) * 2)];
+  return (
+    <section className="headlines">
+      {firm.length > 0 && (
+        <>
+          <h2>Where you stand most firmly</h2>
+          <ul>
+            {firm.map(({ axis, estimate }) => (
+              <li key={axis.id}>
+                <a href={`#topic-${axis.topic}`}>{topicOf(axis)?.name}</a>
+                {anchorOf(axis, estimate.mean)}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {middle.length > 0 && (
+        <>
+          <h2>Where you are in the middle</h2>
+          <ul>
+            {middle.map(({ axis }) => (
+              <li key={axis.id}><a href={`#topic-${axis.topic}`}>{topicOf(axis)?.name}</a>{axis.name}</li>
+            ))}
+          </ul>
+        </>
+      )}
+    </section>
   );
 }
 
