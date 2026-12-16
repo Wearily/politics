@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { STATE_NAMES, TILES, longDate, races } from "../../lib/data";
+import { RaceList } from "../../components/RaceList";
 import { RaceTiles } from "../../components/RaceTiles";
 
 export const metadata = { title: "2026 Senate races · Politics" };
@@ -20,18 +21,10 @@ export default function Races() {
                  label: here ? `${STATE_NAMES[state]}: ${here[0].name}` : STATE_NAMES[state] };
       })} />
 
-      <ul className="racelist">
-        {all.map((item) => (
-          <li key={item.id}>
-            <Link href={`/race/${item.id}`}>
-              <span className="racename">{STATE_NAMES[item.state]}{item.special && " (special)"}</span>
-              {item.winner
-                ? <span className="small">Won by <span className={`party p-${(item.winner.party ?? "").toLowerCase()}`}>{item.winner.name}</span></span>
-                : <span className="soft small">{item.candidates} candidates · {longDate(item.general)}</span>}
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <RaceList rows={all.map((item) => ({
+        id: item.id, state: STATE_NAMES[item.state], special: item.special, winner: item.winner ?? null,
+        line: `${item.candidates} candidates · ${longDate(item.general)}`,
+      }))} />
     </main>
   );
 }

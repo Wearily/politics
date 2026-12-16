@@ -112,7 +112,7 @@ a.wordmark { text-decoration: none; }
 .swatch { width: 0.8rem; height: 0.8rem; border-radius: 3px; border: 1.5px solid var(--line); }
 .swatch.on { background: var(--ink); border-color: var(--ink); }
 .racelist { list-style: none; padding: 0; margin: 1.5rem 0; border-top: 1px solid var(--line); }
-.racelist a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.racelist a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
 .racename { font-weight: 600; }
 .facts { margin: 0.75rem 0; display: grid; gap: 0.3rem; }
 .facts div { display: flex; justify-content: space-between; gap: 1rem; }
@@ -303,3 +303,4 @@ a.wordmark { display: inline-block; padding: 0.35rem 0; color: inherit; }
 .pairs { list-style: none; padding: 0; display: grid; gap: 0.6rem; margin-top: 0.4rem; }
 .pairs li { display: grid; gap: 0.1rem; }
 .pairs b { font-size: 0.95rem; }
+.racelist .closest { flex-basis: 100%; }
