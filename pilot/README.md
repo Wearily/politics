@@ -112,3 +112,13 @@ divided House bills of 2023–24.
 
 Candidate pages now show these positions issue by issue ("Where they stand"),
 each with the newest votes, bills or quotes it rests on and a link to the source.
+
+## Fourth pass: issues nobody was placed on
+
+180 more contested bills, chosen from the policy areas where no candidate had
+a position yet (crime, immigration, defense and foreign affairs, labor,
+education, health), most-voted-on by 2026 candidates first.
+
+- 176 focused, 2 packages, 2 not policy.
+- The two readings agreed on 145 labels and disagreed on 6, none opposite.
+- Positions went from 1,110 to 1,552. Issues with nobody placed fell from 16 to 6.

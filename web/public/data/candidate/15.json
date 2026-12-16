@@ -1640,16 +1640,16 @@
   ]
  },
  "positions": {
+  "econ_spending": {
+   "record": [
+    0.116,
+    0.838
+   ]
+  },
   "econ_regulation": {
    "record": [
     0.483,
     1.0
-   ]
-  },
-  "econ_spending": {
-   "record": [
-    0.079,
-    0.811
    ]
   },
   "gov_voting": {
@@ -1688,6 +1688,12 @@
     0.364
    ]
   },
+  "rights_discrimination": {
+   "record": [
+    -0.25,
+    0.231
+   ]
+  },
   "gov_executive": {
    "record": [
     -0.25,
@@ -1702,14 +1708,8 @@
   },
   "econ_trade": {
    "record": [
-    0.172,
-    0.729
-   ]
-  },
-  "edu_college": {
-   "record": [
-    0.5,
-    0.572
+    0.145,
+    0.789
    ]
   },
   "imm_legal_levels": {
@@ -1718,16 +1718,34 @@
     0.395
    ]
   },
+  "edu_college": {
+   "record": [
+    0.5,
+    0.572
+   ]
+  },
+  "econ_labor": {
+   "record": [
+    -0.5,
+    0.226
+   ]
+  },
   "tech_privacy": {
    "record": [
     0.0,
     0.376
    ]
   },
-  "rights_trans": {
+  "imm_enforcement": {
    "record": [
-    0.554,
-    0.516
+    0.5,
+    0.707
+   ]
+  },
+  "justice_sentencing": {
+   "record": [
+    0.5,
+    0.435
    ]
   },
   "energy_fossil": {
@@ -1736,14 +1754,64 @@
     0.863
    ]
   },
-  "imm_enforcement": {
+  "rights_trans": {
    "record": [
-    0.5,
-    0.28
+    0.554,
+    0.516
    ]
   }
  },
  "stands": [
+  {
+   "axis": "econ_spending",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2025-07-17",
+     "title": "Rescissions Act of 2025",
+     "bill": "H.R. 4",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-03-07",
+     "title": "Radiation Exposure Compensation Reauthorization Act",
+     "bill": "S. 3853",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00075.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-07-27",
+     "title": "Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022",
+     "bill": "S. 3373",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00272.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-07-26",
+     "title": "Chips and Science Act",
+     "bill": "H.R. 4346",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00268.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.116,
+    "confidence": 0.838,
+    "count": 12
+   }
+  },
   {
    "axis": "econ_regulation",
    "evidence": [
@@ -1782,66 +1850,16 @@
      "type": "vote",
      "value": 0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
      "vote": "yea"
     }
    ],
    "record": {
     "value": 0.483,
     "confidence": 1.0,
-    "count": 37
-   }
-  },
-  {
-   "axis": "econ_spending",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2025-07-17",
-     "title": "Rescissions Act of 2025",
-     "bill": "H.R. 4",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2024-03-07",
-     "title": "Radiation Exposure Compensation Reauthorization Act",
-     "bill": "S. 3853",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00075.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2022-07-27",
-     "title": "Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022",
-     "bill": "S. 3373",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00272.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2022-06-23",
-     "title": "Bipartisan Safer Communities Act",
-     "bill": "S. 2938",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00240.htm",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.079,
-    "confidence": 0.811,
-    "count": 11
+    "count": 38
    }
   },
   {
@@ -2125,6 +2143,46 @@
    }
   },
   {
+   "axis": "rights_discrimination",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-11-29",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00362.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-11-28",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00358.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-11-16",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00356.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.25,
+    "confidence": 0.231,
+    "count": 3
+   }
+  },
+  {
    "axis": "gov_executive",
    "evidence": [
     {
@@ -2202,9 +2260,9 @@
      "type": "vote",
      "value": -0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
      "vote": "yea"
     },
     {
@@ -2212,9 +2270,9 @@
      "type": "vote",
      "value": -0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 87",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00279.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 89",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
      "vote": "yea"
     }
    ],
@@ -2240,38 +2298,68 @@
     {
      "kind": "record",
      "type": "vote",
+     "value": 0.0,
+     "date": "2026-08-07",
+     "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+     "bill": "H.R. 5334",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00224.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2026-07-28",
+     "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+     "bill": "H.R. 5334",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00212.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
      "value": 0.25,
      "date": "2025-10-30",
      "title": "A joint resolution terminating the national emergency declared to impose global tariffs.",
      "bill": "S.J.Res. 88",
      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.htm",
      "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2025-10-29",
-     "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Canada.",
-     "bill": "S.J.Res. 77",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00598.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2025-10-28",
-     "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Brazil.",
-     "bill": "S.J.Res. 81",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00594.htm",
-     "vote": "nay"
     }
    ],
    "record": {
-    "value": 0.172,
-    "confidence": 0.729,
-    "count": 7
+    "value": 0.145,
+    "confidence": 0.789,
+    "count": 9
+   }
+  },
+  {
+   "axis": "imm_legal_levels",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2023-05-17",
+     "title": "A joint resolution disapproving of the rule submitted by the Department of Homeland Security relating to \"Public Charge Ground of Inadmissibility\".",
+     "bill": "S.J.Res. 18",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00130.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2023-03-08",
+     "title": "A joint resolution disapproving of the rule submitted by the Department of Homeland Security relating to \"Public Charge Ground of Inadmissibility\".",
+     "bill": "S.J.Res. 18",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": -0.5,
+    "confidence": 0.395,
+    "count": 2
    }
   },
   {
@@ -2315,33 +2403,23 @@
    }
   },
   {
-   "axis": "imm_legal_levels",
+   "axis": "econ_labor",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2023-05-17",
-     "title": "A joint resolution disapproving of the rule submitted by the Department of Homeland Security relating to \"Public Charge Ground of Inadmissibility\".",
-     "bill": "S.J.Res. 18",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00130.htm",
+     "date": "2024-04-10",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00122.htm",
      "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2023-03-08",
-     "title": "A joint resolution disapproving of the rule submitted by the Department of Homeland Security relating to \"Public Charge Ground of Inadmissibility\".",
-     "bill": "S.J.Res. 18",
-     "url": null,
-     "vote": null
     }
    ],
    "record": {
     "value": -0.5,
-    "confidence": 0.395,
-    "count": 2
+    "confidence": 0.226,
+    "count": 1
    }
   },
   {
@@ -2375,42 +2453,92 @@
    }
   },
   {
-   "axis": "rights_trans",
+   "axis": "imm_enforcement",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 1.0,
-     "date": "2025-12-11",
-     "title": "Health Care Freedom for Patients Act of 2025",
-     "bill": "S. 3386",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00643.htm",
+     "value": 0.5,
+     "date": "2026-06-05",
+     "title": "Secure America Act",
+     "bill": "S. 2",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.htm",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": 0.5,
-     "date": "2025-03-03",
-     "title": "Protection of Women and Girls in Sports Act of 2025",
-     "bill": "S. 9",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00100.htm",
+     "date": "2025-01-20",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.htm",
      "vote": "yea"
     },
     {
      "kind": "record",
-     "type": "cosponsorship",
+     "type": "vote",
      "value": 0.5,
-     "date": "2025-01-07",
-     "title": "Protection of Women and Girls in Sports Act of 2025",
-     "bill": "S. 9",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/9",
-     "vote": null
+     "date": "2025-01-17",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00005.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-09",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00001.htm",
+     "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.554,
-    "confidence": 0.516,
+    "value": 0.5,
+    "confidence": 0.707,
+    "count": 5
+   }
+  },
+  {
+   "axis": "justice_sentencing",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-14",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-13",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00124.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-06",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00110.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.435,
     "count": 3
    }
   },
@@ -2452,9 +2580,9 @@
      "type": "vote",
      "value": -0.5,
      "date": "2025-10-08",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
-     "bill": "H.J.Res. 104",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00549.htm",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+     "bill": "H.J.Res. 105",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00556.htm",
      "vote": "yea"
     }
    ],
@@ -2465,23 +2593,43 @@
    }
   },
   {
-   "axis": "imm_enforcement",
+   "axis": "rights_trans",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2026-06-05",
-     "title": "Secure America Act",
-     "bill": "S. 2",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.htm",
+     "value": 1.0,
+     "date": "2025-12-11",
+     "title": "Health Care Freedom for Patients Act of 2025",
+     "bill": "S. 3386",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00643.htm",
      "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-03",
+     "title": "Protection of Women and Girls in Sports Act of 2025",
+     "bill": "S. 9",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00100.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.5,
+     "date": "2025-01-07",
+     "title": "Protection of Women and Girls in Sports Act of 2025",
+     "bill": "S. 9",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/9",
+     "vote": null
     }
    ],
    "record": {
-    "value": 0.5,
-    "confidence": 0.28,
-    "count": 1
+    "value": 0.554,
+    "confidence": 0.516,
+    "count": 3
    }
   }
  ]

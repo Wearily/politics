@@ -1,0 +1,82 @@
+[
+ {"bill_id": 6989, "kind": "focused", "provisions": [
+  {"summary": "Bars public elementary and secondary schools, as a condition of federal education funds, from accepting funds from or contracting with the Chinese government, the Chinese Communist Party, or those acting on their behalf.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires schools to disclose funding from or contracts with a foreign source to the Department of Education.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6987, "kind": "focused", "provisions": [
+  {"summary": "Requires the Small Business Administration to ensure its annual small business regulatory budget, the cost to small businesses of its rulemaking, is no greater than zero each fiscal year.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 6975, "kind": "focused", "provisions": [
+  {"summary": "Requires defendants in the District of Columbia charged with a crime of violence or a dangerous crime to be detained while awaiting trial, and those convicted of such crimes to be detained pending sentencing or appeal.", "role": "main_purpose", "axes": []},
+  {"summary": "Prohibits DC courts from releasing a defendant charged with a public safety or order crime without a secured appearance bond (cash bail).", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6860, "kind": "focused", "provisions": [
+  {"summary": "Makes driving while intoxicated or impaired a ground for barring a non-U.S. national from admission (on conviction or admission of the acts) and for deporting the individual (on conviction).", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 6835, "kind": "focused", "provisions": [
+  {"summary": "Requires applications for Small Business Administration 7(a) and 504 loans to include the applicant's date of birth and a certification that the applicant or all beneficial owners are citizens, nationals, or lawful permanent residents.", "role": "main_purpose", "axes": []},
+  {"summary": "Makes asylees, refugees, visa holders, nonimmigrants, DACA recipients, and individuals without lawful status ineligible for such loans.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6722, "kind": "focused", "provisions": [
+  {"summary": "Establishes new federal criminal offenses for operating a motor vehicle within 100 miles of the border while fleeing from a Border Patrol agent or assisting officer, with a mandatory minimum prison term when death or serious bodily injury results.", "role": "main_purpose", "axes": [
+   {"axis_id": "justice_sentencing", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Makes a non-U.S. national who is convicted of or admits to committing the offense inadmissible, deportable, and ineligible for immigration relief, including asylum.", "role": "major_part", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 7253, "kind": "focused", "provisions": [
+  {"summary": "Sets mandatory deadlines for negotiating an initial collective bargaining agreement, with mediation after 90 days and binding arbitration if mediation fails, producing an agreement binding for two years.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_labor", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Requires an employer to maintain current wages, hours, and conditions during negotiations and continues the employer's duty to bargain even if a representative has been decertified.", "role": "major_part", "axes": [
+   {"axis_id": "econ_labor", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 7038, "kind": "focused", "provisions": [
+  {"summary": "Prohibits federal Medicaid payment for specified gender transition procedures, including surgeries, implants, and hormones, for individuals under 18, with exceptions for certain medical conditions.", "role": "main_purpose", "axes": [
+   {"axis_id": "rights_trans", "position": 1, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 6852, "kind": "focused", "provisions": [
+  {"summary": "Expands the functions of the SEC's Office of the Advocate for Small Business Capital Formation to provide educational resources and events on capital-raising for underrepresented, rural, and disaster-affected small businesses, and to meet annually with state securities commissions.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6831, "kind": "focused", "provisions": [
+  {"summary": "Requires the Small Business Administration to relocate any regional, district, or local office it determines is located in a sanctuary jurisdiction, and bars it from establishing offices in such jurisdictions.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6833, "kind": "focused", "provisions": [
+  {"summary": "Limits the number of for-profit small business lending companies authorized to make 7(a) loans to not more than 16 at any time.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6696, "kind": "focused", "provisions": [
+  {"summary": "Makes a non-U.S. national inadmissible if the individual has admitted to or been convicted of stalking, child abuse or neglect, a sex offense, violating certain protection orders, or domestic violence.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "low"}
+  ]},
+  {"summary": "Makes any sex offense or conspiracy to commit one a basis for deportation and expands the domestic violence crimes that make a non-U.S. national deportable.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "low"}
+  ]}
+ ]},
+ {"bill_id": 5415, "kind": "focused", "provisions": [
+  {"summary": "Directs the Department of Justice to develop or identify scenario-based training curricula on alternatives to the use of force, de-escalation tactics, and safely responding to people in mental or behavioral health crisis.", "role": "main_purpose", "axes": [
+   {"axis_id": "justice_policing", "position": 3, "confidence": "medium"}
+  ]},
+  {"summary": "Directs the Department of Justice to make grants to states for the costs of providing the training to law enforcement officers or mental health professionals.", "role": "major_part", "axes": [
+   {"axis_id": "justice_policing", "position": 3, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 5429, "kind": "focused", "provisions": [
+  {"summary": "Authorizes the Department of Homeland Security to provide lawful permanent resident status to a noncitizen veteran subject to removal, with waivers of most inadmissibility grounds, and bars removal until eligibility is finally decided.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_enforcement", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Requires DHS to identify noncitizens who are or may be veterans before initiating removal proceedings and to ensure veteran status is considered in immigration proceedings.", "role": "major_part", "axes": [
+   {"axis_id": "imm_enforcement", "position": 4, "confidence": "low"}
+  ]},
+  {"summary": "Extends certain deadlines for obtaining citizenship after military service and requires USCIS and the Department of Defense to facilitate citizenship opportunities for military recruits and veterans.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 5410, "kind": "focused", "provisions": [
+  {"summary": "Prohibits judicial enforcement of a nondisclosure or nondisparagement clause agreed to before a dispute arises involving sexual assault or sexual harassment.", "role": "main_purpose", "axes": []}
+ ]}
+]

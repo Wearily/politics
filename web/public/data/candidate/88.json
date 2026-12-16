@@ -1425,22 +1425,22 @@
   ]
  },
  "positions": {
-  "econ_regulation": {
+  "justice_policing": {
    "record": [
-    0.091,
-    0.955
+    -0.059,
+    0.54
    ]
   },
   "econ_spending": {
    "record": [
-    -0.189,
-    0.416
+    0.117,
+    0.62
    ]
   },
-  "econ_top_tax": {
+  "rights_discrimination": {
    "record": [
-    0.5,
-    0.222
+    0.02,
+    0.345
    ]
   },
   "econ_trade": {
@@ -1449,10 +1449,16 @@
     0.242
    ]
   },
-  "edu_college": {
+  "foreign_china": {
    "record": [
-    -0.25,
-    0.316
+    0.0,
+    0.242
+   ]
+  },
+  "imm_enforcement": {
+   "record": [
+    0.387,
+    0.91
    ]
   },
   "energy_emissions": {
@@ -1461,16 +1467,22 @@
     0.493
    ]
   },
-  "energy_fossil": {
+  "econ_regulation": {
    "record": [
-    -0.572,
-    0.36
+    0.086,
+    0.987
    ]
   },
-  "foreign_china": {
+  "edu_college": {
    "record": [
-    0.0,
-    0.242
+    -0.25,
+    0.41
+   ]
+  },
+  "justice_sentencing": {
+   "record": [
+    0.5,
+    0.612
    ]
   },
   "guns_weapons": {
@@ -1479,10 +1491,16 @@
     0.295
    ]
   },
-  "rights_dei": {
+  "tech_privacy": {
    "record": [
-    -0.5,
-    0.333
+    -0.094,
+    0.428
+   ]
+  },
+  "econ_labor": {
+   "record": [
+    0.25,
+    0.263
    ]
   },
   "safety_family": {
@@ -1491,62 +1509,86 @@
     0.222
    ]
   },
-  "tech_privacy": {
+  "econ_top_tax": {
    "record": [
-    0.0,
-    0.294
+    0.5,
+    0.222
+   ]
+  },
+  "energy_fossil": {
+   "record": [
+    -0.572,
+    0.36
+   ]
+  },
+  "guns_carry": {
+   "record": [
+    0.5,
+    0.323
+   ]
+  },
+  "foreign_israel": {
+   "record": [
+    0.75,
+    0.411
+   ]
+  },
+  "rights_dei": {
+   "record": [
+    -0.5,
+    0.333
    ]
   }
  },
  "stands": [
   {
-   "axis": "econ_regulation",
+   "axis": "justice_policing",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2024-12-17",
-     "title": "Midnight Rules Relief Act",
-     "bill": "H.R. 115",
-     "url": "https://clerk.house.gov/Votes/2024509",
-     "vote": "nay"
+     "value": 0.0,
+     "date": "2022-12-14",
+     "title": "Law Enforcement De-Escalation Training Act of 2022",
+     "bill": "S. 4003",
+     "url": "https://clerk.house.gov/Votes/2022525",
+     "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2024-12-11",
-     "title": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
-     "bill": "H.R. 5009",
-     "url": "https://clerk.house.gov/Votes/2024500",
+     "value": 0.0,
+     "date": "2022-11-29",
+     "title": "Law Enforcement De-Escalation Training Act of 2022",
+     "bill": "S. 4003",
+     "url": "https://clerk.house.gov/Votes/2022486",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-09-22",
+     "title": "VICTIM Act of 2022",
+     "bill": "H.R. 5768",
+     "url": "https://clerk.house.gov/Votes/2022454",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": 0.5,
-     "date": "2024-12-10",
-     "title": "Liberty in Laundry Act",
-     "bill": "H.R. 7673",
-     "url": "https://clerk.house.gov/Votes/2024497",
+     "date": "2022-09-22",
+     "title": "Mental Health Justice Act of 2022",
+     "bill": "H.R. 8542",
+     "url": "https://clerk.house.gov/Votes/2022452",
      "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2024-12-05",
-     "title": "Prove It Act of 2024",
-     "bill": "H.R. 7198",
-     "url": "https://clerk.house.gov/Votes/2024489",
-     "vote": "nay"
     }
    ],
    "record": {
-    "value": 0.091,
-    "confidence": 0.955,
-    "count": 14
+    "value": -0.059,
+    "confidence": 0.54,
+    "count": 4
    }
   },
   {
@@ -1594,29 +1636,39 @@
     }
    ],
    "record": {
-    "value": -0.189,
-    "confidence": 0.416,
-    "count": 4
+    "value": 0.117,
+    "confidence": 0.62,
+    "count": 6
    }
   },
   {
-   "axis": "econ_top_tax",
+   "axis": "rights_discrimination",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
+     "value": -0.5,
+     "date": "2024-09-19",
+     "title": "End Woke Higher Education Act",
+     "bill": "H.R. 3724",
+     "url": "https://clerk.house.gov/Votes/2024433",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
      "value": 0.5,
-     "date": "2024-01-31",
-     "title": "Tax Relief for American Families and Workers Act of 2024",
-     "bill": "H.R. 7024",
-     "url": "https://clerk.house.gov/Votes/202430",
+     "date": "2022-12-08",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://clerk.house.gov/Votes/2022513",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.5,
-    "confidence": 0.222,
-    "count": 1
+    "value": 0.02,
+    "confidence": 0.345,
+    "count": 2
    }
   },
   {
@@ -1646,96 +1698,6 @@
    "record": {
     "value": 0.0,
     "confidence": 0.242,
-    "count": 2
-   }
-  },
-  {
-   "axis": "edu_college",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-06-21",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://clerk.house.gov/Votes/2023277",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-05-24",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://clerk.house.gov/Votes/2023234",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": -0.25,
-    "confidence": 0.316,
-    "count": 2
-   }
-  },
-  {
-   "axis": "energy_emissions",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2024-03-22",
-     "title": "Cutting Green Corruption and Taxes Act",
-     "bill": "H.R. 1023",
-     "url": "https://clerk.house.gov/Votes/2024104",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2023-05-23",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\".",
-     "bill": "S.J.Res. 11",
-     "url": "https://clerk.house.gov/Votes/2023232",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.271,
-    "confidence": 0.493,
-    "count": 2
-   }
-  },
-  {
-   "axis": "energy_fossil",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2024-03-20",
-     "title": "Restoring American Energy Dominance Act",
-     "bill": "H.R. 6009",
-     "url": "https://clerk.house.gov/Votes/202495",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -1.0,
-     "date": "2023-11-08",
-     "title": "Alaska\u2019s Right to Produce Act of 2023",
-     "bill": "H.R. 6285",
-     "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": -0.572,
-    "confidence": 0.36,
     "count": 2
    }
   },
@@ -1770,6 +1732,216 @@
    }
   },
   {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-09-20",
+     "title": "No Bailout for Sanctuary Cities Act",
+     "bill": "H.R. 5717",
+     "url": "https://clerk.house.gov/Votes/2024437",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-05-15",
+     "title": "Detain and Deport Illegal Aliens Who Assault Cops Act",
+     "bill": "H.R. 7343",
+     "url": "https://clerk.house.gov/Votes/2024204",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-03-07",
+     "title": "Laken Riley Act",
+     "bill": "H.R. 7511",
+     "url": "https://clerk.house.gov/Votes/202466",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-02-01",
+     "title": "Protect Our Communities from DUIs Act",
+     "bill": "H.R. 6976",
+     "url": "https://clerk.house.gov/Votes/202431",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.387,
+    "confidence": 0.91,
+    "count": 8
+   }
+  },
+  {
+   "axis": "energy_emissions",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-03-22",
+     "title": "Cutting Green Corruption and Taxes Act",
+     "bill": "H.R. 1023",
+     "url": "https://clerk.house.gov/Votes/2024104",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2023-05-23",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\".",
+     "bill": "S.J.Res. 11",
+     "url": "https://clerk.house.gov/Votes/2023232",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.271,
+    "confidence": 0.493,
+    "count": 2
+   }
+  },
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-12-17",
+     "title": "Midnight Rules Relief Act",
+     "bill": "H.R. 115",
+     "url": "https://clerk.house.gov/Votes/2024509",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-12-11",
+     "title": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
+     "bill": "H.R. 5009",
+     "url": "https://clerk.house.gov/Votes/2024500",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-12-10",
+     "title": "Liberty in Laundry Act",
+     "bill": "H.R. 7673",
+     "url": "https://clerk.house.gov/Votes/2024497",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-12-05",
+     "title": "Prove It Act of 2024",
+     "bill": "H.R. 7198",
+     "url": "https://clerk.house.gov/Votes/2024489",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.086,
+    "confidence": 0.987,
+    "count": 21
+   }
+  },
+  {
+   "axis": "edu_college",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-12-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2023705",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-06-21",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://clerk.house.gov/Votes/2023277",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-05-24",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://clerk.house.gov/Votes/2023234",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.25,
+    "confidence": 0.41,
+    "count": 3
+   }
+  },
+  {
+   "axis": "justice_sentencing",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-05-15",
+     "title": "DC CRIMES Act of 2024",
+     "bill": "H.R. 7530",
+     "url": "https://clerk.house.gov/Votes/2024201",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-01-30",
+     "title": "Agent Raul Gonzalez Officer Safety Act",
+     "bill": "H.R. 5585",
+     "url": "https://clerk.house.gov/Votes/202425",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2023-05-25",
+     "title": "HALT Fentanyl Act",
+     "bill": "H.R. 467",
+     "url": "https://clerk.house.gov/Votes/2023237",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.612,
+    "count": 3
+   }
+  },
+  {
    "axis": "guns_weapons",
    "evidence": [
     {
@@ -1790,23 +1962,63 @@
    }
   },
   {
-   "axis": "rights_dei",
+   "axis": "tech_privacy",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.5,
-     "date": "2024-09-19",
-     "title": "End Woke Higher Education Act",
-     "bill": "H.R. 3724",
-     "url": "https://clerk.house.gov/Votes/2024433",
+     "value": -0.25,
+     "date": "2024-04-17",
+     "title": "Fourth Amendment Is Not For Sale Act",
+     "bill": "H.R. 4639",
+     "url": "https://clerk.house.gov/Votes/2024136",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2024-04-12",
+     "title": "Reforming Intelligence and Securing America Act",
+     "bill": "H.R. 7888",
+     "url": "https://clerk.house.gov/Votes/2024119",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": -0.5,
-    "confidence": 0.333,
-    "count": 1
+    "value": -0.094,
+    "confidence": 0.428,
+    "count": 2
+   }
+  },
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-05-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://clerk.house.gov/Votes/2024185",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-01-12",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://clerk.house.gov/Votes/202410",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.25,
+    "confidence": 0.263,
+    "count": 2
    }
   },
   {
@@ -1830,22 +2042,112 @@
    }
   },
   {
-   "axis": "tech_privacy",
+   "axis": "econ_top_tax",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2024-04-12",
-     "title": "Reforming Intelligence and Securing America Act",
-     "bill": "H.R. 7888",
-     "url": "https://clerk.house.gov/Votes/2024119",
+     "value": 0.5,
+     "date": "2024-01-31",
+     "title": "Tax Relief for American Families and Workers Act of 2024",
+     "bill": "H.R. 7024",
+     "url": "https://clerk.house.gov/Votes/202430",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.0,
-    "confidence": 0.294,
+    "value": 0.5,
+    "confidence": 0.222,
+    "count": 1
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-03-20",
+     "title": "Restoring American Energy Dominance Act",
+     "bill": "H.R. 6009",
+     "url": "https://clerk.house.gov/Votes/202495",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -1.0,
+     "date": "2023-11-08",
+     "title": "Alaska\u2019s Right to Produce Act of 2023",
+     "bill": "H.R. 6285",
+     "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": -0.572,
+    "confidence": 0.36,
+    "count": 2
+   }
+  },
+  {
+   "axis": "guns_carry",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-05-16",
+     "title": "LEOSA Reform Act of 2024",
+     "bill": "H.R. 354",
+     "url": "https://clerk.house.gov/Votes/2024213",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.323,
+    "count": 1
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.75,
+     "date": "2024-05-16",
+     "title": "Israel Security Assistance Support Act",
+     "bill": "H.R. 8369",
+     "url": "https://clerk.house.gov/Votes/2024217",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.75,
+    "confidence": 0.411,
+    "count": 1
+   }
+  },
+  {
+   "axis": "rights_dei",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2024-09-19",
+     "title": "End Woke Higher Education Act",
+     "bill": "H.R. 3724",
+     "url": "https://clerk.house.gov/Votes/2024433",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.5,
+    "confidence": 0.333,
     "count": 1
    }
   }

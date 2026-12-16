@@ -1513,16 +1513,16 @@
   ]
  },
  "positions": {
+  "econ_spending": {
+   "record": [
+    -0.223,
+    0.807
+   ]
+  },
   "econ_regulation": {
    "record": [
     0.482,
     1.0
-   ]
-  },
-  "econ_spending": {
-   "record": [
-    -0.222,
-    0.795
    ]
   },
   "gov_voting": {
@@ -1561,6 +1561,12 @@
     0.428
    ]
   },
+  "rights_discrimination": {
+   "record": [
+    -0.25,
+    0.231
+   ]
+  },
   "gov_executive": {
    "record": [
     -0.25,
@@ -1575,14 +1581,8 @@
   },
   "econ_trade": {
    "record": [
-    0.172,
-    0.729
-   ]
-  },
-  "edu_college": {
-   "record": [
-    0.5,
-    0.572
+    0.145,
+    0.789
    ]
   },
   "imm_legal_levels": {
@@ -1591,16 +1591,34 @@
     0.237
    ]
   },
+  "edu_college": {
+   "record": [
+    0.5,
+    0.572
+   ]
+  },
+  "econ_labor": {
+   "record": [
+    -0.5,
+    0.226
+   ]
+  },
   "tech_privacy": {
    "record": [
     0.0,
     0.376
    ]
   },
-  "rights_trans": {
+  "imm_enforcement": {
    "record": [
-    0.546,
-    0.569
+    0.5,
+    0.707
+   ]
+  },
+  "justice_sentencing": {
+   "record": [
+    0.5,
+    0.435
    ]
   },
   "energy_fossil": {
@@ -1609,64 +1627,14 @@
     0.813
    ]
   },
-  "imm_enforcement": {
+  "rights_trans": {
    "record": [
-    0.5,
-    0.28
+    0.546,
+    0.569
    ]
   }
  },
  "stands": [
-  {
-   "axis": "econ_regulation",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2026-12-03",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
-     "bill": "H.J.Res. 213",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2026-12-03",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
-     "bill": "H.J.Res. 210",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2026-09-30",
-     "title": "Ratepayer Protection Act",
-     "bill": "H.R. 9340",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00254.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.482,
-    "confidence": 1.0,
-    "count": 36
-   }
-  },
   {
    "axis": "econ_spending",
    "evidence": [
@@ -1712,9 +1680,59 @@
     }
    ],
    "record": {
-    "value": -0.222,
-    "confidence": 0.795,
-    "count": 12
+    "value": -0.223,
+    "confidence": 0.807,
+    "count": 13
+   }
+  },
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2026-12-03",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+     "bill": "H.J.Res. 213",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2026-12-03",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+     "bill": "H.J.Res. 210",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2026-09-30",
+     "title": "Ratepayer Protection Act",
+     "bill": "H.R. 9340",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00254.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-05-22",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.482,
+    "confidence": 1.0,
+    "count": 37
    }
   },
   {
@@ -2008,6 +2026,46 @@
    }
   },
   {
+   "axis": "rights_discrimination",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-11-29",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00362.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-11-28",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00358.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-11-16",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00356.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.25,
+    "confidence": 0.231,
+    "count": 3
+   }
+  },
+  {
    "axis": "gov_executive",
    "evidence": [
     {
@@ -2085,9 +2143,9 @@
      "type": "vote",
      "value": -0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
      "vote": "yea"
     },
     {
@@ -2095,9 +2153,9 @@
      "type": "vote",
      "value": -0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Heavy-Duty Vehicle and Engine Emission Warranty and Maintenance Provisions; Advanced Clean Trucks; Zero Emission Airport Shuttle; Zero-Emission Power Train Certification; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 87",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00279.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 89",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
      "vote": "yea"
     }
    ],
@@ -2123,38 +2181,68 @@
     {
      "kind": "record",
      "type": "vote",
+     "value": 0.0,
+     "date": "2026-08-07",
+     "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+     "bill": "H.R. 5334",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00224.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2026-07-28",
+     "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+     "bill": "H.R. 5334",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00212.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
      "value": 0.25,
      "date": "2025-10-30",
      "title": "A joint resolution terminating the national emergency declared to impose global tariffs.",
      "bill": "S.J.Res. 88",
      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.htm",
      "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2025-10-29",
-     "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Canada.",
-     "bill": "S.J.Res. 77",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00598.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2025-10-28",
-     "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Brazil.",
-     "bill": "S.J.Res. 81",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00594.htm",
-     "vote": "nay"
     }
    ],
    "record": {
-    "value": 0.172,
-    "confidence": 0.729,
-    "count": 7
+    "value": 0.145,
+    "confidence": 0.789,
+    "count": 9
+   }
+  },
+  {
+   "axis": "imm_legal_levels",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-05-23",
+     "title": "Border Act of 2024",
+     "bill": "S. 4361",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2023-05-17",
+     "title": "A joint resolution disapproving of the rule submitted by the Department of Homeland Security relating to \"Public Charge Ground of Inadmissibility\".",
+     "bill": "S.J.Res. 18",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00130.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.464,
+    "confidence": 0.237,
+    "count": 2
    }
   },
   {
@@ -2198,33 +2286,23 @@
    }
   },
   {
-   "axis": "imm_legal_levels",
+   "axis": "econ_labor",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2024-05-23",
-     "title": "Border Act of 2024",
-     "bill": "S. 4361",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
      "value": -0.5,
-     "date": "2023-05-17",
-     "title": "A joint resolution disapproving of the rule submitted by the Department of Homeland Security relating to \"Public Charge Ground of Inadmissibility\".",
-     "bill": "S.J.Res. 18",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00130.htm",
+     "date": "2024-04-10",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00122.htm",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": -0.464,
-    "confidence": 0.237,
-    "count": 2
+    "value": -0.5,
+    "confidence": 0.226,
+    "count": 1
    }
   },
   {
@@ -2255,6 +2333,146 @@
     "value": 0.0,
     "confidence": 0.376,
     "count": 2
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2026-06-05",
+     "title": "Secure America Act",
+     "bill": "S. 2",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-20",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-17",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00005.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-09",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00001.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.707,
+    "count": 5
+   }
+  },
+  {
+   "axis": "justice_sentencing",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-14",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-13",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00124.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-06",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00110.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.435,
+    "count": 3
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2026-04-16",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Public Land Order No. 7917 for Withdrawal of Federal Lands; Cook, Lake, and Saint Louis Counties, MN.",
+     "bill": "H.J.Res. 140",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00084.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2025-11-20",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment.",
+     "bill": "H.J.Res. 130",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00623.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2025-10-08",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+     "bill": "H.J.Res. 105",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00556.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2025-10-08",
+     "title": "A joint resolution terminating the national emergency declared with respect to energy.",
+     "bill": "S.J.Res. 71",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00554.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.395,
+    "confidence": 0.813,
+    "count": 6
    }
   },
   {
@@ -2295,76 +2513,6 @@
     "value": 0.546,
     "confidence": 0.569,
     "count": 3
-   }
-  },
-  {
-   "axis": "energy_fossil",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2026-04-16",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Public Land Order No. 7917 for Withdrawal of Federal Lands; Cook, Lake, and Saint Louis Counties, MN.",
-     "bill": "H.J.Res. 140",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00084.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2025-11-20",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment.",
-     "bill": "H.J.Res. 130",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00623.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2025-10-08",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
-     "bill": "H.J.Res. 104",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00549.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2025-10-08",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
-     "bill": "H.J.Res. 105",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00556.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.395,
-    "confidence": 0.813,
-    "count": 6
-   }
-  },
-  {
-   "axis": "imm_enforcement",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2026-06-05",
-     "title": "Secure America Act",
-     "bill": "S. 2",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.5,
-    "confidence": 0.28,
-    "count": 1
    }
   }
  ]

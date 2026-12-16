@@ -1556,20 +1556,44 @@
  "positions": {
   "econ_spending": {
    "record": [
-    -0.342,
-    0.883
+    -0.328,
+    0.933
    ]
   },
-  "tech_privacy": {
+  "health_coverage": {
    "record": [
-    0.07,
-    0.478
+    -0.655,
+    0.816
+   ]
+  },
+  "energy_fossil": {
+   "record": [
+    -0.564,
+    0.948
    ]
   },
   "econ_regulation": {
    "record": [
-    0.493,
+    0.491,
     1.0
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    0.053,
+    0.579
+   ]
+  },
+  "repro_legality": {
+   "record": [
+    -0.119,
+    0.496
+   ]
+  },
+  "repro_federal": {
+   "record": [
+    -0.124,
+    0.45
    ]
   },
   "safety_work": {
@@ -1580,38 +1604,20 @@
   },
   "econ_labor": {
    "record": [
-    -0.382,
-    0.227
+    -0.441,
+    0.402
    ]
   },
-  "energy_fossil": {
+  "edu_federal": {
    "record": [
-    -0.564,
-    0.948
-   ]
-  },
-  "repro_legality": {
-   "record": [
-    -0.168,
-    0.386
-   ]
-  },
-  "repro_federal": {
-   "record": [
-    0.061,
-    0.331
-   ]
-  },
-  "health_coverage": {
-   "record": [
-    -0.586,
-    0.738
+    -0.389,
+    0.415
    ]
   },
   "gov_executive": {
    "record": [
-    -0.113,
-    0.865
+    -0.133,
+    0.905
    ]
   },
   "energy_emissions": {
@@ -1626,10 +1632,46 @@
     0.447
    ]
   },
+  "imm_asylum": {
+   "record": [
+    -0.385,
+    0.321
+   ]
+  },
+  "imm_enforcement": {
+   "record": [
+    0.47,
+    0.672
+   ]
+  },
   "guns_purchase": {
    "record": [
-    0.25,
-    0.355
+    0.34,
+    0.496
+   ]
+  },
+  "foreign_engagement": {
+   "record": [
+    0.045,
+    0.443
+   ]
+  },
+  "foreign_china": {
+   "record": [
+    0.0,
+    0.32
+   ]
+  },
+  "edu_college": {
+   "record": [
+    0.464,
+    0.481
+   ]
+  },
+  "justice_policing": {
+   "record": [
+    -0.047,
+    0.382
    ]
   },
   "gov_voting": {
@@ -1656,16 +1698,16 @@
     0.266
    ]
   },
+  "rights_discrimination": {
+   "record": [
+    -0.25,
+    0.318
+   ]
+  },
   "guns_weapons": {
    "record": [
     -0.394,
     0.334
-   ]
-  },
-  "foreign_engagement": {
-   "record": [
-    0.096,
-    0.393
    ]
   },
   "econ_trade": {
@@ -1674,10 +1716,10 @@
     0.677
    ]
   },
-  "edu_college": {
+  "justice_sentencing": {
    "record": [
     0.5,
-    0.429
+    0.435
    ]
   },
   "rights_trans": {
@@ -1724,68 +1766,118 @@
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2022-07-13",
-     "title": "Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022",
-     "bill": "S. 3373",
-     "url": "https://clerk.house.gov/Votes/2022309",
-     "vote": "yea"
+     "value": -0.25,
+     "date": "2022-09-29",
+     "title": "Mental Health Matters Act",
+     "bill": "H.R. 7780",
+     "url": "https://clerk.house.gov/Votes/2022459",
+     "vote": "nay"
     }
    ],
    "record": {
-    "value": -0.342,
-    "confidence": 0.883,
-    "count": 13
+    "value": -0.328,
+    "confidence": 0.933,
+    "count": 18
    }
   },
   {
-   "axis": "tech_privacy",
+   "axis": "health_coverage",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2024-04-19",
-     "title": "Reforming Intelligence and Securing America Act",
-     "bill": "H.R. 7888",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00150.htm",
+     "value": -0.25,
+     "date": "2025-12-11",
+     "title": "Lower Health Care Costs Act",
+     "bill": "S. 3385",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00644.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2017-05-04",
+     "title": "American Health Care Act of 2017",
+     "bill": "H.R. 1628",
+     "url": "https://clerk.house.gov/Votes/2017256",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2014-12-10",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014558",
+     "value": -1.0,
+     "date": "2016-02-02",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/201653",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2014-05-30",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014271",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-05-22",
-     "title": "USA FREEDOM Act",
-     "bill": "H.R. 3361",
-     "url": "https://clerk.house.gov/Votes/2014230",
+     "value": -1.0,
+     "date": "2016-01-06",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/20166",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.07,
-    "confidence": 0.478,
-    "count": 6
+    "value": -0.655,
+    "confidence": 0.816,
+    "count": 18
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2025-12-04",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Coastal Plain Oil and Gas Leasing Program Record of Decision.",
+     "bill": "H.J.Res. 131",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00632.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2025-10-08",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+     "bill": "H.J.Res. 105",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00556.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2025-10-08",
+     "title": "A joint resolution terminating the national emergency declared with respect to energy.",
+     "bill": "S.J.Res. 71",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00554.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2025-10-08",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
+     "bill": "H.J.Res. 104",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00549.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.564,
+    "confidence": 0.948,
+    "count": 20
    }
   },
   {
@@ -1796,9 +1888,9 @@
      "type": "vote",
      "value": 0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
      "vote": "yea"
     },
     {
@@ -1806,9 +1898,9 @@
      "type": "vote",
      "value": 0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 88",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 89",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
      "vote": "yea"
     },
     {
@@ -1833,9 +1925,159 @@
     }
    ],
    "record": {
-    "value": 0.493,
+    "value": 0.491,
     "confidence": 1.0,
-    "count": 64
+    "count": 73
+   }
+  },
+  {
+   "axis": "tech_privacy",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2024-04-19",
+     "title": "Reforming Intelligence and Securing America Act",
+     "bill": "H.R. 7888",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00150.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2018-01-11",
+     "title": "FISA Amendments Reauthorization Act of 2017",
+     "bill": "S. 139",
+     "url": "https://clerk.house.gov/Votes/201816",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2015-05-13",
+     "title": "USA FREEDOM Act of 2015",
+     "bill": "H.R. 2048",
+     "url": "https://clerk.house.gov/Votes/2015224",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-12-10",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014558",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.053,
+    "confidence": 0.579,
+    "count": 8
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-07-15",
+     "title": "Women\u2019s Health Protection Act of 2022",
+     "bill": "H.R. 8296",
+     "url": "https://clerk.house.gov/Votes/2022360",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2021-09-24",
+     "title": "Women's Health Protection Act of 2021",
+     "bill": "H.R. 3755",
+     "url": "https://clerk.house.gov/Votes/2021295",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2015-05-13",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2015-01-06",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": -0.119,
+    "confidence": 0.496,
+    "count": 6
+   }
+  },
+  {
+   "axis": "repro_federal",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.38,
+     "date": "2022-07-15",
+     "title": "Women\u2019s Health Protection Act of 2022",
+     "bill": "H.R. 8296",
+     "url": "https://clerk.house.gov/Votes/2022360",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2021-09-24",
+     "title": "Women's Health Protection Act of 2021",
+     "bill": "H.R. 3755",
+     "url": "https://clerk.house.gov/Votes/2021295",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-05-13",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2015-01-06",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": -0.124,
+    "confidence": 0.45,
+    "count": 6
    }
   },
   {
@@ -1885,6 +2127,16 @@
      "kind": "record",
      "type": "vote",
      "value": -0.5,
+     "date": "2024-04-10",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00122.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
      "date": "2020-02-06",
      "title": "Protecting the Right to Organize Act of 2019",
      "bill": "H.R. 2474",
@@ -1913,209 +2165,59 @@
     }
    ],
    "record": {
-    "value": -0.382,
-    "confidence": 0.227,
-    "count": 3
-   }
-  },
-  {
-   "axis": "energy_fossil",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -1.0,
-     "date": "2025-12-04",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Coastal Plain Oil and Gas Leasing Program Record of Decision.",
-     "bill": "H.J.Res. 131",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00632.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2025-10-08",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
-     "bill": "H.J.Res. 104",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00549.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2025-10-08",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
-     "bill": "H.J.Res. 105",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00556.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2025-10-08",
-     "title": "A joint resolution terminating the national emergency declared with respect to energy.",
-     "bill": "S.J.Res. 71",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00554.htm",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": -0.564,
-    "confidence": 0.948,
-    "count": 20
-   }
-  },
-  {
-   "axis": "repro_legality",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2022-07-15",
-     "title": "Women\u2019s Health Protection Act of 2022",
-     "bill": "H.R. 8296",
-     "url": "https://clerk.house.gov/Votes/2022360",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2021-09-24",
-     "title": "Women's Health Protection Act of 2021",
-     "bill": "H.R. 3755",
-     "url": "https://clerk.house.gov/Votes/2021295",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2013-06-18",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": "https://clerk.house.gov/Votes/2013251",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.0,
-     "date": "2013-04-26",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": -0.168,
-    "confidence": 0.386,
+    "value": -0.441,
+    "confidence": 0.402,
     "count": 4
    }
   },
   {
-   "axis": "repro_federal",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.38,
-     "date": "2022-07-15",
-     "title": "Women\u2019s Health Protection Act of 2022",
-     "bill": "H.R. 8296",
-     "url": "https://clerk.house.gov/Votes/2022360",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2021-09-24",
-     "title": "Women's Health Protection Act of 2021",
-     "bill": "H.R. 3755",
-     "url": "https://clerk.house.gov/Votes/2021295",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2013-06-18",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": "https://clerk.house.gov/Votes/2013251",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2013-04-26",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": 0.061,
-    "confidence": 0.331,
-    "count": 4
-   }
-  },
-  {
-   "axis": "health_coverage",
+   "axis": "edu_federal",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": -0.25,
-     "date": "2025-12-11",
-     "title": "Lower Health Care Costs Act",
-     "bill": "S. 3385",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00644.htm",
+     "date": "2022-09-29",
+     "title": "Mental Health Matters Act",
+     "bill": "H.R. 7780",
+     "url": "https://clerk.house.gov/Votes/2022459",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2021-03-10",
+     "title": "American Rescue Plan Act of 2021",
+     "bill": "H.R. 1319",
+     "url": "https://clerk.house.gov/Votes/202172",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2021-02-27",
+     "title": "American Rescue Plan Act of 2021",
+     "bill": "H.R. 1319",
+     "url": "https://clerk.house.gov/Votes/202149",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2014-09-11",
-     "title": "Employee Health Care Protection Act of 2013",
-     "bill": "H.R. 3522",
-     "url": "https://clerk.house.gov/Votes/2014495",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-04-29",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014182",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-04-09",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014174",
+     "date": "2017-02-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to teacher preparation issues.",
+     "bill": "H.J.Res. 58",
+     "url": "https://clerk.house.gov/Votes/201785",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": -0.586,
-    "confidence": 0.738,
-    "count": 14
+    "value": -0.389,
+    "confidence": 0.415,
+    "count": 6
    }
   },
   {
@@ -2163,9 +2265,9 @@
     }
    ],
    "record": {
-    "value": -0.113,
-    "confidence": 0.865,
-    "count": 16
+    "value": -0.133,
+    "confidence": 0.905,
+    "count": 20
    }
   },
   {
@@ -2176,9 +2278,9 @@
      "type": "vote",
      "value": -0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
      "vote": "yea"
     },
     {
@@ -2186,9 +2288,9 @@
      "type": "vote",
      "value": -0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 88",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 89",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
      "vote": "yea"
     },
     {
@@ -2269,6 +2371,106 @@
    }
   },
   {
+   "axis": "imm_asylum",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2019-06-25",
+     "title": "Emergency Supplemental Appropriations for Humanitarian Assistance and Security at the Southern Border Act, 2019",
+     "bill": "H.R. 3401",
+     "url": "https://clerk.house.gov/Votes/2019414",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-11-19",
+     "title": "American Security Against Foreign Enemies Act of 2015",
+     "bill": "H.R. 4038",
+     "url": "https://clerk.house.gov/Votes/2015643",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2015-11-17",
+     "title": "American Security Against Foreign Enemies Act of 2015",
+     "bill": "H.R. 4038",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-08-01",
+     "title": "Making supplemental appropriations for the fiscal year ending September 30, 2014, and for other purposes.",
+     "bill": "H.R. 5230",
+     "url": "https://clerk.house.gov/Votes/2014478",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.385,
+    "confidence": 0.321,
+    "count": 4
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-20",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-17",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00005.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-09",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00001.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.5,
+     "date": "2025-01-06",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5",
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": 0.47,
+    "confidence": 0.672,
+    "count": 6
+   }
+  },
+  {
    "axis": "guns_purchase",
    "evidence": [
     {
@@ -2313,8 +2515,178 @@
     }
    ],
    "record": {
-    "value": 0.25,
-    "confidence": 0.355,
+    "value": 0.34,
+    "confidence": 0.496,
+    "count": 6
+   }
+  },
+  {
+   "axis": "foreign_engagement",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-07-17",
+     "title": "Rescissions Act of 2025",
+     "bill": "H.R. 4",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-06-08",
+     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+     "bill": "H.R. 7776",
+     "url": "https://clerk.house.gov/Votes/2022253",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2021-12-07",
+     "title": "National Defense Authorization Act for Fiscal Year 2022",
+     "bill": "S. 1605",
+     "url": "https://clerk.house.gov/Votes/2021405",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2019-04-04",
+     "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities in the Republic of Yemen that have not been authorized by Congress.",
+     "bill": "S.J.Res. 7",
+     "url": "https://clerk.house.gov/Votes/2019153",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.045,
+    "confidence": 0.443,
+    "count": 4
+   }
+  },
+  {
+   "axis": "foreign_china",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2023-05-03",
+     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
+     "bill": "H.J.Res. 39",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00109.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2019-12-03",
+     "title": "UIGHUR Act of 2019",
+     "bill": "S. 178",
+     "url": "https://clerk.house.gov/Votes/2019644",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.0,
+    "confidence": 0.32,
+    "count": 2
+   }
+  },
+  {
+   "axis": "edu_college",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2023-11-15",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
+     "bill": "S.J.Res. 43",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00310.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2023-06-01",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00135.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2020-01-16",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to Borrower Defense Institutional Accountability.",
+     "bill": "H.J.Res. 76",
+     "url": "https://clerk.house.gov/Votes/202022",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.464,
+    "confidence": 0.481,
+    "count": 3
+   }
+  },
+  {
+   "axis": "justice_policing",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2022-12-14",
+     "title": "Law Enforcement De-Escalation Training Act of 2022",
+     "bill": "S. 4003",
+     "url": "https://clerk.house.gov/Votes/2022525",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2022-09-22",
+     "title": "VICTIM Act of 2022",
+     "bill": "H.R. 5768",
+     "url": "https://clerk.house.gov/Votes/2022454",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-09-22",
+     "title": "Mental Health Justice Act of 2022",
+     "bill": "H.R. 8542",
+     "url": "https://clerk.house.gov/Votes/2022452",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2021-03-03",
+     "title": "George Floyd Justice in Policing Act of 2021",
+     "bill": "H.R. 1280",
+     "url": "https://clerk.house.gov/Votes/202160",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.047,
+    "confidence": 0.382,
     "count": 4
    }
   },
@@ -2489,6 +2861,46 @@
    }
   },
   {
+   "axis": "rights_discrimination",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-12-08",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://clerk.house.gov/Votes/2022513",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-07-19",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://clerk.house.gov/Votes/2022373",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-06-15",
+     "title": "Federal Reserve Racial and Economic Equity Act",
+     "bill": "H.R. 2543",
+     "url": "https://clerk.house.gov/Votes/2022275",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.25,
+    "confidence": 0.318,
+    "count": 3
+   }
+  },
+  {
    "axis": "guns_weapons",
    "evidence": [
     {
@@ -2516,46 +2928,6 @@
     "value": -0.394,
     "confidence": 0.334,
     "count": 2
-   }
-  },
-  {
-   "axis": "foreign_engagement",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2025-07-17",
-     "title": "Rescissions Act of 2025",
-     "bill": "H.R. 4",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2022-06-08",
-     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
-     "bill": "H.R. 7776",
-     "url": "https://clerk.house.gov/Votes/2022253",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2021-12-07",
-     "title": "National Defense Authorization Act for Fiscal Year 2022",
-     "bill": "S. 1605",
-     "url": "https://clerk.house.gov/Votes/2021405",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.096,
-    "confidence": 0.393,
-    "count": 3
    }
   },
   {
@@ -2609,33 +2981,43 @@
    }
   },
   {
-   "axis": "edu_college",
+   "axis": "justice_sentencing",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": 0.5,
-     "date": "2023-11-15",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
-     "bill": "S.J.Res. 43",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00310.htm",
+     "date": "2025-03-14",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.htm",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": 0.5,
-     "date": "2023-06-01",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00135.htm",
+     "date": "2025-03-13",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00124.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-06",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00110.htm",
      "vote": "yea"
     }
    ],
    "record": {
     "value": 0.5,
-    "confidence": 0.429,
-    "count": 2
+    "confidence": 0.435,
+    "count": 3
    }
   },
   {

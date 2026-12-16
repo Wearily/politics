@@ -201,7 +201,7 @@ details[open] .votetitle { display: block; }
 .tabs button { flex: 1; padding: 0.7rem 0.25rem; background: none; border: 0; font-weight: 600; color: var(--soft); border-bottom: 3px solid transparent; margin-bottom: -1.5px; }
 .tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
 .racegrid .panel { display: none; }
-.racegrid[data-tab="results"] .p-results, .racegrid[data-tab="polls"] .p-polls, .racegrid[data-tab="match"] .p-match, .racegrid[data-tab="people"] .p-people { display: block; }
+.racegrid[data-tab="results"] .p-results, .racegrid[data-tab="polls"] .p-polls, .racegrid[data-tab="match"] .p-match, .racegrid[data-tab="people"] .p-people, .racegrid[data-tab="issues"] .p-issues { display: block; }
 .racegrid .sub { border-bottom: 0; margin-top: 1rem; }
 @media (min-width: 60rem) {
   .page.wide { max-width: 72rem; }
@@ -214,7 +214,8 @@ details[open] .votetitle { display: block; }
   .racegrid .p-results { grid-column: 1; grid-row: 1; }
   .racegrid .p-polls { grid-column: 1; grid-row: 2; }
   .racegrid .p-match { grid-column: 1; grid-row: 3; }
-  .racegrid .p-people { grid-column: 2; grid-row: 1 / span 4; }
+  .racegrid .p-issues { grid-column: 1; grid-row: 4; }
+  .racegrid .p-people { grid-column: 2; grid-row: 1 / span 5; }
   .racegrid .sub { border-bottom: 1.5px solid var(--ink); margin-top: 1.75rem; }
   .racegrid .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; }
 }
@@ -236,7 +237,7 @@ details[open] .votetitle { display: block; }
 .m-self { background: repeating-linear-gradient(90deg, var(--accent) 0 3px, var(--paper) 3px 6px); }
 .m-transfers { background: #a8a398; }
 .m-other { background: var(--line); }
-@media (max-width: 59.99rem) { .racegrid .p-results .sub, .racegrid .p-polls .sub, .racegrid .p-people .sub { display: none; } .racegrid .p-people .cards { margin-top: 0.5rem; } }
+@media (max-width: 59.99rem) { .racegrid .p-results .sub, .racegrid .p-polls .sub, .racegrid .p-issues .sub, .racegrid .p-people .sub { display: none; } .racegrid .p-people .cards { margin-top: 0.5rem; } }
 
 /* Polls */
 .tabs button { font-size: 0.95rem; }
@@ -279,3 +280,19 @@ a.wordmark { display: inline-block; padding: 0.35rem 0; color: inherit; }
 .basis summary { cursor: pointer; color: var(--soft); }
 .basis ul { list-style: none; margin-top: 0.4rem; display: grid; gap: 0.5rem; }
 .basis li { padding-left: 0.75rem; border-left: 2px solid var(--line); }
+
+/* Race page: candidates side by side on each issue */
+.issue { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+.issue h3 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.2rem; }
+.issue ul { list-style: none; padding: 0; margin-top: 0.5rem; display: grid; gap: 0.15rem; }
+.issue li { display: grid; grid-template-columns: 6.5rem 1fr; align-items: center; gap: 0.5rem; }
+.who2 { font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: inherit; text-decoration: none; }
+.who2.you { font-weight: 700; }
+.who2 .party { font-size: 0.7rem; }
+.rail.thin { display: block; height: 1.1rem; margin: 0 0.5rem; }
+.rail.thin .mark { width: 0.8rem; height: 0.8rem; margin: -0.4rem 0 0 -0.4rem; }
+.rail .mark.you { border-radius: 2px; transform: rotate(45deg); background: var(--accent); border-color: var(--accent); }
+
+/* Home: quiz first, then the map of races */
+.landing { justify-content: flex-start; padding-top: 5.5rem; }
+.homeraces { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.6rem; }

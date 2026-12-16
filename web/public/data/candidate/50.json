@@ -1517,26 +1517,10 @@
   ]
  },
  "positions": {
-  "econ_regulation": {
-   "stated": [
-    -0.231,
-    0.727
-   ],
+  "health_coverage": {
    "record": [
-    0.517,
-    0.909
-   ]
-  },
-  "safety_housing": {
-   "stated": [
-    -0.5,
-    0.503
-   ]
-  },
-  "tech_privacy": {
-   "record": [
-    -0.185,
-    0.281
+    -0.562,
+    0.668
    ]
   },
   "energy_fossil": {
@@ -1545,10 +1529,20 @@
     0.74
    ]
   },
-  "health_coverage": {
+  "econ_regulation": {
    "record": [
-    -0.562,
-    0.668
+    0.517,
+    0.909
+   ],
+   "stated": [
+    -0.231,
+    0.727
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    -0.185,
+    0.281
    ]
   },
   "gov_executive": {
@@ -1562,9 +1556,115 @@
     0.5,
     0.281
    ]
+  },
+  "safety_housing": {
+   "stated": [
+    -0.5,
+    0.503
+   ]
   }
  },
  "stands": [
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-09-11",
+     "title": "Employee Health Care Protection Act of 2013",
+     "bill": "H.R. 3522",
+     "url": "https://clerk.house.gov/Votes/2014495",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-04-29",
+     "title": "Expatriate Health Coverage Clarification Act of 2014",
+     "bill": "H.R. 4414",
+     "url": "https://clerk.house.gov/Votes/2014182",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-04-09",
+     "title": "Expatriate Health Coverage Clarification Act of 2014",
+     "bill": "H.R. 4414",
+     "url": "https://clerk.house.gov/Votes/2014174",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-04-03",
+     "title": "Save American Workers Act of 2014",
+     "bill": "H.R. 2575",
+     "url": "https://clerk.house.gov/Votes/2014156",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.562,
+    "confidence": 0.668,
+    "count": 12
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-11-14",
+     "title": "To approve the Keystone XL Pipeline.",
+     "bill": "H.R. 5682",
+     "url": "https://clerk.house.gov/Votes/2014519",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-09-18",
+     "title": "American Energy Solutions for Lower Costs and More American Jobs Act",
+     "bill": "H.R. 2",
+     "url": "https://clerk.house.gov/Votes/2014515",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2014-06-26",
+     "title": "Lowering Gasoline Prices to Fuel an America That Works Act of 2014",
+     "bill": "H.R. 4899",
+     "url": "https://clerk.house.gov/Votes/2014368",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-06-25",
+     "title": "Domestic Prosperity and Global Freedom Act",
+     "bill": "H.R. 6",
+     "url": "https://clerk.house.gov/Votes/2014359",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.579,
+    "confidence": 0.74,
+    "count": 13
+   }
+  },
   {
    "axis": "econ_regulation",
    "evidence": [
@@ -1636,43 +1736,15 @@
      "reported": false
     }
    ],
-   "stated": {
-    "value": -0.231,
-    "confidence": 0.727,
-    "count": 3
-   },
    "record": {
     "value": 0.517,
     "confidence": 0.909,
     "count": 31
-   }
-  },
-  {
-   "axis": "safety_housing",
-   "evidence": [
-    {
-     "kind": "stated",
-     "type": "passage",
-     "value": -0.5,
-     "date": "2026-12-15",
-     "quote": "Incentivizes new home construction with residential housing zones where 100% of new construction is tax free",
-     "url": "https://rogersforsenate.com/housingplan",
-     "reported": false
-    },
-    {
-     "kind": "stated",
-     "type": "passage",
-     "value": -0.5,
-     "date": "2026-12-15",
-     "quote": "Partners with states to cut red tape, reduce government interference, and expand access to homeownership for young families",
-     "url": "https://rogersforsenate.com/housingplan",
-     "reported": false
-    }
-   ],
+   },
    "stated": {
-    "value": -0.5,
-    "confidence": 0.503,
-    "count": 2
+    "value": -0.231,
+    "confidence": 0.727,
+    "count": 3
    }
   },
   {
@@ -1723,106 +1795,6 @@
     "value": -0.185,
     "confidence": 0.281,
     "count": 6
-   }
-  },
-  {
-   "axis": "energy_fossil",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-11-14",
-     "title": "To approve the Keystone XL Pipeline.",
-     "bill": "H.R. 5682",
-     "url": "https://clerk.house.gov/Votes/2014519",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-09-18",
-     "title": "American Energy Solutions for Lower Costs and More American Jobs Act",
-     "bill": "H.R. 2",
-     "url": "https://clerk.house.gov/Votes/2014515",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -1.0,
-     "date": "2014-06-26",
-     "title": "Lowering Gasoline Prices to Fuel an America That Works Act of 2014",
-     "bill": "H.R. 4899",
-     "url": "https://clerk.house.gov/Votes/2014368",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-06-25",
-     "title": "Domestic Prosperity and Global Freedom Act",
-     "bill": "H.R. 6",
-     "url": "https://clerk.house.gov/Votes/2014359",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.579,
-    "confidence": 0.74,
-    "count": 13
-   }
-  },
-  {
-   "axis": "health_coverage",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-09-11",
-     "title": "Employee Health Care Protection Act of 2013",
-     "bill": "H.R. 3522",
-     "url": "https://clerk.house.gov/Votes/2014495",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-04-29",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014182",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-04-09",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014174",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-04-03",
-     "title": "Save American Workers Act of 2014",
-     "bill": "H.R. 2575",
-     "url": "https://clerk.house.gov/Votes/2014156",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.562,
-    "confidence": 0.668,
-    "count": 12
    }
   },
   {
@@ -1923,6 +1895,34 @@
     "value": 0.5,
     "confidence": 0.281,
     "count": 4
+   }
+  },
+  {
+   "axis": "safety_housing",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-15",
+     "quote": "Incentivizes new home construction with residential housing zones where 100% of new construction is tax free",
+     "url": "https://rogersforsenate.com/housingplan",
+     "reported": false
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-15",
+     "quote": "Partners with states to cut red tape, reduce government interference, and expand access to homeownership for young families",
+     "url": "https://rogersforsenate.com/housingplan",
+     "reported": false
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.503,
+    "count": 2
    }
   }
  ]

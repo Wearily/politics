@@ -1481,22 +1481,10 @@
   ]
  },
  "positions": {
-  "tech_privacy": {
+  "health_coverage": {
    "record": [
-    -0.036,
-    0.439
-   ]
-  },
-  "econ_regulation": {
-   "record": [
-    -0.272,
-    1.0
-   ]
-  },
-  "econ_labor": {
-   "record": [
-    0.703,
-    0.545
+    0.311,
+    0.563
    ]
   },
   "energy_fossil": {
@@ -1505,34 +1493,64 @@
     0.892
    ]
   },
+  "econ_regulation": {
+   "record": [
+    -0.273,
+    1.0
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    -0.004,
+    0.758
+   ]
+  },
   "repro_legality": {
    "record": [
-    0.475,
-    0.589
+    0.448,
+    0.611
    ]
   },
   "repro_federal": {
    "record": [
-    -0.839,
-    0.487
+    -0.756,
+    0.514
    ]
   },
-  "health_coverage": {
+  "econ_labor": {
    "record": [
-    0.28,
-    0.491
+    0.507,
+    0.904
+   ]
+  },
+  "edu_federal": {
+   "record": [
+    0.422,
+    0.437
    ]
   },
   "gov_executive": {
    "record": [
-    0.172,
-    0.506
+    0.357,
+    0.802
    ]
   },
   "econ_spending": {
    "record": [
-    0.424,
-    0.908
+    0.445,
+    0.969
+   ]
+  },
+  "foreign_israel": {
+   "record": [
+    -0.23,
+    0.42
+   ]
+  },
+  "econ_trade": {
+   "record": [
+    0.0,
+    0.507
    ]
   },
   "energy_emissions": {
@@ -1547,16 +1565,16 @@
     0.426
    ]
   },
-  "guns_purchase": {
+  "imm_asylum": {
    "record": [
-    -0.5,
-    0.612
+    0.125,
+    0.447
    ]
   },
-  "imm_enforcement": {
+  "imm_status": {
    "record": [
-    -0.25,
-    0.273
+    -0.06,
+    0.347
    ]
   },
   "energy_clean": {
@@ -1565,16 +1583,34 @@
     0.307
    ]
   },
-  "rights_dei": {
+  "imm_enforcement": {
    "record": [
-    0.743,
-    0.377
+    -0.27,
+    0.937
+   ]
+  },
+  "guns_purchase": {
+   "record": [
+    -0.446,
+    0.702
+   ]
+  },
+  "foreign_engagement": {
+   "record": [
+    0.01,
+    0.494
+   ]
+  },
+  "edu_college": {
+   "record": [
+    -0.372,
+    0.644
    ]
   },
   "justice_policing": {
    "record": [
-    0.5,
-    0.414
+    0.116,
+    0.876
    ]
   },
   "gov_voting": {
@@ -1589,10 +1625,16 @@
     0.514
    ]
   },
-  "guns_redflag": {
+  "gov_courts": {
    "record": [
-    -0.5,
-    0.242
+    0.191,
+    0.329
+   ]
+  },
+  "rights_dei": {
+   "record": [
+    0.743,
+    0.377
    ]
   },
   "repro_access": {
@@ -1601,16 +1643,22 @@
     0.268
    ]
   },
+  "guns_redflag": {
+   "record": [
+    -0.5,
+    0.242
+   ]
+  },
   "foreign_ukraine": {
    "record": [
-    -0.931,
-    0.53
+    -0.827,
+    0.631
    ]
   },
   "rights_discrimination": {
    "record": [
-    0.43,
-    0.251
+    0.479,
+    0.621
    ]
   },
   "guns_weapons": {
@@ -1619,16 +1667,10 @@
     0.513
    ]
   },
-  "foreign_engagement": {
+  "rights_trans": {
    "record": [
-    -0.383,
-    0.315
-   ]
-  },
-  "econ_trade": {
-   "record": [
-    0.0,
-    0.455
+    -0.364,
+    0.62
    ]
   },
   "foreign_china": {
@@ -1637,16 +1679,10 @@
     0.242
    ]
   },
-  "edu_college": {
+  "justice_sentencing": {
    "record": [
     -0.25,
-    0.316
-   ]
-  },
-  "rights_trans": {
-   "record": [
-    -0.394,
-    0.356
+    0.783
    ]
   },
   "safety_family": {
@@ -1658,153 +1694,53 @@
  },
  "stands": [
   {
-   "axis": "tech_privacy",
+   "axis": "health_coverage",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2024-04-12",
-     "title": "Reforming Intelligence and Securing America Act",
-     "bill": "H.R. 7888",
-     "url": "https://clerk.house.gov/Votes/2024119",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2014-12-10",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014558",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2014-05-30",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014271",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-05-22",
-     "title": "USA FREEDOM Act",
-     "bill": "H.R. 3361",
-     "url": "https://clerk.house.gov/Votes/2014230",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.036,
-    "confidence": 0.439,
-    "count": 5
-   }
-  },
-  {
-   "axis": "econ_regulation",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2026-09-16",
-     "title": "Ratepayer Protection Act",
-     "bill": "H.R. 9340",
-     "url": "https://clerk.house.gov/Votes/2026312",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2026-09-16",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
-     "bill": "H.J.Res. 213",
-     "url": "https://clerk.house.gov/Votes/2026311",
+     "value": 0.25,
+     "date": "2023-06-21",
+     "title": "CHOICE Arrangement Act",
+     "bill": "H.R. 3799",
+     "url": "https://clerk.house.gov/Votes/2023282",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2026-09-15",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
-     "bill": "H.J.Res. 210",
-     "url": "https://clerk.house.gov/Votes/2026306",
+     "value": 0.25,
+     "date": "2017-05-04",
+     "title": "American Health Care Act of 2017",
+     "bill": "H.R. 1628",
+     "url": "https://clerk.house.gov/Votes/2017256",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2026-02-11",
-     "title": "Undersea Cable Protection Act of 2025",
-     "bill": "H.R. 261",
-     "url": "https://clerk.house.gov/Votes/202667",
+     "value": 0.5,
+     "date": "2016-02-02",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/201653",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2016-01-06",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/20166",
      "vote": "nay"
     }
    ],
    "record": {
-    "value": -0.272,
-    "confidence": 1.0,
-    "count": 68
-   }
-  },
-  {
-   "axis": "econ_labor",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 1.0,
-     "date": "2020-02-06",
-     "title": "Protecting the Right to Organize Act of 2019",
-     "bill": "H.R. 2474",
-     "url": "https://clerk.house.gov/Votes/202050",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2019-07-18",
-     "title": "Raise the Wage Act",
-     "bill": "H.R. 582",
-     "url": "https://clerk.house.gov/Votes/2019496",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 1.0,
-     "date": "2019-05-02",
-     "title": "Protecting the Right to Organize Act of 2019",
-     "bill": "H.R. 2474",
-     "url": null,
-     "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.5,
-     "date": "2019-01-16",
-     "title": "Raise the Wage Act",
-     "bill": "H.R. 582",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": 0.703,
-    "confidence": 0.545,
-    "count": 5
+    "value": 0.311,
+    "confidence": 0.563,
+    "count": 14
    }
   },
   {
@@ -1858,6 +1794,106 @@
    }
   },
   {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2026-12-03",
+     "title": "Direct Seller and Real Estate Agent Harmonization Act",
+     "bill": "H.R. 3495",
+     "url": "https://clerk.house.gov/Votes/2026339",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2026-12-02",
+     "title": "American Franchise Act",
+     "bill": "H.R. 5267",
+     "url": "https://clerk.house.gov/Votes/2026337",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2026-09-16",
+     "title": "Ratepayer Protection Act",
+     "bill": "H.R. 9340",
+     "url": "https://clerk.house.gov/Votes/2026312",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2026-09-16",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\".",
+     "bill": "H.J.Res. 213",
+     "url": "https://clerk.house.gov/Votes/2026311",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.273,
+    "confidence": 1.0,
+    "count": 81
+   }
+  },
+  {
+   "axis": "tech_privacy",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2026-06-11",
+     "title": "To amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes.",
+     "bill": "H.R. 9238",
+     "url": "https://clerk.house.gov/Votes/2026221",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-04-17",
+     "title": "Fourth Amendment Is Not For Sale Act",
+     "bill": "H.R. 4639",
+     "url": "https://clerk.house.gov/Votes/2024136",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2024-04-12",
+     "title": "Reforming Intelligence and Securing America Act",
+     "bill": "H.R. 7888",
+     "url": "https://clerk.house.gov/Votes/2024119",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2020-03-11",
+     "title": "USA FREEDOM Reauthorization Act of 2020",
+     "bill": "H.R. 6172",
+     "url": "https://clerk.house.gov/Votes/202098",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.004,
+    "confidence": 0.758,
+    "count": 10
+   }
+  },
+  {
    "axis": "repro_legality",
    "evidence": [
     {
@@ -1894,17 +1930,17 @@
      "kind": "record",
      "type": "vote",
      "value": 0.0,
-     "date": "2013-06-18",
+     "date": "2015-05-13",
      "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": "https://clerk.house.gov/Votes/2013251",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
      "vote": "nay"
     }
    ],
    "record": {
-    "value": 0.475,
-    "confidence": 0.589,
-    "count": 4
+    "value": 0.448,
+    "confidence": 0.611,
+    "count": 5
    }
   },
   {
@@ -1944,67 +1980,117 @@
      "kind": "record",
      "type": "vote",
      "value": 0.25,
-     "date": "2013-06-18",
+     "date": "2015-05-13",
      "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": "https://clerk.house.gov/Votes/2013251",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
      "vote": "nay"
     }
    ],
    "record": {
-    "value": -0.839,
-    "confidence": 0.487,
-    "count": 4
+    "value": -0.756,
+    "confidence": 0.514,
+    "count": 5
    }
   },
   {
-   "axis": "health_coverage",
+   "axis": "econ_labor",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": 0.25,
-     "date": "2023-06-21",
-     "title": "CHOICE Arrangement Act",
-     "bill": "H.R. 3799",
-     "url": "https://clerk.house.gov/Votes/2023282",
+     "date": "2026-12-03",
+     "title": "Direct Seller and Real Estate Agent Harmonization Act",
+     "bill": "H.R. 3495",
+     "url": "https://clerk.house.gov/Votes/2026339",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": 0.25,
-     "date": "2014-09-11",
-     "title": "Employee Health Care Protection Act of 2013",
-     "bill": "H.R. 3522",
-     "url": "https://clerk.house.gov/Votes/2014495",
+     "date": "2026-12-02",
+     "title": "American Franchise Act",
+     "bill": "H.R. 5267",
+     "url": "https://clerk.house.gov/Votes/2026337",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.25,
-     "date": "2014-04-29",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014182",
-     "vote": "nay"
+     "value": 0.5,
+     "date": "2026-06-09",
+     "title": "Faster Labor Contracts Act",
+     "bill": "H.R. 5408",
+     "url": "https://clerk.house.gov/Votes/2026216",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-12-11",
+     "title": "Protect America's Workforce Act",
+     "bill": "H.R. 2550",
+     "url": "https://clerk.house.gov/Votes/2025332",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.507,
+    "confidence": 0.904,
+    "count": 11
+   }
+  },
+  {
+   "axis": "edu_federal",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-09-29",
+     "title": "Mental Health Matters Act",
+     "bill": "H.R. 7780",
+     "url": "https://clerk.house.gov/Votes/2022459",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2021-03-10",
+     "title": "American Rescue Plan Act of 2021",
+     "bill": "H.R. 1319",
+     "url": "https://clerk.house.gov/Votes/202172",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2021-02-27",
+     "title": "American Rescue Plan Act of 2021",
+     "bill": "H.R. 1319",
+     "url": "https://clerk.house.gov/Votes/202149",
+     "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": 0.25,
-     "date": "2014-04-09",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014174",
+     "date": "2017-02-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to teacher preparation issues.",
+     "bill": "H.J.Res. 58",
+     "url": "https://clerk.house.gov/Votes/201785",
      "vote": "nay"
     }
    ],
    "record": {
-    "value": 0.28,
-    "confidence": 0.491,
-    "count": 11
+    "value": 0.422,
+    "confidence": 0.437,
+    "count": 6
    }
   },
   {
@@ -2043,18 +2129,18 @@
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2014-03-26",
-     "title": "Ensuring Public Involvement in the Creation of National Monuments Act",
-     "bill": "H.R. 1459",
-     "url": "https://clerk.house.gov/Votes/2014147",
-     "vote": "nay"
+     "value": 0.5,
+     "date": "2020-03-11",
+     "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities against the Islamic Republic of Iran that have not been authorized by Congress.",
+     "bill": "S.J.Res. 68",
+     "url": "https://clerk.house.gov/Votes/2020101",
+     "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.172,
-    "confidence": 0.506,
-    "count": 7
+    "value": 0.357,
+    "confidence": 0.802,
+    "count": 13
    }
   },
   {
@@ -2102,9 +2188,109 @@
     }
    ],
    "record": {
-    "value": 0.424,
-    "confidence": 0.908,
-    "count": 14
+    "value": 0.445,
+    "confidence": 0.969,
+    "count": 20
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.38,
+     "date": "2026-09-03",
+     "title": "Protect Economic and Academic Freedom Act of 2026",
+     "bill": "H.R. 4795",
+     "url": "https://clerk.house.gov/Votes/2026295",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.38,
+     "date": "2024-05-16",
+     "title": "Israel Security Assistance Support Act",
+     "bill": "H.R. 8369",
+     "url": "https://clerk.house.gov/Votes/2024217",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-08-01",
+     "title": "Emergency Supplemental Appropriations Resolution, 2014",
+     "bill": "H.J.Res. 76",
+     "url": "https://clerk.house.gov/Votes/2014480",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2013-10-11",
+     "title": "Emergency Supplemental Appropriations Resolution, 2014",
+     "bill": "H.J.Res. 76",
+     "url": "https://clerk.house.gov/Votes/2013542",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.23,
+    "confidence": 0.42,
+    "count": 4
+   }
+  },
+  {
+   "axis": "econ_trade",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2026-09-16",
+     "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+     "bill": "H.R. 5334",
+     "url": "https://clerk.house.gov/Votes/2026308",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2026-06-04",
+     "title": "Ukraine Support Act",
+     "bill": "H.R. 2913",
+     "url": "https://clerk.house.gov/Votes/2026207",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2023-05-24",
+     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
+     "bill": "H.J.Res. 39",
+     "url": "https://clerk.house.gov/Votes/2023233",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2023-04-28",
+     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
+     "bill": "H.J.Res. 39",
+     "url": "https://clerk.house.gov/Votes/2023202",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.0,
+    "confidence": 0.507,
+    "count": 4
    }
   },
   {
@@ -2208,77 +2394,67 @@
    }
   },
   {
-   "axis": "guns_purchase",
+   "axis": "imm_asylum",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.5,
-     "date": "2022-05-18",
-     "title": "Bipartisan Safer Communities Act",
-     "bill": "S. 2938",
-     "url": "https://clerk.house.gov/Votes/2022212",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2022-03-30",
-     "title": "Bipartisan Safer Communities Act",
-     "bill": "S. 2938",
-     "url": "https://clerk.house.gov/Votes/202295",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2021-03-11",
-     "title": "Enhanced Background Checks Act of 2021",
-     "bill": "H.R. 1446",
-     "url": "https://clerk.house.gov/Votes/202177",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2021-03-01",
-     "title": "Enhanced Background Checks Act of 2021",
-     "bill": "H.R. 1446",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": -0.5,
-    "confidence": 0.612,
-    "count": 5
-   }
-  },
-  {
-   "axis": "imm_enforcement",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2026-06-09",
-     "title": "Secure America Act",
-     "bill": "S. 2",
-     "url": "https://clerk.house.gov/Votes/2026214",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
+     "value": 0.25,
      "date": "2023-05-11",
      "title": "Secure the Border Act of 2023",
      "bill": "H.R. 2",
      "url": "https://clerk.house.gov/Votes/2023209",
      "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2019-06-27",
+     "title": "Emergency Supplemental Appropriations for Humanitarian Assistance and Security at the Southern Border Act, 2019",
+     "bill": "H.R. 3401",
+     "url": "https://clerk.house.gov/Votes/2019429",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2019-06-25",
+     "title": "Emergency Supplemental Appropriations for Humanitarian Assistance and Security at the Southern Border Act, 2019",
+     "bill": "H.R. 3401",
+     "url": "https://clerk.house.gov/Votes/2019414",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2015-11-19",
+     "title": "American Security Against Foreign Enemies Act of 2015",
+     "bill": "H.R. 4038",
+     "url": "https://clerk.house.gov/Votes/2015643",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.125,
+    "confidence": 0.447,
+    "count": 5
+   }
+  },
+  {
+   "axis": "imm_status",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2026-04-16",
+     "title": "To require the Secretary of Homeland Security to designate Haiti for temporary protected status.",
+     "bill": "H.R. 1689",
+     "url": "https://clerk.house.gov/Votes/2026120",
+     "vote": "yea"
     },
     {
      "kind": "record",
@@ -2289,11 +2465,21 @@
      "bill": "H.R. 5759",
      "url": "https://clerk.house.gov/Votes/2014550",
      "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2014-08-01",
+     "title": "To prohibit certain actions with respect to deferred action for aliens not lawfully present in the United States, and for other purposes.",
+     "bill": "H.R. 5272",
+     "url": "https://clerk.house.gov/Votes/2014479",
+     "vote": "nay"
     }
    ],
    "record": {
-    "value": -0.25,
-    "confidence": 0.273,
+    "value": -0.06,
+    "confidence": 0.347,
     "count": 3
    }
   },
@@ -2338,53 +2524,203 @@
    }
   },
   {
-   "axis": "rights_dei",
+   "axis": "imm_enforcement",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.25,
-     "date": "2024-09-19",
-     "title": "End Woke Higher Education Act",
-     "bill": "H.R. 3724",
-     "url": "https://clerk.house.gov/Votes/2024433",
+     "value": -0.25,
+     "date": "2026-06-09",
+     "title": "Secure America Act",
+     "bill": "S. 2",
+     "url": "https://clerk.house.gov/Votes/2026214",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 1.0,
-     "date": "2022-06-15",
-     "title": "Federal Reserve Racial and Economic Equity Act",
-     "bill": "H.R. 2543",
-     "url": "https://clerk.house.gov/Votes/2022275",
+     "value": -0.25,
+     "date": "2025-12-16",
+     "title": "Kayla Hamilton Act",
+     "bill": "H.R. 4371",
+     "url": "https://clerk.house.gov/Votes/2025340",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2025-09-11",
+     "title": "Stop Illegal Entry Act of 2025",
+     "bill": "H.R. 3486",
+     "url": "https://clerk.house.gov/Votes/2025264",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2025-06-26",
+     "title": "Jeremy and Angel Seay and Sergeant Brandon Mendoza Protect Our Communities from DUIs Act of 2025",
+     "bill": "H.R. 875",
+     "url": "https://clerk.house.gov/Votes/2025183",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.27,
+    "confidence": 0.937,
+    "count": 19
+   }
+  },
+  {
+   "axis": "guns_purchase",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2026-05-21",
+     "title": "Veterans 2nd Amendment Protection Act",
+     "bill": "H.R. 1041",
+     "url": "https://clerk.house.gov/Votes/2026190",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-05-18",
+     "title": "Bipartisan Safer Communities Act",
+     "bill": "S. 2938",
+     "url": "https://clerk.house.gov/Votes/2022212",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 1.0,
-     "date": "2021-03-10",
-     "title": "American Rescue Plan Act of 2021",
-     "bill": "H.R. 1319",
-     "url": "https://clerk.house.gov/Votes/202172",
+     "value": -0.5,
+     "date": "2022-03-30",
+     "title": "Bipartisan Safer Communities Act",
+     "bill": "S. 2938",
+     "url": "https://clerk.house.gov/Votes/202295",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 1.0,
-     "date": "2021-02-27",
-     "title": "American Rescue Plan Act of 2021",
-     "bill": "H.R. 1319",
-     "url": "https://clerk.house.gov/Votes/202149",
+     "value": -0.5,
+     "date": "2021-03-11",
+     "title": "Enhanced Background Checks Act of 2021",
+     "bill": "H.R. 1446",
+     "url": "https://clerk.house.gov/Votes/202177",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.743,
-    "confidence": 0.377,
-    "count": 4
+    "value": -0.446,
+    "confidence": 0.702,
+    "count": 7
+   }
+  },
+  {
+   "axis": "foreign_engagement",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2025-06-12",
+     "title": "Rescissions Act of 2025",
+     "bill": "H.R. 4",
+     "url": "https://clerk.house.gov/Votes/2025168",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-06-08",
+     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+     "bill": "H.R. 7776",
+     "url": "https://clerk.house.gov/Votes/2022253",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2021-12-07",
+     "title": "National Defense Authorization Act for Fiscal Year 2022",
+     "bill": "S. 1605",
+     "url": "https://clerk.house.gov/Votes/2021405",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2020-03-11",
+     "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities against the Islamic Republic of Iran that have not been authorized by Congress.",
+     "bill": "S.J.Res. 68",
+     "url": "https://clerk.house.gov/Votes/2020101",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.01,
+    "confidence": 0.494,
+    "count": 5
+   }
+  },
+  {
+   "axis": "edu_college",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-12-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2023705",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-06-21",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://clerk.house.gov/Votes/2023277",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-05-24",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://clerk.house.gov/Votes/2023234",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2020-06-26",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to Borrower Defense Institutional Accountability.",
+     "bill": "H.J.Res. 76",
+     "url": "https://clerk.house.gov/Votes/2020120",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.372,
+    "confidence": 0.644,
+    "count": 6
    }
   },
   {
@@ -2393,28 +2729,48 @@
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2021-03-03",
-     "title": "George Floyd Justice in Policing Act of 2021",
-     "bill": "H.R. 1280",
-     "url": "https://clerk.house.gov/Votes/202160",
-     "vote": "yea"
+     "value": 0.25,
+     "date": "2025-11-19",
+     "title": "Common-Sense Law Enforcement and Accountability Now in DC Act of 2025",
+     "bill": "H.R. 5107",
+     "url": "https://clerk.house.gov/Votes/2025299",
+     "vote": "nay"
     },
     {
      "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.5,
-     "date": "2021-02-24",
-     "title": "George Floyd Justice in Policing Act of 2021",
-     "bill": "H.R. 1280",
-     "url": null,
-     "vote": null
+     "type": "vote",
+     "value": 0.25,
+     "date": "2025-09-17",
+     "title": "District of Columbia Policing Protection Act of 2025",
+     "bill": "H.R. 5143",
+     "url": "https://clerk.house.gov/Votes/2025275",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2025-06-10",
+     "title": "Protecting Our Nation\u2019s Capital Emergency Act",
+     "bill": "H.R. 2096",
+     "url": "https://clerk.house.gov/Votes/2025162",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2022-12-14",
+     "title": "Law Enforcement De-Escalation Training Act of 2022",
+     "bill": "S. 4003",
+     "url": "https://clerk.house.gov/Votes/2022525",
+     "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.5,
-    "confidence": 0.414,
-    "count": 2
+    "value": 0.116,
+    "confidence": 0.876,
+    "count": 10
    }
   },
   {
@@ -2518,33 +2874,93 @@
    }
   },
   {
-   "axis": "guns_redflag",
+   "axis": "gov_courts",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.5,
-     "date": "2022-05-18",
-     "title": "Bipartisan Safer Communities Act",
-     "bill": "S. 2938",
-     "url": "https://clerk.house.gov/Votes/2022212",
+     "value": 0.38,
+     "date": "2026-09-02",
+     "title": "Proposing an amendment to the Constitution of the United States to require that the Supreme Court of the United States be composed of nine justices.",
+     "bill": "H.J.Res. 1",
+     "url": "https://clerk.house.gov/Votes/2026293",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2021-03-03",
+     "title": "For the People Act of 2021",
+     "bill": "H.R. 1",
+     "url": "https://clerk.house.gov/Votes/202162",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2021-01-04",
+     "title": "For the People Act of 2021",
+     "bill": "H.R. 1",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": 0.191,
+    "confidence": 0.329,
+    "count": 3
+   }
+  },
+  {
+   "axis": "rights_dei",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-09-19",
+     "title": "End Woke Higher Education Act",
+     "bill": "H.R. 3724",
+     "url": "https://clerk.house.gov/Votes/2024433",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 1.0,
+     "date": "2022-06-15",
+     "title": "Federal Reserve Racial and Economic Equity Act",
+     "bill": "H.R. 2543",
+     "url": "https://clerk.house.gov/Votes/2022275",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.5,
-     "date": "2022-03-30",
-     "title": "Bipartisan Safer Communities Act",
-     "bill": "S. 2938",
-     "url": "https://clerk.house.gov/Votes/202295",
+     "value": 1.0,
+     "date": "2021-03-10",
+     "title": "American Rescue Plan Act of 2021",
+     "bill": "H.R. 1319",
+     "url": "https://clerk.house.gov/Votes/202172",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 1.0,
+     "date": "2021-02-27",
+     "title": "American Rescue Plan Act of 2021",
+     "bill": "H.R. 1319",
+     "url": "https://clerk.house.gov/Votes/202149",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": -0.5,
-    "confidence": 0.242,
-    "count": 2
+    "value": 0.743,
+    "confidence": 0.377,
+    "count": 4
    }
   },
   {
@@ -2588,6 +3004,36 @@
    }
   },
   {
+   "axis": "guns_redflag",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-05-18",
+     "title": "Bipartisan Safer Communities Act",
+     "bill": "S. 2938",
+     "url": "https://clerk.house.gov/Votes/2022212",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-03-30",
+     "title": "Bipartisan Safer Communities Act",
+     "bill": "S. 2938",
+     "url": "https://clerk.house.gov/Votes/202295",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.5,
+    "confidence": 0.242,
+    "count": 2
+   }
+  },
+  {
    "axis": "foreign_ukraine",
    "evidence": [
     {
@@ -2598,6 +3044,16 @@
      "title": "Ukraine Support Act",
      "bill": "H.R. 2913",
      "url": "https://clerk.house.gov/Votes/2026207",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2023-09-28",
+     "title": "Ukraine Security Assistance and Oversight Supplemental Appropriations Act, 2024",
+     "bill": "H.R. 5692",
+     "url": "https://clerk.house.gov/Votes/2023503",
      "vote": "yea"
     },
     {
@@ -2622,9 +3078,9 @@
     }
    ],
    "record": {
-    "value": -0.931,
-    "confidence": 0.53,
-    "count": 3
+    "value": -0.827,
+    "confidence": 0.631,
+    "count": 4
    }
   },
   {
@@ -2644,17 +3100,37 @@
      "kind": "record",
      "type": "vote",
      "value": 0.5,
-     "date": "2022-06-15",
-     "title": "Federal Reserve Racial and Economic Equity Act",
-     "bill": "H.R. 2543",
-     "url": "https://clerk.house.gov/Votes/2022275",
+     "date": "2022-12-08",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://clerk.house.gov/Votes/2022513",
      "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-07-19",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://clerk.house.gov/Votes/2022373",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.5,
+     "date": "2022-07-18",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": null,
+     "vote": null
     }
    ],
    "record": {
-    "value": 0.43,
-    "confidence": 0.251,
-    "count": 2
+    "value": 0.479,
+    "confidence": 0.621,
+    "count": 5
    }
   },
   {
@@ -2698,83 +3174,53 @@
    }
   },
   {
-   "axis": "foreign_engagement",
+   "axis": "rights_trans",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": -0.25,
-     "date": "2025-06-12",
-     "title": "Rescissions Act of 2025",
-     "bill": "H.R. 4",
-     "url": "https://clerk.house.gov/Votes/2025168",
+     "date": "2026-05-20",
+     "title": "Stopping Indoctrination and Protecting Kids Act",
+     "bill": "H.R. 2616",
+     "url": "https://clerk.house.gov/Votes/2026184",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2022-06-08",
-     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
-     "bill": "H.R. 7776",
-     "url": "https://clerk.house.gov/Votes/2022253",
-     "vote": "yea"
+     "date": "2025-12-18",
+     "title": "Do No Harm in Medicaid Act",
+     "bill": "H.R. 498",
+     "url": "https://clerk.house.gov/Votes/2025362",
+     "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2021-12-07",
-     "title": "National Defense Authorization Act for Fiscal Year 2022",
-     "bill": "S. 1605",
-     "url": "https://clerk.house.gov/Votes/2021405",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.383,
-    "confidence": 0.315,
-    "count": 3
-   }
-  },
-  {
-   "axis": "econ_trade",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2026-06-04",
-     "title": "Ukraine Support Act",
-     "bill": "H.R. 2913",
-     "url": "https://clerk.house.gov/Votes/2026207",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2023-05-24",
-     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
-     "bill": "H.J.Res. 39",
-     "url": "https://clerk.house.gov/Votes/2023233",
+     "date": "2025-12-17",
+     "title": "Protect Children\u2019s Innocence Act",
+     "bill": "H.R. 3492",
+     "url": "https://clerk.house.gov/Votes/2025351",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2023-04-28",
-     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
-     "bill": "H.J.Res. 39",
-     "url": "https://clerk.house.gov/Votes/2023202",
+     "value": -0.25,
+     "date": "2025-01-14",
+     "title": "Protection of Women and Girls in Sports Act of 2025",
+     "bill": "H.R. 28",
+     "url": "https://clerk.house.gov/Votes/202512",
      "vote": "nay"
     }
    ],
    "record": {
-    "value": 0.0,
-    "confidence": 0.455,
-    "count": 3
+    "value": -0.364,
+    "confidence": 0.62,
+    "count": 5
    }
   },
   {
@@ -2808,63 +3254,53 @@
    }
   },
   {
-   "axis": "edu_college",
+   "axis": "justice_sentencing",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": -0.25,
-     "date": "2023-06-21",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://clerk.house.gov/Votes/2023277",
+     "date": "2025-09-16",
+     "title": "To lower the age at which a minor may be tried as an adult for certain criminal offenses in the District of Columbia to 14 years of age.",
+     "bill": "H.R. 5140",
+     "url": "https://clerk.house.gov/Votes/2025271",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": -0.25,
-     "date": "2023-05-24",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://clerk.house.gov/Votes/2023234",
+     "date": "2025-09-16",
+     "title": "D. C. Criminal Reforms to Immediately Make Everyone Safe Act of 2025",
+     "bill": "H.R. 4922",
+     "url": "https://clerk.house.gov/Votes/2025270",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2025-09-11",
+     "title": "Stop Illegal Entry Act of 2025",
+     "bill": "H.R. 3486",
+     "url": "https://clerk.house.gov/Votes/2025264",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2025-06-12",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://clerk.house.gov/Votes/2025166",
      "vote": "nay"
     }
    ],
    "record": {
     "value": -0.25,
-    "confidence": 0.316,
-    "count": 2
-   }
-  },
-  {
-   "axis": "rights_trans",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2025-12-17",
-     "title": "Protect Children\u2019s Innocence Act",
-     "bill": "H.R. 3492",
-     "url": "https://clerk.house.gov/Votes/2025351",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-04-20",
-     "title": "Protection of Women and Girls in Sports Act of 2023",
-     "bill": "H.R. 734",
-     "url": "https://clerk.house.gov/Votes/2023192",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": -0.394,
-    "confidence": 0.356,
-    "count": 2
+    "confidence": 0.783,
+    "count": 9
    }
   },
   {

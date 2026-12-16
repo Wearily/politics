@@ -1,0 +1,77 @@
+[
+ {"bill_id": 8411, "kind": "focused", "provisions": [
+  {"summary": "Permanently prohibits the use of any federal funds, including District of Columbia funds, for abortions or for health coverage that includes abortions, with exceptions for rape, incest and danger to the woman's life.", "role": "main_purpose", "axes": []},
+  {"summary": "Prohibits abortions from being provided in a federal health care facility or by a federal employee.", "role": "major_part", "axes": []},
+  {"summary": "Prohibits qualified health plans from including coverage for abortions.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 8288, "kind": "focused", "provisions": [
+  {"summary": "Makes it a federal crime to perform or attempt an abortion when the probable post-fertilization age of the fetus is 20 weeks or more, with exceptions to save the woman's life or for rape or incest.", "role": "main_purpose", "axes": [
+   {"axis_id": "repro_legality", "position": 3, "confidence": "medium"},
+   {"axis_id": "repro_federal", "position": 4, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 7859, "kind": "focused", "provisions": [
+  {"summary": "Extends until July 31, 2015, the expiring FISA provisions on roving electronic surveillance, production of business records, and the 'lone wolf' definition of agent of a foreign power.", "role": "main_purpose", "axes": [
+   {"axis_id": "tech_privacy", "position": 4, "confidence": "high"}
+  ]}
+ ]},
+ {"bill_id": 7741, "kind": "focused", "provisions": [
+  {"summary": "Prohibits the use of funds to carry out the November 2014 executive immigration memoranda, including deferred action for people who came as children and for parents of citizens or permanent residents, and declares them to have no legal effect.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_status", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Blocks the 2014 memoranda on policies for the apprehension, detention and removal of undocumented immigrants and on Secure Communities.", "role": "major_part", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 7938, "kind": "focused", "provisions": [
+  {"summary": "Prohibits sanctuary jurisdictions, which restrict immigration-status information sharing or compliance with detainer requests, from receiving certain federal law enforcement and community development grants.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Deems a state or locality that complies with a detainer to be an agent of DHS and limits its liability for actions taken to comply.", "role": "major_part", "axes": []},
+  {"summary": "Raises maximum prison terms for aliens who reenter after removal and establishes a five-year mandatory minimum for certain repeat reentry offenders.", "role": "major_part", "axes": [
+   {"axis_id": "justice_sentencing", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 7923, "kind": "focused", "provisions": [
+  {"summary": "Prohibits federal funding of Planned Parenthood Federation of America or its affiliates, subsidiaries, successors, or clinics.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 8095, "kind": "focused", "provisions": [
+  {"summary": "Raises the maximum prison term for an alien who reenters after being denied admission or removed from two to five years, and to ten years after three or more prior removals.", "role": "main_purpose", "axes": [
+   {"axis_id": "justice_sentencing", "position": 2, "confidence": "high"}
+  ]},
+  {"summary": "Establishes a five-year mandatory minimum prison term for reentry after removal following an aggravated felony conviction or two or more prior illegal reentry convictions.", "role": "main_purpose", "axes": [
+   {"axis_id": "justice_sentencing", "position": 2, "confidence": "high"}
+  ]}
+ ]},
+ {"bill_id": 8094, "kind": "focused", "provisions": [
+  {"summary": "Prohibits sanctuary jurisdictions, which restrict immigration-status information sharing or compliance with detainer requests, from receiving certain economic development and community development block grants.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Deems a state or locality that complies with a detainer to be an agent of DHS and limits its liability for actions taken in compliance.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6666, "kind": "focused", "provisions": [
+  {"summary": "Creates 63 new permanent U.S. district court judgeships over ten years and three temporary judgeships in Oklahoma in 2025.", "role": "main_purpose", "axes": []},
+  {"summary": "Adds locations where certain district courts must be held and requires reports on judicial caseloads and detention space.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 6622, "kind": "focused", "provisions": [
+  {"summary": "Phases in a new formula for the windfall elimination provision that adjusts Social Security benefits based on the proportion of lifetime earnings subject to payroll taxes, with an additional payment for certain current beneficiaries.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires the Social Security Administration to include non-covered earnings in account statements and to study data sharing with pension systems.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 6618, "kind": "focused", "provisions": [
+  {"summary": "Makes the posting of cash bail, criminal bail bonds, and federal immigration bail bonds subject to the federal laws governing the business of insurance.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6616, "kind": "focused", "provisions": [
+  {"summary": "Requires the President to impose visa- and property-blocking sanctions on Chinese Communist Party Central Committee members who play a significant role in policies against Hong Kong's autonomy, Taiwan, or groups in China such as Uyghur Muslims, and on their adult family members.", "role": "main_purpose", "axes": []},
+  {"summary": "Allows the President to waive the sanctions for national security reasons or terminate them after certifying specified changes in conduct to Congress.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 6594, "kind": "focused", "provisions": [
+  {"summary": "Makes non-U.S. nationals inadmissible if they have admitted to or been convicted of stalking, child abuse, sex offenses, protection order violations, or domestic violence.", "role": "main_purpose", "axes": []},
+  {"summary": "Makes any sex offense or conspiracy to commit one a basis for deportation and expands the domestic violence crimes that make a non-U.S. national deportable.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6584, "kind": "not_policy", "provisions": [
+  {"summary": "Provides for the award of a Congressional Gold Medal to Billie Jean King.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6488, "kind": "focused", "provisions": [
+  {"summary": "Provides FY2025 appropriations to the Department of Defense for military personnel, operation and maintenance, procurement, research and development, and related programs and agencies.", "role": "main_purpose", "axes": []}
+ ]}
+]

@@ -1,0 +1,86 @@
+[
+ {"bill_id": 6175, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the National Labor Relations Board rule that set a new, broader standard for when two employers are joint employers of the same employees.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_labor", "position": 4, "confidence": "medium"},
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 5749, "kind": "focused", "provisions": [
+  {"summary": "Authorizes fiscal year 2024 appropriations for Department of Defense procurement of military items such as aircraft, ships, vehicles, missiles and ammunition.", "role": "main_purpose", "axes": []},
+  {"summary": "Sets policy, limits and reporting requirements for specific Army and Navy procurement programs.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 5576, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Department of Labor rule under which employee benefit plan fiduciaries may consider climate change and other environmental, social and governance factors in investment decisions and shareholder voting.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6845, "kind": "focused", "provisions": [
+  {"summary": "Permanently places fentanyl-related substances as a class into schedule I of the Controlled Substances Act, with the same quantity thresholds and penalties as fentanyl analogues, including a 10-year mandatory minimum for 100 grams or more.", "role": "main_purpose", "axes": [
+   {"axis_id": "justice_sentencing", "position": 2, "confidence": "medium"},
+   {"axis_id": "justice_drugs", "position": 4, "confidence": "low"}
+  ]},
+  {"summary": "Establishes an alternative registration process for certain schedule I research and eases other registration requirements for research with controlled substances.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 7179, "kind": "package", "provisions": [
+  {"summary": "Reauthorizes Title VII of the Foreign Intelligence Surveillance Act until April 30, 2029, and expands protections for Section 702 surveillance, including monthly reviews of FBI queries about U.S. persons and criminal penalties for violating query procedures.", "role": "main_purpose", "axes": [
+   {"axis_id": "tech_privacy", "position": 3, "confidence": "high"}
+  ]},
+  {"summary": "Prohibits a Federal Reserve bank from offering products or accounts directly to individuals or issuing a central bank digital currency.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6703, "kind": "focused", "provisions": [
+  {"summary": "Requires the Department of Homeland Security to detain non-U.S. nationals who are unlawfully present and have been charged with, arrested for, convicted of or admit to burglary, theft, larceny, shoplifting, assault of a law enforcement officer or a crime causing death or serious bodily injury.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Authorizes state governments to sue the federal government for injunctive relief over certain immigration enforcement decisions or alleged failures that harm the state or its residents.", "role": "major_part", "axes": [
+   {"axis_id": "imm_enforcement", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 7345, "kind": "focused", "provisions": [
+  {"summary": "Requires visa- and property-blocking sanctions on specified Russian persons and prohibits energy exports to Russia, new U.S. investment in Russia, purchases of Russian sovereign debt and trading of Russian state-linked securities.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires the President to raise duties up to 100% on all goods imported from a country among the five largest importers of Russian crude oil or natural gas that knowingly makes new purchases.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_trade", "position": 3, "confidence": "medium"}
+  ]},
+  {"summary": "Extends through 2031 the Iran Sanctions Act of 1996, which requires sanctions on persons engaged in certain transactions related to Iran's energy sector or weapons efforts.", "role": "major_part", "axes": []},
+  {"summary": "Expands the tax deduction for teacher expenses to include early childhood educators.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 5308, "kind": "focused", "provisions": [
+  {"summary": "Replaces federal provisions defining marriage as between a man and a woman with provisions recognizing any marriage between two individuals that is valid under state law.", "role": "main_purpose", "axes": [
+   {"axis_id": "rights_discrimination", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Prohibits denying full faith and credit to out-of-state marriages on the basis of sex, race, ethnicity or national origin, enforceable by the Department of Justice and private suits.", "role": "main_purpose", "axes": [
+   {"axis_id": "rights_discrimination", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "States that the act does not affect religious liberty or conscience protections or require religious organizations to provide goods or services to celebrate a marriage.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4731, "kind": "focused", "provisions": [
+  {"summary": "Establishes and funds the CHIPS for America funds to create incentives for semiconductor production in the United States, along with related defense, international security and workforce funds.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_spending", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Authorizes various programs and activities of the federal science agencies.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4600, "kind": "focused", "provisions": [
+  {"summary": "Continues to exempt Medicare from sequestration spending reductions until December 31, 2021.", "role": "main_purpose", "axes": []},
+  {"summary": "Applies modified payment limits to certain rural health clinics and preserves higher Medicaid disproportionate-share hospital payments for public hospitals in California.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4285, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the 2019 Department of Education rule that revised the process for a student loan borrower to obtain a loan discharge when an institution misrepresented a material fact, including its requirement that each borrower apply individually.", "role": "main_purpose", "axes": [
+   {"axis_id": "edu_college", "position": 4, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 4050, "kind": "focused", "provisions": [
+  {"summary": "Prohibits the proposed sale of various defense articles and support services to Saudi Arabia, the United Kingdom, Spain and Italy.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 4052, "kind": "focused", "provisions": [
+  {"summary": "Prohibits the proposed sale of various defense articles and support services to Saudi Arabia and the United Kingdom.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 3725, "kind": "focused", "provisions": [
+  {"summary": "Directs the President to remove U.S. Armed Forces from hostilities in or affecting Yemen within 30 days unless Congress authorizes otherwise, excluding operations directed at Al Qaeda.", "role": "main_purpose", "axes": [
+   {"axis_id": "foreign_engagement", "position": 2, "confidence": "medium"},
+   {"axis_id": "gov_executive", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Requires the President to report to Congress on the risks of ending U.S. support for operations in Yemen and of Saudi Arabia ceasing to share Yemen-related intelligence.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 3670, "kind": "focused", "provisions": [
+  {"summary": "Terminates the national emergency related to the U.S.-Mexico border declared by the President on February 15, 2019.", "role": "main_purpose", "axes": [
+   {"axis_id": "gov_executive", "position": 2, "confidence": "medium"}
+  ]}
+ ]}
+]

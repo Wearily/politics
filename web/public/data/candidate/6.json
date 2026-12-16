@@ -1658,22 +1658,70 @@
   ]
  },
  "positions": {
+  "econ_regulation": {
+   "record": [
+    0.48,
+    1.0
+   ]
+  },
+  "guns_purchase": {
+   "record": [
+    0.358,
+    0.229
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    0.0,
+    0.557
+   ]
+  },
+  "foreign_engagement": {
+   "record": [
+    -0.064,
+    0.66
+   ]
+  },
+  "gov_executive": {
+   "record": [
+    -0.019,
+    0.954
+   ]
+  },
   "energy_fossil": {
    "record": [
     -0.479,
     0.875
    ]
   },
-  "econ_regulation": {
+  "imm_asylum": {
    "record": [
-    0.478,
-    1.0
+    -0.251,
+    0.548
+   ]
+  },
+  "econ_labor": {
+   "record": [
+    -0.436,
+    0.377
+   ]
+  },
+  "edu_college": {
+   "record": [
+    0.453,
+    0.647
+   ]
+  },
+  "edu_federal": {
+   "record": [
+    -0.452,
+    0.243
    ]
   },
   "econ_spending": {
    "record": [
-    0.109,
-    0.833
+    0.078,
+    0.852
    ]
   },
   "gov_voting": {
@@ -1688,12 +1736,6 @@
     0.238
    ]
   },
-  "foreign_engagement": {
-   "record": [
-    -0.026,
-    0.592
-   ]
-  },
   "repro_access": {
    "record": [
     0.324,
@@ -1706,22 +1748,10 @@
     0.526
    ]
   },
-  "imm_asylum": {
+  "rights_discrimination": {
    "record": [
-    -0.358,
-    0.428
-   ]
-  },
-  "gov_executive": {
-   "record": [
-    0.02,
-    0.929
-   ]
-  },
-  "econ_trade": {
-   "record": [
-    0.161,
-    0.678
+    -0.25,
+    0.231
    ]
   },
   "energy_emissions": {
@@ -1730,22 +1760,28 @@
     0.991
    ]
   },
+  "econ_trade": {
+   "record": [
+    0.131,
+    0.749
+   ]
+  },
   "imm_legal_levels": {
    "record": [
     -0.484,
     0.457
    ]
   },
-  "edu_college": {
+  "imm_enforcement": {
    "record": [
     0.5,
-    0.572
+    0.707
    ]
   },
-  "tech_privacy": {
+  "justice_sentencing": {
    "record": [
-    0.0,
-    0.376
+    0.5,
+    0.597
    ]
   },
   "rights_trans": {
@@ -1753,65 +1789,9 @@
     0.554,
     0.516
    ]
-  },
-  "imm_enforcement": {
-   "record": [
-    0.5,
-    0.28
-   ]
   }
  },
  "stands": [
-  {
-   "axis": "energy_fossil",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2026-04-16",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Public Land Order No. 7917 for Withdrawal of Federal Lands; Cook, Lake, and Saint Louis Counties, MN.",
-     "bill": "H.J.Res. 140",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00084.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -1.0,
-     "date": "2025-12-04",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Coastal Plain Oil and Gas Leasing Program Record of Decision.",
-     "bill": "H.J.Res. 131",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00632.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2025-11-20",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment.",
-     "bill": "H.J.Res. 130",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00623.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2025-10-08",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
-     "bill": "H.J.Res. 104",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00549.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.479,
-    "confidence": 0.875,
-    "count": 8
-   }
-  },
   {
    "axis": "econ_regulation",
    "evidence": [
@@ -1850,16 +1830,436 @@
      "type": "vote",
      "value": 0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.478,
+    "value": 0.48,
     "confidence": 1.0,
-    "count": 41
+    "count": 45
+   }
+  },
+  {
+   "axis": "guns_purchase",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2022-06-23",
+     "title": "Bipartisan Safer Communities Act",
+     "bill": "S. 2938",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00240.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2019-02-28",
+     "title": "Enhanced Background Checks Act of 2019",
+     "bill": "H.R. 1112",
+     "url": "https://clerk.house.gov/Votes/2019103",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2017-02-02",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Social Security Administration relating to Implementation of the NICS Improvement Amendments Act of 2007.",
+     "bill": "H.J.Res. 40",
+     "url": "https://clerk.house.gov/Votes/201777",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.358,
+    "confidence": 0.229,
+    "count": 3
+   }
+  },
+  {
+   "axis": "tech_privacy",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2024-04-19",
+     "title": "Reforming Intelligence and Securing America Act",
+     "bill": "H.R. 7888",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00150.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2024-04-18",
+     "title": "Reforming Intelligence and Securing America Act",
+     "bill": "H.R. 7888",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00141.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2020-03-11",
+     "title": "USA FREEDOM Reauthorization Act of 2020",
+     "bill": "H.R. 6172",
+     "url": "https://clerk.house.gov/Votes/202098",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2018-01-11",
+     "title": "FISA Amendments Reauthorization Act of 2017",
+     "bill": "S. 139",
+     "url": "https://clerk.house.gov/Votes/201816",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.0,
+    "confidence": 0.557,
+    "count": 4
+   }
+  },
+  {
+   "axis": "foreign_engagement",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2026-11-19",
+     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "bill": "H.Con.Res. 93",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2026-09-24",
+     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "bill": "H.Con.Res. 89",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00244.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-07-17",
+     "title": "Rescissions Act of 2025",
+     "bill": "H.R. 4",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2022-12-15",
+     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+     "bill": "H.R. 7776",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00394.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.064,
+    "confidence": 0.66,
+    "count": 8
+   }
+  },
+  {
+   "axis": "gov_executive",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2026-11-19",
+     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "bill": "H.Con.Res. 93",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2026-09-24",
+     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "bill": "H.Con.Res. 89",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00244.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2026-06-23",
+     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "bill": "H.Con.Res. 86",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00184.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2025-10-30",
+     "title": "A joint resolution terminating the national emergency declared to impose global tariffs.",
+     "bill": "S.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.019,
+    "confidence": 0.954,
+    "count": 18
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2026-04-16",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Public Land Order No. 7917 for Withdrawal of Federal Lands; Cook, Lake, and Saint Louis Counties, MN.",
+     "bill": "H.J.Res. 140",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00084.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2025-12-04",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Coastal Plain Oil and Gas Leasing Program Record of Decision.",
+     "bill": "H.J.Res. 131",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00632.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2025-11-20",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment.",
+     "bill": "H.J.Res. 130",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00623.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2025-10-08",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+     "bill": "H.J.Res. 105",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00556.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.479,
+    "confidence": 0.875,
+    "count": 8
+   }
+  },
+  {
+   "axis": "imm_asylum",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-05-23",
+     "title": "Border Act of 2024",
+     "bill": "S. 4361",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-05-26",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+     "bill": "S.J.Res. 46",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00211.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2022-04-28",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+     "bill": "S.J.Res. 46",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2019-06-27",
+     "title": "Emergency Supplemental Appropriations for Humanitarian Assistance and Security at the Southern Border Act, 2019",
+     "bill": "H.R. 3401",
+     "url": "https://clerk.house.gov/Votes/2019429",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.251,
+    "confidence": 0.548,
+    "count": 5
+   }
+  },
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2024-04-10",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00122.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2020-02-06",
+     "title": "Protecting the Right to Organize Act of 2019",
+     "bill": "H.R. 2474",
+     "url": "https://clerk.house.gov/Votes/202050",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2019-07-18",
+     "title": "Raise the Wage Act",
+     "bill": "H.R. 582",
+     "url": "https://clerk.house.gov/Votes/2019496",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.436,
+    "confidence": 0.377,
+    "count": 3
+   }
+  },
+  {
+   "axis": "edu_college",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2023-11-15",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
+     "bill": "S.J.Res. 43",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00310.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.5,
+     "date": "2023-09-05",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
+     "bill": "S.J.Res. 43",
+     "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/43",
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2023-06-01",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00135.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2020-06-26",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to Borrower Defense Institutional Accountability.",
+     "bill": "H.J.Res. 76",
+     "url": "https://clerk.house.gov/Votes/2020120",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.453,
+    "confidence": 0.647,
+    "count": 5
+   }
+  },
+  {
+   "axis": "edu_federal",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2021-03-06",
+     "title": "American Rescue Plan Act of 2021",
+     "bill": "H.R. 1319",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00110.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2017-02-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to teacher preparation issues.",
+     "bill": "H.J.Res. 58",
+     "url": "https://clerk.house.gov/Votes/201785",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2017-02-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to accountability and State plans under the Elementary and Secondary Education Act of 1965.",
+     "bill": "H.J.Res. 57",
+     "url": "https://clerk.house.gov/Votes/201784",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.452,
+    "confidence": 0.243,
+    "count": 3
    }
   },
   {
@@ -1907,9 +2307,9 @@
     }
    ],
    "record": {
-    "value": 0.109,
-    "confidence": 0.833,
-    "count": 11
+    "value": 0.078,
+    "confidence": 0.852,
+    "count": 13
    }
   },
   {
@@ -2013,56 +2413,6 @@
    }
   },
   {
-   "axis": "foreign_engagement",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2026-11-19",
-     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-     "bill": "H.Con.Res. 93",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2026-09-24",
-     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-     "bill": "H.Con.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00244.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2025-07-17",
-     "title": "Rescissions Act of 2025",
-     "bill": "H.R. 4",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00411.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2022-12-15",
-     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
-     "bill": "H.R. 7776",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00394.htm",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": -0.026,
-    "confidence": 0.592,
-    "count": 6
-   }
-  },
-  {
    "axis": "repro_access",
    "evidence": [
     {
@@ -2163,143 +2513,43 @@
    }
   },
   {
-   "axis": "imm_asylum",
+   "axis": "rights_discrimination",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.25,
-     "date": "2024-05-23",
-     "title": "Border Act of 2024",
-     "bill": "S. 4361",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.htm",
+     "value": -0.25,
+     "date": "2022-11-29",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00362.htm",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.5,
-     "date": "2022-05-26",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
-     "bill": "S.J.Res. 46",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00211.htm",
-     "vote": "yea"
+     "value": -0.25,
+     "date": "2022-11-28",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00358.htm",
+     "vote": "nay"
     },
     {
      "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2022-04-28",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
-     "bill": "S.J.Res. 46",
-     "url": null,
-     "vote": null
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-11-16",
+     "title": "Respect for Marriage Act",
+     "bill": "H.R. 8404",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00356.htm",
+     "vote": "nay"
     }
    ],
    "record": {
-    "value": -0.358,
-    "confidence": 0.428,
+    "value": -0.25,
+    "confidence": 0.231,
     "count": 3
-   }
-  },
-  {
-   "axis": "gov_executive",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2026-11-19",
-     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-     "bill": "H.Con.Res. 93",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2026-09-24",
-     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-     "bill": "H.Con.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00244.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2026-06-23",
-     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
-     "bill": "H.Con.Res. 86",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00184.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2025-10-30",
-     "title": "A joint resolution terminating the national emergency declared to impose global tariffs.",
-     "bill": "S.J.Res. 88",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.htm",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.02,
-    "confidence": 0.929,
-    "count": 13
-   }
-  },
-  {
-   "axis": "econ_trade",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2026-12-09",
-     "title": "Ukraine Support Act",
-     "bill": "H.R. 2913",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2025-10-30",
-     "title": "A joint resolution terminating the national emergency declared to impose global tariffs.",
-     "bill": "S.J.Res. 88",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2025-10-29",
-     "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Canada.",
-     "bill": "S.J.Res. 77",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00598.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2025-10-28",
-     "title": "A joint resolution terminating the national emergency declared to impose duties on articles imported from Brazil.",
-     "bill": "S.J.Res. 81",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00594.htm",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.161,
-    "confidence": 0.678,
-    "count": 6
    }
   },
   {
@@ -2330,9 +2580,9 @@
      "type": "vote",
      "value": -0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 89",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
      "vote": "yea"
     },
     {
@@ -2340,9 +2590,9 @@
      "type": "vote",
      "value": -0.5,
      "date": "2025-05-22",
-     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine Pollution Control Standards; Advanced Clean Cars II; Waiver of Preemption; Notice of Decision\".",
-     "bill": "H.J.Res. 88",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00277.htm",
+     "title": "Providing congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Motor Vehicle and Engine and Nonroad Engine Pollution Control Standards; The 'Omnibus' Low NOX Regulation; Waiver of Preemption; Notice of Decision\".",
+     "bill": "H.J.Res. 89",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00281.htm",
      "vote": "yea"
     }
    ],
@@ -2350,6 +2600,56 @@
     "value": -0.5,
     "confidence": 0.991,
     "count": 13
+   }
+  },
+  {
+   "axis": "econ_trade",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2026-12-09",
+     "title": "Ukraine Support Act",
+     "bill": "H.R. 2913",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2026-08-07",
+     "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+     "bill": "H.R. 5334",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00224.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2026-07-28",
+     "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+     "bill": "H.R. 5334",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00212.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2025-10-30",
+     "title": "A joint resolution terminating the national emergency declared to impose global tariffs.",
+     "bill": "S.J.Res. 88",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00600.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.131,
+    "confidence": 0.749,
+    "count": 8
    }
   },
   {
@@ -2393,73 +2693,103 @@
    }
   },
   {
-   "axis": "edu_college",
+   "axis": "imm_enforcement",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": 0.5,
-     "date": "2023-11-15",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
-     "bill": "S.J.Res. 43",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00310.htm",
+     "date": "2026-06-05",
+     "title": "Secure America Act",
+     "bill": "S. 2",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-20",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-17",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00005.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-01-09",
+     "title": "Laken Riley Act",
+     "bill": "S. 5",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00001.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.707,
+    "count": 5
+   }
+  },
+  {
+   "axis": "justice_sentencing",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-14",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-13",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00124.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2025-03-06",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00110.htm",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "cosponsorship",
      "value": 0.5,
-     "date": "2023-09-05",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
-     "bill": "S.J.Res. 43",
-     "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/43",
+     "date": "2025-01-30",
+     "title": "HALT Fentanyl Act",
+     "bill": "S. 331",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/331",
      "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2023-06-01",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00135.htm",
-     "vote": "yea"
     }
    ],
    "record": {
     "value": 0.5,
-    "confidence": 0.572,
-    "count": 3
-   }
-  },
-  {
-   "axis": "tech_privacy",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2024-04-19",
-     "title": "Reforming Intelligence and Securing America Act",
-     "bill": "H.R. 7888",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00150.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2024-04-18",
-     "title": "Reforming Intelligence and Securing America Act",
-     "bill": "H.R. 7888",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00141.htm",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.0,
-    "confidence": 0.376,
-    "count": 2
+    "confidence": 0.597,
+    "count": 4
    }
   },
   {
@@ -2500,26 +2830,6 @@
     "value": 0.554,
     "confidence": 0.516,
     "count": 3
-   }
-  },
-  {
-   "axis": "imm_enforcement",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2026-06-05",
-     "title": "Secure America Act",
-     "bill": "S. 2",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.5,
-    "confidence": 0.28,
-    "count": 1
    }
   }
  ]

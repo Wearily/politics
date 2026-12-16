@@ -1284,16 +1284,10 @@
   ]
  },
  "positions": {
-  "tech_privacy": {
+  "health_coverage": {
    "record": [
-    0.161,
-    0.25
-   ]
-  },
-  "econ_regulation": {
-   "record": [
-    0.508,
-    0.913
+    -0.695,
+    0.779
    ]
   },
   "energy_fossil": {
@@ -1302,10 +1296,28 @@
     0.696
    ]
   },
-  "health_coverage": {
+  "econ_regulation": {
    "record": [
-    -0.621,
-    0.703
+    0.507,
+    0.935
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    0.125,
+    0.309
+   ]
+  },
+  "repro_legality": {
+   "record": [
+    0.0,
+    0.301
+   ]
+  },
+  "repro_federal": {
+   "record": [
+    -0.5,
+    0.301
    ]
   },
   "gov_executive": {
@@ -1323,103 +1335,53 @@
  },
  "stands": [
   {
-   "axis": "tech_privacy",
+   "axis": "health_coverage",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2014-12-10",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014558",
+     "value": -1.0,
+     "date": "2016-02-02",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/201653",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2014-05-30",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014271",
+     "value": -1.0,
+     "date": "2016-01-06",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/20166",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2014-05-22",
-     "title": "USA FREEDOM Act",
-     "bill": "H.R. 3361",
-     "url": "https://clerk.house.gov/Votes/2014230",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.5,
-     "date": "2013-10-29",
-     "title": "USA FREEDOM Act",
-     "bill": "H.R. 3361",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": 0.161,
-    "confidence": 0.25,
-    "count": 5
-   }
-  },
-  {
-   "axis": "econ_regulation",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-11-20",
-     "title": "Promoting New Manufacturing Act",
-     "bill": "H.R. 4795",
-     "url": "https://clerk.house.gov/Votes/2014531",
+     "value": -1.0,
+     "date": "2015-10-23",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/2015568",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2014-11-19",
-     "title": "Secret Science Reform Act of 2014",
-     "bill": "H.R. 4012",
-     "url": "https://clerk.house.gov/Votes/2014528",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-09-16",
-     "title": "To clarify the application of certain leverage and risk-based requirements under the Dodd-Frank Wall Street Reform and Consumer Protection Act, to improve upon the definitions provided for points and fees in connection with a mortgage transaction, and for other purposes.",
-     "bill": "H.R. 5461",
-     "url": "https://clerk.house.gov/Votes/2014502",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-09-16",
-     "title": "Promoting Job Creation and Reducing Small Business Burdens Act",
-     "bill": "H.R. 5405",
-     "url": "https://clerk.house.gov/Votes/2014501",
+     "value": -0.5,
+     "date": "2014-09-11",
+     "title": "Employee Health Care Protection Act of 2013",
+     "bill": "H.R. 3522",
+     "url": "https://clerk.house.gov/Votes/2014495",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.508,
-    "confidence": 0.913,
-    "count": 31
+    "value": -0.695,
+    "confidence": 0.779,
+    "count": 16
    }
   },
   {
@@ -1473,53 +1435,203 @@
    }
   },
   {
-   "axis": "health_coverage",
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2016-06-22",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to the definition of the term \"Fiduciary\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2016338",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2016-04-28",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to the definition of the term \"Fiduciary\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2016176",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-11-20",
+     "title": "Promoting New Manufacturing Act",
+     "bill": "H.R. 4795",
+     "url": "https://clerk.house.gov/Votes/2014531",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-11-19",
+     "title": "Secret Science Reform Act of 2014",
+     "bill": "H.R. 4012",
+     "url": "https://clerk.house.gov/Votes/2014528",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.507,
+    "confidence": 0.935,
+    "count": 33
+   }
+  },
+  {
+   "axis": "tech_privacy",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2015-05-13",
+     "title": "USA FREEDOM Act of 2015",
+     "bill": "H.R. 2048",
+     "url": "https://clerk.house.gov/Votes/2015224",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-12-10",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014558",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-05-30",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014271",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2014-05-22",
+     "title": "USA FREEDOM Act",
+     "bill": "H.R. 3361",
+     "url": "https://clerk.house.gov/Votes/2014230",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.125,
+    "confidence": 0.309,
+    "count": 6
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2015-05-13",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2015-01-06",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2013-06-18",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": "https://clerk.house.gov/Votes/2013251",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2013-04-26",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": 0.0,
+    "confidence": 0.301,
+    "count": 4
+   }
+  },
+  {
+   "axis": "repro_federal",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2014-09-11",
-     "title": "Employee Health Care Protection Act of 2013",
-     "bill": "H.R. 3522",
-     "url": "https://clerk.house.gov/Votes/2014495",
+     "date": "2015-05-13",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
      "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2015-01-06",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": null,
+     "vote": null
     },
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2014-04-29",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014182",
+     "date": "2013-06-18",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": "https://clerk.house.gov/Votes/2013251",
      "vote": "yea"
     },
     {
      "kind": "record",
-     "type": "vote",
+     "type": "cosponsorship",
      "value": -0.5,
-     "date": "2014-04-09",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014174",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-04-03",
-     "title": "Save American Workers Act of 2014",
-     "bill": "H.R. 2575",
-     "url": "https://clerk.house.gov/Votes/2014156",
-     "vote": "yea"
+     "date": "2013-04-26",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": null,
+     "vote": null
     }
    ],
    "record": {
-    "value": -0.621,
-    "confidence": 0.703,
-    "count": 13
+    "value": -0.5,
+    "confidence": 0.301,
+    "count": 4
    }
   },
   {

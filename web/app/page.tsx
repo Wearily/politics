@@ -1,13 +1,27 @@
 import Link from "next/link";
+import { STATE_NAMES, TILES, races } from "../lib/data";
+import { HomeActions } from "../components/HomeActions";
+import { RaceTiles } from "../components/RaceTiles";
 
 export default function Landing() {
+  const all = races();
+  const first = new Map<string, (typeof all)[number]>();
+  for (const item of all) if (!first.has(item.state)) first.set(item.state, item);
   return (
     <main className="page landing">
       <Link className="wordmark" href="/">Politics</Link>
       <h1>See where you stand, issue by issue.</h1>
-      <p className="lede">Thirteen questions, about three minutes. No sign-up, and your answers stay on this device.</p>
-      <Link className="primary" href="/quiz">Start</Link>
-      <Link className="secondary" href="/races">Browse the 2026 Senate races</Link>
+      <HomeActions />
+      <section className="homeraces">
+        <h2 className="sub">Then see who is closest to you</h2>
+        <p className="soft small">{all.length} Senate races in 2026. Tap a state.</p>
+        <RaceTiles tiles={Object.entries(TILES).map(([state, [column, row]]) => {
+          const here = first.get(state);
+          return { state, column, row, name: STATE_NAMES[state], raceId: here ? here.id : null,
+                   label: here ? `${STATE_NAMES[state]}: ${here.name}` : STATE_NAMES[state] };
+        })} />
+        <Link className="secondary" href="/races">All races as a list</Link>
+      </section>
     </main>
   );
 }

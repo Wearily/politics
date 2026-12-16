@@ -1,0 +1,58 @@
+[
+ {"bill_id": 1373, "kind": "focused", "provisions": [
+  {"summary": "Authorizes FY2016 appropriations for Department of Defense procurement, research, operations, health and other accounts, military construction and Department of Energy national security programs.", "role": "main_purpose", "axes": []},
+  {"summary": "Authorizes appropriations for Overseas Contingency Operations, exempt from discretionary spending limits, that support base budget requirements as well as contingency activities.", "role": "major_part", "axes": []},
+  {"summary": "Authorizes FY2016 personnel strengths for active duty and reserve forces and sets policies on military personnel, compensation, health care, acquisition and DOD organization.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 1369, "kind": "focused", "provisions": [
+  {"summary": "Establishes a new process for FBI applications to a FISA court for orders requiring production of business records and prohibits such applications unless a specific selection term is the basis for the production.", "role": "main_purpose", "axes": [{"axis_id": "tech_privacy", "position": 3, "confidence": "medium"}]},
+  {"summary": "Establishes separate frameworks and standards for ongoing production of call detail records and for other tangible things.", "role": "major_part", "axes": [{"axis_id": "tech_privacy", "position": 3, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 2681, "kind": "focused", "provisions": [
+  {"summary": "Amends the Patient Protection and Affordable Care Act to eliminate funding after FY2018 for the Prevention and Public Health Fund and rescind unobligated funds.", "role": "major_part", "axes": [{"axis_id": "health_coverage", "position": 2, "confidence": "medium"}, {"axis_id": "econ_spending", "position": 2, "confidence": "medium"}]},
+  {"summary": "Increases funding for community health centers.", "role": "rider", "axes": []},
+  {"summary": "Bars certain federal funds from going to states for payments to certain family planning providers, such as Planned Parenthood, for one year.", "role": "major_part", "axes": []},
+  {"summary": "Limits hospital presumptive Medicaid eligibility determinations, lowers the minimum income threshold for Medicaid eligibility of children aged 6 to 19 from 133% to 100% of the poverty line, and reduces the federal matching rate for home- and community-based attendant services.", "role": "main_purpose", "axes": [{"axis_id": "health_medicaid", "position": 2, "confidence": "high"}]}
+ ]},
+ {"bill_id": 2543, "kind": "focused", "provisions": [
+  {"summary": "Nullifies a Health and Human Services rule under which family planning grant recipients may prohibit an entity from receiving a subaward only for reasons related to its ability to provide family planning services.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 2633, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Federal Communications Commission rule applying customer privacy, opt-in/opt-out, data security and breach notification requirements to broadband and other telecommunications providers.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 4, "confidence": "high"}]}
+ ]},
+ {"bill_id": 2564, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Department of Labor rule about employers' ongoing obligation to make and maintain records of work-related injuries and illnesses.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 4, "confidence": "high"}]}
+ ]},
+ {"bill_id": 2528, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Department of Education rule relating to accountability and state plans under the Elementary and Secondary Education Act of 1965.", "role": "main_purpose", "axes": [{"axis_id": "edu_federal", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 2529, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Department of Education rule implementing requirements for assessing the quality of teacher preparation programs under the Higher Education Act of 1965.", "role": "main_purpose", "axes": [{"axis_id": "edu_federal", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 2520, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the rule revising the Federal Acquisition Regulation to implement Executive Order 13673 concerning federal contractor compliance with labor laws.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 4, "confidence": "high"}]}
+ ]},
+ {"bill_id": 2521, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Social Security Administration rule providing to the National Instant Criminal History Background Check System the names of individuals whose benefits are paid through a representative payee because they are determined mentally incapable of managing them.", "role": "main_purpose", "axes": [{"axis_id": "guns_purchase", "position": 4, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 2503, "kind": "focused", "provisions": [
+  {"summary": "Allows the first person appointed as Secretary of Defense after enactment to be someone at least three years, rather than seven years, after relief from active duty as a regular commissioned officer.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 1230, "kind": "focused", "provisions": [
+  {"summary": "Directs U.S. Customs and Border Protection to ensure its partnership programs provide trade benefits to qualifying importers and exporters and to set priorities and performance standards for trade facilitation and trade enforcement.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires GAO reporting on the effectiveness of customs and trade law enforcement, educational seminars, and a biennial joint CBP-ICE strategic plan for trade enforcement and facilitation.", "role": "major_part", "axes": []},
+  {"summary": "Authorizes appropriations for FY2016-FY2018 for customs functions.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 1778, "kind": "focused", "provisions": [
+  {"summary": "Requires an FBI background investigation, in addition to DHS screening, for each refugee applicant who is a national or resident of Iraq or Syria or has been present there since March 1, 2011, and bars admission until the FBI, DHS and the Director of National Intelligence certify the person is not a security threat.", "role": "main_purpose", "axes": [{"axis_id": "imm_asylum", "position": 2, "confidence": "medium"}]},
+  {"summary": "Requires annual DHS Inspector General reviews of certifications and monthly DHS reports to Congress on certifications made and not made.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 1367, "kind": "focused", "provisions": [
+  {"summary": "Amends the federal criminal code to prohibit abortions when the probable post-fertilization age is 20 weeks or greater, except to save the life of the pregnant woman or in cases of rape or incest meeting counseling, treatment or reporting conditions.", "role": "main_purpose", "axes": [{"axis_id": "repro_legality", "position": 3, "confidence": "medium"}, {"axis_id": "repro_federal", "position": 2, "confidence": "medium"}]},
+  {"summary": "Requires the physician to first determine the probable post-fertilization age of the unborn child and to document receipt of required treatment, counseling or reporting before performing an excepted abortion.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 1389, "kind": "focused", "provisions": [
+  {"summary": "Imposes an additional $5,000 assessment through FY2019 on non-indigent persons convicted of trafficking, sexual abuse, child exploitation or human smuggling offenses.", "role": "main_purpose", "axes": []},
+  {"summary": "Establishes the Domestic Trafficking Victims' Fund from those assessments to award grants to states and localities to combat trafficking, assist victims, and support child abuse investigation and prosecution programs.", "role": "main_purpose", "axes": []}
+ ]}
+]

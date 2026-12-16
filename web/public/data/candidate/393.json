@@ -1295,18 +1295,6 @@
   ]
  },
  "positions": {
-  "econ_spending": {
-   "record": [
-    -0.189,
-    0.416
-   ]
-  },
-  "energy_fossil": {
-   "record": [
-    0.25,
-    0.25
-   ]
-  },
   "econ_trade": {
    "record": [
     0.0,
@@ -1319,6 +1307,12 @@
     0.242
    ]
   },
+  "imm_enforcement": {
+   "record": [
+    0.36,
+    0.873
+   ]
+  },
   "energy_emissions": {
    "record": [
     0.25,
@@ -1328,13 +1322,43 @@
   "econ_regulation": {
    "record": [
     -0.252,
-    0.856
+    0.919
    ]
   },
   "edu_college": {
    "record": [
     -0.25,
-    0.316
+    0.41
+   ]
+  },
+  "justice_sentencing": {
+   "record": [
+    0.418,
+    0.557
+   ]
+  },
+  "econ_spending": {
+   "record": [
+    -0.189,
+    0.416
+   ]
+  },
+  "energy_fossil": {
+   "record": [
+    0.25,
+    0.25
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    -0.094,
+    0.428
+   ]
+  },
+  "econ_labor": {
+   "record": [
+    0.25,
+    0.263
    ]
   },
   "safety_family": {
@@ -1348,15 +1372,279 @@
     0.5,
     0.222
    ]
-  },
-  "tech_privacy": {
-   "record": [
-    0.0,
-    0.294
-   ]
   }
  },
  "stands": [
+  {
+   "axis": "econ_trade",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2023-05-24",
+     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
+     "bill": "H.J.Res. 39",
+     "url": "https://clerk.house.gov/Votes/2023233",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2023-04-28",
+     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
+     "bill": "H.J.Res. 39",
+     "url": "https://clerk.house.gov/Votes/2023202",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.0,
+    "confidence": 0.242,
+    "count": 2
+   }
+  },
+  {
+   "axis": "foreign_china",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2023-05-24",
+     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
+     "bill": "H.J.Res. 39",
+     "url": "https://clerk.house.gov/Votes/2023233",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2023-04-28",
+     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
+     "bill": "H.J.Res. 39",
+     "url": "https://clerk.house.gov/Votes/2023202",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.0,
+    "confidence": 0.242,
+    "count": 2
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-09-20",
+     "title": "No Bailout for Sanctuary Cities Act",
+     "bill": "H.R. 5717",
+     "url": "https://clerk.house.gov/Votes/2024437",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-05-15",
+     "title": "Detain and Deport Illegal Aliens Who Assault Cops Act",
+     "bill": "H.R. 7343",
+     "url": "https://clerk.house.gov/Votes/2024204",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-03-07",
+     "title": "Laken Riley Act",
+     "bill": "H.R. 7511",
+     "url": "https://clerk.house.gov/Votes/202466",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-02-01",
+     "title": "Protect Our Communities from DUIs Act",
+     "bill": "H.R. 6976",
+     "url": "https://clerk.house.gov/Votes/202431",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.36,
+    "confidence": 0.873,
+    "count": 8
+   }
+  },
+  {
+   "axis": "energy_emissions",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-03-22",
+     "title": "Cutting Green Corruption and Taxes Act",
+     "bill": "H.R. 1023",
+     "url": "https://clerk.house.gov/Votes/2024104",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2023-05-23",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\".",
+     "bill": "S.J.Res. 11",
+     "url": "https://clerk.house.gov/Votes/2023232",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.25,
+    "confidence": 0.327,
+    "count": 2
+   }
+  },
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-12-17",
+     "title": "Midnight Rules Relief Act",
+     "bill": "H.R. 115",
+     "url": "https://clerk.house.gov/Votes/2024509",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-12-11",
+     "title": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
+     "bill": "H.R. 5009",
+     "url": "https://clerk.house.gov/Votes/2024500",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-12-10",
+     "title": "Liberty in Laundry Act",
+     "bill": "H.R. 7673",
+     "url": "https://clerk.house.gov/Votes/2024497",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-12-05",
+     "title": "Prove It Act of 2024",
+     "bill": "H.R. 7198",
+     "url": "https://clerk.house.gov/Votes/2024489",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.252,
+    "confidence": 0.919,
+    "count": 16
+   }
+  },
+  {
+   "axis": "edu_college",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-12-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2023705",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-06-21",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://clerk.house.gov/Votes/2023277",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-05-24",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://clerk.house.gov/Votes/2023234",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.25,
+    "confidence": 0.41,
+    "count": 3
+   }
+  },
+  {
+   "axis": "justice_sentencing",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-05-15",
+     "title": "DC CRIMES Act of 2024",
+     "bill": "H.R. 7530",
+     "url": "https://clerk.house.gov/Votes/2024201",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-01-30",
+     "title": "Agent Raul Gonzalez Officer Safety Act",
+     "bill": "H.R. 5585",
+     "url": "https://clerk.house.gov/Votes/202425",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2023-05-25",
+     "title": "HALT Fentanyl Act",
+     "bill": "H.R. 467",
+     "url": "https://clerk.house.gov/Votes/2023237",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.418,
+    "confidence": 0.557,
+    "count": 3
+   }
+  },
   {
    "axis": "econ_spending",
    "evidence": [
@@ -1438,172 +1726,62 @@
    }
   },
   {
-   "axis": "econ_trade",
+   "axis": "tech_privacy",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2023-05-24",
-     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
-     "bill": "H.J.Res. 39",
-     "url": "https://clerk.house.gov/Votes/2023233",
+     "value": -0.25,
+     "date": "2024-04-17",
+     "title": "Fourth Amendment Is Not For Sale Act",
+     "bill": "H.R. 4639",
+     "url": "https://clerk.house.gov/Votes/2024136",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": 0.0,
-     "date": "2023-04-28",
-     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
-     "bill": "H.J.Res. 39",
-     "url": "https://clerk.house.gov/Votes/2023202",
-     "vote": "nay"
+     "date": "2024-04-12",
+     "title": "Reforming Intelligence and Securing America Act",
+     "bill": "H.R. 7888",
+     "url": "https://clerk.house.gov/Votes/2024119",
+     "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.0,
-    "confidence": 0.242,
+    "value": -0.094,
+    "confidence": 0.428,
     "count": 2
    }
   },
   {
-   "axis": "foreign_china",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2023-05-24",
-     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
-     "bill": "H.J.Res. 39",
-     "url": "https://clerk.house.gov/Votes/2023233",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2023-04-28",
-     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
-     "bill": "H.J.Res. 39",
-     "url": "https://clerk.house.gov/Votes/2023202",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.0,
-    "confidence": 0.242,
-    "count": 2
-   }
-  },
-  {
-   "axis": "energy_emissions",
+   "axis": "econ_labor",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": 0.25,
-     "date": "2024-03-22",
-     "title": "Cutting Green Corruption and Taxes Act",
-     "bill": "H.R. 1023",
-     "url": "https://clerk.house.gov/Votes/2024104",
+     "date": "2024-05-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://clerk.house.gov/Votes/2024185",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": 0.25,
-     "date": "2023-05-23",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\".",
-     "bill": "S.J.Res. 11",
-     "url": "https://clerk.house.gov/Votes/2023232",
+     "date": "2024-01-12",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://clerk.house.gov/Votes/202410",
      "vote": "nay"
     }
    ],
    "record": {
     "value": 0.25,
-    "confidence": 0.327,
-    "count": 2
-   }
-  },
-  {
-   "axis": "econ_regulation",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2024-12-17",
-     "title": "Midnight Rules Relief Act",
-     "bill": "H.R. 115",
-     "url": "https://clerk.house.gov/Votes/2024509",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2024-12-11",
-     "title": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
-     "bill": "H.R. 5009",
-     "url": "https://clerk.house.gov/Votes/2024500",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2024-12-10",
-     "title": "Liberty in Laundry Act",
-     "bill": "H.R. 7673",
-     "url": "https://clerk.house.gov/Votes/2024497",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2024-12-05",
-     "title": "Prove It Act of 2024",
-     "bill": "H.R. 7198",
-     "url": "https://clerk.house.gov/Votes/2024489",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": -0.252,
-    "confidence": 0.856,
-    "count": 12
-   }
-  },
-  {
-   "axis": "edu_college",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-06-21",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://clerk.house.gov/Votes/2023277",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-05-24",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://clerk.house.gov/Votes/2023234",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": -0.25,
-    "confidence": 0.316,
+    "confidence": 0.263,
     "count": 2
    }
   },
@@ -1644,26 +1822,6 @@
    "record": {
     "value": 0.5,
     "confidence": 0.222,
-    "count": 1
-   }
-  },
-  {
-   "axis": "tech_privacy",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2024-04-12",
-     "title": "Reforming Intelligence and Securing America Act",
-     "bill": "H.R. 7888",
-     "url": "https://clerk.house.gov/Votes/2024119",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.0,
-    "confidence": 0.294,
     "count": 1
    }
   }

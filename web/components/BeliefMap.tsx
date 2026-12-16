@@ -57,13 +57,33 @@ export function BeliefMap({ bank, profile }: { bank: Bank; profile: Profile }) {
     );
   }
 
-  const xs = drawn.points.map((p) => p[0]), ys = drawn.points.map((p) => p[1]);
-  const span = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) || 1;
-  const midX = (Math.max(...xs) + Math.min(...xs)) / 2, midY = (Math.max(...ys) + Math.min(...ys)) / 2;
+  // One far-off candidate should not squash everyone else into a corner: the
+  // frame is set by the middle 90% of dots and anyone beyond it sits on the edge.
+  const bounds = (values: number[]) => {
+    const sorted = [...values].sort((x, y) => x - y);
+    const low = sorted[Math.floor(sorted.length * 0.05)], high = sorted[Math.ceil(sorted.length * 0.95) - 1];
+    const me = values[0];
+    return [Math.min(low, me), Math.max(high, me)];
+  };
+  const [minX, maxX] = bounds(drawn.points.map((p) => p[0])), [minY, maxY] = bounds(drawn.points.map((p) => p[1]));
+  const span = Math.max(maxX - minX, maxY - minY) || 1;
+  const midX = (maxX + minX) / 2, midY = (maxY + minY) / 2;
+  const edge = (pixel: number) => Math.max(PAD / 2, Math.min(SIZE - PAD / 2, pixel));
   const place = ([x, y]: [number, number]) =>
-    [SIZE / 2 + ((x - midX) / span) * (SIZE - 2 * PAD), SIZE / 2 + ((y - midY) / span) * (SIZE - 2 * PAD)];
+    [edge(SIZE / 2 + ((x - midX) / span) * (SIZE - 2 * PAD)), edge(SIZE / 2 + ((y - midY) / span) * (SIZE - 2 * PAD))];
   const nearest = [...drawn.others.keys()].sort((i, j) => drawn.others[i].away! - drawn.others[j].away!).slice(0, NAMED);
   const [meX, meY] = place(drawn.points[0]);
+  // Number labels go on whichever side of their dot is clear of the labels already placed.
+  const taken: [number, number][] = [[meX, meY - 14]];
+  const labelAt = new Map<number, [number, number]>();
+  for (const index of nearest) {
+    const [x, y] = place(drawn.points[index + 1]);
+    const spots: [number, number][] = [[11, 4], [-11, 4], [0, -9], [0, 17], [11, -8], [-11, -8], [11, 16], [-11, 16]];
+    const clear = (spot: [number, number]) => taken.every(([tx, ty]) => Math.hypot(x + spot[0] - tx, y + spot[1] - ty) >= 13);
+    const [dx, dy] = spots.find(clear) ?? spots[0];
+    taken.push([x + dx, y + dy]);
+    labelAt.set(index, [x + dx, y + dy]);
+  }
 
   return (
     <section className="beliefmap">
@@ -74,7 +94,8 @@ export function BeliefMap({ bank, profile }: { bank: Bank; profile: Profile }) {
       </p>
       {file?.trial && <p className="soft small">Trial run: candidates’ positions come from a sample of votes and have not been checked by a person.</p>}
       <svg viewBox={`0 0 ${SIZE} ${SIZE}`} role="img" aria-label={`A map of you and ${drawn.others.length} candidates by agreement`}>
-        {drawn.others.map((entry, index) => {
+        {[...drawn.others.keys()].sort((i, j) => nearest.indexOf(i) - nearest.indexOf(j)).map((index) => {
+          const entry = drawn.others[index];
           const [x, y] = place(drawn.points[index + 1]);
           const named = nearest.indexOf(index);
           return (
@@ -82,7 +103,7 @@ export function BeliefMap({ bank, profile }: { bank: Bank; profile: Profile }) {
               <circle className={named >= 0 ? "near" : "far"} cx={x} cy={y} r={named >= 0 ? 5 : 4}>
                 <title>{entry.person.name} ({entry.person.party_name}, {entry.person.state})</title>
               </circle>
-              {named >= 0 && <text x={x + 8} y={y + 4}>{named + 1}</text>}
+              {named >= 0 && <text x={labelAt.get(index)![0]} y={labelAt.get(index)![1]} textAnchor="middle">{named + 1}</text>}
             </g>
           );
         })}

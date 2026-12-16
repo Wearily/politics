@@ -1280,16 +1280,10 @@
   ]
  },
  "positions": {
-  "tech_privacy": {
+  "health_coverage": {
    "record": [
-    0.148,
-    0.237
-   ]
-  },
-  "econ_regulation": {
-   "record": [
-    -0.254,
-    0.712
+    0.341,
+    0.509
    ]
   },
   "energy_fossil": {
@@ -1298,112 +1292,68 @@
     0.483
    ]
   },
-  "health_coverage": {
+  "econ_regulation": {
    "record": [
-    0.288,
-    0.414
+    -0.254,
+    0.757
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    0.113,
+    0.298
    ]
   }
  },
  "stands": [
   {
-   "axis": "tech_privacy",
+   "axis": "health_coverage",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.0,
-     "date": "2014-12-10",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014558",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2014-05-30",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014271",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2014-05-22",
-     "title": "USA FREEDOM Act",
-     "bill": "H.R. 3361",
-     "url": "https://clerk.house.gov/Votes/2014230",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
      "value": 0.5,
-     "date": "2013-10-29",
-     "title": "USA FREEDOM Act",
-     "bill": "H.R. 3361",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": 0.148,
-    "confidence": 0.237,
-    "count": 5
-   }
-  },
-  {
-   "axis": "econ_regulation",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2014-11-20",
-     "title": "Promoting New Manufacturing Act",
-     "bill": "H.R. 4795",
-     "url": "https://clerk.house.gov/Votes/2014531",
+     "date": "2016-02-02",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/201653",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2014-11-19",
-     "title": "Secret Science Reform Act of 2014",
-     "bill": "H.R. 4012",
-     "url": "https://clerk.house.gov/Votes/2014528",
+     "value": 0.5,
+     "date": "2016-01-06",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/20166",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2014-09-16",
-     "title": "To clarify the application of certain leverage and risk-based requirements under the Dodd-Frank Wall Street Reform and Consumer Protection Act, to improve upon the definitions provided for points and fees in connection with a mortgage transaction, and for other purposes.",
-     "bill": "H.R. 5461",
-     "url": "https://clerk.house.gov/Votes/2014502",
+     "value": 0.5,
+     "date": "2015-10-23",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/2015568",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2014-09-16",
-     "title": "Promoting Job Creation and Reducing Small Business Burdens Act",
-     "bill": "H.R. 5405",
-     "url": "https://clerk.house.gov/Votes/2014501",
+     "value": 0.25,
+     "date": "2014-09-11",
+     "title": "Employee Health Care Protection Act of 2013",
+     "bill": "H.R. 3522",
+     "url": "https://clerk.house.gov/Votes/2014495",
      "vote": "nay"
     }
    ],
    "record": {
-    "value": -0.254,
-    "confidence": 0.712,
-    "count": 26
+    "value": 0.341,
+    "confidence": 0.509,
+    "count": 13
    }
   },
   {
@@ -1457,53 +1407,103 @@
    }
   },
   {
-   "axis": "health_coverage",
+   "axis": "econ_regulation",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.25,
-     "date": "2014-09-11",
-     "title": "Employee Health Care Protection Act of 2013",
-     "bill": "H.R. 3522",
-     "url": "https://clerk.house.gov/Votes/2014495",
+     "value": -0.25,
+     "date": "2016-06-22",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to the definition of the term \"Fiduciary\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2016338",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.25,
-     "date": "2014-04-29",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014182",
+     "value": -0.25,
+     "date": "2016-04-28",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to the definition of the term \"Fiduciary\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2016176",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.25,
-     "date": "2014-04-09",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014174",
+     "value": -0.25,
+     "date": "2014-11-20",
+     "title": "Promoting New Manufacturing Act",
+     "bill": "H.R. 4795",
+     "url": "https://clerk.house.gov/Votes/2014531",
      "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.25,
-     "date": "2014-04-03",
-     "title": "Save American Workers Act of 2014",
-     "bill": "H.R. 2575",
-     "url": "https://clerk.house.gov/Votes/2014156",
+     "value": -0.25,
+     "date": "2014-11-19",
+     "title": "Secret Science Reform Act of 2014",
+     "bill": "H.R. 4012",
+     "url": "https://clerk.house.gov/Votes/2014528",
      "vote": "nay"
     }
    ],
    "record": {
-    "value": 0.288,
-    "confidence": 0.414,
-    "count": 10
+    "value": -0.254,
+    "confidence": 0.757,
+    "count": 28
+   }
+  },
+  {
+   "axis": "tech_privacy",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2015-05-13",
+     "title": "USA FREEDOM Act of 2015",
+     "bill": "H.R. 2048",
+     "url": "https://clerk.house.gov/Votes/2015224",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-12-10",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014558",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-05-30",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014271",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2014-05-22",
+     "title": "USA FREEDOM Act",
+     "bill": "H.R. 3361",
+     "url": "https://clerk.house.gov/Votes/2014230",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.113,
+    "confidence": 0.298,
+    "count": 6
    }
   }
  ]
