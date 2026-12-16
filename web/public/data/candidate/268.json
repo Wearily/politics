@@ -137,6 +137,33 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "repro_legality": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "He criticized incumbent Democratic governor Andy Beshear's emergency orders during the COVID-19 pandemic and emphasized his opposition to abortion.",
+     "url": "https://en.wikipedia.org/wiki/Daniel_Cameron_(American_politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

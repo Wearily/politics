@@ -73,6 +73,33 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "He criticized LaTurner for his vote to overturn the results of the 2020 presidential election and for his opposition to abortion rights.",
+     "url": "https://en.wikipedia.org/wiki/Patrick_Schmidt_(politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

@@ -146,6 +146,108 @@
   }
  ],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_top_tax": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  },
+  "energy_fossil": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "Brown signed Americans for Tax Reform's Taxpayer Protection Pledge, committing to oppose tax increases.",
+     "url": "https://en.wikipedia.org/wiki/Scott_Brown_(politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Brown advocated for an \"all-of-the-above\" energy approach, supporting expansion of solar, wind, and nuclear power, as well as offshore drilling to reduce dependence on foreign oil.",
+     "url": "https://en.wikipedia.org/wiki/Scott_Brown_(politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "However, Brown opposed President Obama's federal healthcare reform, arguing it was fiscally unsound and pledging during his 2010 campaign to provide the decisive vote to filibuster the legislation in the Senate.",
+     "url": "https://en.wikipedia.org/wiki/Scott_Brown_(politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Brown described himself as \"pro-choice\" and stated that Roe v. Wade was settled law.",
+     "url": "https://en.wikipedia.org/wiki/Scott_Brown_(politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

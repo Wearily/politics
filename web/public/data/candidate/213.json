@@ -144,6 +144,167 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_regulation": {
+   "stated": [
+    -0.5,
+    0.408
+   ]
+  },
+  "econ_top_tax": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "foreign_engagement": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "health_medicaid": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.3
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "In 2025, he supported a ban on algorithmic price fixing in rental housing.",
+     "url": "https://en.wikipedia.org/wiki/Todd_Achilles",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Achilles has said he supports more consumer protections.",
+     "url": "https://en.wikipedia.org/wiki/Todd_Achilles",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.408,
+    "count": 2
+   }
+  },
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "closing of loopholes exploited by corporations and the ultra-wealthy",
+     "url": "https://en.wikipedia.org/wiki/Todd_Achilles",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "foreign_engagement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Achilles said the United States should withdraw from \"forever wars\" and said those wars raise the national debt.",
+     "url": "https://en.wikipedia.org/wiki/Todd_Achilles",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "He criticized Congress for allowing the ACA enhanced premium tax credits to expire in 2025.",
+     "url": "https://en.wikipedia.org/wiki/Todd_Achilles",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_medicaid",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "He criticized congressional cuts to Medicaid and the Supplemental Nutrition Assistance Program under the One Big Beautiful Bill Act.",
+     "url": "https://en.wikipedia.org/wiki/Todd_Achilles",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "In 2026, he endorsed Proposition 1, which would create a right to abortion on demand up to viability",
+     "url": "https://en.wikipedia.org/wiki/Todd_Achilles",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  }
+ ]
 }

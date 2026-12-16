@@ -179,6 +179,183 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_labor": {
+   "stated": [
+    1.0,
+    0.231
+   ]
+  },
+  "energy_clean": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  },
+  "gov_money": {
+   "stated": [
+    1.0,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    1.0,
+    0.3
+   ]
+  },
+  "imm_enforcement": {
+   "stated": [
+    -1.0,
+    0.3
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "rights_dei": {
+   "stated": [
+    1.0,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "The plan argues that if someone works 40 hours a week they should be entitled to a minimum of 40 hours of paid sick leave and a minimum income of $45,000.",
+     "url": "https://en.wikipedia.org/wiki/Charles_Booker_(American_politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "energy_clean",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Booker supports a Green New Deal.",
+     "url": "https://en.wikipedia.org/wiki/Charles_Booker_(American_politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "gov_money",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "He said the Citizens United v. FEC court decision should be overturned.",
+     "url": "https://en.wikipedia.org/wiki/Charles_Booker_(American_politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "Booker supports single-payer healthcare in the form of Medicare for All.",
+     "url": "https://en.wikipedia.org/wiki/Charles_Booker_(American_politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Booker has called for ICE to be abolished.",
+     "url": "https://en.wikipedia.org/wiki/Charles_Booker_(American_politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "He supported writing abortion rights into law, but said he understood differing personal beliefs.",
+     "url": "https://en.wikipedia.org/wiki/Charles_Booker_(American_politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "rights_dei",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "Booker has historically supported reparations for slavery, but refrained from making it part of his campaign in 2026.",
+     "url": "https://en.wikipedia.org/wiki/Charles_Booker_(American_politician)",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

@@ -126,17 +126,18 @@ education, health), most-voted-on by 2026 candidates first.
 ## Reported positions for candidates without a record
 
 Candidates who have never served in Congress have no votes to read, and most
-campaign sites are not yet reachable from the build. For 35 of them with a
+campaign sites are not yet reachable from the build. For 49 of them with a
 Wikipedia article, two independent readers were each shown only the article
 and asked for sentences that report the person's own position.
 
-- Reader one found 147 items, reader two 143. Every quote was checked by
+- Reader one found 199 items, reader two 190. Every quote was checked by
   machine against the saved article; none failed.
-- 142 items were kept: those where both readers placed the person on the same
+- 189 items were kept: those where both readers placed the person on the same
   scale within one step. Where they differed by a step the more moderate
   position is used.
-- 26 candidates gained 122 positions between them. These show on the site as
+- 34 candidates gained 166 positions between them. These show on the site as
   "Reported position", marked as not the candidate's own words, and count for
   less than a quote from the candidate.
 
 Items are in `reported_wikipedia.json`; the article text is in `pages/`.
+`python -m tools.merge_reported` rebuilds the file from the two readings.

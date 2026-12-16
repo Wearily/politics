@@ -205,6 +205,158 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_labor": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "edu_college": {
+   "stated": [
+    -0.5,
+    0.3
+   ]
+  },
+  "gov_money": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "health_medicaid": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  },
+  "safety_retirement": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Shoffner attended the May Day rally in Little Rock, where she supported the right to organize labor unions.",
+     "url": "https://en.wikipedia.org/wiki/Hallie_Shoffner",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "edu_college",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Forgiving student loans for doctors, nurses, and social workers is also a position that she takes.",
+     "url": "https://en.wikipedia.org/wiki/Hallie_Shoffner",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "gov_money",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Shoffner supports limits on election spending from corporations and megadonors.",
+     "url": "https://en.wikipedia.org/wiki/Hallie_Shoffner",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Shoffner supports lower taxes for blue-collar workers, protection of Social Security, and expanded health coverage.",
+     "url": "https://en.wikipedia.org/wiki/Hallie_Shoffner",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_medicaid",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "Her campaign has focused on lowering household costs, changing farm policy, and protecting Medicaid and Social Security.",
+     "url": "https://en.wikipedia.org/wiki/Hallie_Shoffner",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "safety_retirement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "Shoffner supports lower taxes for blue-collar workers, protection of Social Security, and expanded health coverage.",
+     "url": "https://en.wikipedia.org/wiki/Hallie_Shoffner",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

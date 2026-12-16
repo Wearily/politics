@@ -47,6 +47,33 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "health_drug_prices": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "health_drug_prices",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Congress can lower out-of-pocket expenses by pushing for transparent medical pricing, capping soaring prescription drug costs, and protecting consumer-friendly provisions in federal health insurance markets to relieve the strain on family budgets.",
+     "url": "https://en.wikipedia.org/wiki/James_W._Byrd",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }
