@@ -3,6 +3,8 @@ import { STATE_NAMES, candidate, longDate, money, races, race, years } from "../
 import type { Vote } from "../../../lib/data";
 import { Money } from "../../../components/Money";
 import { Stands } from "../../../components/Stands";
+import { YouAndThem } from "../../../components/YouAndThem";
+import type { Positions } from "../../../lib/match";
 
 export function generateStaticParams() {
   return races().flatMap((item) => race(item.id).candidates.map((person) => ({ id: String(person.id) })));
@@ -58,6 +60,8 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         {person.website && <div><dt>Website</dt><dd><a href={person.website}>{new URL(person.website).hostname.replace(/^www\./, "")}</a></dd></div>}
       </dl>
       {person.photo && <p className="credit"><a href={person.photo}>Photo: Wikimedia Commons</a></p>}
+
+      <YouAndThem name={person.name} raceId={person.race.id} positions={person.positions as Positions} />
 
       <Stands stands={person.stands} trial={race(person.race.id).positions_trial ?? false} />
 

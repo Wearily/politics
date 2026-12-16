@@ -301,3 +301,20 @@ pollster track records, and any forecast, which this site will not make.
   closest are named with links. Directions on the map have no meaning and
   the page says so. No party colours.
 - **The site name** is a link home on every page, including during the quiz.
+- **Where they stand** (`web/components/Stands.tsx`, `stands` in
+  `pipeline/publish.py`). On each candidate page: one line per issue in the
+  quiz's fixed wording, a filled dot for votes and bills and a hollow one for
+  what they say, and behind each the newest four votes, bills or quotes with
+  a link to the source. A tag marks issues where record and words are far apart.
+- **Issue by issue** (`web/components/RaceIssues.tsx`). A tab on each race
+  page: the candidates in the chosen contest lined up on every issue, one
+  line each so dots never overlap, issues they differ on most first, and the
+  reader's own answer on top once the quiz is done.
+- **Home page** shows the map of races under the quiz button and greets a
+  returning reader with a link to their profile.
+- **Belief map** frames the middle 90% of dots so one outlier cannot squash
+  the rest, and its number labels move to a clear side of their dot.
+- **You and this candidate** (`web/components/YouAndThem.tsx`). On each
+  candidate page once the quiz is done: the agreement number, how many
+  issues it rests on, and the three issues where the two are closest and
+  furthest apart, in the scale's fixed wording.
