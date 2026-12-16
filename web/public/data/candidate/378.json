@@ -247,6 +247,158 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_top_tax": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "econ_trade": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  },
+  "health_medicaid": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "rights_trans": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "He supports eliminating corporate subsidies and other tax loopholes.",
+     "url": "https://en.wikipedia.org/wiki/Scott_Colom",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "econ_trade",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Colom opposes tariffs, considering them a \"Mississippi last\" policy that acts as an additional sales tax on buyers, and applauded Senator Rand Paul for opposing them.",
+     "url": "https://en.wikipedia.org/wiki/Scott_Colom",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "He opposes cuts to Medicaid and the Affordable Care Act due to the funding they provide for rural care and hospital systems.",
+     "url": "https://en.wikipedia.org/wiki/Scott_Colom",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_medicaid",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "He opposes cuts to Medicaid and the Affordable Care Act due to the funding they provide for rural care and hospital systems.",
+     "url": "https://en.wikipedia.org/wiki/Scott_Colom",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Colom has said he is \"personally pro-life\", but supports reproductive choice, saying he does not want anyone telling his daughters what to do.",
+     "url": "https://en.wikipedia.org/wiki/Scott_Colom",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "rights_trans",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Of transgender rights, he has said: \"I believe in fairness in girls' sports, and I don't believe in gender-affirming surgery for children.\"",
+     "url": "https://en.wikipedia.org/wiki/Scott_Colom",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

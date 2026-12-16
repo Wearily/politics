@@ -261,6 +261,233 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_labor": {
+   "stated": [
+    0.5,
+    0.3
+   ]
+  },
+  "foreign_israel": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "gov_money": {
+   "stated": [
+    1.0,
+    0.231
+   ]
+  },
+  "imm_status": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  },
+  "justice_drugs": {
+   "stated": [
+    0.5,
+    0.3
+   ]
+  },
+  "justice_policing": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.3
+   ]
+  },
+  "safety_housing": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  },
+  "safety_retirement": {
+   "stated": [
+    -1.0,
+    0.3
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Osborn has supported raising the federal minimum wage, lowering tax rates for small businesses and overtime work, and facilitating union organizing.",
+     "url": "https://en.wikipedia.org/wiki/Dan_Osborn",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Osborn has supported providing Israel with funding for what he described as \"defensive purpose only\".",
+     "url": "https://en.wikipedia.org/wiki/Dan_Osborn",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "gov_money",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "He has called for overturning Citizens United v. Federal Election Commission and reducing the influence of what he calls \"dark money\" in politics.",
+     "url": "https://en.wikipedia.org/wiki/Dan_Osborn",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_status",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "He has also called for immigration reform and said he was open to legalizing some long-term undocumented immigrants who have no criminal record.",
+     "url": "https://en.wikipedia.org/wiki/Dan_Osborn",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "justice_drugs",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Osborn has supported legalizing and taxing marijuana.",
+     "url": "https://en.wikipedia.org/wiki/Dan_Osborn",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "justice_policing",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Osborn has supported ensuring adequate resources for law enforcement officers and first responders.",
+     "url": "https://en.wikipedia.org/wiki/Dan_Osborn",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Osborn is personally pro-life, while supporting legal access to abortion under the framework established by Roe v. Wade and opposing a federal abortion ban.",
+     "url": "https://en.wikipedia.org/wiki/Dan_Osborn",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "safety_housing",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "He has expressed support for policies that encourage construction of additional housing, including affordable and workforce housing, while seeking to reduce regulatory barriers that can increase the cost of development.",
+     "url": "https://en.wikipedia.org/wiki/Dan_Osborn",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "safety_retirement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "He has advocated increasing the income cap subject to Social Security payroll taxes and returning the full retirement age for Social Security benefits to 65.",
+     "url": "https://en.wikipedia.org/wiki/Dan_Osborn",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  }
+ ]
 }

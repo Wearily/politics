@@ -267,6 +267,217 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_regulation": {
+   "stated": [
+    -0.5,
+    0.408
+   ]
+  },
+  "econ_trade": {
+   "stated": [
+    -0.5,
+    0.3
+   ]
+  },
+  "foreign_israel": {
+   "stated": [
+    -0.5,
+    0.3
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    0.5,
+    0.3
+   ]
+  },
+  "health_medicaid": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  },
+  "repro_federal": {
+   "stated": [
+    -0.5,
+    0.3
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "rights_trans": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "He supports regulating data centers, opposes tax incentives for their operators, and has called for regulatory safeguards to prevent data centers from driving up residential electricity rates.",
+     "url": "https://en.wikipedia.org/wiki/Josh_Turek",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Turek supports federal right-to-repair legislation requiring agricultural equipment manufacturers to make replacement parts, tools, and diagnostic software available to farmers and independent repair shops.",
+     "url": "https://en.wikipedia.org/wiki/Josh_Turek",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.408,
+    "count": 2
+   }
+  },
+  {
+   "axis": "econ_trade",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "He has called for ending the second Trump administration's tariffs, arguing that they have raised input costs for farmers and curtailed agricultural export markets.",
+     "url": "https://en.wikipedia.org/wiki/Josh_Turek",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Turek called for conditions on U.S. aid to Israel",
+     "url": "https://en.wikipedia.org/wiki/Josh_Turek",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Turek supports creating a public health insurance option and restoring enhanced Affordable Care Act (ACA) subsidies.",
+     "url": "https://en.wikipedia.org/wiki/Josh_Turek",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_medicaid",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "He opposes cuts to Medicaid and has pledged to reverse Medicaid spending reductions.",
+     "url": "https://en.wikipedia.org/wiki/Josh_Turek",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_federal",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "he favors passing federal legislation to codify the abortion protections formerly established under Roe v. Wade",
+     "url": "https://en.wikipedia.org/wiki/Josh_Turek",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "he favors passing federal legislation to codify the abortion protections formerly established under Roe v. Wade",
+     "url": "https://en.wikipedia.org/wiki/Josh_Turek",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "rights_trans",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "During his 2026 campaign for the U.S. Senate, Turek said he opposes the use of Medicaid funds for all gender-affirming care regardless of age, as well as gender-affirming surgery for minors and the participation of trans women in women's sports.",
+     "url": "https://en.wikipedia.org/wiki/Josh_Turek",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

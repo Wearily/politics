@@ -212,6 +212,33 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "foreign_ukraine": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "foreign_ukraine",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Vindman expressed support for effectively countering Russian malignant influence and Russia's military aggression by fully supporting Ukraine.",
+     "url": "https://en.wikipedia.org/wiki/Alex_Vindman",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

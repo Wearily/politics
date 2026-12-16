@@ -261,6 +261,167 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_labor": {
+   "stated": [
+    1.0,
+    0.3
+   ]
+  },
+  "econ_regulation": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "econ_top_tax": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "foreign_israel": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    0.75,
+    0.51
+   ]
+  },
+  "imm_status": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "Her campaign pledges included universal health care, higher taxes on the wealthy and a minimum wage of $25 per hour.",
+     "url": "https://en.wikipedia.org/wiki/Angie_Nixon",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Nixon stated that she supported a federal moratorium on new construction of data centers until regulatory guardrails were established to protect communities and the environment.",
+     "url": "https://en.wikipedia.org/wiki/Angie_Nixon",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Her campaign pledges included universal health care, higher taxes on the wealthy and a minimum wage of $25 per hour.",
+     "url": "https://en.wikipedia.org/wiki/Angie_Nixon",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Nixon said in August 2026 that she would have voted to cut $3.3 billion in aid to Israel.",
+     "url": "https://en.wikipedia.org/wiki/Angie_Nixon",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Her short-term plan is to reintroduce the enhanced tax credit under the Affordable Care Act (ACA).",
+     "url": "https://en.wikipedia.org/wiki/Angie_Nixon",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "Nixon supports a long-term plan to implement Medicare for All, a type of universal health care.",
+     "url": "https://en.wikipedia.org/wiki/Angie_Nixon",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.75,
+    "confidence": 0.51,
+    "count": 2
+   }
+  },
+  {
+   "axis": "imm_status",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Nixon said she supports border security as well as \"clear and compassionate pathways for citizenship.\"",
+     "url": "https://en.wikipedia.org/wiki/Angie_Nixon",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

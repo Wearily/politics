@@ -73,6 +73,33 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "rights_trans": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "rights_trans",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "In March 2023, a speech she gave in opposition to the passing of Kentucky House Bill 470, which prohibits gender-affirming care for transgender youth and restricts school instruction on sexual orientation and gender identity, went viral online.",
+     "url": "https://en.wikipedia.org/wiki/Pamela_Stevenson",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

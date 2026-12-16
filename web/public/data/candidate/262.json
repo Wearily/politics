@@ -226,6 +226,58 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_trade": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "rights_trans": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_trade",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Hamilton opposed Trump's tariffs",
+     "url": "https://en.wikipedia.org/wiki/Adam_Hamilton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "rights_trans",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "He opposed the inclusion of transgender women in women's sports (while still supporting trans rights, calling transphobia \"bullying\")",
+     "url": "https://en.wikipedia.org/wiki/Adam_Hamilton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

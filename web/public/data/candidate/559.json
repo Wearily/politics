@@ -273,6 +273,337 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_labor": {
+   "stated": [
+    -0.5,
+    0.408
+   ]
+  },
+  "energy_emissions": {
+   "stated": [
+    -0.5,
+    0.51
+   ]
+  },
+  "gov_voting": {
+   "stated": [
+    0.5,
+    0.461
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    -1.0,
+    0.3
+   ]
+  },
+  "imm_enforcement": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "imm_status": {
+   "stated": [
+    0.5,
+    0.408
+   ]
+  },
+  "justice_drugs": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "repro_access": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    -0.75,
+    0.408
+   ]
+  },
+  "rights_discrimination": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  },
+  "rights_trans": {
+   "stated": [
+    0.75,
+    0.51
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Paxton is involved in a legal challenge to a rule by the Department of Labor which forces employers to report any \"actions, conduct, or communications\" undertaken to \"affect an employee's decisions regarding his or her representation or collective bargaining rights\".",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Paxton sued the Obama administration over a 2016 rule by the Department of Labor that would have made five million additional workers eligible for overtime pay.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.408,
+    "count": 2
+   }
+  },
+  {
+   "axis": "energy_emissions",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "He sued to challenge a requirement that the states set goals to reduce carbon emissions from vehicles",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "In 2016, Paxton mounted a legal challenge to the Clean Power Plan",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.51,
+    "count": 2
+   }
+  },
+  {
+   "axis": "gov_voting",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "In May 2020, Paxton opposed an expansion of absentee voting to voters who lack immunity to COVID-19.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "the state's voter identification law, which Paxton seeks to have reinstated",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.461,
+    "count": 2
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Paxton initiated a lawsuit seeking to have the Affordable Care Act (Obamacare) ruled unconstitutional in its entirety.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Paxton said that the measure \"is constitutional, lawful and a vital step in securing our borders\".",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_status",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Paxton led a coalition of 26 states challenging President Barack Obama's Deferred Action for Parents of Americans and Lawful Permanent Residents (DAPA) executive action",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "In July 2017, Paxton led a group of ten Republican attorneys general and Idaho governor Butch Otter in threatening the Trump administration that they would litigate if the president did not terminate the Deferred Action for Childhood Arrivals policy that had been put into place by President Barack Obama.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.408,
+    "count": 2
+   }
+  },
+  {
+   "axis": "justice_drugs",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Paxton has sued six Texas cities to remove cannabis decriminalization measures adopted by citizens in those municipalities.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_access",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Paxton sued a New York doctor for providing \"abortion-inducing drugs\" to a Texas resident.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Paxton sued to block emergency abortions under the Emergency Medical Treatment and Active Labor Act.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Paxton supports bans on access to abortion.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.75,
+    "confidence": 0.408,
+    "count": 2
+   }
+  },
+  {
+   "axis": "rights_discrimination",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Paxton offered support for clerks who refused to issue marriage licenses to same-sex couples.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "rights_trans",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "In December 2024, Paxton sued the NCAA, arguing that allowing trans women to compete in women's sporting events was \"false, deceptive, and misleading\" to attendees.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "On February 18, 2022, Paxton issued a new interpretation of Texas law in a written opinion that characterized gender-affirming health care (such as hormone treatments and puberty blockers) for transgender youths as child abuse.",
+     "url": "https://en.wikipedia.org/wiki/Ken_Paxton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.75,
+    "confidence": 0.51,
+    "count": 2
+   }
+  }
+ ]
 }

@@ -61,6 +61,133 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "energy_clean": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  },
+  "gov_money": {
+   "stated": [
+    1.0,
+    0.231
+   ]
+  },
+  "guns_purchase": {
+   "stated": [
+    -0.5,
+    0.3
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    1.0,
+    0.3
+   ]
+  },
+  "imm_status": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "energy_clean",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "In addition to environmental issues, her platform endorsed Medicare for All and the Green New Deal.",
+     "url": "https://en.wikipedia.org/wiki/Marquita_Bradshaw",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "gov_money",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "She also supports universal background checks for gun purchases, keeping the Deferred Action for Childhood Arrivals in force, and overturning Citizens United v. FEC.",
+     "url": "https://en.wikipedia.org/wiki/Marquita_Bradshaw",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "guns_purchase",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "She also supports universal background checks for gun purchases, keeping the Deferred Action for Childhood Arrivals in force, and overturning Citizens United v. FEC.",
+     "url": "https://en.wikipedia.org/wiki/Marquita_Bradshaw",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "In addition to environmental issues, her platform endorsed Medicare for All and the Green New Deal.",
+     "url": "https://en.wikipedia.org/wiki/Marquita_Bradshaw",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_status",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "She also supports universal background checks for gun purchases, keeping the Deferred Action for Childhood Arrivals in force, and overturning Citizens United v. FEC.",
+     "url": "https://en.wikipedia.org/wiki/Marquita_Bradshaw",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

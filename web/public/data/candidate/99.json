@@ -85,6 +85,33 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_trade": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_trade",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "he made his opposition to protectionism the focus of his speech, saying that tariffs increase consumer costs and harm the construction industry.",
+     "url": "https://en.wikipedia.org/wiki/Kyle_Sweetser",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

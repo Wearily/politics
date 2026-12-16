@@ -150,3 +150,16 @@ def test_a_quote_must_be_word_for_word_on_its_page():
     good = {"url": "https://example.test/plan", "quote": "cut red tape and build homes"}
     bad = {"url": "https://example.test/plan", "quote": "cut taxes and build homes"}
     assert missing_quotes([good, bad], pages) == [bad]
+
+
+def test_two_readings_keep_only_what_both_found():
+    from pipeline.stated import agreeing
+    first = [{"person_id": 1, "axis_id": "econ_labor", "position": 5, "confidence": "high", "quote": "a"},
+             {"person_id": 1, "axis_id": "guns_carry", "position": 1, "confidence": "high", "quote": "b"},
+             {"person_id": 1, "axis_id": "tech_ai", "position": 2, "confidence": "medium", "quote": "c"}]
+    second = [{"person_id": 1, "axis_id": "econ_labor", "position": 4, "confidence": "medium", "quote": "x"},
+              {"person_id": 1, "axis_id": "guns_carry", "position": 4, "confidence": "high", "quote": "y"},
+              {"person_id": 2, "axis_id": "tech_ai", "position": 2, "confidence": "high", "quote": "z"}]
+    kept = agreeing(first, second)
+    assert [(item["axis_id"], item["position"], item["confidence"], item["quote"]) for item in kept] == [
+        ("econ_labor", 4, "medium", "a")]

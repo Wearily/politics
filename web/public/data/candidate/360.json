@@ -273,6 +273,158 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_labor": {
+   "stated": [
+    0.5,
+    0.3
+   ]
+  },
+  "foreign_israel": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    1.0,
+    0.3
+   ]
+  },
+  "health_drug_prices": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "imm_enforcement": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  },
+  "rights_trans": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "During her 2026 Senate campaign, she also supported universal childcare and a federal minimum wage of at least $17 an hour.",
+     "url": "https://en.wikipedia.org/wiki/Peggy_Flanagan",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "said she would have supported reductions in U.S. military aid to Israel and Senate resolutions blocking weapons sales to Israel",
+     "url": "https://en.wikipedia.org/wiki/Peggy_Flanagan",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "Flanagan supports universal health care through Medicare for All.",
+     "url": "https://en.wikipedia.org/wiki/Peggy_Flanagan",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_drug_prices",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "She has also advocated for the expansion of existing Medicare to cover services such as dental, hearing, and vision, the regulation of insurance company practices regarding prior authorizations, and government negotiation of prescription drug prices.",
+     "url": "https://en.wikipedia.org/wiki/Peggy_Flanagan",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "She said she supports a \"complete and total overhaul\" of ICE",
+     "url": "https://en.wikipedia.org/wiki/Peggy_Flanagan",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "rights_trans",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Flanagan supports transgender rights and providing gender-affirming care to transgender youth.",
+     "url": "https://en.wikipedia.org/wiki/Peggy_Flanagan",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

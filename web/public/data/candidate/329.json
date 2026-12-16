@@ -212,6 +212,192 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_top_tax": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "edu_college": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "energy_emissions": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "gov_filibuster": {
+   "stated": [
+    0.5,
+    0.3
+   ]
+  },
+  "guns_purchase": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "health_medicaid": {
+   "stated": [
+    0.5,
+    0.461
+   ]
+  },
+  "rights_trans": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Upon announcing her Senate candidacy, Mills moved to the left on key policy issues, supporting a millionaire's tax (which she had previously opposed)",
+     "url": "https://en.wikipedia.org/wiki/Janet_Mills",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "edu_college",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Mills signed legislation making free community college tuition permanent for future high school graduates, after a pilot program.",
+     "url": "https://en.wikipedia.org/wiki/Janet_Mills",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "energy_emissions",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Mills told world leaders at the UN that she intends to make Maine carbon neutral by 2045.",
+     "url": "https://en.wikipedia.org/wiki/Janet_Mills",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "gov_filibuster",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Mills supports retaining the Senate filibuster, the 60-vote threshold for most legislation.",
+     "url": "https://en.wikipedia.org/wiki/Janet_Mills",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "guns_purchase",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Mills expressed opposition to banning high-capacity magazines and to strengthening background checks.",
+     "url": "https://en.wikipedia.org/wiki/Janet_Mills",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_medicaid",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Mills also dropped work requirements for Medicaid that LePage requested toward the end of his tenure and that had the Trump administration's approval.",
+     "url": "https://en.wikipedia.org/wiki/Janet_Mills",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "One of Mills's first acts as governor was to sign an executive order to carry out the expansion of Maine's Medicaid program as called for by a 2017 referendum, something LePage had refused to do.",
+     "url": "https://en.wikipedia.org/wiki/Janet_Mills",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.461,
+    "count": 2
+   }
+  },
+  {
+   "axis": "rights_trans",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Mills supports transgender athletes' participation in sports.",
+     "url": "https://en.wikipedia.org/wiki/Janet_Mills",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

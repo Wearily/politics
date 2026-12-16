@@ -233,6 +233,208 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_regulation": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "econ_top_tax": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "econ_trade": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "gov_executive": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    0.5,
+    0.3
+   ]
+  },
+  "imm_enforcement": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "safety_retirement": {
+   "stated": [
+    -0.5,
+    0.3
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "He supports mandatory country-of-origin labeling for beef and more aggressive enforcement of antitrust laws, arguing that monopolies in meatpacking, health care, technology, and fertilizer have driven up costs for Montana farmers.",
+     "url": "https://en.wikipedia.org/wiki/Seth_Bodnar",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "supports changes to the tax code to reduce what he considers disparities between wage earners and people with high incomes from investments",
+     "url": "https://en.wikipedia.org/wiki/Seth_Bodnar",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "econ_trade",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Bodnar has opposed tariffs he says are harming Montanans, and has said the United States needs to end its trade war with Canada.",
+     "url": "https://en.wikipedia.org/wiki/Seth_Bodnar",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "gov_executive",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "argued that Congress has surrendered its constitutional authority to check military action by presidents of either party",
+     "url": "https://en.wikipedia.org/wiki/Seth_Bodnar",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "He supports restoring Affordable Care Act subsidies, protecting Medicaid expansion, and access to a public insurance option alongside private market choices.",
+     "url": "https://en.wikipedia.org/wiki/Seth_Bodnar",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Bodnar has said violent criminals should be removed from the country",
+     "url": "https://en.wikipedia.org/wiki/Seth_Bodnar",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "has said decisions about abortion belong to women and their doctors",
+     "url": "https://en.wikipedia.org/wiki/Seth_Bodnar",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "safety_retirement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "He has proposed lifting the cap on income subject to Social Security payroll taxes",
+     "url": "https://en.wikipedia.org/wiki/Seth_Bodnar",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  }
+ ]
 }

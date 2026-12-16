@@ -206,6 +206,58 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "imm_status": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "imm_status",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Marshall and others joined an effort led by Texas Attorney General Ken Paxton promising legal action if the President Donald Trump administration did not terminate the Deferred Action for Childhood Arrivals (DACA) policy",
+     "url": "https://en.wikipedia.org/wiki/Steve_Marshall",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Marshall argued that people or groups who assist a woman in leaving the state for purposes of obtaining an abortion could be legally prosecuted.",
+     "url": "https://en.wikipedia.org/wiki/Steve_Marshall",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

@@ -285,6 +285,126 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "edu_choice": {
+   "stated": [
+    -0.5,
+    0.408
+   ]
+  },
+  "health_medicaid": {
+   "stated": [
+    0.5,
+    0.51
+   ]
+  },
+  "imm_enforcement": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "rights_trans": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "edu_choice",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "In 2023, Cooper declared a \"public school emergency\" after Republicans in the state legislature proposed expanding the school choice opportunity scholarship program.",
+     "url": "https://en.wikipedia.org/wiki/Roy_Cooper",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "In September 2024, Cooper vetoed a bill to expand school choice opportunity scholarships and to require county sheriffs in North Carolina to cooperate with ICE.",
+     "url": "https://en.wikipedia.org/wiki/Roy_Cooper",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.408,
+    "count": 2
+   }
+  },
+  {
+   "axis": "health_medicaid",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "After taking office, as of January 6, 2017, Cooper requested federal approval for Medicaid coverage expansion in North Carolina.",
+     "url": "https://en.wikipedia.org/wiki/Roy_Cooper",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "On March 27, 2023, Cooper signed into law landmark legislation expanding Medicaid after the Republican-controlled General Assembly passed the bill through both houses, despite almost a decade of GOP opposition.",
+     "url": "https://en.wikipedia.org/wiki/Roy_Cooper",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.51,
+    "count": 2
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "In September 2024, Cooper vetoed a bill to expand school choice opportunity scholarships and to require county sheriffs in North Carolina to cooperate with ICE.",
+     "url": "https://en.wikipedia.org/wiki/Roy_Cooper",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "rights_trans",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Cooper denounced the law as unconstitutional and refused to defend it in court in his capacity as attorney general.",
+     "url": "https://en.wikipedia.org/wiki/Roy_Cooper",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

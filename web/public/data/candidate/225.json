@@ -272,6 +272,158 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_labor": {
+   "stated": [
+    1.0,
+    0.3
+   ]
+  },
+  "gov_filibuster": {
+   "stated": [
+    -1.0,
+    0.3
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    1.0,
+    0.3
+   ]
+  },
+  "imm_enforcement": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  },
+  "imm_status": {
+   "stated": [
+    -1.0,
+    0.231
+   ]
+  },
+  "tech_ai": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "Stratton supports raising the federal minimum wage to $25 per hour.",
+     "url": "https://en.wikipedia.org/wiki/Juliana_Stratton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "gov_filibuster",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Stratton supports abolishing the filibuster.",
+     "url": "https://en.wikipedia.org/wiki/Juliana_Stratton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "Stratton supports Medicare for All",
+     "url": "https://en.wikipedia.org/wiki/Juliana_Stratton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "She supports abolishing Immigration and Customs Enforcement (ICE) and increasing oversight and accountability in immigration enforcement.",
+     "url": "https://en.wikipedia.org/wiki/Juliana_Stratton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_status",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Stratton has said she wants to create \"a better pathway to citizenship\" for undocumented immigrants, including DREAMers.",
+     "url": "https://en.wikipedia.org/wiki/Juliana_Stratton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "tech_ai",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Stratton supports regulating artificial intelligence (AI) to protect workers and prevent discrimination.",
+     "url": "https://en.wikipedia.org/wiki/Juliana_Stratton",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

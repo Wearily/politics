@@ -36,6 +36,32 @@ def missing_quotes(items: list[dict], pages: dict[str, str]) -> list[dict]:
             if squash(item["quote"]) not in squash(pages.get(item["url"], ""))]
 
 
+CONFIDENCE_ORDER = ["low", "medium", "high"]
+
+
+def agreeing(first: list[dict], second: list[dict]) -> list[dict]:
+    """Two independent readings of the same pages -> the items to keep.
+
+    An item is kept when both readers placed the same person on the same
+    scale no more than one step apart. Where they differ by a step the more
+    moderate position is used, and the lower of the two confidences always.
+    Quotes come from the first reader."""
+    other: dict[tuple[int, str], list[dict]] = defaultdict(list)
+    for item in second:
+        other[(item["person_id"], item["axis_id"])].append(item)
+    kept = []
+    for item in first:
+        matches = [m for m in other.get((item["person_id"], item["axis_id"]), [])
+                   if abs(m["position"] - item["position"]) <= 1]
+        if not matches:
+            continue
+        match = min(matches, key=lambda m: abs(m["position"] - item["position"]))
+        position = min(item["position"], match["position"], key=lambda value: abs(value - 3))
+        confidence = min(item["confidence"], match["confidence"], key=CONFIDENCE_ORDER.index)
+        kept.append({**item, "position": position, "confidence": confidence})
+    return kept
+
+
 def run(conn: psycopg.Connection, path: Path, pages: dict[str, str],
         today: date | None = None) -> dict:
     today = today or date.today()

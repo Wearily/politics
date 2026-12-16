@@ -288,6 +288,158 @@
   }
  ],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_regulation": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "energy_clean": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "energy_emissions": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  },
+  "guns_weapons": {
+   "stated": [
+    -0.5,
+    0.3
+   ]
+  },
+  "imm_status": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "tech_privacy": {
+   "stated": [
+    0.0,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Sununu called for a tougher federal regulator for government-sponsored enterprises Fannie Mae and Freddie Mac",
+     "url": "https://en.wikipedia.org/wiki/John_E._Sununu",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "energy_clean",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "He also supported the bipartisan Clean Energy Stimulus Act of 2008 that provides tax incentives for the development of clean and renewable energy sources.",
+     "url": "https://en.wikipedia.org/wiki/John_E._Sununu",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "energy_emissions",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "Sununu opposed the Climate Stewardship Act of 2003, which would have also created a cap-and-trade program.",
+     "url": "https://en.wikipedia.org/wiki/John_E._Sununu",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "guns_weapons",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "Sununu strongly supported greater access to firearms, voting against the proposed renewal of the 1994 Federal Assault Weapons Ban in 2004.",
+     "url": "https://en.wikipedia.org/wiki/John_E._Sununu",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_status",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "He strongly opposed amnesty for illegal immigrants, voting against the McCain-Kennedy immigration bill in July 2007.",
+     "url": "https://en.wikipedia.org/wiki/John_E._Sununu",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "tech_privacy",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.0,
+     "date": "2026-12-16",
+     "quote": "He also became well known as one of the five Republican senators who joined Democrats in a filibuster of the USA PATRIOT Act renewal conference report, concerned about possible negative impacts the bill had on civil liberties.",
+     "url": "https://en.wikipedia.org/wiki/John_E._Sununu",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

@@ -122,3 +122,21 @@ education, health), most-voted-on by 2026 candidates first.
 - 176 focused, 2 packages, 2 not policy.
 - The two readings agreed on 145 labels and disagreed on 6, none opposite.
 - Positions went from 1,110 to 1,552. Issues with nobody placed fell from 16 to 6.
+
+## Reported positions for candidates without a record
+
+Candidates who have never served in Congress have no votes to read, and most
+campaign sites are not yet reachable from the build. For 35 of them with a
+Wikipedia article, two independent readers were each shown only the article
+and asked for sentences that report the person's own position.
+
+- Reader one found 147 items, reader two 143. Every quote was checked by
+  machine against the saved article; none failed.
+- 142 items were kept: those where both readers placed the person on the same
+  scale within one step. Where they differed by a step the more moderate
+  position is used.
+- 26 candidates gained 122 positions between them. These show on the site as
+  "Reported position", marked as not the candidate's own words, and count for
+  less than a quote from the candidate.
+
+Items are in `reported_wikipedia.json`; the article text is in `pages/`.

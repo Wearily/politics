@@ -88,6 +88,160 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_top_tax": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "guns_purchase": {
+   "stated": [
+    -0.5,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    0.5,
+    0.51
+   ]
+  },
+  "justice_policing": {
+   "stated": [
+    0.5,
+    0.408
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.408
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "McGrath opposed the Tax Cuts and Jobs Act of 2017.",
+     "url": "https://en.wikipedia.org/wiki/Amy_McGrath",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "guns_purchase",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-16",
+     "quote": "She favors stronger background checks on firearm sales",
+     "url": "https://en.wikipedia.org/wiki/Amy_McGrath",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "McGrath opposes Medicare for All, saying that she prefers to improve on the ACA and that she opposes the abolition of private health insurance.",
+     "url": "https://en.wikipedia.org/wiki/Amy_McGrath",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "She supports a public option for health care, similar to the insurance plan offered to military veterans, and supports allowing people over 55 to opt-in to Medicare.",
+     "url": "https://en.wikipedia.org/wiki/Amy_McGrath",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.51,
+    "count": 2
+   }
+  },
+  {
+   "axis": "justice_policing",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "McGrath stated support of widespread policing reforms, including federal funding for body cameras, requiring independent investigations into officer-involved shootings, and creating a national database of police officers who are fired for misconduct",
+     "url": "https://en.wikipedia.org/wiki/Amy_McGrath",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "She supports national standards including banning chokeholds, banning no-knock search warrants in federal drug cases and supporting independent investigations when warranted.",
+     "url": "https://en.wikipedia.org/wiki/Amy_McGrath",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.408,
+    "count": 2
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "In 2019 she favored the status quo concerning abortion restrictions",
+     "url": "https://en.wikipedia.org/wiki/Amy_McGrath",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "McGrath opposes late-term abortions.",
+     "url": "https://en.wikipedia.org/wiki/Amy_McGrath",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.408,
+    "count": 2
+   }
+  }
+ ]
 }

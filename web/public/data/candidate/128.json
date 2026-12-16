@@ -156,6 +156,142 @@
  },
  "offices": [],
  "record": null,
- "positions": {},
- "stands": []
+ "positions": {
+  "econ_labor": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    1.0,
+    0.3
+   ]
+  },
+  "imm_enforcement": {
+   "stated": [
+    -1.0,
+    0.461
+   ]
+  },
+  "justice_death": {
+   "stated": [
+    -1.0,
+    0.3
+   ]
+  },
+  "repro_legality": {
+   "stated": [
+    0.5,
+    0.231
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "Gonzales supports Medicare for All, universal child care, a higher federal minimum wage",
+     "url": "https://en.wikipedia.org/wiki/Julie_Gonzales",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-16",
+     "quote": "Gonzales supports Medicare for All",
+     "url": "https://en.wikipedia.org/wiki/Julie_Gonzales",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "In 2025, Gonzales sponsored SB 25-276, a proposal to further limit Colorado state and local cooperation with federal immigration enforcement and to bar immigration operations in schools, hospitals, houses of worship, and child-care centers.",
+     "url": "https://en.wikipedia.org/wiki/Julie_Gonzales",
+     "reported": true
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "Gonzales supports Medicare for All, universal child care, a higher federal minimum wage, a ban on congressional stock trading, Abolish ICE",
+     "url": "https://en.wikipedia.org/wiki/Julie_Gonzales",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.461,
+    "count": 2
+   }
+  },
+  {
+   "axis": "justice_death",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-16",
+     "quote": "In 2020, she sponsored SB 20\u2013100, the bill which repealed Colorado's death penalty.",
+     "url": "https://en.wikipedia.org/wiki/Julie_Gonzales",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.3,
+    "count": 1
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-16",
+     "quote": "In 2022, after the repeal of Roe v. Wade, she sponsored legislation to codify abortion access in Colorado statute.",
+     "url": "https://en.wikipedia.org/wiki/Julie_Gonzales",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }
