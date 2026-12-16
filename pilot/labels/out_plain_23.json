@@ -1,0 +1,87 @@
+[
+ {"bill_id": 7236, "kind": "focused", "provisions": [
+  {"summary": "Directs the President to remove U.S. Armed Forces from hostilities against Iran unless Congress declares war or authorizes the use of military force, with an exception for defense against imminent attack.", "role": "main_purpose", "axes": [
+   {"axis_id": "gov_executive", "position": 4, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 9305, "kind": "focused", "provisions": [
+  {"summary": "Terminates the national emergency declared on April 2, 2025, which imposed a 10% tariff on most imports and additional duties on specified trading partners.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_trade", "position": 2, "confidence": "medium"},
+   {"axis_id": "gov_executive", "position": 4, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 6133, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Consumer Financial Protection Bureau rule requiring financial institutions to collect and report credit application data for small businesses.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 4, "confidence": "high"}
+  ]}
+ ]},
+ {"bill_id": 6996, "kind": "focused", "provisions": [
+  {"summary": "Sets policies and authorities for FY2026 for Department of Defense programs, military construction and Department of Energy national security programs, including procurement, personnel strength, health care and compensation.", "role": "main_purpose", "axes": []},
+  {"summary": "Sets policy for the State Department, the Coast Guard, maritime matters and the Intelligence Community, including on artificial intelligence and biotechnology.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 5660, "kind": "focused", "provisions": [
+  {"summary": "Imposes limits on asylum eligibility, including barring applications from people who travelled through a third country and allowing removal to third countries without an agreement, and prohibits processing entry of non-U.S. nationals arriving between ports of entry.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_asylum", "position": 2, "confidence": "high"}
+  ]},
+  {"summary": "Requires DHS to resume border wall construction along at least 900 miles of the U.S.-Mexico border, waive legal requirements for it, and maintain at least 22,000 Border Patrol agents with added technology and air and marine operations.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_asylum", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Requires employers to use an electronic system to verify the employment eligibility of new employees.", "role": "major_part", "axes": [
+   {"axis_id": "imm_enforcement", "position": 4, "confidence": "medium"}
+  ]},
+  {"summary": "Prohibits DHS funds for nongovernmental organizations that provide services such as lodging or legal services to inadmissible non-U.S. nationals, and denies authorization for alternatives-to-detention pilot funding.", "role": "major_part", "axes": []},
+  {"summary": "Prohibits DHS from issuing a COVID-19 vaccine mandate or taking adverse action against employees who refuse the vaccine.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 9251, "kind": "focused", "provisions": [
+  {"summary": "Terminates the national emergency relating to energy declared on January 20, 2025, which directed agencies to use emergency authorities to approve domestic energy development and expedite energy infrastructure and permitting.", "role": "main_purpose", "axes": [
+   {"axis_id": "gov_executive", "position": 4, "confidence": "medium"},
+   {"axis_id": "energy_fossil", "position": 3, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 6204, "kind": "focused", "provisions": [
+  {"summary": "Prohibits federal health care programs and federally funded state health programs from using prices based on quality-adjusted life years to determine thresholds for coverage, reimbursements or incentive programs.", "role": "main_purpose", "axes": []},
+  {"summary": "Reduces funding for the Prevention and Public Health Fund for FY2024-FY2029.", "role": "major_part", "axes": [
+   {"axis_id": "econ_spending", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 6233, "kind": "focused", "provisions": [
+  {"summary": "Reduces securities regulations for certain companies, including extending and widening emerging growth company status, easing well-known seasoned issuer eligibility and raising registration exemptions such as Regulation A+ and small offerings.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 4, "confidence": "high"}
+  ]},
+  {"summary": "Loosens rules for private-placement brokers, private fund advisers, venture capital funds and crowdfunding portals, allowing more investors to invest in specified ventures.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 4, "confidence": "high"}
+  ]}
+ ]},
+ {"bill_id": 9107, "kind": "package", "provisions": [
+  {"summary": "Provides FY2024 emergency supplemental appropriations for Israel, including missile defense procurement and Foreign Military Financing, and expands authority to transfer defense articles to Israel and waives stockpile limits.", "role": "major_part", "axes": [
+   {"axis_id": "foreign_israel", "position": 5, "confidence": "medium"}
+  ]},
+  {"summary": "Provides FY2024 emergency supplemental appropriations to respond to the conflict in Ukraine, including the Ukraine Security Assistance Initiative and replacing defense articles provided to Ukraine.", "role": "major_part", "axes": [
+   {"axis_id": "foreign_ukraine", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Provides supplemental appropriations for assistance to U.S. allies in the Indo-Pacific region.", "role": "major_part", "axes": [
+   {"axis_id": "foreign_engagement", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Prohibits funds from being used for payments to the U.N. Relief and Works Agency.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 5883, "kind": "focused", "provisions": [
+  {"summary": "Provides FY2024 appropriations to the Department of Defense for military personnel, operation and maintenance, procurement, research and development, and related programs and agencies.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 9483, "kind": "focused", "provisions": [
+  {"summary": "Terminates the national emergency declared on July 30, 2025, which imposed an additional 40% tariff on certain imports from Brazil.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_trade", "position": 2, "confidence": "medium"},
+   {"axis_id": "gov_executive", "position": 4, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 4528, "kind": "focused", "provisions": [
+  {"summary": "Allows the first person appointed Secretary of Defense after January 20, 2021, to be someone at least four years, rather than seven, after relief from active duty as a regular commissioned officer.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 9523, "kind": "focused", "provisions": [
+  {"summary": "Requires colleges that participate in federal student aid to give students information on rights, accommodations and resources for pregnant students to carry a baby to term, and on how to file a related discrimination complaint.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 8886, "kind": "focused", "provisions": [
+  {"summary": "Provides additional emergency funding for Small Business Administration grants to restaurants and other businesses impacted by the COVID-19 pandemic, such as gyms, minor league teams, live event businesses and transportation service providers.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_spending", "position": 4, "confidence": "high"}
+  ]}
+ ]}
+]

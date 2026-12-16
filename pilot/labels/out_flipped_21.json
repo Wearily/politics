@@ -1,0 +1,70 @@
+[
+ {"bill_id": 4989, "kind": "focused", "provisions": [
+  {"summary": "Expands eligibility for VA medical care to veterans exposed to toxic substances during military service and extends the eligibility period for post-9/11 combat veterans.", "role": "main_purpose", "axes": [{"axis_id": "econ_spending", "position": 2, "confidence": "medium"}]},
+  {"summary": "Establishes and expands presumptions of service-connection for diseases linked to burn pits, radiation and herbicide exposure, and sets a process for creating such presumptions.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires the VA to carry out research, studies and data analysis on the health effects of toxic exposure during military service.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 8830, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Department of Labor emergency temporary standard requiring employers with 100 or more employees to have onsite employees vaccinated against COVID-19 or tested weekly.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 9441, "kind": "package", "provisions": [
+  {"summary": "Provides continuing FY2026 appropriations for federal agencies through October 31, 2025, mostly at FY2025 levels, and extends various expiring programs.", "role": "main_purpose", "axes": []},
+  {"summary": "Permanently extends the expanded premium tax credit for health insurance purchased through an exchange.", "role": "major_part", "axes": [{"axis_id": "health_coverage", "position": 2, "confidence": "high"}]},
+  {"summary": "Repeals health care provisions of the One Big Beautiful Bill Act, including provisions that reduced Medicaid funding.", "role": "major_part", "axes": [{"axis_id": "health_medicaid", "position": 3, "confidence": "medium"}]},
+  {"summary": "Limits the authority of the Office of Management and Budget to withhold appropriations and extends the availability of funds it is withholding.", "role": "major_part", "axes": [{"axis_id": "gov_executive", "position": 2, "confidence": "medium"}]},
+  {"summary": "Provides additional funding for the Corporation for Public Broadcasting and for security for federal officials.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 9636, "kind": "focused", "provisions": [
+  {"summary": "Sets policies and authorities for FY2027 for Department of Defense programs, personnel strength, procurement, military construction and Department of Energy national security programs.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires DOD to review access to critical defense materials and authorizes its Office of Strategic Capital to make equity investments in batteries and critical minerals, materials and chemicals.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6402, "kind": "focused", "provisions": [
+  {"summary": "Provides FY2025 appropriations for military construction, the Department of Veterans Affairs and related agencies.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 4946, "kind": "focused", "provisions": [
+  {"summary": "Expands voter registration (automatic and same-day registration) and voting access (vote-by-mail and early voting), limits removing voters from rolls, and makes Election Day a federal holiday.", "role": "main_purpose", "axes": [{"axis_id": "gov_voting", "position": 5, "confidence": "high"}]},
+  {"summary": "Establishes new criteria for which states and political subdivisions must obtain federal preclearance before changing voting practices.", "role": "main_purpose", "axes": [{"axis_id": "gov_voting", "position": 5, "confidence": "medium"}]},
+  {"summary": "Expands the prohibition on campaign spending by foreign nationals and establishes an alternative campaign funding system for certain federal offices.", "role": "major_part", "axes": [{"axis_id": "gov_money", "position": 2, "confidence": "medium"}]},
+  {"summary": "Sets criteria for congressional redistricting and generally prohibits mid-decade redistricting.", "role": "major_part", "axes": []},
+  {"summary": "Sets election security provisions, including required post-election audits, and creates federal criminal offenses for interfering with voter registration.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 8653, "kind": "not_policy", "provisions": [
+  {"summary": "Establishes procedures for conducting the Senate impeachment trial of former President Donald Trump.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 7180, "kind": "focused", "provisions": [
+  {"summary": "Establishes the congressional budget for FY2026 and sets recommended budgetary levels for FY2027-FY2035.", "role": "main_purpose", "axes": []},
+  {"summary": "Gives reconciliation instructions to the homeland security and judiciary committees for legislation increasing the deficit by up to $70 billion, with a reserve fund for legislation supporting the President's immigration enforcement and border security changes.", "role": "main_purpose", "axes": [{"axis_id": "imm_enforcement", "position": 2, "confidence": "low"}]}
+ ]},
+ {"bill_id": 6195, "kind": "focused", "provisions": [
+  {"summary": "Increases the refundable portion of the child tax credit for 2023-2025, calculating it per child and raising the maximum refundable amount, and lets taxpayers use prior-year income for the earned income calculation.", "role": "main_purpose", "axes": [{"axis_id": "safety_family", "position": 4, "confidence": "medium"}]},
+  {"summary": "Restores immediate expensing of domestic research costs, extends 100% bonus depreciation and a looser business interest deduction limit, and raises expensing limits for business assets.", "role": "main_purpose", "axes": [{"axis_id": "econ_top_tax", "position": 2, "confidence": "medium"}]},
+  {"summary": "Sets special rules to relieve double taxation of certain residents of Taiwan and authorizes the President to negotiate a U.S.-Taiwan tax agreement.", "role": "major_part", "axes": []},
+  {"summary": "Increases the low-income housing tax credit ceiling for 2023-2025 and lowers the bond-financing threshold for projects.", "role": "major_part", "axes": [{"axis_id": "safety_housing", "position": 2, "confidence": "medium"}]},
+  {"summary": "Excludes from gross income compensation for losses from certain wildfires and the East Palestine train derailment.", "role": "rider", "axes": []},
+  {"summary": "Raises the independent contractor income reporting threshold from $600 to $1,000 and increases penalties related to the COVID-era employee retention tax credit.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 5556, "kind": "focused", "provisions": [
+  {"summary": "Terminates the national emergency concerning COVID-19 declared by the President on March 13, 2020.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 5695, "kind": "focused", "provisions": [
+  {"summary": "Increases the federal debt limit.", "role": "main_purpose", "axes": []},
+  {"summary": "Establishes new discretionary spending limits for FY2024 and FY2025, enforced by sequestration, that are estimated to reduce spending below baseline projections.", "role": "main_purpose", "axes": [{"axis_id": "econ_spending", "position": 4, "confidence": "high"}]},
+  {"summary": "Rescinds unobligated funds provided by several laws, including funds provided to address COVID-19.", "role": "major_part", "axes": [{"axis_id": "econ_spending", "position": 4, "confidence": "high"}]},
+  {"summary": "Expands work requirements for federal programs.", "role": "major_part", "axes": [{"axis_id": "safety_work", "position": 2, "confidence": "medium"}]},
+  {"summary": "Sets budget enforcement procedures in the House and Senate in place of a budget resolution.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6665, "kind": "focused", "provisions": [
+  {"summary": "Authorizes FY2025 appropriations and sets policy for Department of Defense procurement, research, operation and maintenance, military construction and related national security programs.", "role": "main_purpose", "axes": []},
+  {"summary": "Prohibits the use of FY2025 DOD funds to finalize or implement a proposed federal acquisition rule on minimizing the risk of climate change in federal acquisitions.", "role": "rider", "axes": [{"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}]},
+  {"summary": "Bars FY2025 DOD funds for grants or contracts to universities for fundamental research conducted in collaboration with academic institutions from China, Russia or certain other countries, subject to waiver.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 7349, "kind": "focused", "provisions": [
+  {"summary": "Requires state utility regulators and nonregulated utilities to consider a standard making large-load customers such as data centers pay the full incremental cost of the electric generation, transmission or distribution upgrades needed to serve them.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 4, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 6333, "kind": "focused", "provisions": [
+  {"summary": "Directs the Department of the Interior to reissue the 2020 rule removing the gray wolf in the lower 48 states from the endangered and threatened species list, and bars judicial review of the reissuance.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 5480, "kind": "focused", "provisions": [
+  {"summary": "Requires health care practitioners to give a child born alive after an abortion or attempted abortion the same degree of care as any other child born at that gestational age and to ensure immediate hospital admission, with criminal penalties and reporting duties.", "role": "main_purpose", "axes": []}
+ ]}
+]

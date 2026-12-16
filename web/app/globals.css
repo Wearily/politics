@@ -269,3 +269,13 @@ a.wordmark { display: inline-block; padding: 0.35rem 0; color: inherit; }
 .beliefmap text.youlabel { fill: var(--accent); font-size: 12px; }
 .beliefmap .nearest { margin: 0.5rem 0 0.75rem 1.25rem; padding: 0; }
 .beliefmap .nearest li { margin: 0.3rem 0; }
+
+/* Candidate page: where they stand */
+.standkey { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.5rem; }
+.standkey .dot { width: 0.7rem; height: 0.7rem; border-radius: 50%; border: 2px solid var(--ink); background: var(--ink); }
+.standkey .dot.hollow { background: var(--paper); margin-left: 0.8rem; }
+.axis h3 .tag { margin-left: 0.5rem; }
+.basis { margin-top: 0.5rem; font-size: 0.85rem; }
+.basis summary { cursor: pointer; color: var(--soft); }
+.basis ul { list-style: none; margin-top: 0.4rem; display: grid; gap: 0.5rem; }
+.basis li { padding-left: 0.75rem; border-left: 2px solid var(--line); }

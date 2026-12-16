@@ -298,5 +298,102 @@
     0.231
    ]
   }
- }
+ },
+ "stands": [
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-15",
+     "quote": "He supports creating a government-run health insurance system that gives all Americans health insurance.",
+     "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-15",
+     "quote": "He particularly opposes U.S. military aid to Israel",
+     "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "imm_enforcement",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -1.0,
+     "date": "2026-12-15",
+     "quote": "El-Sayed supports abolishing Immigration and Customs Enforcement (ICE)",
+     "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -1.0,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-15",
+     "quote": "He has expressed support for the Protecting the Right to Organize Act",
+     "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "tech_ai",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-15",
+     "quote": "El-Sayed released a plan calling for more regulation of artificial intelligence",
+     "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

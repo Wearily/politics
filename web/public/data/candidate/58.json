@@ -1414,5 +1414,288 @@
    }
   ]
  },
- "positions": {}
+ "positions": {
+  "econ_regulation": {
+   "record": [
+    0.488,
+    0.683
+   ]
+  },
+  "econ_spending": {
+   "record": [
+    0.02,
+    0.535
+   ]
+  },
+  "gov_voting": {
+   "record": [
+    0.45,
+    0.254
+   ]
+  },
+  "gov_money": {
+   "record": [
+    -0.25,
+    0.238
+   ]
+  },
+  "foreign_ukraine": {
+   "record": [
+    -0.907,
+    0.359
+   ]
+  }
+ },
+ "stands": [
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-08-04",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Council on Environmental Quality relating to \"National Environmental Policy Act Implementing Regulations Revisions\".",
+     "bill": "S.J.Res. 55",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00283.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.5,
+     "date": "2022-07-13",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Council on Environmental Quality relating to \"National Environmental Policy Act Implementing Regulations Revisions\".",
+     "bill": "S.J.Res. 55",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-03-02",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Centers for Medicare & Medicaid Services relating to \"Medicare and Medicaid Programs; Omnibus COVID-19 Health Care Staff Vaccination\".",
+     "bill": "S.J.Res. 32",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00067.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2021-12-08",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Labor relating to \"COVID-19 Vaccination and Testing; Emergency Temporary Standard\".",
+     "bill": "S.J.Res. 29",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00489.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.488,
+    "confidence": 0.683,
+    "count": 6
+   }
+  },
+  {
+   "axis": "econ_spending",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-07-27",
+     "title": "Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022",
+     "bill": "S. 3373",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00272.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-06-23",
+     "title": "Bipartisan Safer Communities Act",
+     "bill": "S. 2938",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00240.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-06-16",
+     "title": "Honoring our PACT Act of 2022",
+     "bill": "H.R. 3967",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00230.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-06-15",
+     "title": "Honoring our PACT Act of 2022",
+     "bill": "H.R. 3967",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00227.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.02,
+    "confidence": 0.535,
+    "count": 8
+   }
+  },
+  {
+   "axis": "gov_voting",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-01-19",
+     "title": "Freedom to Vote: John R. Lewis Act",
+     "bill": "H.R. 5746",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00009.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2021-11-03",
+     "title": "John R. Lewis Voting Rights Advancement Act of 2021",
+     "bill": "S. 4",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00459.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2021-10-20",
+     "title": "Freedom to Vote Act",
+     "bill": "S. 2747",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00420.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2021-06-22",
+     "title": "For the People Act of 2021",
+     "bill": "S. 2093",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00246.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.45,
+    "confidence": 0.254,
+    "count": 4
+   }
+  },
+  {
+   "axis": "gov_money",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-09-22",
+     "title": "DISCLOSE Act of 2022",
+     "bill": "S. 4822",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00346.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2022-01-19",
+     "title": "Freedom to Vote: John R. Lewis Act",
+     "bill": "H.R. 5746",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00009.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2021-10-20",
+     "title": "Freedom to Vote Act",
+     "bill": "S. 2747",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00420.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2021-06-22",
+     "title": "For the People Act of 2021",
+     "bill": "S. 2093",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00246.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.25,
+    "confidence": 0.238,
+    "count": 4
+   }
+  },
+  {
+   "axis": "foreign_ukraine",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2022-12-15",
+     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+     "bill": "H.R. 7776",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00394.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2022-05-19",
+     "title": "Additional Ukraine Supplemental Appropriations Act, 2022",
+     "bill": "H.R. 7691",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00191.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2022-05-19",
+     "title": "Additional Ukraine Supplemental Appropriations Act, 2022",
+     "bill": "H.R. 7691",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00190.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2022-05-16",
+     "title": "Additional Ukraine Supplemental Appropriations Act, 2022",
+     "bill": "H.R. 7691",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00177.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.907,
+    "confidence": 0.359,
+    "count": 4
+   }
+  }
+ ]
 }

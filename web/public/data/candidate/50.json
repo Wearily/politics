@@ -1517,20 +1517,26 @@
   ]
  },
  "positions": {
+  "econ_regulation": {
+   "stated": [
+    -0.231,
+    0.727
+   ],
+   "record": [
+    0.517,
+    0.909
+   ]
+  },
+  "safety_housing": {
+   "stated": [
+    -0.5,
+    0.503
+   ]
+  },
   "tech_privacy": {
    "record": [
     -0.185,
     0.281
-   ]
-  },
-  "econ_regulation": {
-   "record": [
-    0.517,
-    0.909
-   ],
-   "stated": [
-    -0.231,
-    0.727
    ]
   },
   "energy_fossil": {
@@ -1556,12 +1562,368 @@
     0.5,
     0.281
    ]
-  },
-  "safety_housing": {
-   "stated": [
-    -0.5,
-    0.503
-   ]
   }
- }
+ },
+ "stands": [
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-11-20",
+     "title": "Promoting New Manufacturing Act",
+     "bill": "H.R. 4795",
+     "url": "https://clerk.house.gov/Votes/2014531",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-11-19",
+     "title": "Secret Science Reform Act of 2014",
+     "bill": "H.R. 4012",
+     "url": "https://clerk.house.gov/Votes/2014528",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-09-16",
+     "title": "To clarify the application of certain leverage and risk-based requirements under the Dodd-Frank Wall Street Reform and Consumer Protection Act, to improve upon the definitions provided for points and fees in connection with a mortgage transaction, and for other purposes.",
+     "bill": "H.R. 5461",
+     "url": "https://clerk.house.gov/Votes/2014502",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-09-16",
+     "title": "Promoting Job Creation and Reducing Small Business Burdens Act",
+     "bill": "H.R. 5405",
+     "url": "https://clerk.house.gov/Votes/2014501",
+     "vote": "yea"
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-15",
+     "quote": "Breaks down barriers to homeownership by rolling back overregulation that drove housing costs up with no real benefit",
+     "url": "https://rogersforsenate.com/housingplan",
+     "reported": false
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-15",
+     "quote": "If hospitals and insurance companies don\u2019t publicly post real prices so patients know what they\u2019re paying before they receive care - the executives should be held accountable. Fines should be imposed.",
+     "url": "https://rogersforsenate.com/healthplan",
+     "reported": false
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-15",
+     "quote": "Force insurance companies to publicly report denial rates, approval times, and appeal outcomes. Companies with excessive denials or delays should face penalties.",
+     "url": "https://rogersforsenate.com/healthplan",
+     "reported": false
+    }
+   ],
+   "stated": {
+    "value": -0.231,
+    "confidence": 0.727,
+    "count": 3
+   },
+   "record": {
+    "value": 0.517,
+    "confidence": 0.909,
+    "count": 31
+   }
+  },
+  {
+   "axis": "safety_housing",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-15",
+     "quote": "Incentivizes new home construction with residential housing zones where 100% of new construction is tax free",
+     "url": "https://rogersforsenate.com/housingplan",
+     "reported": false
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-15",
+     "quote": "Partners with states to cut red tape, reduce government interference, and expand access to homeownership for young families",
+     "url": "https://rogersforsenate.com/housingplan",
+     "reported": false
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.503,
+    "count": 2
+   }
+  },
+  {
+   "axis": "tech_privacy",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-12-10",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014558",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-05-30",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014271",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-05-22",
+     "title": "USA FREEDOM Act",
+     "bill": "H.R. 3361",
+     "url": "https://clerk.house.gov/Votes/2014230",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "sponsorship",
+     "value": 0.0,
+     "date": "2014-05-20",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": -0.185,
+    "confidence": 0.281,
+    "count": 6
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-11-14",
+     "title": "To approve the Keystone XL Pipeline.",
+     "bill": "H.R. 5682",
+     "url": "https://clerk.house.gov/Votes/2014519",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-09-18",
+     "title": "American Energy Solutions for Lower Costs and More American Jobs Act",
+     "bill": "H.R. 2",
+     "url": "https://clerk.house.gov/Votes/2014515",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2014-06-26",
+     "title": "Lowering Gasoline Prices to Fuel an America That Works Act of 2014",
+     "bill": "H.R. 4899",
+     "url": "https://clerk.house.gov/Votes/2014368",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-06-25",
+     "title": "Domestic Prosperity and Global Freedom Act",
+     "bill": "H.R. 6",
+     "url": "https://clerk.house.gov/Votes/2014359",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.579,
+    "confidence": 0.74,
+    "count": 13
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-09-11",
+     "title": "Employee Health Care Protection Act of 2013",
+     "bill": "H.R. 3522",
+     "url": "https://clerk.house.gov/Votes/2014495",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-04-29",
+     "title": "Expatriate Health Coverage Clarification Act of 2014",
+     "bill": "H.R. 4414",
+     "url": "https://clerk.house.gov/Votes/2014182",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-04-09",
+     "title": "Expatriate Health Coverage Clarification Act of 2014",
+     "bill": "H.R. 4414",
+     "url": "https://clerk.house.gov/Votes/2014174",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-04-03",
+     "title": "Save American Workers Act of 2014",
+     "bill": "H.R. 2575",
+     "url": "https://clerk.house.gov/Votes/2014156",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.562,
+    "confidence": 0.668,
+    "count": 12
+   }
+  },
+  {
+   "axis": "gov_executive",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-03-26",
+     "title": "Ensuring Public Involvement in the Creation of National Monuments Act",
+     "bill": "H.R. 1459",
+     "url": "https://clerk.house.gov/Votes/2014147",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-03-13",
+     "title": "Faithful Execution of the Law Act of 2014",
+     "bill": "H.R. 3973",
+     "url": "https://clerk.house.gov/Votes/2014129",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-03-12",
+     "title": "ENFORCE the Law Act of 2014",
+     "bill": "H.R. 4138",
+     "url": "https://clerk.house.gov/Votes/2014124",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2013-08-02",
+     "title": "Regulations From the Executive in Need of Scrutiny Act of 2013",
+     "bill": "H.R. 367",
+     "url": "https://clerk.house.gov/Votes/2013445",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.306,
+    "count": 5
+   }
+  },
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-07-11",
+     "title": "To amend the Internal Revenue Code of 1986 to modify and make permanent bonus depreciation.",
+     "bill": "H.R. 4718",
+     "url": "https://clerk.house.gov/Votes/2014404",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-06-12",
+     "title": "America's Small Business Tax Relief Act of 2014",
+     "bill": "H.R. 4457",
+     "url": "https://clerk.house.gov/Votes/2014309",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-06-12",
+     "title": "S Corporation Permanent Tax Relief Act of 2014",
+     "bill": "H.R. 4453",
+     "url": "https://clerk.house.gov/Votes/2014311",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-05-09",
+     "title": "American Research and Competitiveness Act of 2014",
+     "bill": "H.R. 4438",
+     "url": "https://clerk.house.gov/Votes/2014211",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.281,
+    "count": 4
+   }
+  }
+ ]
 }

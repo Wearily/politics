@@ -53,6 +53,51 @@ def positions(conn: psycopg.Connection, person_id: int) -> dict:
     return found
 
 
+EVIDENCE_SHOWN = 4
+
+
+def stands(conn: psycopg.Connection, person_id: int) -> list[dict]:
+    """Per issue: where the candidate stands by record and by their own words,
+    with the newest few votes, bills and quotes each one rests on."""
+    found: dict[str, dict] = {}
+    for axis_id, kind, value, confidence, count in conn.execute(
+            "select axis_id, kind, value, confidence, evidence_count from position where person_id = %s",
+            (person_id,)):
+        found.setdefault(axis_id, {"axis": axis_id, "evidence": []})[kind] = {
+            "value": round(float(value), 3), "confidence": round(float(confidence), 3), "count": count}
+    rows = conn.execute(
+        """
+        select * from (
+          select e.axis_id, e.kind, e.source_type, e.value, e.dated,
+                 coalesce(b.title, vb.title, rc.description) as title,
+                 coalesce(b.number, vb.number) as number,
+                 coalesce(rc.source_url, b.source_url) as url,
+                 vc.vote, e.quote, d.url as page, d.kind as page_kind,
+                 row_number() over (partition by e.axis_id, e.kind
+                                    order by e.dated desc nulls last, e.id desc) as place
+          from evidence e
+          left join roll_call rc on rc.id = e.roll_call_id
+          left join bill vb on vb.id = rc.bill_id
+          left join vote_cast vc on vc.roll_call_id = rc.id and vc.person_id = e.person_id
+          left join bill b on b.id = e.bill_id
+          left join passage p on p.id = e.passage_id
+          left join source_document d on d.id = p.document_id
+          where e.person_id = %s and e.scored) ranked
+        where place <= %s order by axis_id, kind, place
+        """, (person_id, EVIDENCE_SHOWN)).fetchall()
+    for axis_id, kind, source, value, dated, title, number, url, vote, quote, page, page_kind, _ in rows:
+        if axis_id not in found or kind not in found[axis_id]:
+            continue
+        item = {"kind": kind, "type": source, "value": round(float(value), 2),
+                "date": dated.isoformat() if dated else None}
+        if source == "passage":
+            item |= {"quote": quote, "url": page, "reported": page_kind == "other"}
+        else:
+            item |= {"title": title, "bill": bill_label(number) if number else None, "url": url, "vote": vote}
+        found[axis_id]["evidence"].append(item)
+    return list(found.values())
+
+
 def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     (race_id, state, special, name, primary_type, primary_method, general_method,
      primary_runoff, general_runoff, verified) = race
@@ -282,7 +327,7 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today, ra
             "money": money_detail(conn, race_id, person_id),
             "race": {"id": race["id"], "state": race["state"], "special": race["special"]},
             "offices": offices, "record": record,
-            "positions": person["positions"]}
+            "positions": person["positions"], "stands": stands(conn, person_id)}
 
 
 MAP_MIN_POSITIONS = 4

@@ -20,6 +20,7 @@ export type Candidate = {
   votes_on_record: number;
 };
 export type Race = {
+  positions_trial?: boolean;
   polls: Record<string, ContestPolls>;
   id: string; state: string; name: string; special: boolean;
   dates: { primary: string | null; primary_runoff: string | null; general: string | null; general_runoff: string | null };
@@ -40,8 +41,15 @@ export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_n
   race: { id: string; state: string; special: boolean };
   offices: Office[];
   record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; breaks: Vote[]; recent: Vote[] };
-  positions: null;
+  positions: unknown;
+  stands: Stand[];
 };
+export type StandEvidence = {
+  kind: "record" | "stated"; type: "vote" | "sponsorship" | "cosponsorship" | "passage"; value: number; date: string | null;
+  title?: string | null; bill?: string | null; url?: string | null; vote?: "yea" | "nay" | null; quote?: string | null; reported?: boolean;
+};
+export type StandPosition = { value: number; confidence: number; count: number };
+export type Stand = { axis: string; record?: StandPosition; stated?: StandPosition; evidence: StandEvidence[] };
 
 const read = (file: string) => JSON.parse(readFileSync(path.join(process.cwd(), "public", "data", file), "utf8"));
 export const races = (): RaceSummary[] => read("races.json").races;

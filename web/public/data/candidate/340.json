@@ -218,5 +218,45 @@
     0.231
    ]
   }
- }
+ },
+ "stands": [
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-15",
+     "quote": "McMorrow favors a public option that would preserve private insurance while allowing people to choose a government-backed health plan",
+     "url": "https://en.wikipedia.org/wiki/Mallory_McMorrow",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-15",
+     "quote": "advocating conditioning further offensive arms transfers on the resumption of humanitarian aid",
+     "url": "https://en.wikipedia.org/wiki/Mallory_McMorrow",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": -0.5,
+    "confidence": 0.231,
+    "count": 1
+   }
+  }
+ ]
 }

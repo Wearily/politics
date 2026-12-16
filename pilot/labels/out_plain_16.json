@@ -1,0 +1,84 @@
+[
+ {"bill_id": 9509, "kind": "focused", "provisions": [
+  {"summary": "Provides federal payments into health savings accounts in 2026-2027 for certain individuals with bronze or catastrophic exchange plans and income up to 700% of the poverty level.", "role": "main_purpose", "axes": []},
+  {"summary": "Provides funds beginning in 2027 for cost-sharing reductions for certain silver plan enrollees with income up to 250% of the poverty level.", "role": "major_part", "axes": []},
+  {"summary": "Allows any individual to enroll in a catastrophic plan beginning in 2027, removing the current limit to those under 30 or with exemptions.", "role": "major_part", "axes": [{"axis_id": "health_coverage", "position": 2, "confidence": "medium"}]},
+  {"summary": "Reduces the enhanced federal Medicaid expansion matching rate for states that provide health benefits to individuals who are not qualified aliens, and conditions payment for coverage during status verification.", "role": "major_part", "axes": [{"axis_id": "health_medicaid", "position": 2, "confidence": "medium"}]},
+  {"summary": "Prohibits exchange plans from covering gender-transition procedures as an essential health benefit and prohibits federal Medicaid and CHIP payment for these procedures.", "role": "major_part", "axes": [{"axis_id": "rights_trans", "position": 5, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 7244, "kind": "focused", "provisions": [
+  {"summary": "Provides assistance to Ukraine, including a reconstruction trust fund, revived lend-lease authority, and extended Defense Department security assistance and intelligence support to Ukrainian forces.", "role": "main_purpose", "axes": [{"axis_id": "foreign_ukraine", "position": 1, "confidence": "high"}]},
+  {"summary": "Requires the State Department to build the capacity of the militaries and border forces of Baltic countries.", "role": "major_part", "axes": [{"axis_id": "foreign_engagement", "position": 1, "confidence": "medium"}]},
+  {"summary": "Requires sanctions on Russian officials, companies and financial institutions and a duty of at least 500% on imports from Russia if Russia is waging war, refusing to negotiate, or violating a peace agreement.", "role": "main_purpose", "axes": [{"axis_id": "foreign_ukraine", "position": 1, "confidence": "medium"}, {"axis_id": "econ_trade", "position": 3, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 8712, "kind": "package", "provisions": [
+  {"summary": "Provides funding for FY2022-FY2026 to support U.S. semiconductor manufacturing, research and development, and supply chain security, plus funding for wireless supply chain innovation.", "role": "major_part", "axes": [{"axis_id": "econ_spending", "position": 4, "confidence": "medium"}]},
+  {"summary": "Establishes a Directorate for Technology and Innovation in the National Science Foundation.", "role": "major_part", "axes": []},
+  {"summary": "Authorizes space exploration programs and extends NASA's property leasing authority through 2025.", "role": "major_part", "axes": []},
+  {"summary": "Authorizes international affairs programs and activities, including foreign assistance for the Indo-Pacific region.", "role": "major_part", "axes": [{"axis_id": "foreign_engagement", "position": 1, "confidence": "medium"}]},
+  {"summary": "Imposes sanctions on China for cybersecurity and human rights abuses and addresses China's influence on institutions of higher education.", "role": "major_part", "axes": [{"axis_id": "foreign_china", "position": 3, "confidence": "medium"}]},
+  {"summary": "Requires federal infrastructure programs to provide for the use of materials produced in the United States.", "role": "major_part", "axes": []},
+  {"summary": "Includes elementary, secondary and higher education initiatives, including increasing computer science education and reauthorizing international education programs.", "role": "major_part", "axes": []},
+  {"summary": "Modifies and expands the schedule for graduated merger filing fees.", "role": "rider", "axes": []},
+  {"summary": "Prohibits federal funding for the Wuhan Institute of Virology.", "role": "rider", "axes": []},
+  {"summary": "Extends the Generalized System of Preferences through 2027 and requires the Trade Representative to act on digital trade and censorship practices.", "role": "major_part", "axes": [{"axis_id": "econ_trade", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 4894, "kind": "focused", "provisions": [
+  {"summary": "Authorizes Department of Defense activities and programs for FY2022, including procurement authorities and limits on the F-35 program.", "role": "main_purpose", "axes": []},
+  {"summary": "Extends and modifies authorities to assist vetted Syrian groups, counter the Islamic State, and support security cooperation in Iraq, and extends the Indo-Pacific Maritime Security Initiative and Pacific Deterrence Initiative.", "role": "major_part", "axes": [{"axis_id": "foreign_engagement", "position": 2, "confidence": "medium"}]},
+  {"summary": "Establishes a Cybersecurity and Infrastructure Security Agency program to continuously monitor cybersecurity risks to critical infrastructure entities.", "role": "major_part", "axes": []},
+  {"summary": "Authorizes an Assistant Secretary for International Narcotics and Law Enforcement Affairs at the State Department and limits nonstandard embassy designs.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 8881, "kind": "focused", "provisions": [
+  {"summary": "Prohibits governments from banning abortion services before fetal viability, or after viability when a provider determines the pregnancy risks the patient's life or health.", "role": "main_purpose", "axes": [{"axis_id": "repro_legality", "position": 4, "confidence": "high"}, {"axis_id": "repro_federal", "position": 1, "confidence": "high"}]},
+  {"summary": "Prohibits governmental restrictions on providers, such as limits on prescribing certain drugs, offering abortion services via telemedicine, unnecessary procedures, in-person visits and credentialing conditions.", "role": "main_purpose", "axes": [{"axis_id": "repro_access", "position": 1, "confidence": "medium"}, {"axis_id": "repro_federal", "position": 1, "confidence": "high"}]},
+  {"summary": "Allows the Department of Justice, individuals, or providers to sue to enforce the bill, with no state immunity, and applies to restrictions enacted before or after the bill.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 9652, "kind": "focused", "provisions": [
+  {"summary": "Prohibits election officials from providing a ballot for a federal election to an individual who does not present valid physical photo identification, with provisional ballots counted only if identification or a religious-objection affidavit is presented within three days.", "role": "main_purpose", "axes": [{"axis_id": "gov_voting", "position": 4, "confidence": "high"}]},
+  {"summary": "Requires voters using methods other than in-person voting to submit a copy of photo identification or the last four digits of their Social Security number with an affidavit, with exceptions for overseas military and certain disabled or elderly voters.", "role": "major_part", "axes": [{"axis_id": "gov_voting", "position": 4, "confidence": "high"}]}
+ ]},
+ {"bill_id": 5419, "kind": "focused", "provisions": [
+  {"summary": "Requires the parties to disputes between certain railroads and labor organizations to accept the most recent unratified tentative agreements, side letters, and local carrier agreements.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 8739, "kind": "focused", "provisions": [
+  {"summary": "Expands voter registration (automatic and same-day registration) and voting access (vote-by-mail and early voting) and limits removing voters from voter rolls.", "role": "main_purpose", "axes": [{"axis_id": "gov_voting", "position": 1, "confidence": "high"}]},
+  {"summary": "Requires states to establish independent redistricting commissions to carry out congressional redistricting.", "role": "major_part", "axes": []},
+  {"summary": "Sets forth election security provisions, including intelligence sharing with state officials, support for securing election systems, and a national commission to protect democratic institutions.", "role": "major_part", "axes": []},
+  {"summary": "Expands the ban on campaign spending by foreign nationals, requires additional disclosure of campaign-related fundraising and spending and ad disclaimers, and establishes an alternative campaign funding system for certain federal offices.", "role": "main_purpose", "axes": [{"axis_id": "gov_money", "position": 4, "confidence": "high"}]},
+  {"summary": "Requires a code of conduct for Supreme Court Justices.", "role": "major_part", "axes": [{"axis_id": "gov_courts", "position": 3, "confidence": "medium"}]},
+  {"summary": "Establishes additional ethics and conflict-of-interest rules for House Members, federal employees and the White House, and requires the President, Vice President and certain candidates to disclose 10 years of tax returns.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6180, "kind": "package", "provisions": [
+  {"summary": "Provides continuing FY2024 appropriations for federal agencies through March 1 or March 8, 2024, generally at FY2023 levels.", "role": "main_purpose", "axes": []},
+  {"summary": "Extends through March 8, 2024, funding for public health programs including community health centers, the National Health Service Corps, teaching health centers and special diabetes programs, and related emergency preparedness authorities.", "role": "major_part", "axes": []},
+  {"summary": "Delays reductions to Medicaid disproportionate-share hospital allotments, extends a Medicare physician payment adjustment, and reduces funding for the Medicaid and Medicare Improvement Funds.", "role": "major_part", "axes": []},
+  {"summary": "Extends funding through March 8, 2024, for child welfare programs, the Sexual Risk Avoidance Education Program and the Personal Responsibility Education Program.", "role": "major_part", "axes": []},
+  {"summary": "Extends financial assistance to Micronesia and the Marshall Islands and the authority of Homeland Security and Justice to counter threats from unmanned aircraft systems.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 8848, "kind": "focused", "provisions": [
+  {"summary": "Terminates the national emergency concerning COVID-19 declared by the President on March 13, 2020.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 4655, "kind": "focused", "provisions": [
+  {"summary": "Establishes in the legislative branch a national commission, with subpoena power, to investigate the January 6 attack on the Capitol and report findings and recommendations.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 5642, "kind": "focused", "provisions": [
+  {"summary": "Makes it a Title IX violation for federally funded education programs to allow individuals of the male sex, defined by reproductive biology and genetics at birth, to participate in athletic programs designated for women or girls.", "role": "main_purpose", "axes": [{"axis_id": "rights_trans", "position": 4, "confidence": "high"}]},
+  {"summary": "Requires the Government Accountability Office to report on the benefits for women or girls in single-sex sports that would be lost as a result of male participation.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 6338, "kind": "focused", "provisions": [
+  {"summary": "Nullifies any moratorium or pause on oil and gas leasing in the Arctic National Wildlife Refuge's 1002 Area, requires canceled leases to be reissued and a second lease sale held, and limits cancellation of future leases.", "role": "main_purpose", "axes": [{"axis_id": "energy_fossil", "position": 1, "confidence": "medium"}]},
+  {"summary": "Nullifies the Bureau of Land Management rule on management and protection of the National Petroleum Reserve in Alaska and requires congressional approval for new or expanded protected Special Areas there.", "role": "major_part", "axes": [{"axis_id": "energy_fossil", "position": 1, "confidence": "medium"}]},
+  {"summary": "Limits judicial review of approvals of leases under the Coastal Plain Oil and Gas Leasing Program.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 5730, "kind": "focused", "provisions": [
+  {"summary": "Provides statutory authority for treating association health plans as single, large employers under ERISA rather than subject to individual and small group market requirements.", "role": "main_purpose", "axes": [{"axis_id": "health_coverage", "position": 2, "confidence": "medium"}]},
+  {"summary": "Provides statutory authority for existing regulations that allow employers to offer individual coverage health reimbursement arrangements.", "role": "main_purpose", "axes": []},
+  {"summary": "Specifies that stop-loss coverage is not health insurance coverage under ERISA and preempts state laws that prevent employers from obtaining it.", "role": "major_part", "axes": []},
+  {"summary": "Requires the Internal Revenue Service to notify employers about health reimbursement arrangements and the small business health care tax credit.", "role": "rider", "axes": []},
+  {"summary": "Reduces FY2024 funding for the Prevention and Public Health Fund.", "role": "rider", "axes": [{"axis_id": "econ_spending", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 9091, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Food and Nutrition Service policy update that treats discrimination on the basis of gender identity and sexual orientation as prohibited sex discrimination in the programs it enforces.", "role": "main_purpose", "axes": [{"axis_id": "rights_discrimination", "position": 3, "confidence": "low"}]}
+ ]}
+]

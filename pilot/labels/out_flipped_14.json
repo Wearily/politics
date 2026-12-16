@@ -1,0 +1,82 @@
+[
+ {"bill_id": 5420, "kind": "focused", "provisions": [
+  {"summary": "Provides seven days of sick leave for railroad employees under the tentative agreements between certain railroads and labor organizations.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 6248, "kind": "focused", "provisions": [
+  {"summary": "Requires OMB and GSA to measure federal building utilization and consolidate public buildings and leased space so that utilization averages at least 60%.", "role": "main_purpose", "axes": []},
+  {"summary": "Requires federal tenants to report space utilization and return office space to GSA when utilization falls below 60%.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6010, "kind": "focused", "provisions": [
+  {"summary": "Provides FY2024 appropriations for the Department of the Interior, the EPA, the Forest Service, the Indian Health Service and several related agencies.", "role": "main_purpose", "axes": []},
+  {"summary": "Sets forth requirements and restrictions for using funds provided by this and other appropriations acts.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 9032, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the 2022 DHS public charge rule and restores the 2019 rule that made it more likely a non-U.S. national would be denied admission or permanent resident status as a likely public charge.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_legal_levels", "position": 4, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 9183, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Department of Energy rule adopting amended energy conservation standards for consumer gas furnaces.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "high"}
+  ]}
+ ]},
+ {"bill_id": 9222, "kind": "focused", "provisions": [
+  {"summary": "Establishes the congressional budget for FY2025 and sets budgetary levels for FY2026-FY2034.", "role": "main_purpose", "axes": []},
+  {"summary": "Provides reconciliation instructions directing committees to report legislation that increases or decreases the deficit by specified amounts.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 8888, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the 2022 interim final rule on procedures for credible fear screening and consideration of asylum claims by asylum officers.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_asylum", "position": 4, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 5914, "kind": "focused", "provisions": [
+  {"summary": "Provides FY2024 appropriations for the Department of State, USAID, foreign assistance, international organizations and related programs.", "role": "main_purpose", "axes": []},
+  {"summary": "Sets forth requirements and restrictions for using funds provided by this and other appropriations acts.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6335, "kind": "focused", "provisions": [
+  {"summary": "Rescinds the public land order that bars mining operations on specified Forest Service lands in Minnesota.", "role": "main_purpose", "axes": [
+   {"axis_id": "energy_fossil", "position": 4, "confidence": "medium"},
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Directs the Forest Service to complete review of mine plans within 18 months and reissue cancelled mineral leases and permits, which are not subject to judicial review.", "role": "major_part", "axes": [
+   {"axis_id": "energy_fossil", "position": 4, "confidence": "medium"},
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 6790, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the National Park Service rule limiting off-road vehicle use in certain areas of the Glen Canyon National Recreation Area.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 9184, "kind": "focused", "provisions": [
+  {"summary": "Gives DHS emergency authority to summarily remove or prohibit the entry of certain non-U.S. nationals near the southwest border when encounters exceed set thresholds.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_asylum", "position": 4, "confidence": "high"}
+  ]},
+  {"summary": "Establishes an expedited process for asylum officers to adjudicate asylum claims, with target timelines, limited review of denials and a stricter threshold to remain pending adjudication.", "role": "main_purpose", "axes": [
+   {"axis_id": "imm_asylum", "position": 4, "confidence": "high"}
+  ]},
+  {"summary": "Extends and establishes immigration pathways for Afghan nationals, including conditional permanent resident status and expanded special immigrant visa eligibility.", "role": "major_part", "axes": [
+   {"axis_id": "imm_legal_levels", "position": 2, "confidence": "medium"}
+  ]},
+  {"summary": "Increases base pay for asylum officers, grants DHS temporary direct hire authority and provides supplemental appropriations.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 4975, "kind": "focused", "provisions": [
+  {"summary": "Establishes a Postal Service Health Benefits Program for USPS employees and retirees with coordinated Medicare enrollment.", "role": "main_purpose", "axes": []},
+  {"summary": "Repeals the requirement that the USPS annually prepay future retirement health benefits.", "role": "main_purpose", "axes": []},
+  {"summary": "Allows the USPS to provide certain nonpostal services for state, local and tribal governments and requires a public service performance dashboard and regular reporting.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 5833, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Fish and Wildlife Service rule listing the lesser prairie-chicken as threatened in its northern segment and endangered in its southern segment.", "role": "main_purpose", "axes": [
+   {"axis_id": "econ_regulation", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 7319, "kind": "focused", "provisions": [
+  {"summary": "Directs the President to remove U.S. Armed Forces from hostilities against Iran unless a declaration of war or authorization to use military force has been enacted.", "role": "main_purpose", "axes": [
+   {"axis_id": "gov_executive", "position": 2, "confidence": "medium"},
+   {"axis_id": "foreign_engagement", "position": 2, "confidence": "medium"}
+  ]}
+ ]},
+ {"bill_id": 9103, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Department of Education rule creating the new income-driven student loan repayment plan called the SAVE plan.", "role": "main_purpose", "axes": [
+   {"axis_id": "edu_college", "position": 2, "confidence": "high"}
+  ]}
+ ]}
+]

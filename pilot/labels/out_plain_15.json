@@ -1,0 +1,64 @@
+[
+ {"bill_id": 5031, "kind": "focused", "provisions": [
+  {"summary": "Expands firearms background checks for buyers aged 18 to 21 by requiring checks of juvenile and mental health records and allowing a transfer to be delayed up to 10 business days.", "role": "main_purpose", "axes": [{"axis_id": "guns_purchase", "position": 2, "confidence": "medium"}]},
+  {"summary": "Broadens the definition of who is engaged in the business of dealing firearms and must therefore be federally licensed.", "role": "major_part", "axes": [{"axis_id": "guns_purchase", "position": 2, "confidence": "medium"}]},
+  {"summary": "Allows Byrne JAG grants to be used for state crisis intervention programs, including extreme risk protection order (red flag) programs.", "role": "major_part", "axes": [{"axis_id": "guns_redflag", "position": 2, "confidence": "high"}]},
+  {"summary": "Establishes new federal criminal offenses for straw purchasing of firearms and trafficking in firearms.", "role": "major_part", "axes": []},
+  {"summary": "Extends federal firearms restrictions to people convicted of a domestic violence misdemeanor against a dating partner.", "role": "major_part", "axes": []},
+  {"summary": "Reauthorizes, funds and expands mental and behavioral health programs, including the Medicaid community behavioral health clinic demonstration and school-based services.", "role": "main_purpose", "axes": [{"axis_id": "econ_spending", "position": 4, "confidence": "medium"}]},
+  {"summary": "Gives statutory authority to a federal clearinghouse of school safety resources.", "role": "major_part", "axes": []},
+  {"summary": "Delays for one year a regulation on Medicare drug rebates and appropriates funds for the Medicare Improvement Fund.", "role": "rider", "axes": []},
+  {"summary": "Names a federal courthouse in Tallahassee and a post office in Petaluma.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 6546, "kind": "focused", "provisions": [
+  {"summary": "Provides FY2025 appropriations for the Department of the Interior, the EPA, the Forest Service, the Indian Health Service and related agencies.", "role": "main_purpose", "axes": []},
+  {"summary": "Incorporates by reference the Eastern Band of Cherokee Historic Lands Reacquisition Act and a title of America's Wildlife Habitat Conservation Act.", "role": "rider", "axes": []}
+ ]},
+ {"bill_id": 5654, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the Commerce Department rule that suspends duties on certain solar cells and modules completed in Cambodia, Malaysia, Thailand or Vietnam using Chinese parts.", "role": "main_purpose", "axes": [{"axis_id": "econ_trade", "position": 3, "confidence": "medium"}, {"axis_id": "foreign_china", "position": 3, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 6972, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the 2024 Bureau of Land Management record of decision that made about 1.2 million acres of the Arctic National Wildlife Refuge Coastal Plain unavailable for oil and gas leasing, opening that land to leasing.", "role": "main_purpose", "axes": [{"axis_id": "energy_fossil", "position": 1, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 5709, "kind": "focused", "provisions": [
+  {"summary": "Requires congressional approval before any major agency rule may take effect.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 5, "confidence": "medium"}, {"axis_id": "gov_executive", "position": 4, "confidence": "medium"}]},
+  {"summary": "Provides for the designation, review and approval of at least 20% of agency rules currently in effect.", "role": "major_part", "axes": [{"axis_id": "econ_regulation", "position": 5, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 6794, "kind": "focused", "provisions": [
+  {"summary": "Revokes the EPA waiver that let California enforce its Advanced Clean Cars II requirements for low-emission and zero-emission vehicles.", "role": "main_purpose", "axes": [{"axis_id": "energy_emissions", "position": 2, "confidence": "high"}, {"axis_id": "econ_regulation", "position": 4, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 6308, "kind": "focused", "provisions": [
+  {"summary": "Creates criminal penalties of up to 10 years for transmitting the location of law enforcement to further immigration, customs or drug crimes, and for damaging border control devices.", "role": "main_purpose", "axes": []},
+  {"summary": "Provides enhanced punishment for carrying or using a firearm in connection with certain criminal immigration violations.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6739, "kind": "focused", "provisions": [
+  {"summary": "Nullifies a Department of Energy rule that modified certification, labeling and enforcement requirements for energy conservation standards on certain consumer products and commercial equipment.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 4, "confidence": "high"}]}
+ ]},
+ {"bill_id": 6738, "kind": "focused", "provisions": [
+  {"summary": "Nullifies the EPA rule setting hazardous air pollutant emission standards for the rubber processing subcategory of rubber tire manufacturing.", "role": "main_purpose", "axes": [{"axis_id": "econ_regulation", "position": 4, "confidence": "high"}, {"axis_id": "energy_emissions", "position": 2, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 5243, "kind": "focused", "provisions": [
+  {"summary": "Expands eligibility for VA health care to veterans exposed to toxic substances during military service.", "role": "main_purpose", "axes": [{"axis_id": "econ_spending", "position": 4, "confidence": "medium"}]},
+  {"summary": "Establishes and expands presumptions of service-connection for diseases linked to burn pits, radiation and herbicide exposure, and sets a process for creating such presumptions.", "role": "main_purpose", "axes": [{"axis_id": "econ_spending", "position": 4, "confidence": "medium"}]},
+  {"summary": "Requires VA research, studies and data analysis on the health effects of toxic exposure during military service.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6101, "kind": "package", "provisions": [
+  {"summary": "Provides continuing FY2024 appropriations for federal agencies, generally at FY2023 levels, through January 19 or February 2, 2024.", "role": "main_purpose", "axes": []},
+  {"summary": "Extends programs authorized by the 2018 farm bill, including commodity, dairy, food assistance, rural development and bioenergy programs, through FY2024.", "role": "major_part", "axes": []},
+  {"summary": "Extends other expiring programs and authorities, including several public health programs, the U.S. Parole Commission and restrictions on undetectable firearms.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 6792, "kind": "focused", "provisions": [
+  {"summary": "Revokes the EPA waiver that let California enforce its new emissions standards for heavy-duty vehicles and engines and off-road diesel engines.", "role": "main_purpose", "axes": [{"axis_id": "energy_emissions", "position": 2, "confidence": "high"}, {"axis_id": "econ_regulation", "position": 4, "confidence": "medium"}]}
+ ]},
+ {"bill_id": 8970, "kind": "focused", "provisions": [
+  {"summary": "Nullifies a Department of Education rule setting final priorities, requirements, definitions and selection criteria for the Charter Schools Program.", "role": "main_purpose", "axes": []}
+ ]},
+ {"bill_id": 7043, "kind": "package", "provisions": [
+  {"summary": "Provides FY2026 appropriations for the Departments of Commerce and Justice, NASA, the National Science Foundation and related agencies.", "role": "major_part", "axes": []},
+  {"summary": "Provides FY2026 appropriations for the Department of Energy, Army Corps of Engineers civil works and related energy and water agencies.", "role": "major_part", "axes": []},
+  {"summary": "Provides FY2026 appropriations for the Department of the Interior, the EPA, the Forest Service, the Indian Health Service and related agencies.", "role": "major_part", "axes": []}
+ ]},
+ {"bill_id": 9510, "kind": "focused", "provisions": [
+  {"summary": "Extends through 2028 the expanded eligibility for and increased amount of the premium tax credit for health insurance bought through the exchanges.", "role": "main_purpose", "axes": [{"axis_id": "health_coverage", "position": 4, "confidence": "high"}]}
+ ]}
+]

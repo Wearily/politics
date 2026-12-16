@@ -96,3 +96,19 @@ database the trial ran on.
   skipped (point 8 above). Fixed in `pipeline/bills.py`: 400 of 401 House
   bills voted on in that Congress now have a summary. None of them has been
   labelled yet, so Stevens's record still has no 2023-24 votes in it.
+
+## Third pass: senators and the 2023–24 House
+
+177 more contested bills were read the same way (twice each, once with the
+scales flipped, never told who sponsored or voted for them): every contested
+Senate passage and debate-ending vote from 2021 on, plus the 50 most closely
+divided House bills of 2023–24.
+
+- 156 focused, 16 packages (not scored), 5 not policy.
+- The two readings agreed on 160 labels and disagreed on 13; one of those was
+  an opposite reading. Disagreements are not used.
+- Positions across all candidates went from 476 to 1,110; 64 candidates now
+  have at least one. Stevens went from 17 record positions to 29.
+
+Candidate pages now show these positions issue by issue ("Where they stand"),
+each with the newest votes, bills or quotes it rests on and a link to the source.
