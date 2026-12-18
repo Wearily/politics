@@ -327,3 +327,8 @@ a.wordmark { display: inline-block; padding: 0.35rem 0; color: inherit; }
 
 /* The small picture before an issue's title */
 h3 .icon { display: inline-block; width: 1.5em; font-style: normal; }
+
+/* Outside spending: helping or opposing. Green and rust, never the party colours. */
+.tag.for { background: #dcefe2; border-color: #1f6b45; color: #17512f; }
+.tag.against { background: #f8e1d4; border-color: #9a3d12; color: #7a2f0c; }
+.tag.with { background: #eceae4; border-color: var(--soft); color: var(--soft); }

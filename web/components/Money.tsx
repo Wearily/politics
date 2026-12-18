@@ -116,7 +116,7 @@ export function Money({ data }: { data: MoneyDetail | null }) {
                   <span className="soft small"> {spender.label}</span>
                 </span>
                 <span className="num">
-                  <span className="tag">{spender.coordinated ? "With campaign" : spender.supports ? "For" : "Against"}</span> {money(spender.amount)}
+                  <span className={`tag ${spender.coordinated ? "with" : spender.supports ? "for" : "against"}`}>{spender.coordinated ? "With campaign" : spender.supports ? "For" : "Against"}</span> {money(spender.amount)}
                 </span>
               </li>
             ))}
