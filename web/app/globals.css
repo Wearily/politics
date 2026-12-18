@@ -368,3 +368,20 @@ details.more[open] > summary { display: none; }
 .chambers a { padding: 0.4rem 1.1rem; font-size: 0.9rem; font-weight: 600; text-decoration: none; color: var(--ink); }
 .chambers a[aria-current="page"] { background: var(--ink); color: var(--paper); }
 .crumb a + a { margin-left: 0.9rem; }
+
+/* A drawn map: each shape is a link. */
+.shapemap { width: 100%; height: auto; margin: 1rem 0 0.5rem; }
+.shapemap path { fill: var(--ink); stroke: var(--paper); stroke-width: 1; stroke-linejoin: round; transition: fill 0.1s; }
+.shapemap text { fill: var(--paper); font: 600 11px var(--sans); pointer-events: none; }
+.shapemap a:hover path, .shapemap a:focus-visible path { fill: var(--accent); }
+.shapemap a:focus-visible { outline: none; }
+
+/* One search box for everything. */
+.search { margin: 1rem 0 0.5rem; }
+.search label { display: block; margin-bottom: 0.3rem; }
+.searchrow { display: flex; gap: 0.5rem; }
+.search input { flex: 1; min-width: 0; padding: 0.7rem 0.9rem; font: inherit; color: inherit; background: var(--card); border: 1.5px solid var(--ink); border-radius: 0.6rem; }
+.searchrow .primary { padding: 0.7rem 1.1rem; width: auto; }
+.hits { list-style: none; margin: 0.25rem 0 0; padding: 0; }
+.hits a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.hits a:hover .racename { text-decoration: underline; text-underline-offset: 3px; }

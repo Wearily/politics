@@ -1,0 +1,48 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { cityHits, districtAsked, find, looksLikeAddress, raceTitle, shapeAt, statesMatching, zipIn } from "./find.ts";
+
+const known = { house: new Set(["mi-07", "mi-08", "wy-al"]), senate: new Set(["mi", "fl-special"]) };
+const places = { zips: { "48823": "mi-07" }, cities: [["Lansing", "MI", "mi-07", 100], ["Lansing", "KS", "ks-02", 30], ["Lansingburgh", "NY", "ny-20", 5]] as [string, string, string, number][] };
+
+test("a district can be asked for in many ways", () => {
+  for (const text of ["MI-7", "mi 07", "Michigan 7", "Michigan's 7th district", "michigan 7th"]) assert.equal(districtAsked(text), "mi-07", text);
+  assert.equal(districtAsked("Wyoming at-large"), "wy-al");
+  assert.equal(districtAsked("Lansing"), null);
+});
+
+test("states, ZIP codes and addresses are told apart", () => {
+  assert.deepEqual(statesMatching("mich"), ["MI"]);
+  assert.deepEqual(statesMatching("WY"), ["WY"]);
+  assert.equal(zipIn("123 Main St, Lansing MI 48823"), "48823");
+  assert.equal(looksLikeAddress("123 Main St, Lansing MI"), true);
+  assert.equal(looksLikeAddress("48823"), false);
+  assert.equal(looksLikeAddress("Michigan 7"), false);
+});
+
+test("titles", () => {
+  assert.equal(raceTitle("mi-07"), "Michigan 7th District");
+  assert.equal(raceTitle("wy-al"), "Wyoming At-large");
+  assert.equal(raceTitle("fl-special"), "Florida Senate (special)");
+});
+
+test("find puts the pieces together", () => {
+  assert.equal(find("48823", known, places, null)[0].href, "/race/mi-07");
+  assert.deepEqual(find("Michigan", known, places, null).map((hit) => hit.href), ["/race/mi", "/house/mi"]);
+  assert.equal(find("Wyoming", known, places, null)[0].href, "/race/wy-al");      // one seat: straight to the race
+  assert.equal(cityHits("lansing, ks", places)[0].href, "/race/ks-02");
+  assert.equal(cityHits("lansing", places)[0].title, "Lansing, MI");
+  assert.equal(find("Pat Ex", known, places, [[9, "Pat Example", "mi-07"]])[0].href, "/candidate/9");
+});
+
+test("a point is placed in the right shape, holes respected", () => {
+  const square = (x: number, y: number, size: number) => [[x, y], [x, y + size], [x + size, y + size], [x + size, y], [x, y]];
+  const features = [
+    { geometry: { type: "Polygon", coordinates: [square(0, 0, 10), square(4, 4, 2)] }, properties: { race: "a" } },
+    { geometry: { type: "MultiPolygon", coordinates: [[square(4, 4, 2)], [square(20, 20, 1)]] }, properties: { race: "b" } },
+  ];
+  assert.equal(shapeAt(1, 1, features), "a");
+  assert.equal(shapeAt(5, 5, features), "b");
+  assert.equal(shapeAt(20.5, 20.5, features), "b");
+  assert.equal(shapeAt(50, 50, features), null);
+});

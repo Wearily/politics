@@ -400,4 +400,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         "trial": any(race_trial.values()),
         "people": sorted(people_on_map, key=lambda person: person["id"])}, indent=1) + "\n")
     (OUT / "races.json").write_text(json.dumps({"cycle": cycle, "races": index}, indent=1) + "\n")
+    # For the search box: every person, with the race their page leads with.
+    (OUT / "search.json").write_text(json.dumps(
+        sorted([person_id, listed[0][0]["name"], listed[0][1]["id"]] for person_id, listed in entries.items()),
+        separators=(",", ":")) + "\n")
     return {"races": len(index), "candidates": sum(r["candidates"] for r in index), "people": len(entries)}

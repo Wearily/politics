@@ -8,14 +8,18 @@
     "test": "node --test lib/*.test.ts"
   },
   "dependencies": {
+    "d3-geo": "^3.1.2",
     "next": "^16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@types/d3-geo": "^3.1.1",
+    "@types/geojson": "^7946.0.16",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "mapshaper": "^0.8.23",
     "typescript": "^7.0.2"
   }
 }

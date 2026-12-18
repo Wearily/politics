@@ -337,6 +337,16 @@ pollster track records, and any forecast, which this site will not make.
   through the same stages and have pages: `/house`, `/house/<state>` and
   `/race/<state>-<district>`. No polls or primary dates for them yet. A
   person in more than one race has one page listing each.
+- **District maps and one search box** (`tools/build_maps.py`,
+  `web/components/ShapeMap.tsx`, `web/components/Search.tsx`, `web/lib/find.ts`).
+  Maps are drawn when the site is built from the Census Bureau's lines for
+  the 120th Congress, cut at the shoreline; each shape is a plain link. A
+  state with one district links straight to its race. The search takes a
+  state, a district ("MI-7"), a ZIP code, a city, a candidate's name or a
+  street address. ZIP codes and cities give the district at their centre and
+  say so. A street address is the only thing that leaves the device: it goes
+  to the Census Bureau's address service for a point, and the district is
+  worked out in the browser from the same lines.
 - **Scheduled refresh** (`.github/workflows/refresh.yml`), started by hand
   until it has run cleanly once.
 - **Issue grid with reasons** (`web/components/RaceIssues.tsx`). The Issues

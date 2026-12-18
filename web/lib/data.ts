@@ -67,26 +67,16 @@ export const race = (id: string): Race => read(`race/${id}.json`);
 export const candidate = (id: string): CandidateDetail => read(`candidate/${id}.json`);
 
 export { longDate, money, years } from "./format";
+export { STATE_NAMES, districtName, seatName } from "./places";
+import type { FeatureCollection } from "geojson";
 
-const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] ?? "th"}`;
-// "7th District", or "At-large" where the whole state is one seat.
-export const districtName = (district: string) => (district === "00" ? "At-large" : `${ordinal(Number(district))} District`);
-// "Michigan Senate", "Michigan 7th District", "Wyoming At-large".
-export const seatName = (seat: { state: string; office?: Chamber; district?: string | null }) =>
-  seat.office === "house" && seat.district ? `${STATE_NAMES[seat.state]} ${districtName(seat.district)}` : `${STATE_NAMES[seat.state]} Senate`;
+// A map file written by tools/build_maps.py.
+export const mapFile = (name: string): FeatureCollection =>
+  JSON.parse(readFileSync(path.join(process.cwd(), "public", "maps", `${name}.json`), "utf8"));
+
 export const senateRaces = () => races().filter((item) => (item.office ?? "senate") === "senate");
 export const houseRaces = () => races().filter((item) => item.office === "house");
 
-export const STATE_NAMES: Record<string, string> = {
-  AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut",
-  DE: "Delaware", FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa",
-  KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan",
-  MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire",
-  NJ: "New Jersey", NM: "New Mexico", NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio",
-  OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota",
-  TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont", VA: "Virginia", WA: "Washington", WV: "West Virginia",
-  WI: "Wisconsin", WY: "Wyoming",
-};
 
 // Each state as one square, placed roughly where it sits: [column, row].
 export const TILES: Record<string, [number, number]> = {

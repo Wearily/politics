@@ -1,39 +1,44 @@
 import Link from "next/link";
-import { STATE_NAMES, TILES, houseRaces } from "../../lib/data";
+import { STATE_NAMES, houseRaces, mapFile } from "../../lib/data";
 import { Chambers } from "../../components/Chambers";
-import { RaceTiles } from "../../components/RaceTiles";
+import { Search } from "../../components/Search";
+import { ShapeMap } from "../../components/ShapeMap";
 import { TopBar } from "../../components/TopBar";
 
 export const metadata = { title: "2026 House races · Politics" };
 
 export default function House() {
   const all = houseRaces();
-  const seats = new Map<string, number>();
-  for (const item of all) seats.set(item.state, (seats.get(item.state) ?? 0) + 1);
-  const states = [...seats.keys()].sort((x, y) => STATE_NAMES[x].localeCompare(STATE_NAMES[y]));
+  const byState = new Map<string, typeof all>();
+  for (const item of all) byState.set(item.state, [...(byState.get(item.state) ?? []), item]);
+  const states = [...byState.keys()].sort((x, y) => STATE_NAMES[x].localeCompare(STATE_NAMES[y]));
+  // A state that is one district goes straight to its race.
+  const href = (state: string) => (byState.get(state)!.length === 1 ? `/race/${byState.get(state)![0].id}` : `/house/${state.toLowerCase()}`);
+  const count = (state: string) => `${byState.get(state)!.length} ${byState.get(state)!.length === 1 ? "district" : "districts"}`;
   return (
     <main className="page">
       <TopBar />
       <Chambers current="house" />
       <h1 className="h" style={{ marginTop: "1.25rem" }}>2026 House races</h1>
-      <p className="summary">{all.length} districts. Tap a state.</p>
+      <Search races={all.map((item) => item.id)} senate={[]} />
+      <p className="summary">{all.length} districts. Pick a state.</p>
 
-      <RaceTiles what="House race" tiles={Object.entries(TILES).map(([state, [column, row]]) => ({
-        state, column, row, name: STATE_NAMES[state], raceId: null,
-        href: seats.has(state) ? `/house/${state.toLowerCase()}` : undefined,
-        label: `${STATE_NAMES[state]}: ${seats.get(state) ?? 0} districts`,
-      }))} />
+      <ShapeMap nation name="Map of the states" shapes={mapFile("states")} describe={(feature) => {
+        const state = feature.properties?.state as string;
+        return byState.has(state) ? { href: href(state), label: `${STATE_NAMES[state]}: ${count(state)}`, short: state } : null;
+      }} />
 
       <ul className="racelist">
         {states.map((state) => (
           <li key={state}>
-            <Link href={`/house/${state.toLowerCase()}`}>
+            <Link href={href(state)}>
               <span className="racename">{STATE_NAMES[state]}</span>
-              <span className="soft small">{seats.get(state)} {seats.get(state) === 1 ? "district" : "districts"}</span>
+              <span className="soft small">{count(state)}</span>
             </Link>
           </li>
         ))}
       </ul>
+      <p className="soft small">District lines: U.S. Census Bureau, districts of the 120th Congress.</p>
     </main>
   );
 }

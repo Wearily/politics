@@ -130,6 +130,13 @@ where the state is one district. `python -m pipeline publish` writes every
 office the site draws in one go, and `python -m pipeline results publish`
 writes the counts.
 
+District maps and the place list behind the search are built separately,
+because they change only when lines are redrawn:
+
+    python tools/build_maps.py            # needs `npm install` in web/ and `pip install shapely`
+
+For another Congress, change `LINES` and `DISTRICT_FIELD` at the top of that file.
+
 ### One person, one page
 
 A person's page lists every race they are in (`races` in their file). Two
