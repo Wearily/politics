@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { effectivePosition } from "../lib/match";
 import type { Positions } from "../lib/match";
-import { axisEstimate, coreQuestions, replay } from "../lib/quiz";
+import { axisEstimate, replay } from "../lib/quiz";
 import type { Axis, Bank, Profile } from "../lib/quiz";
 import { load } from "../lib/store";
 import { at } from "../lib/base";
@@ -36,7 +36,7 @@ export function RaceIssues({ raceId, only = null }: { raceId: string; only?: num
       fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json()),
     ]).then(([bank, race]: [Bank, { candidates: Person[]; positions_trial?: boolean }]) => {
       const saved = load(bank.version);
-      const done = saved.answers.length >= coreQuestions(bank).length;
+      const done = saved.answers.length > 0;
       setState({ bank, people: race.candidates, profile: done ? replay(bank, saved.answers) : null, trial: Boolean(race.positions_trial) });
     }).catch(() => {});
   }, [raceId]);
@@ -65,6 +65,7 @@ export function RaceIssues({ raceId, only = null }: { raceId: string; only?: num
       <p className="soft small standkey">
         <span className="dot" aria-hidden="true" /> by votes and bills
         <span className="dot hollow" aria-hidden="true" /> by what they say
+        {state.profile && <><span className="youkey" aria-hidden="true" /> you, from your quiz answers</>}
       </p>
       {!state.profile && <p className="small" style={{ marginTop: "0.4rem" }}><Link href={`/quiz?race=${raceId}`}>Take the quiz</Link> to see yourself on these lines.</p>}
       <div className="issuegrid">
@@ -130,7 +131,7 @@ function IssueBlock({ issue, profile }: { issue: Issue; profile: Profile | null 
         {you !== null && (
           <li>
             <span className="who2 you">You</span>
-            <Line value={you} label={`You: ${anchor(axis, you)}`} you />
+            <Line value={you} label={`You: ${anchor(axis, you)}`} you youAt={you} />
           </li>
         )}
         {[...placed].sort((x, y) => x.value - y.value).map(({ person, value, said }) => (
@@ -138,7 +139,7 @@ function IssueBlock({ issue, profile }: { issue: Issue; profile: Profile | null 
             <Link className="who2" href={`/candidate/${person.id}`}>
               {surname(person.name)} <span className={`party p-${(person.party ?? "").toLowerCase()}`}>{(person.party ?? "").charAt(0)}</span>
             </Link>
-            <Line value={value} label={`${person.name}: ${anchor(axis, value)}${said ? " (from what they say)" : ""}`} hollow={said}
+            <Line value={value} label={`${person.name}: ${anchor(axis, value)}${said ? " (from what they say)" : ""}`} hollow={said} youAt={you}
                   pressed={open === person.id} onPress={() => setOpen(open === person.id ? null : person.id)} />
           </li>
         ))}
@@ -148,13 +149,14 @@ function IssueBlock({ issue, profile }: { issue: Issue; profile: Profile | null 
   );
 }
 
-function Line({ value, label, hollow = false, you = false, pressed = false, onPress }:
-  { value: number; label: string; hollow?: boolean; you?: boolean; pressed?: boolean; onPress?: () => void }) {
+function Line({ value, label, hollow = false, you = false, youAt = null, pressed = false, onPress }:
+  { value: number; label: string; hollow?: boolean; you?: boolean; youAt?: number | null; pressed?: boolean; onPress?: () => void }) {
   const mark = `mark${hollow ? " rough" : ""}${you ? " you" : ""}${pressed ? " on" : ""}`;
   return (
     <span className="rail thin" title={label}>
       <span className="tick" style={{ left: "50%" }} />
-      {onPress
+      {youAt !== null && <span className="youline" style={{ left: left(youAt) }} aria-hidden="true" />}
+      {you ? null : onPress
         ? <button className={mark} style={{ left: left(value) }} aria-label={`${label}. Show why.`} aria-expanded={pressed} onClick={onPress} />
         : <span className={mark} style={{ left: left(value) }} role="img" aria-label={label} />}
     </span>

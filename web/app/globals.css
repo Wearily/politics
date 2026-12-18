@@ -291,6 +291,10 @@ a.wordmark { display: inline-block; padding: 0.35rem 0; color: inherit; }
 .who2 .party { font-size: 0.7rem; }
 .rail.thin { display: block; height: 1.1rem; margin: 0 0.5rem; }
 .rail.thin .mark { width: 0.8rem; height: 0.8rem; margin: -0.4rem 0 0 -0.4rem; }
+/* Your own answer: one line running down through every candidate's row. */
+.rail .youline { position: absolute; top: -0.2rem; bottom: -0.2rem; width: 3px; margin-left: -1.5px; background: var(--accent); border-radius: 2px; pointer-events: none; }
+.who2.you { color: var(--accent); }
+.standkey .youkey { width: 3px; height: 0.9rem; background: var(--accent); border-radius: 2px; margin-left: 0.8rem; }
 .rail .mark.you { border-radius: 2px; transform: rotate(45deg); background: var(--accent); border-color: var(--accent); }
 /* Issues as cards across the page; a dot opens what it rests on. */
 .issuegrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.9rem; margin-top: 0.9rem; align-items: start; }
