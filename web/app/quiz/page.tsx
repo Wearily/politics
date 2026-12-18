@@ -10,6 +10,7 @@ import { fresh, load, save } from "../../lib/store";
 import type { Saved } from "../../lib/store";
 import { ProfileView } from "./profile";
 import { at } from "../../lib/base";
+import { TopBar } from "../../components/TopBar";
 
 const DEEPER_TARGET = 25;      // the "about 25 more" the profile screen promises
 const RACE_QUESTIONS = 6;      // a race quiz is short
@@ -82,7 +83,7 @@ export default function QuizPage() {
     // Nothing was asked: say so, instead of bouncing straight back to the race.
     return (
       <main className="page">
-      <Link className="wordmark" href="/">Politics</Link>
+      <TopBar />
         <h1 className="h">Nothing more to ask for this race</h1>
         <p className="soft">You have already answered every question that separates these candidates, or too little is on file for them yet.</p>
         <div className="actions">
@@ -119,7 +120,7 @@ export default function QuizPage() {
   if (!saved.importanceDone) {
     return (
       <main className="page">
-      <Link className="wordmark" href="/">Politics</Link>
+      <TopBar />
         <h1 className="h">What matters most to you?</h1>
         <p className="soft">Pick any that do. They count for more when you are compared with candidates.</p>
         <div className="chips">
@@ -183,7 +184,7 @@ function QuestionScreen(props: {
 
   return (
     <main className="page">
-      <Link className="wordmark" href="/">Politics</Link>
+      <TopBar />
       <div className="bar">
         <div className="track" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(props.progress * 100)}>
           <i style={{ width: `${props.progress * 100}%` }} />

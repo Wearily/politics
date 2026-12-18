@@ -2,6 +2,7 @@ import Link from "next/link";
 import { STATE_NAMES, longDate, race, races } from "../../../lib/data";
 import type { Race } from "../../../lib/data";
 import { RaceField } from "../../../components/RaceField";
+import { TopBar } from "../../../components/TopBar";
 
 export function generateStaticParams() {
   return races().map((item) => ({ id: item.id }));
@@ -26,7 +27,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
   const data = race((await params).id);
   return (
     <main className="page wide">
-      <Link className="wordmark" href="/">Politics</Link>
+      <TopBar />
       <p className="crumb"><Link href="/races">All races</Link></p>
       <h1 className="h">{STATE_NAMES[data.state]} Senate{data.special && " (special election)"}</h1>
       <dl className="facts">

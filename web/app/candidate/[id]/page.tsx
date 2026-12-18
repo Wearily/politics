@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { STATE_NAMES, candidate, longDate, money, races, race, years } from "../../../lib/data";
 import type { Vote } from "../../../lib/data";
+import { SectionNav } from "../../../components/SectionNav";
 import { Money } from "../../../components/Money";
 import { Stands } from "../../../components/Stands";
 import { YouAndThem } from "../../../components/YouAndThem";
 import type { Positions } from "../../../lib/match";
+import { TopBar } from "../../../components/TopBar";
 
 export function generateStaticParams() {
   return races().flatMap((item) => race(item.id).candidates.map((person) => ({ id: String(person.id) })));
@@ -16,14 +18,20 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
 const PARTY_PLURAL: Record<string, string> = { DEM: "Democrats", REP: "Republicans", IND: "Independents" };
 const VOTE_KIND: Record<string, string> = { passage: "Vote to pass", cloture: "Vote to end debate", amendment: "Vote on an amendment" };
+const SHOWN = 5;
 const percent = (share: number) => `${Math.round(share * 100)}%`;
 
 export default async function CandidatePage({ params }: { params: Promise<{ id: string }> }) {
   const person = candidate((await params).id);
   const record = person.record;
+  const others = race(person.race.id).candidates.filter((other) => other.id !== person.id && !other.withdrew).slice(0, 8);
+  const parts = [
+    { id: "match", label: "Match" }, { id: "positions", label: "Positions" },
+    { id: "money", label: "Money" }, { id: "votes", label: "Votes" },
+  ];
   return (
     <main className="page">
-      <Link className="wordmark" href="/">Politics</Link>
+      <TopBar />
       <p className="crumb">
         <Link href={`/race/${person.race.id}`}>{STATE_NAMES[person.race.state]} Senate{person.race.special && " (special)"}</Link>
       </p>
@@ -61,13 +69,15 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
       </dl>
       {person.photo && <p className="credit"><a href={person.photo}>Photo: Wikimedia Commons</a></p>}
 
-      <YouAndThem name={person.name} raceId={person.race.id} positions={person.positions as Positions} />
+      <SectionNav items={parts} />
 
-      <Stands stands={person.stands} trial={race(person.race.id).positions_trial ?? false} />
+      <div className="part" id="match"><YouAndThem name={person.name} raceId={person.race.id} positions={person.positions as Positions} /></div>
 
-      <Money data={person.money} />
+      <div className="part" id="positions"><Stands stands={person.stands} trial={race(person.race.id).positions_trial ?? false} /></div>
 
-      <h2 className="sub">Voting record</h2>
+      <div className="part" id="money"><Money data={person.money} /></div>
+
+      <h2 className="sub part" id="votes">Voting record</h2>
       {!record && <p className="soft" style={{ marginTop: "0.75rem" }}>{person.offices.length ? "No votes loaded. Votes are loaded from 2013 on." : "No voting record in Congress."}</p>}
       {record && (
         <>
@@ -84,6 +94,22 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           </p>
         </>
       )}
+
+      {others.length > 0 && (
+        <nav className="others" aria-label="Others in this race">
+          <h2 className="sub">Others in this race</h2>
+          <ul>
+            {others.map((other) => (
+              <li key={other.id}>
+                <Link href={`/candidate/${other.id}`}>
+                  {other.name} <span className={`party p-${(other.party ?? "").toLowerCase()}`}>{(other.party ?? "").charAt(0)}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="small"><Link href={`/race/${person.race.id}`}>The whole race</Link></p>
+        </nav>
+      )}
     </main>
   );
 }
@@ -93,7 +119,13 @@ function VoteList({ title, votes, empty }: { title: string; votes: Vote[]; empty
     <section>
       <h3 className="listhead">{title}</h3>
       {votes.length === 0 && <p className="soft small">{empty}</p>}
-      <ul className="votes">{votes.map((vote, index) => <VoteRow key={index} vote={vote} />)}</ul>
+      <ul className="votes">{votes.slice(0, SHOWN).map((vote, index) => <VoteRow key={index} vote={vote} />)}</ul>
+      {votes.length > SHOWN && (
+        <details className="more">
+          <summary>Show {votes.length - SHOWN} more</summary>
+          <ul className="votes">{votes.slice(SHOWN).map((vote, index) => <VoteRow key={index} vote={vote} />)}</ul>
+        </details>
+      )}
     </section>
   );
 }

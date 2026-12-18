@@ -108,19 +108,13 @@ export function Money({ data }: { data: MoneyDetail | null }) {
             <div><b>{moneyShort(outside.against)}</b><span>spent against</span></div>
             <div><b>{moneyShort(outside.party_with_campaign)}</b><span>by their party, with the campaign</span></div>
           </div>
-          <ul className="plain">
-            {outside.spenders.map((spender) => (
-              <li key={spender.name + spender.supports + spender.coordinated}>
-                <span>
-                  <b>{spender.name}</b>
-                  <span className="soft small"> {spender.label}</span>
-                </span>
-                <span className="num">
-                  <span className={`tag ${spender.coordinated ? "with" : spender.supports ? "for" : "against"}`}>{spender.coordinated ? "With campaign" : spender.supports ? "For" : "Against"}</span> {money(spender.amount)}
-                </span>
-              </li>
-            ))}
-          </ul>
+          <ul className="plain">{outside.spenders.slice(0, 5).map(spenderRow)}</ul>
+          {outside.spenders.length > 5 && (
+            <details className="more">
+              <summary>Show {outside.spenders.length - 5} more groups</summary>
+              <ul className="plain">{outside.spenders.slice(5).map(spenderRow)}</ul>
+            </details>
+          )}
         </>
       )}
       <p className="soft small" style={{ marginTop: "1.25rem" }}>
@@ -130,3 +124,16 @@ export function Money({ data }: { data: MoneyDetail | null }) {
     </section>
   );
 }
+
+type Spender = MoneyDetail["outside"]["spenders"][number];
+const spenderRow = (spender: Spender) => (
+              <li key={spender.name + spender.supports + spender.coordinated}>
+                <span>
+                  <b>{spender.name}</b>
+                  <span className="soft small"> {spender.label}</span>
+                </span>
+                <span className="num">
+                  <span className={`tag ${spender.coordinated ? "with" : spender.supports ? "for" : "against"}`}>{spender.coordinated ? "With campaign" : spender.supports ? "For" : "Against"}</span> {money(spender.amount)}
+                </span>
+              </li>
+            );

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { STATE_NAMES, TILES, races } from "../lib/data";
 import { HomeActions } from "../components/HomeActions";
 import { RaceTiles } from "../components/RaceTiles";
+import { TopBar } from "../components/TopBar";
 
 export default function Landing() {
   const all = races();
@@ -9,7 +10,7 @@ export default function Landing() {
   for (const item of all) if (!first.has(item.state)) first.set(item.state, item);
   return (
     <main className="page landing">
-      <Link className="wordmark" href="/">Politics</Link>
+      <TopBar />
       <h1>See where you stand, issue by issue.</h1>
       <HomeActions />
       <section className="homeraces">
