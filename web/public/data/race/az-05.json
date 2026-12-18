@@ -1,0 +1,508 @@
+{
+ "id": "az-05",
+ "state": "AZ",
+ "name": "Arizona House district 5 2026",
+ "special": false,
+ "office": "house",
+ "district": "05",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1611,
+   "name": "Mark Lamb",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1938364,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 167969,
+    "share": 0.5168,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1938364,
+    "sources": {
+     "small": 832057,
+     "large": 915644,
+     "committees": 149650,
+     "party": 0,
+     "self": 40047,
+     "transfers": 0,
+     "other": 967
+    },
+    "large_in_state_share": 0.547
+   }
+  },
+  {
+   "id": 1609,
+   "name": "Elizabeth Lee",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 436744,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 157036,
+    "share": 0.4832,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 436744,
+    "sources": {
+     "small": 200806,
+     "large": 229438,
+     "committees": 0,
+     "party": 1000,
+     "self": 5000,
+     "transfers": 500,
+     "other": 0
+    },
+    "large_in_state_share": 0.661
+   }
+  },
+  {
+   "id": 1603,
+   "name": "Daniel Keenan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2329837,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 36854,
+    "share": 0.4131,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 2329837,
+    "sources": {
+     "small": 8137,
+     "large": 21606,
+     "committees": 9000,
+     "party": 0,
+     "self": 2125620,
+     "transfers": 69888,
+     "other": 95586
+    },
+    "large_in_state_share": 0.983
+   }
+  },
+  {
+   "id": 1606,
+   "name": "Chris James",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 138372,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9703,
+    "share": 0.2076,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-31",
+    "total": 138372,
+    "sources": {
+     "small": 26387,
+     "large": 67172,
+     "committees": 21415,
+     "party": 0,
+     "self": 23388,
+     "transfers": 0,
+     "other": 10
+    },
+    "large_in_state_share": 0.185
+   }
+  },
+  {
+   "id": 1607,
+   "name": "Brian Hualde",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 56701,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6171,
+    "share": 0.1321,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-13",
+    "total": 56701,
+    "sources": {
+     "small": 18266,
+     "large": 8835,
+     "committees": 0,
+     "party": 0,
+     "self": 29600,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.943
+   }
+  },
+  {
+   "id": 905,
+   "name": "Travis W Grantham",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 613369,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 613369,
+    "sources": {
+     "small": 133804,
+     "large": 219065,
+     "committees": 7000,
+     "party": 0,
+     "self": 253500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.74
+   }
+  },
+  {
+   "id": 1600,
+   "name": "Andy Biggs",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy%20Biggs%20official%20portrait%20%28wider%20cropped%29.jpg",
+   "website": "http://biggsforcongress.com/",
+   "raised": 28246,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AZ",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 5128,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.442,
+      0.886
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.481,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.276,
+      0.992
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.483
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.764
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      0.25,
+      0.242
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.419,
+      0.518
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.494,
+      0.992
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.351,
+      0.545
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.503,
+      0.687
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.376,
+      0.594
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.7,
+      0.556
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.204,
+      0.694
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.429,
+      0.788
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.364,
+      0.248
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.411,
+      0.711
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.399,
+      0.94
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.924
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.702,
+      0.95
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.271,
+      0.742
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 68,
+   "money": null
+  },
+  {
+   "id": 1605,
+   "name": "Blake Bracht",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9539,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-08",
+    "total": 9539,
+    "sources": {
+     "small": 2080,
+     "large": 2000,
+     "committees": 0,
+     "party": 0,
+     "self": 5459,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  }
+ ]
+}

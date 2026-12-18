@@ -1,0 +1,461 @@
+{
+ "id": "pa-01",
+ "state": "PA",
+ "name": "Pennsylvania House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3416,
+   "name": "Bob Harvie",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3630427,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 189926,
+    "share": 0.5288,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3630427,
+    "sources": {
+     "small": 785174,
+     "large": 2322738,
+     "committees": 340803,
+     "party": 15562,
+     "self": 0,
+     "transfers": 161900,
+     "other": 4250
+    },
+    "large_in_state_share": 0.58
+   }
+  },
+  {
+   "id": 3467,
+   "name": "Brian Fitzpatrick",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Fitzpatrick%20official%20congressional%20photo.jpg",
+   "website": "http://www.brianfitzpatrick.com/",
+   "raised": 8571507,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "PA",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 5128,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.299,
+      0.961
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.191,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.299,
+      0.999
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.534,
+      0.542
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.729
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.145,
+      0.744
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.034,
+      0.48
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.365,
+      0.615
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.112,
+      0.991
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.045,
+      0.996
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.328,
+      0.477
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.852
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.735,
+      0.845
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.398,
+      0.739
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.355,
+      0.835
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.34
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.418,
+      0.472
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.364,
+      0.248
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.271
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.281,
+      0.569
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.44,
+      0.996
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.385
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.319,
+      0.952
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.372,
+      0.828
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.208,
+      0.766
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 169255,
+    "share": 0.4712,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 53,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 8571507,
+    "sources": {
+     "small": 172300,
+     "large": 1920474,
+     "committees": 2874712,
+     "party": 12100,
+     "self": 0,
+     "transfers": 3240460,
+     "other": 351461
+    },
+    "large_in_state_share": 0.099
+   }
+  },
+  {
+   "id": 3420,
+   "name": "Lucia Simonelli",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 93560,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 27884,
+    "share": 0.3486,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 93560,
+    "sources": {
+     "small": 390,
+     "large": 89670,
+     "committees": 0,
+     "party": 0,
+     "self": 3500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.512
+   }
+  },
+  {
+   "id": 3417,
+   "name": "Tracy Hunt",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 43607,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 43607,
+    "sources": {
+     "small": 8873,
+     "large": 28734,
+     "committees": 0,
+     "party": 0,
+     "self": 6000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.633
+   }
+  },
+  {
+   "id": 3418,
+   "name": "Robert J Strickler",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 25631,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 25631,
+    "sources": {
+     "small": 3480,
+     "large": 12151,
+     "committees": 0,
+     "party": 0,
+     "self": 10000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.971
+   }
+  },
+  {
+   "id": 3422,
+   "name": "Michael Zeltakalns",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6855,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 6855,
+    "sources": {
+     "small": 0,
+     "large": 6855,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  }
+ ]
+}

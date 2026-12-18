@@ -1,0 +1,329 @@
+{
+ "id": "nm-01",
+ "state": "NM",
+ "name": "New Mexico House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1053,
+   "name": "Melanie Stansbury",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Stansbury%20117th%20Congress.jpg",
+   "website": "https://stansbury.house.gov/",
+   "raised": 1841197,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NM",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2814,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.413,
+      0.874
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.265,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.464,
+      0.961
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.577
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.265,
+      0.955
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.551
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.383,
+      0.315
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.256,
+      0.247
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.597,
+      0.752
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.377,
+      0.553
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.285,
+      0.965
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.106,
+      0.812
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.671,
+      0.309
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.288,
+      0.68
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 179880,
+    "share": 0.6364,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 47,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1841197,
+    "sources": {
+     "small": 621201,
+     "large": 895137,
+     "committees": 297335,
+     "party": 0,
+     "self": 0,
+     "transfers": 22658,
+     "other": 4867
+    },
+    "large_in_state_share": 0.703
+   }
+  },
+  {
+   "id": 3082,
+   "name": "Didi Okpareke",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 185773,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 31809,
+    "share": 1.0,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 185773,
+    "sources": {
+     "small": 28660,
+     "large": 152272,
+     "committees": 3900,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 942
+    },
+    "large_in_state_share": 0.496
+   }
+  },
+  {
+   "id": 1391,
+   "name": "Steve Jones",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 673,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 673,
+    "sources": {
+     "small": 0,
+     "large": 500,
+     "committees": 0,
+     "party": 0,
+     "self": 173,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  }
+ ]
+}

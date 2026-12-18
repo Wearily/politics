@@ -32,6 +32,27 @@ def page_title(state: str, special: bool, cycle: int = 2026) -> str:
     return f"{cycle} United States Senate {'special ' if special else ''}election in {roster.STATE_NAMES[state]}"
 
 
+def house_page_title(state: str, seats: int, cycle: int = 2026) -> str:
+    """House races share one page per state."""
+    return f"{cycle} United States House of Representatives election{'s' if seats > 1 else ''} in {roster.STATE_NAMES[state]}"
+
+
+def district_sections(wikitext: str) -> dict[str, str]:
+    """A state's House page cut into its districts: '07' -> that district's
+    part of the page, with its headings raised so each part reads like a
+    page about one race. A page with no district headings is one seat."""
+    marks = [(m.start(), m.end(), int(m.group(1)))
+             for m in re.finditer(r"^==\s*District (\d+)\s*==\s*$", wikitext, re.M)]
+    if not marks:
+        return {"00": wikitext}
+    ends = [m.start() for m in re.finditer(r"^==[^=].*?==\s*$", wikitext, re.M)] + [len(wikitext)]
+    parts = {}
+    for start, body, number in marks:
+        end = min(e for e in ends if e > start)
+        parts[f"{number:02d}"] = re.sub(r"^=(=+.*?=+)=\s*$", r"\1", wikitext[body:end], flags=re.M)
+    return parts
+
+
 def page_url(title: str) -> str:
     return "https://en.wikipedia.org/wiki/" + title.replace(" ", "_")
 
@@ -52,13 +73,14 @@ def fetch(title: str, refresh: bool = False) -> str | None:
         NOT_REFRESHED.append(title)
     elif refresh or not path.exists():
         try:
-            for attempt in range(4):
+            # With nothing saved to fall back on, it is worth waiting out a busy spell.
+            for attempt in range(4 if path.exists() else 10):
                 response = requests.get(API, timeout=120, headers={"User-Agent": "candidate-data-pipeline/0.1"},
                                         params={"action": "parse", "page": title, "prop": "wikitext",
                                                 "redirects": 1, "format": "json", "formatversion": 2})
                 if response.status_code != 429:
                     break
-                time.sleep(min(int(response.headers.get("Retry-After", 0)) or 20 * (attempt + 1), 60))
+                time.sleep(min(int(response.headers.get("Retry-After", 0)) or 20 * (attempt + 1), 60 if path.exists() else 120))
             response.raise_for_status()
             path.write_text(response.text)
             _busy_in_a_row = 0
@@ -290,18 +312,49 @@ def withdrawn(wikitext: str) -> list[str]:
     return names
 
 
-def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> dict:
+def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, office: str = "us_senate") -> dict:
     now = datetime.now(timezone.utc)
     report = {"races_with_results": 0, "contests_loaded": 0, "pages_missing": [], "tables_not_placed": [],
               "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0, "wikidata_links_added": 0,
               "withdrawn": 0, "withdrawn_not_matched": 0}
     articles: dict[int, str] = {}
-    for race_id, state, special in conn.execute(
-            "select id, state, is_special from race where cycle = %s and office = 'us_senate' order by state", (cycle,)).fetchall():
-        title = page_title(state, special, cycle)
-        text = fetch(title, refresh)
+    rows = conn.execute(
+        "select id, state, is_special, district from race where cycle = %s and office = %s order by state, district",
+        (cycle, office)).fetchall()
+    seats: dict[str, int] = {}
+    for _, state, _, _ in rows:
+        seats[state] = seats.get(state, 0) + 1
+    pages: dict[str, dict[str, str]] = {}          # a state's House page, cut up once
+    for race_id, state, special, district in rows:
+        if district is None:
+            title = page_title(state, special, cycle)
+            text = fetch(title, refresh)
+        else:
+            title = house_page_title(state, seats[state], cycle)
+            if title not in pages:
+                try:
+                    whole = fetch(title, refresh)
+                except requests.RequestException:      # one state's page being unreachable does not stop the rest
+                    whole = None
+                pages[title] = district_sections(whole) if whole else {}
+                if whole and seats[state] > 1 and set(pages[title]) == {"00"}:
+                    # A big state's page hands its districts to sub-pages ("... (districts 1–26)").
+                    pages[title] = {}
+                    for part in re.findall(r"\{\{[Mm]ain\|([^}|]*House of Representatives elections in[^}|]*)", whole):
+                        try:
+                            pages[title] |= district_sections(fetch(part.strip(), refresh) or "")
+                        except requests.RequestException:
+                            report["pages_missing"].append(part.strip())
+                    pages[title].pop("00", None)
+                if not whole:
+                    report["pages_missing"].append(title)
+            text = pages[title].get(district if seats[state] > 1 else "00")
+            if pages[title] and not text:
+                report["tables_not_placed"].append(f"{slug(state, special, district)}: no section on the state's page")
+        race_slug = slug(state, special, district)
         if not text:
-            report["pages_missing"].append(title)
+            if district is None:
+                report["pages_missing"].append(title)
             continue
         people = conn.execute(
             "select p.id, coalesce(p.first_name, ''), p.last_name, "
@@ -337,14 +390,14 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
                 if stage.endswith("runoff"):
                     base = contests.get((stage.removesuffix("_runoff"), party))
                     if base is None:
-                        report["tables_not_placed"].append(f"{slug(state, special)}: {box.title}")
+                        report["tables_not_placed"].append(f"{race_slug}: {box.title}")
                         continue
                     contest_id = conn.execute(
                         "insert into contest (race_id, stage, party, method, date_source) "
                         "values (%s, %s, %s, 'plurality', 'wikipedia') returning id", (race_id, stage, party)).fetchone()[0]
                     contests[(stage, party)] = (contest_id, None)
                 else:
-                    report["tables_not_placed"].append(f"{slug(state, special)}: {box.title}")
+                    report["tables_not_placed"].append(f"{race_slug}: {box.title}")
                     continue
             contest_id = contests[(stage, party)][0]
             matched = match_people(box.lines, people, party)
@@ -353,7 +406,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
                 person_id = matched.get(line.name)
                 votes[person_id] = votes.get(person_id, 0) + line.votes
                 if person_id is None and box.total and line.votes / box.total >= 0.05:
-                    report["unmatched_with_5_percent"].append(f"{slug(state, special)} {stage} {party or ''}: {line.name}")
+                    report["unmatched_with_5_percent"].append(f"{race_slug} {stage} {party or ''}: {line.name}")
             source = page_url(title)
             latest = dict(conn.execute(
                 "select distinct on (person_id) person_id, votes from result_snapshot "

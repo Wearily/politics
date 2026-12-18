@@ -1,0 +1,299 @@
+{
+ "id": "nh-02",
+ "state": "NH",
+ "name": "New Hampshire House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1377,
+   "name": "Margaret Goodlander",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Maggie%20Goodlander%20official%20portrait%2C%20119th%20Congress.jpg",
+   "website": null,
+   "raised": 5419228,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NH",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.441,
+      0.829
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.045,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.616
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.362,
+      0.615
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.6
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.689
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.211,
+      0.944
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.285,
+      0.724
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.361,
+      0.859
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.382,
+      0.567
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 185900,
+    "share": 0.5878,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 40,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5419228,
+    "sources": {
+     "small": 834903,
+     "large": 2993085,
+     "committees": 422934,
+     "party": 153,
+     "self": 0,
+     "transfers": 1134215,
+     "other": 33938
+    },
+    "large_in_state_share": 0.197
+   }
+  },
+  {
+   "id": 1045,
+   "name": "Lily Tang Williams",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1534331,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 122645,
+    "share": 0.3878,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1534331,
+    "sources": {
+     "small": 800876,
+     "large": 586834,
+     "committees": 10250,
+     "party": 0,
+     "self": 120000,
+     "transfers": 0,
+     "other": 16370
+    },
+    "large_in_state_share": 0.246
+   }
+  },
+  {
+   "id": 2994,
+   "name": "Paige Beauchemin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 48248,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 13205,
+    "share": 0.1805,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 48248,
+    "sources": {
+     "small": 28075,
+     "large": 19730,
+     "committees": 0,
+     "party": 0,
+     "self": 250,
+     "transfers": 0,
+     "other": 194
+    },
+    "large_in_state_share": 0.722
+   }
+  },
+  {
+   "id": 2996,
+   "name": "Victor Orlando",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 170941,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6309,
+    "share": 0.1303,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 170941,
+    "sources": {
+     "small": 0,
+     "large": 8035,
+     "committees": 5000,
+     "party": 0,
+     "self": 157906,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.332
+   }
+  }
+ ]
+}

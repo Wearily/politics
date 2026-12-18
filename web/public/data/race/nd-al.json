@@ -1,0 +1,303 @@
+{
+ "id": "nd-al",
+ "state": "ND",
+ "name": "North Dakota House 2026",
+ "special": false,
+ "office": "house",
+ "district": "00",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1374,
+   "name": "Julie Fedorchak",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Julie%20Fedorchak%2C%20official%20portrait%20%28119th%20Congress%29%20%28cropped%29.jpg",
+   "website": "https://fedorchaknd.com/",
+   "raised": 2204539,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "ND",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.453,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.983
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.532,
+      0.992
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.954
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.878
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.763,
+      0.752
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 134636,
+    "share": 0.573,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 58,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2204539,
+    "sources": {
+     "small": 18051,
+     "large": 532513,
+     "committees": 1221975,
+     "party": 1500,
+     "self": 0,
+     "transfers": 411833,
+     "other": 18667
+    },
+    "large_in_state_share": 0.533
+   }
+  },
+  {
+   "id": 2958,
+   "name": "Trygve Hammer",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.hammerfornd.com/",
+   "raised": 417908,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 86088,
+    "share": 0.3664,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 417908,
+    "sources": {
+     "small": 204700,
+     "large": 201468,
+     "committees": 10825,
+     "party": 0,
+     "self": 15,
+     "transfers": 0,
+     "other": 900
+    },
+    "large_in_state_share": 0.708
+   }
+  },
+  {
+   "id": 1375,
+   "name": "Alex Balazs",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 25927,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 22196,
+    "share": 0.271,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-17",
+    "total": 25927,
+    "sources": {
+     "small": 3377,
+     "large": 20550,
+     "committees": 2000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.83
+   }
+  },
+  {
+   "id": 2961,
+   "name": "Vern Thompson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3145,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 3145,
+    "sources": {
+     "small": 874,
+     "large": 2271,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.56
+   }
+  }
+ ]
+}

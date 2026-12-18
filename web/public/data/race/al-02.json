@@ -1,0 +1,331 @@
+{
+ "id": "al-02",
+ "state": "AL",
+ "name": "Alabama House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1159,
+   "name": "Shomari Figures",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shomari%20Figures%20119th%20Congress%20%28cropped%29.jpg",
+   "website": null,
+   "raised": 3221541,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AL",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.426,
+      0.754
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.049,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.442
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.037,
+      0.875
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.078,
+      0.915
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.126,
+      0.761
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.382,
+      0.567
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 124822,
+    "share": 0.5372,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 41,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3221541,
+    "sources": {
+     "small": 325092,
+     "large": 1071709,
+     "committees": 1309736,
+     "party": 9610,
+     "self": 0,
+     "transfers": 491853,
+     "other": 13542
+    },
+    "large_in_state_share": 0.277
+   }
+  },
+  {
+   "id": 1531,
+   "name": "Rhett Marques",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2012678,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 107209,
+    "share": 0.4614,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2012678,
+    "sources": {
+     "small": 15793,
+     "large": 1482112,
+     "committees": 491469,
+     "party": 0,
+     "self": 0,
+     "transfers": 3305,
+     "other": 20000
+    },
+    "large_in_state_share": 0.922
+   }
+  },
+  {
+   "id": 1537,
+   "name": "Joshua Logan McKee",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 525330,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 525330,
+    "sources": {
+     "small": 12237,
+     "large": 262885,
+     "committees": 10500,
+     "party": 0,
+     "self": 175398,
+     "transfers": 61811,
+     "other": 2500
+    },
+    "large_in_state_share": 0.159
+   }
+  },
+  {
+   "id": 1158,
+   "name": "Hampton Harris",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 255457,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 255457,
+    "sources": {
+     "small": 8407,
+     "large": 40190,
+     "committees": 1250,
+     "party": 0,
+     "self": 205610,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.908
+   }
+  },
+  {
+   "id": 1539,
+   "name": "David Matthews",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 53869,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 53869,
+    "sources": {
+     "small": 4610,
+     "large": 47206,
+     "committees": 0,
+     "party": 0,
+     "self": 2052,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.383
+   }
+  },
+  {
+   "id": 1535,
+   "name": "James Richardson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7688,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 7688,
+    "sources": {
+     "small": 710,
+     "large": 1200,
+     "committees": 0,
+     "party": 0,
+     "self": 5778,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.667
+   }
+  }
+ ]
+}

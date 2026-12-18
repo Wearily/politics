@@ -1,0 +1,461 @@
+{
+ "id": "tx-08",
+ "state": "TX",
+ "name": "Texas House district 8 2026",
+ "special": false,
+ "office": "house",
+ "district": "08",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3664,
+   "name": "Jessica Steinmann",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2658010,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 142109,
+    "share": 0.5317,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2658010,
+    "sources": {
+     "small": 83863,
+     "large": 866554,
+     "committees": 533050,
+     "party": 0,
+     "self": 650000,
+     "transfers": 524544,
+     "other": 0
+    },
+    "large_in_state_share": 0.766
+   }
+  },
+  {
+   "id": 862,
+   "name": "Laura Jones",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 34749,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 125149,
+    "share": 0.4683,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 34749,
+    "sources": {
+     "small": 11902,
+     "large": 19922,
+     "committees": 2625,
+     "party": 300,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.922
+   }
+  },
+  {
+   "id": 3666,
+   "name": "Keith Coleman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 11974,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14560,
+    "share": 0.3432,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 11974,
+    "sources": {
+     "small": 1203,
+     "large": 10357,
+     "committees": 0,
+     "party": 0,
+     "self": 414,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.952
+   }
+  },
+  {
+   "id": 3667,
+   "name": "Brett Jensen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2860440,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 7936,
+    "share": 0.1265,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 2860440,
+    "sources": {
+     "small": 1228,
+     "large": 10065,
+     "committees": 0,
+     "party": 0,
+     "self": 2849146,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.712
+   }
+  },
+  {
+   "id": 3641,
+   "name": "Nick Tran",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 291411,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 7663,
+    "share": 0.1221,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 291411,
+    "sources": {
+     "small": 194400,
+     "large": 85354,
+     "committees": 0,
+     "party": 0,
+     "self": 9526,
+     "transfers": 0,
+     "other": 2132
+    },
+    "large_in_state_share": 0.518
+   }
+  },
+  {
+   "id": 3671,
+   "name": "Deddrick Wilmer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 46032,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 883,
+    "share": 0.0141,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-11",
+    "total": 46032,
+    "sources": {
+     "small": 682,
+     "large": 2850,
+     "committees": 0,
+     "party": 0,
+     "self": 42500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.727
+   }
+  },
+  {
+   "id": 1114,
+   "name": "Morgan Luttrell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Morgan%20Luttrell%20official%20photo.jpg",
+   "website": "https://www.morganluttrell.com/",
+   "raised": 333241,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.44,
+      0.796
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.471,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.385,
+      0.844
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.553,
+      0.995
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.617,
+      0.772
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.358,
+      0.463
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.693
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.994
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.819
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.281,
+      0.659
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 51,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "id": "ak-al",
+ "state": "AK",
+ "name": "Alaska House 2026",
+ "special": false,
+ "office": "house",
+ "district": "00",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_four",
+  "primary_method": "plurality",
+  "general_method": "ranked_choice",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 899,
+   "name": "Nick Begich III",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nick%20Begich%20III%20119th%20Congress.jpg",
+   "website": "https://www.alaskansfornickbegich.com/",
+   "raised": 6809422,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AK",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.452,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.975
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.588,
+      0.987
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.96
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.796
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.878
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.746,
+      0.775
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 72696,
+    "share": 0.4462,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": 49,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6809422,
+    "sources": {
+     "small": 1299789,
+     "large": 2251589,
+     "committees": 1346677,
+     "party": 10750,
+     "self": 0,
+     "transfers": 1825253,
+     "other": 75364
+    },
+    "large_in_state_share": 0.398
+   }
+  },
+  {
+   "id": 1527,
+   "name": "Bill Hill",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://billhillforalaskans.com/",
+   "raised": 3031789,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 53008,
+    "share": 0.3253,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3031789,
+    "sources": {
+     "small": 645329,
+     "large": 2024299,
+     "committees": 272400,
+     "party": 5000,
+     "self": 0,
+     "transfers": 81349,
+     "other": 3411
+    },
+    "large_in_state_share": 0.286
+   }
+  },
+  {
+   "id": 1526,
+   "name": "Matt Schultz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 906303,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 13149,
+    "share": 0.0807,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 88,
+   "name": "Mary Peltola",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Peltola%20Congressional%20Member%20Portrait%20%282%29.jpeg",
+   "website": "https://marypeltola.com/",
+   "raised": 152305,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AK",
+    "from": 2022,
+    "to": 2025
+   },
+   "votes_on_record": 1364,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.25,
+      0.263
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.27,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.117,
+      0.62
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.242
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.41,
+      0.823
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.465,
+      0.868
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.393
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.521,
+      0.651
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.5,
+      0.295
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.322
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.295
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.387,
+      0.91
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.007,
+      0.607
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.612
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.333
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.02,
+      0.344
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.094,
+      0.428
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 53,
+   "money": {
+    "as_of": "2026-02-13",
+    "total": 152305,
+    "sources": {
+     "small": 12077,
+     "large": 51175,
+     "committees": 13500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 75553
+    },
+    "large_in_state_share": 0.033
+   }
+  }
+ ]
+}

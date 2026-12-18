@@ -1,0 +1,567 @@
+{
+ "id": "tn-09",
+ "state": "TN",
+ "name": "Tennessee House district 9 2026",
+ "special": false,
+ "office": "house",
+ "district": "09",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3622,
+   "name": "Brent Taylor",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2951062,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 111982,
+    "share": 0.4962,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2951062,
+    "sources": {
+     "small": 69711,
+     "large": 968472,
+     "committees": 368850,
+     "party": 0,
+     "self": 1542523,
+     "transfers": 0,
+     "other": 1505
+    },
+    "large_in_state_share": 0.908
+   }
+  },
+  {
+   "id": 3620,
+   "name": "Justin Pearson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4719048,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 109472,
+    "share": 0.4851,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4719048,
+    "sources": {
+     "small": 2148930,
+     "large": 2314684,
+     "committees": 236722,
+     "party": 200,
+     "self": 392,
+     "transfers": 11403,
+     "other": 6717
+    },
+    "large_in_state_share": 0.323
+   }
+  },
+  {
+   "id": 3623,
+   "name": "Todd Warner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 689617,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 17776,
+    "share": 0.2635,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-17",
+    "total": 689617,
+    "sources": {
+     "small": 1561,
+     "large": 68056,
+     "committees": 0,
+     "party": 0,
+     "self": 620000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.996
+   }
+  },
+  {
+   "id": 3624,
+   "name": "Jeremy Thompson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 247563,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 13481,
+    "share": 0.1998,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 247563,
+    "sources": {
+     "small": 17618,
+     "large": 219845,
+     "committees": 3000,
+     "party": 0,
+     "self": 7100,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.908
+   }
+  },
+  {
+   "id": 3625,
+   "name": "London Lamar",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 96939,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 11876,
+    "share": 0.2432,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 96939,
+    "sources": {
+     "small": 11925,
+     "large": 63100,
+     "committees": 20200,
+     "party": 0,
+     "self": 1650,
+     "transfers": 0,
+     "other": 64
+    },
+    "large_in_state_share": 0.804
+   }
+  },
+  {
+   "id": 859,
+   "name": "Charlotte Bergmann",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 71257,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 5153,
+    "share": 0.0764,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 71257,
+    "sources": {
+     "small": 6373,
+     "large": 62384,
+     "committees": 2500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.908
+   }
+  },
+  {
+   "id": 3577,
+   "name": "Jim Torino",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 128686,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1531,
+    "share": 0.0314,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-02",
+    "total": 128686,
+    "sources": {
+     "small": 10613,
+     "large": 15596,
+     "committees": 0,
+     "party": 0,
+     "self": 100850,
+     "transfers": 0,
+     "other": 1627
+    },
+    "large_in_state_share": 0.316
+   }
+  },
+  {
+   "id": 3618,
+   "name": "Steve Cohen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Cohen%20118th%20Congress.jpg",
+   "website": "http://cohen.house.gov",
+   "raised": 788037,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TN",
+    "from": 2007,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.514,
+      0.898
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.265,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.5,
+      0.994
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.113,
+      0.54
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.047,
+      0.736
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.346,
+      0.428
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.269,
+      0.916
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.296,
+      0.986
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.624
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.116,
+      0.489
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.237,
+      0.569
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.809,
+      0.837
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.343,
+      0.771
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.514
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.418,
+      0.756
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.167,
+      0.646
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.143,
+      0.497
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.108,
+      0.973
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.06,
+      0.347
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.223,
+      0.852
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.047,
+      0.836
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.29,
+      0.607
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.035,
+      0.734
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 77,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 788037,
+    "sources": {
+     "small": 19535,
+     "large": 322267,
+     "committees": 320482,
+     "party": 779,
+     "self": 0,
+     "transfers": 0,
+     "other": 124973
+    },
+    "large_in_state_share": 0.793
+   }
+  }
+ ]
+}

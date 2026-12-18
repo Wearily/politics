@@ -1,0 +1,280 @@
+{
+ "id": "fl-08",
+ "state": "FL",
+ "name": "Florida House district 8 2026",
+ "special": false,
+ "office": "house",
+ "district": "08",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1250,
+   "name": "Mike Haridopolos",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Haridopolos%20Mike%20119th%20Congress%20%28crop2%29.jpg",
+   "website": null,
+   "raised": 2160183,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.452,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.973
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.542,
+      0.974
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.976
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.913
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.763,
+      0.752
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 169945,
+    "share": 0.5316,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 56,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2160183,
+    "sources": {
+     "small": 50433,
+     "large": 930734,
+     "committees": 890250,
+     "party": 0,
+     "self": 0,
+     "transfers": 286540,
+     "other": 2224
+    },
+    "large_in_state_share": 0.785
+   }
+  },
+  {
+   "id": 168,
+   "name": "Jennifer Jenkins",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1012958,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 149741,
+    "share": 0.4684,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1012958,
+    "sources": {
+     "small": 583831,
+     "large": 387627,
+     "committees": 23500,
+     "party": 3000,
+     "self": 0,
+     "transfers": 0,
+     "other": 15000
+    },
+    "large_in_state_share": 0.756
+   }
+  },
+  {
+   "id": 2083,
+   "name": "Colby Shock",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10840,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-11",
+    "total": 10840,
+    "sources": {
+     "small": 1340,
+     "large": 1500,
+     "committees": 0,
+     "party": 0,
+     "self": 8000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 2082,
+   "name": "Lacey Villareal",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

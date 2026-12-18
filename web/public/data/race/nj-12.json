@@ -1,0 +1,913 @@
+{
+ "id": "nj-12",
+ "state": "NJ",
+ "name": "New Jersey House district 12 2026",
+ "special": false,
+ "office": "house",
+ "district": "12",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3078,
+   "name": "Adam Hamawy",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2240827,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 171346,
+    "share": 0.7065,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2240827,
+    "sources": {
+     "small": 422631,
+     "large": 1686701,
+     "committees": 110170,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 21325
+    },
+    "large_in_state_share": 0.476
+   }
+  },
+  {
+   "id": 1048,
+   "name": "Gregg Mele",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 107317,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 67470,
+    "share": 0.2782,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 107317,
+    "sources": {
+     "small": 19766,
+     "large": 29855,
+     "committees": 3950,
+     "party": 0,
+     "self": 53746,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.669
+   }
+  },
+  {
+   "id": 3063,
+   "name": "Brad Cohen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 866523,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 11353,
+    "share": 0.146,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-31",
+    "total": 866523,
+    "sources": {
+     "small": 31973,
+     "large": 713800,
+     "committees": 20750,
+     "party": 0,
+     "self": 100000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.752
+   }
+  },
+  {
+   "id": 3076,
+   "name": "Sam Wang",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 599333,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7286,
+    "share": 0.0937,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 599333,
+    "sources": {
+     "small": 192538,
+     "large": 294327,
+     "committees": 2000,
+     "party": 0,
+     "self": 110100,
+     "transfers": 0,
+     "other": 368
+    },
+    "large_in_state_share": 0.33
+   }
+  },
+  {
+   "id": 3064,
+   "name": "Shanel Robinson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 160195,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6905,
+    "share": 0.0888,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 160195,
+    "sources": {
+     "small": 29293,
+     "large": 102417,
+     "committees": 22425,
+     "party": 500,
+     "self": 4000,
+     "transfers": 0,
+     "other": 1561
+    },
+    "large_in_state_share": 0.878
+   }
+  },
+  {
+   "id": 3067,
+   "name": "Verlina Reynolds-Jackson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 364558,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6858,
+    "share": 0.0882,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 364558,
+    "sources": {
+     "small": 56626,
+     "large": 240632,
+     "committees": 43799,
+     "party": 0,
+     "self": 17500,
+     "transfers": 0,
+     "other": 6000
+    },
+    "large_in_state_share": 0.857
+   }
+  },
+  {
+   "id": 3080,
+   "name": "Sue Altman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 604420,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6595,
+    "share": 0.0848,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-20",
+    "total": 604420,
+    "sources": {
+     "small": 64875,
+     "large": 514077,
+     "committees": 9000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 16468
+    },
+    "large_in_state_share": 0.643
+   }
+  },
+  {
+   "id": 3065,
+   "name": "Squire Servance",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 566032,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4273,
+    "share": 0.055,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 566032,
+    "sources": {
+     "small": 19026,
+     "large": 124969,
+     "committees": 0,
+     "party": 0,
+     "self": 419067,
+     "transfers": 0,
+     "other": 2970
+    },
+    "large_in_state_share": 0.319
+   }
+  },
+  {
+   "id": 3069,
+   "name": "Adrian Mapp",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 510973,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3389,
+    "share": 0.0436,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-27",
+    "total": 510973,
+    "sources": {
+     "small": 11805,
+     "large": 470730,
+     "committees": 11000,
+     "party": 0,
+     "self": 15000,
+     "transfers": 0,
+     "other": 2438
+    },
+    "large_in_state_share": 0.801
+   }
+  },
+  {
+   "id": 3066,
+   "name": "Sujit Singh",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 141940,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3045,
+    "share": 0.0392,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 141940,
+    "sources": {
+     "small": 44626,
+     "large": 1813,
+     "committees": 0,
+     "party": 0,
+     "self": 95500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.862
+   }
+  },
+  {
+   "id": 3068,
+   "name": "Jay Vaingankar",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 410100,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 2348,
+    "share": 0.0302,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 410100,
+    "sources": {
+     "small": 54629,
+     "large": 227786,
+     "committees": 14000,
+     "party": 0,
+     "self": 113000,
+     "transfers": 0,
+     "other": 685
+    },
+    "large_in_state_share": 0.417
+   }
+  },
+  {
+   "id": 3073,
+   "name": "Matt Adams",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 88011,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1613,
+    "share": 0.0207,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 88011,
+    "sources": {
+     "small": 5518,
+     "large": 28156,
+     "committees": 0,
+     "party": 0,
+     "self": 54336,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.885
+   }
+  },
+  {
+   "id": 3072,
+   "name": "Elijah Dixon",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8805,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1150,
+    "share": 0.0148,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-13",
+    "total": 8805,
+    "sources": {
+     "small": 1455,
+     "large": 7350,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.862
+   }
+  },
+  {
+   "id": 3062,
+   "name": "Kyle Little",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 32055,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 674,
+    "share": 0.0087,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 32055,
+    "sources": {
+     "small": 15857,
+     "large": 14198,
+     "committees": 2000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.76
+   }
+  },
+  {
+   "id": 1390,
+   "name": "Bonnie Watson Coleman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonnie%20Watson%20Coleman.jpg",
+   "website": "https://watsoncoleman.house.gov/",
+   "raised": 347542,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NJ",
+    "from": 2015,
+    "to": null
+   },
+   "votes_on_record": 6450,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.495,
+      0.941
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.282,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.505,
+      0.994
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.144,
+      0.506
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.091,
+      0.501
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.436,
+      0.411
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.333,
+      0.402
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.264,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.296,
+      0.973
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.558
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.116,
+      0.489
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.428,
+      0.765
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.418,
+      0.756
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.376,
+      0.297
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.123,
+      0.44
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.268,
+      0.955
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.202,
+      0.89
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.821,
+      0.492
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.469,
+      0.594
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.225,
+      0.767
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 81,
+   "money": null
+  },
+  {
+   "id": 3075,
+   "name": "Richard Morales",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 125130,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 125130,
+    "sources": {
+     "small": 1380,
+     "large": 123750,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.174
+   }
+  },
+  {
+   "id": 3077,
+   "name": "Michael Anderson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1275,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 1275,
+    "sources": {
+     "small": 275,
+     "large": 1000,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 3079,
+   "name": "Iziah Thompson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 3074,
+   "name": "Andrew Joseph Zaborney",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

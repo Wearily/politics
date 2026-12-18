@@ -1,0 +1,484 @@
+{
+ "id": "wi-01",
+ "state": "WI",
+ "name": "Wisconsin House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4065,
+   "name": "Mitchell Berman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2569607,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 158860,
+    "share": 0.5189,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2569607,
+    "sources": {
+     "small": 719965,
+     "large": 1458183,
+     "committees": 380650,
+     "party": 0,
+     "self": 0,
+     "transfers": 8900,
+     "other": 1909
+    },
+    "large_in_state_share": 0.628
+   }
+  },
+  {
+   "id": 4253,
+   "name": "Bryan Steil",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bryan%20Steil.jpg",
+   "website": "https://steil.house.gov/",
+   "raised": 6924920,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "WI",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.43,
+      0.836
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.473,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.263,
+      0.985
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.45,
+      0.27
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.658
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.996
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.551,
+      0.994
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.695
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.219,
+      0.683
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.4,
+      0.667
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.819
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.036,
+      0.744
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 146897,
+    "share": 0.4799,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 45,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6924920,
+    "sources": {
+     "small": 362407,
+     "large": 1636898,
+     "committees": 2099131,
+     "party": 1000,
+     "self": 0,
+     "transfers": 2578949,
+     "other": 246536
+    },
+    "large_in_state_share": 0.402
+   }
+  },
+  {
+   "id": 4069,
+   "name": "Peter Burgelis",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 57322,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 15455,
+    "share": 0.2164,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-17",
+    "total": 57322,
+    "sources": {
+     "small": 11340,
+     "large": 36500,
+     "committees": 750,
+     "party": 0,
+     "self": 8732,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.767
+   }
+  },
+  {
+   "id": 1514,
+   "name": "Lorenzo Santos",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17333,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14590,
+    "share": 0.2043,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-22",
+    "total": 17333,
+    "sources": {
+     "small": 5683,
+     "large": 11650,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.27
+   }
+  },
+  {
+   "id": 4066,
+   "name": "Miguel Aranda",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10191,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9701,
+    "share": 0.1359,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-05",
+    "total": 10191,
+    "sources": {
+     "small": 6504,
+     "large": 3670,
+     "committees": 17,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.917
+   }
+  },
+  {
+   "id": 4252,
+   "name": "Randy Bryce",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 47524,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 47524,
+    "sources": {
+     "small": 30436,
+     "large": 17088,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.223
+   }
+  },
+  {
+   "id": 4063,
+   "name": "Adam Follmer",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5201,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 5201,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 5131,
+     "transfers": 0,
+     "other": 69
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

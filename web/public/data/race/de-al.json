@@ -1,0 +1,226 @@
+{
+ "id": "de-al",
+ "state": "DE",
+ "name": "Delaware House 2026",
+ "special": false,
+ "office": "house",
+ "district": "00",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1237,
+   "name": "Sarah McBride",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Representative%20Sarah%20McBride%20Official%20Portrait.jpg",
+   "website": "https://www.sarahmcbride.com/",
+   "raised": 5751659,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "DE",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.441,
+      0.829
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.032,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.54
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.6
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.158,
+      0.86
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.126,
+      0.761
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.29,
+      0.607
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 243687,
+    "share": 0.6431,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 36,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5751659,
+    "sources": {
+     "small": 1506304,
+     "large": 3355675,
+     "committees": 631567,
+     "party": 0,
+     "self": 0,
+     "transfers": 224009,
+     "other": 34104
+    },
+    "large_in_state_share": 0.263
+   }
+  },
+  {
+   "id": 2006,
+   "name": "Joseph Arminio",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://drjoeforcongress.com/",
+   "raised": 13265,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 135016,
+    "share": 0.3563,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 13265,
+    "sources": {
+     "small": 1742,
+     "large": 6653,
+     "committees": 0,
+     "party": 0,
+     "self": 4870,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.428
+   }
+  },
+  {
+   "id": 4154,
+   "name": "Lee Murphy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

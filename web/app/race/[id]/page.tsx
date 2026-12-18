@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { STATE_NAMES, longDate, race, races } from "../../../lib/data";
+import { STATE_NAMES, longDate, race, races, seatName } from "../../../lib/data";
 import type { Race } from "../../../lib/data";
 import { RaceField } from "../../../components/RaceField";
 import { TopBar } from "../../../components/TopBar";
@@ -9,7 +9,7 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
-  return { title: `${race((await params).id).name} · Politics` };
+  return { title: `${seatName(race((await params).id))} 2026 · Politics` };
 }
 
 // One line on how the winner is decided, from the race's rules.
@@ -28,11 +28,15 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
   return (
     <main className="page wide">
       <TopBar />
-      <p className="crumb"><Link href="/races">All races</Link></p>
-      <h1 className="h">{STATE_NAMES[data.state]} Senate{data.special && " (special election)"}</h1>
+      <p className="crumb">
+        {data.office === "house"
+          ? <Link href={`/house/${data.state.toLowerCase()}`}>{STATE_NAMES[data.state]} House races</Link>
+          : <Link href="/races">All Senate races</Link>}
+      </p>
+      <h1 className="h">{seatName(data)}{data.special && " (special election)"}</h1>
       <dl className="facts">
         <div><dt>General election</dt><dd>{longDate(data.dates.general)}</dd></div>
-        <div><dt>Primary</dt><dd>{longDate(data.dates.primary)}</dd></div>
+        {data.dates.primary && <div><dt>Primary</dt><dd>{longDate(data.dates.primary)}</dd></div>}
         {data.dates.primary_runoff && <div><dt>Primary runoff, if needed</dt><dd>{longDate(data.dates.primary_runoff)}</dd></div>}
         {data.dates.general_runoff && <div><dt>General runoff, if needed</dt><dd>{longDate(data.dates.general_runoff)}</dd></div>}
       </dl>

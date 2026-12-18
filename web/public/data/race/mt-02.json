@@ -1,0 +1,305 @@
+{
+ "id": "mt-02",
+ "state": "MT",
+ "name": "Montana House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1356,
+   "name": "Troy Downing",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Troy%20Downing%2C%20official%20portrait%20%28119th%20Congress%29.jpg",
+   "website": null,
+   "raised": 2888302,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MT",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.411,
+      0.661
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.432,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.539,
+      0.98
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.98
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.881
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.689,
+      0.857
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.331
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 128172,
+    "share": 0.581,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 59,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2888302,
+    "sources": {
+     "small": 626109,
+     "large": 1036716,
+     "committees": 944128,
+     "party": 0,
+     "self": 0,
+     "transfers": 267414,
+     "other": 13935
+    },
+    "large_in_state_share": 0.301
+   }
+  },
+  {
+   "id": 2881,
+   "name": "Brian Miller",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 32123,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 71179,
+    "share": 0.3227,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-07",
+    "total": 32123,
+    "sources": {
+     "small": 10939,
+     "large": 13844,
+     "committees": 2500,
+     "party": 0,
+     "self": 4832,
+     "transfers": 0,
+     "other": 8
+    },
+    "large_in_state_share": 0.953
+   }
+  },
+  {
+   "id": 2882,
+   "name": "Michael Eisenhauer",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 407771,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 17199,
+    "share": 0.078,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 407771,
+    "sources": {
+     "small": 12483,
+     "large": 94436,
+     "committees": 25750,
+     "party": 0,
+     "self": 275000,
+     "transfers": 0,
+     "other": 102
+    },
+    "large_in_state_share": 0.364
+   }
+  },
+  {
+   "id": 2880,
+   "name": "Sam Lux",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15083,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 11759,
+    "share": 0.2717,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 15083,
+    "sources": {
+     "small": 3284,
+     "large": 1288,
+     "committees": 5000,
+     "party": 0,
+     "self": 5511,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.503
+   }
+  }
+ ]
+}

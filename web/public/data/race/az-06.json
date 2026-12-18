@@ -1,0 +1,454 @@
+{
+ "id": "az-06",
+ "state": "AZ",
+ "name": "Arizona House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1614,
+   "name": "JoAnna Mendoza",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 12049264,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 190058,
+    "share": 0.5296,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 12049264,
+    "sources": {
+     "small": 4141759,
+     "large": 5716496,
+     "committees": 1051047,
+     "party": 9465,
+     "self": 0,
+     "transfers": 1129647,
+     "other": 850
+    },
+    "large_in_state_share": 0.232
+   }
+  },
+  {
+   "id": 904,
+   "name": "Juan Ciscomani",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Juan%20Ciscomani%20official%20photo%2C%20118th%20Congress.jpg",
+   "website": null,
+   "raised": 8027815,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AZ",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.858
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.472,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.849
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.992
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.624,
+      0.79
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.268,
+      0.684
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.693
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.998
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.955
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.64,
+      0.927
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 160972,
+    "share": 0.4485,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 44,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 8027815,
+    "sources": {
+     "small": 622688,
+     "large": 2535657,
+     "committees": 2162079,
+     "party": 10000,
+     "self": 0,
+     "transfers": 2687208,
+     "other": 10183
+    },
+    "large_in_state_share": 0.36
+   }
+  },
+  {
+   "id": 1623,
+   "name": "Jereme Peters",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10500,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 4514,
+    "share": 0.0126,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 10500,
+    "sources": {
+     "small": 0,
+     "large": 10500,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1617,
+   "name": "Mo Goldman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 276405,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1615,
+   "name": "Chris Donat",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 21062,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-13",
+    "total": 21062,
+    "sources": {
+     "small": 3011,
+     "large": 16298,
+     "committees": 0,
+     "party": 0,
+     "self": 1753,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.119
+   }
+  },
+  {
+   "id": 1616,
+   "name": "Trevor Dickerson",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 19352,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-09-30",
+    "total": 19352,
+    "sources": {
+     "small": 242,
+     "large": 4480,
+     "committees": 0,
+     "party": 0,
+     "self": 14629,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1619,
+   "name": "Johnathan Curtis Buma",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1618,
+   "name": "Samantha Severson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1620,
+   "name": "Aiden Nicholette Swallow",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

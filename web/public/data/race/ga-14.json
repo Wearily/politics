@@ -1,0 +1,947 @@
+{
+ "id": "ga-14",
+ "state": "GA",
+ "name": "Georgia House district 14 2026",
+ "special": false,
+ "office": "house",
+ "district": "14",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "majority_runoff",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 806,
+   "name": "Clay Fuller",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Clay%20Fuller%2C%20official%20portrait%20%28119th%20Congress%29.jpg",
+   "website": "https://clayfullerforgeorgia.com/",
+   "raised": 2214997,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "GA",
+    "from": 2026,
+    "to": null
+   },
+   "votes_on_record": 269,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.445,
+      0.591
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.29,
+      0.989
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.758
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.294
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.5,
+      0.245
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 168830,
+    "share": 0.5876,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 45,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2214997,
+    "sources": {
+     "small": 216300,
+     "large": 1089167,
+     "committees": 397581,
+     "party": 0,
+     "self": 450000,
+     "transfers": 61942,
+     "other": 8
+    },
+    "large_in_state_share": 0.44
+   }
+  },
+  {
+   "id": 1284,
+   "name": "Shawn Harris",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8499906,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 118446,
+    "share": 0.4123,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 8499906,
+    "sources": {
+     "small": 6371822,
+     "large": 2109146,
+     "committees": 18938,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.16
+   }
+  },
+  {
+   "id": 2339,
+   "name": "Colton Moore",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 442197,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 5508,
+    "share": 0.0669,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-24",
+    "total": 442197,
+    "sources": {
+     "small": 14271,
+     "large": 151134,
+     "committees": 27087,
+     "party": 0,
+     "self": 0,
+     "transfers": 249704,
+     "other": 0
+    },
+    "large_in_state_share": 0.46
+   }
+  },
+  {
+   "id": 2346,
+   "name": "Brian Stover",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1121092,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 3191,
+    "share": 0.0388,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1121092,
+    "sources": {
+     "small": 3060,
+     "large": 334632,
+     "committees": 0,
+     "party": 0,
+     "self": 783400,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.942
+   }
+  },
+  {
+   "id": 2343,
+   "name": "Tom Gray",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 327583,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2044,
+    "share": 0.0248,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 327583,
+    "sources": {
+     "small": 6918,
+     "large": 314665,
+     "committees": 6000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.81
+   }
+  },
+  {
+   "id": 2338,
+   "name": "Timothy Brown",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13050,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1489,
+    "share": 0.0181,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-27",
+    "total": 13050,
+    "sources": {
+     "small": 1701,
+     "large": 5269,
+     "committees": 0,
+     "party": 0,
+     "self": 6080,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 2330,
+   "name": "Star Black",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 84477,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1406,
+    "share": 0.0171,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 84477,
+    "sources": {
+     "small": 2483,
+     "large": 1994,
+     "committees": 0,
+     "party": 0,
+     "self": 75000,
+     "transfers": 0,
+     "other": 5000
+    },
+    "large_in_state_share": 0.125
+   }
+  },
+  {
+   "id": 2340,
+   "name": "Nicky Lama",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 380341,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1220,
+    "share": 0.0148,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-18",
+    "total": 380341,
+    "sources": {
+     "small": 6422,
+     "large": 63419,
+     "committees": 0,
+     "party": 0,
+     "self": 310500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.992
+   }
+  },
+  {
+   "id": 182,
+   "name": "Reagan Box",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 82286,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 560,
+    "share": 0.0068,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-04",
+    "total": 82286,
+    "sources": {
+     "small": 19559,
+     "large": 62728,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.791
+   }
+  },
+  {
+   "id": 801,
+   "name": "Marjorie Taylor Greene",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Marjorie%20Taylor%20Greene%20117th%20Congress%20portrait.jpeg",
+   "website": "https://greene.house.gov",
+   "raised": 2582064,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "GA",
+    "from": 2021,
+    "to": 2026
+   },
+   "votes_on_record": 2592,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.501
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.5,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.418,
+      0.96
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.37
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.225
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.492,
+      0.972
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.56,
+      0.991
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.774
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.445,
+      0.563
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.302,
+      0.534
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.323,
+      0.469
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.693,
+      0.541
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.25,
+      0.298
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.269
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.992
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.341,
+      0.832
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.877
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.831,
+      0.871
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.263,
+      0.484
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 52,
+   "money": null
+  },
+  {
+   "id": 2335,
+   "name": "Jim Tully",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 68505,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 68505,
+    "sources": {
+     "small": 2565,
+     "large": 22500,
+     "committees": 0,
+     "party": 0,
+     "self": 43440,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 2345,
+   "name": "Christian Michael Hurd",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 21563,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 21563,
+    "sources": {
+     "small": 912,
+     "large": 20651,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.151
+   }
+  },
+  {
+   "id": 975,
+   "name": "Jared Craig",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 21000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-15",
+    "total": 21000,
+    "sources": {
+     "small": 1000,
+     "large": 19000,
+     "committees": 0,
+     "party": 0,
+     "self": 1000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.921
+   }
+  },
+  {
+   "id": 1285,
+   "name": "Clarence Blalock",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17356,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-01-02",
+    "total": 17356,
+    "sources": {
+     "small": 11006,
+     "large": 4350,
+     "committees": 0,
+     "party": 0,
+     "self": 2000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.172
+   }
+  },
+  {
+   "id": 979,
+   "name": "Eric B Cunningham",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 16075,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-15",
+    "total": 16075,
+    "sources": {
+     "small": 325,
+     "large": 5750,
+     "committees": 0,
+     "party": 0,
+     "self": 10000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 2336,
+   "name": "Jenna Jaye Turnipseed",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15427,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-10",
+    "total": 15427,
+    "sources": {
+     "small": 1620,
+     "large": 4781,
+     "committees": 0,
+     "party": 0,
+     "self": 9026,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.163
+   }
+  },
+  {
+   "id": 2344,
+   "name": "Megahn Strickland",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 14580,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-15",
+    "total": 14580,
+    "sources": {
+     "small": 459,
+     "large": 3901,
+     "committees": 0,
+     "party": 0,
+     "self": 10220,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.064
+   }
+  },
+  {
+   "id": 2337,
+   "name": "James M Brown",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9880,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-07",
+    "total": 9880,
+    "sources": {
+     "small": 474,
+     "large": 1000,
+     "committees": 0,
+     "party": 0,
+     "self": 8406,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 2331,
+   "name": "Rob Ruszkowski",
+   "party": "NNE",
+   "party_name": "No party",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9703,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 9703,
+    "sources": {
+     "small": 815,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 8888,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

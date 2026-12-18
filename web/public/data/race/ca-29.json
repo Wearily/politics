@@ -1,0 +1,203 @@
+{
+ "id": "ca-29",
+ "state": "CA",
+ "name": "California House district 29 2026",
+ "special": false,
+ "office": "house",
+ "district": "29",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1201,
+   "name": "Luz Rivas",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Luz%20Rivas%20State%20Assembly.jpg",
+   "website": null,
+   "raised": 1214734,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.426,
+      0.754
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.249,
+      0.999
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.838
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.683
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.29,
+      0.607
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 100276,
+    "share": 0.5726,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 52,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1214734,
+    "sources": {
+     "small": 17689,
+     "large": 707336,
+     "committees": 487290,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 2419
+    },
+    "large_in_state_share": 0.808
+   }
+  },
+  {
+   "id": 4135,
+   "name": "Ang\u00e9lica Mar\u00eda Due\u00f1as",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 104502,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 74848,
+    "share": 0.4274,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 104502,
+    "sources": {
+     "small": 55301,
+     "large": 49102,
+     "committees": 99,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.88
+   }
+  }
+ ]
+}

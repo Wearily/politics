@@ -1,0 +1,248 @@
+{
+ "id": "nj-09",
+ "state": "NJ",
+ "name": "New Jersey House district 9 2026",
+ "special": false,
+ "office": "house",
+ "district": "09",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1385,
+   "name": "Nellie Pou",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Representative%20Nellie%20Pou%20Official%20Portrait.jpg",
+   "website": null,
+   "raised": 3285975,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NJ",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.441,
+      0.829
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.133,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.838
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.088,
+      0.635
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.126,
+      0.761
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.29,
+      0.607
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 127426,
+    "share": 0.6705,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 70,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3285975,
+    "sources": {
+     "small": 267066,
+     "large": 1536714,
+     "committees": 1296209,
+     "party": 6870,
+     "self": 0,
+     "transfers": 162201,
+     "other": 16915
+    },
+    "large_in_state_share": 0.322
+   }
+  },
+  {
+   "id": 3040,
+   "name": "Rosie Pino",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 583792,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 59820,
+    "share": 0.3148,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 583792,
+    "sources": {
+     "small": 301050,
+     "large": 201303,
+     "committees": 16521,
+     "party": 0,
+     "self": 0,
+     "transfers": 41645,
+     "other": 23274
+    },
+    "large_in_state_share": 0.553
+   }
+  },
+  {
+   "id": 3042,
+   "name": "Tiffany Burress",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 145672,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6366,
+    "share": 0.4868,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 145672,
+    "sources": {
+     "small": 43016,
+     "large": 65656,
+     "committees": 33500,
+     "party": 0,
+     "self": 3500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.603
+   }
+  }
+ ]
+}

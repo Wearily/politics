@@ -1,0 +1,263 @@
+{
+ "id": "in-03",
+ "state": "IN",
+ "name": "Indiana House district 3 2026",
+ "special": false,
+ "office": "house",
+ "district": "03",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 812,
+   "name": "Marlin Stutzman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlin%20Stutzman%2C%20official%20portrait%2C%20112th%20Congress.jpg",
+   "website": "http://stutzman.house.gov",
+   "raised": 1036680,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IN",
+    "from": 2010,
+    "to": null
+   },
+   "votes_on_record": 3262,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.414,
+      0.674
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.454,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.741
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.043,
+      0.358
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.38,
+      0.304
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.97
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.989
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.67,
+      0.393
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.343
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.685,
+      0.795
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.401
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.483,
+      0.968
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.062,
+      0.3
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.829
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.5,
+      0.301
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.0,
+      0.301
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.763,
+      0.752
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.384,
+      0.522
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 109736,
+    "share": 0.5485,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 50,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1036680,
+    "sources": {
+     "small": 98188,
+     "large": 325586,
+     "committees": 486550,
+     "party": 1074,
+     "self": 0,
+     "transfers": 115397,
+     "other": 9885
+    },
+    "large_in_state_share": 0.582
+   }
+  },
+  {
+   "id": 2531,
+   "name": "Kelly Thompson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 405602,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 90254,
+    "share": 0.4511,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 405602,
+    "sources": {
+     "small": 0,
+     "large": 384942,
+     "committees": 1182,
+     "party": 405,
+     "self": 19073,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.824
+   }
+  }
+ ]
+}

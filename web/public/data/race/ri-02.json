@@ -1,0 +1,290 @@
+{
+ "id": "ri-02",
+ "state": "RI",
+ "name": "Rhode Island House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1095,
+   "name": "Seth Magaziner",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Seth%20Magaziner%20%281%29.jpg",
+   "website": "http://sethmagaziner.com",
+   "raised": 1691943,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "RI",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.426,
+      0.853
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.205,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.701
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.14,
+      0.957
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.301,
+      0.394
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.804,
+      0.778
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.171,
+      0.349
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.056,
+      0.973
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.591
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.33,
+      0.91
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.109,
+      0.46
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 121027,
+    "share": 0.6192,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 43,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1691943,
+    "sources": {
+     "small": 65852,
+     "large": 857634,
+     "committees": 667500,
+     "party": 0,
+     "self": 0,
+     "transfers": 20121,
+     "other": 80836
+    },
+    "large_in_state_share": 0.699
+   }
+  },
+  {
+   "id": 3504,
+   "name": "Victor Mellor",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4346995,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 73909,
+    "share": 0.3782,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4346995,
+    "sources": {
+     "small": 21114,
+     "large": 47671,
+     "committees": 871,
+     "party": 0,
+     "self": 4173969,
+     "transfers": 0,
+     "other": 103371
+    },
+    "large_in_state_share": 0.884
+   }
+  },
+  {
+   "id": 3505,
+   "name": "Stephen Skoly",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 245833,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6380,
+    "share": 0.4193,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 245833,
+    "sources": {
+     "small": 26847,
+     "large": 59725,
+     "committees": 50,
+     "party": 0,
+     "self": 159211,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.923
+   }
+  }
+ ]
+}

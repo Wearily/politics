@@ -64,7 +64,7 @@ def test_race_file_is_complete_and_consistent():
     data = sources.race_file(2026)
     states = [r["state"] for r in data["races"]]
     assert len(states) == len(set(states)) == 35
-    assert set(states) == set(roster.STATE_NAMES)
+    assert set(states) <= set(roster.STATE_NAMES)
     assert sorted(r["state"] for r in data["races"] if r.get("special")) == ["FL", "OH"]
     for race in data["races"]:
         rules = {**data["defaults"], **race}

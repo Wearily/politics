@@ -1,0 +1,736 @@
+{
+ "id": "ok-01",
+ "state": "OK",
+ "name": "Oklahoma House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3371,
+   "name": "Mark Tedford",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Tedford%2C%20official%20portrait%20-%202026.jpg",
+   "website": "https://www.tedfordforcongress.com/",
+   "raised": 2881650,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OK",
+    "from": 2026,
+    "to": null
+   },
+   "votes_on_record": 51,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.5,
+      0.502
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.5,
+      0.648
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.294
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 121397,
+    "share": 0.523,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 57,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2881650,
+    "sources": {
+     "small": 8710,
+     "large": 680358,
+     "committees": 339000,
+     "party": 0,
+     "self": 1750369,
+     "transfers": 103214,
+     "other": 0
+    },
+    "large_in_state_share": 0.926
+   }
+  },
+  {
+   "id": 3368,
+   "name": "John Croisant",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 244110,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 110707,
+    "share": 0.477,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 244110,
+    "sources": {
+     "small": 71053,
+     "large": 165327,
+     "committees": 1230,
+     "party": 0,
+     "self": 6500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.985
+   }
+  },
+  {
+   "id": 3376,
+   "name": "Jackson Lahmeyer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 415914,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 18699,
+    "share": 0.2588,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 415914,
+    "sources": {
+     "small": 47089,
+     "large": 230382,
+     "committees": 30000,
+     "party": 0,
+     "self": 108078,
+     "transfers": 0,
+     "other": 364
+    },
+    "large_in_state_share": 0.874
+   }
+  },
+  {
+   "id": 3375,
+   "name": "Nathan Butterfield",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1689372,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 11532,
+    "share": 0.1596,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1689372,
+    "sources": {
+     "small": 1917,
+     "large": 17432,
+     "committees": 0,
+     "party": 0,
+     "self": 1670000,
+     "transfers": 0,
+     "other": 22
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3373,
+   "name": "Kim David",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 199171,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4722,
+    "share": 0.0654,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 199171,
+    "sources": {
+     "small": 1633,
+     "large": 189538,
+     "committees": 8000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.879
+   }
+  },
+  {
+   "id": 3377,
+   "name": "Jed Cochran",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 176207,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 3419,
+    "share": 0.0473,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 176207,
+    "sources": {
+     "small": 2080,
+     "large": 171627,
+     "committees": 2500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.871
+   }
+  },
+  {
+   "id": 3372,
+   "name": "Courtney Gill",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15706,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2904,
+    "share": 0.0402,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 15706,
+    "sources": {
+     "small": 490,
+     "large": 8216,
+     "committees": 0,
+     "party": 0,
+     "self": 7000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.243
+   }
+  },
+  {
+   "id": 3378,
+   "name": "Dan Rooney",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 712819,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2520,
+    "share": 0.0349,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 712819,
+    "sources": {
+     "small": 16328,
+     "large": 420925,
+     "committees": 2500,
+     "party": 0,
+     "self": 250000,
+     "transfers": 0,
+     "other": 23065
+    },
+    "large_in_state_share": 0.454
+   }
+  },
+  {
+   "id": 3380,
+   "name": "Todd Woods",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 153800,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1878,
+    "share": 0.026,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 153800,
+    "sources": {
+     "small": 300,
+     "large": 3500,
+     "committees": 0,
+     "party": 0,
+     "self": 150000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.357
+   }
+  },
+  {
+   "id": 488,
+   "name": "Kevin Hern",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Kevin%20Hern%20official%20photo%2C%20116th%20congress.jpg",
+   "website": "https://hernforsenate.com/",
+   "raised": 2512712,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "OK",
+    "from": 2026,
+    "to": null
+   },
+   "votes_on_record": 3989,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.432,
+      0.844
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.458,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.248,
+      0.99
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.45,
+      0.27
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.633
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.764
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.998
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.575,
+      0.996
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.617,
+      0.772
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.023,
+      0.683
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.882,
+      0.868
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.424,
+      0.763
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.5,
+      0.442
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.375,
+      0.895
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.729,
+      0.928
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.036,
+      0.744
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 65,
+   "money": null
+  },
+  {
+   "id": 3374,
+   "name": "Jackson Stallings",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 52910,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-02",
+    "total": 52910,
+    "sources": {
+     "small": 1363,
+     "large": 43111,
+     "committees": 0,
+     "party": 0,
+     "self": 8436,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 3370,
+   "name": "Erica Watkins",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13948,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 13948,
+    "sources": {
+     "small": 5937,
+     "large": 7015,
+     "committees": 0,
+     "party": 0,
+     "self": 996,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.394
+   }
+  },
+  {
+   "id": 1426,
+   "name": "Dennis Baker",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10640,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 10640,
+    "sources": {
+     "small": 50,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 10590
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3379,
+   "name": "Ronald Durbin II",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

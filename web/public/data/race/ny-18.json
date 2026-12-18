@@ -1,0 +1,271 @@
+{
+ "id": "ny-18",
+ "state": "NY",
+ "name": "New York House district 18 2026",
+ "special": false,
+ "office": "house",
+ "district": "18",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4210,
+   "name": "Pat Ryan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pat%20Ryan%20117th%20Congress%20portrait.jpeg",
+   "website": "https://www.patryanforcongress.com/",
+   "raised": 5610777,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 2022,
+    "to": null
+   },
+   "votes_on_record": 2102,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.413,
+      0.874
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.118,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.174,
+      0.815
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.115,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.362,
+      0.615
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.386,
+      0.601
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.154,
+      0.99
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.532
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.321,
+      0.934
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.416,
+      0.961
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.018,
+      0.562
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 174407,
+    "share": 0.3163,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 44,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5610777,
+    "sources": {
+     "small": 376618,
+     "large": 3739411,
+     "committees": 704897,
+     "party": 0,
+     "self": 0,
+     "transfers": 631391,
+     "other": 158460
+    },
+    "large_in_state_share": 0.641
+   }
+  },
+  {
+   "id": 3258,
+   "name": "Jackie Mary Auringer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 170244,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 170244,
+    "sources": {
+     "small": 24394,
+     "large": 124962,
+     "committees": 17555,
+     "party": 0,
+     "self": 0,
+     "transfers": 3005,
+     "other": 328
+    },
+    "large_in_state_share": 0.74
+   }
+  },
+  {
+   "id": 3257,
+   "name": "Sharanjit Singh Thind",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

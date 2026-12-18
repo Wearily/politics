@@ -1,0 +1,479 @@
+{
+ "id": "fl-25",
+ "state": "FL",
+ "name": "Florida House district 25 2026",
+ "special": false,
+ "office": "house",
+ "district": "25",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 966,
+   "name": "Jared Moskowitz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JEM%20New%20Headshot%202.jpg",
+   "website": null,
+   "raised": 6566547,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.02,
+      0.903
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.047,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.115,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.831
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.275,
+      0.986
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.219,
+      0.761
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.406,
+      0.945
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.287,
+      0.635
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.018,
+      0.562
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 143985,
+    "share": 0.5128,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 46,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6566547,
+    "sources": {
+     "small": 799386,
+     "large": 3907337,
+     "committees": 1041891,
+     "party": 0,
+     "self": 0,
+     "transfers": 787494,
+     "other": 30438
+    },
+    "large_in_state_share": 0.332
+   }
+  },
+  {
+   "id": 2218,
+   "name": "Scott Singer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3762144,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 130899,
+    "share": 0.4662,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3762144,
+    "sources": {
+     "small": 267528,
+     "large": 1868581,
+     "committees": 335575,
+     "party": 5000,
+     "self": 724010,
+     "transfers": 555249,
+     "other": 6201
+    },
+    "large_in_state_share": 0.648
+   }
+  },
+  {
+   "id": 2227,
+   "name": "Peter Jassenoff",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10500,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 5884,
+    "share": 0.021,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 10500,
+    "sources": {
+     "small": 0,
+     "large": 10500,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.333
+   }
+  },
+  {
+   "id": 2215,
+   "name": "Oliver Larkin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1199998,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 16301,
+    "share": 0.3652,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1199998,
+    "sources": {
+     "small": 627976,
+     "large": 566922,
+     "committees": 4100,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 999
+    },
+    "large_in_state_share": 0.363
+   }
+  },
+  {
+   "id": 2214,
+   "name": "George Moraitis",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 982730,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 10384,
+    "share": 0.2741,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-16",
+    "total": 982730,
+    "sources": {
+     "small": 204831,
+     "large": 649407,
+     "committees": 10000,
+     "party": 0,
+     "self": 118492,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.801
+   }
+  },
+  {
+   "id": 964,
+   "name": "Dan Franzese",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1534023,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 9711,
+    "share": 0.2563,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1534023,
+    "sources": {
+     "small": 12936,
+     "large": 204881,
+     "committees": 0,
+     "party": 0,
+     "self": 1315627,
+     "transfers": 0,
+     "other": 578
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 962,
+   "name": "Joseph Kaufman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 632264,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4701,
+    "share": 0.1241,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 632264,
+    "sources": {
+     "small": 314023,
+     "large": 318241,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.415
+   }
+  },
+  {
+   "id": 2213,
+   "name": "Raven Harrison",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 805133,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1193,
+    "share": 0.0315,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-16",
+    "total": 805133,
+    "sources": {
+     "small": 181237,
+     "large": 72149,
+     "committees": 0,
+     "party": 0,
+     "self": 548968,
+     "transfers": 0,
+     "other": 2779
+    },
+    "large_in_state_share": 0.241
+   }
+  }
+ ]
+}

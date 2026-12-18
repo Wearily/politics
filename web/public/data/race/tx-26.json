@@ -1,0 +1,272 @@
+{
+ "id": "tx-26",
+ "state": "TX",
+ "name": "Texas House district 26 2026",
+ "special": false,
+ "office": "house",
+ "district": "26",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1478,
+   "name": "Brandon Gill",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandon%20Gill%2C%20official%20portrait%2C%20119th%20Congress.jpg",
+   "website": "https://gill.house.gov",
+   "raised": 9524607,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.435,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.542,
+      0.974
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.994
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.796
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.962
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.76,
+      0.902
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 183267,
+    "share": 0.5451,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 32,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 9524607,
+    "sources": {
+     "small": 5146690,
+     "large": 3321753,
+     "committees": 537649,
+     "party": 2804,
+     "self": 0,
+     "transfers": 401249,
+     "other": 114462
+    },
+    "large_in_state_share": 0.282
+   }
+  },
+  {
+   "id": 3785,
+   "name": "Steven Shook",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 37351,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 148623,
+    "share": 0.4421,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 37351,
+    "sources": {
+     "small": 18524,
+     "large": 18827,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.92
+   }
+  },
+  {
+   "id": 1479,
+   "name": "Ernest Lineberger",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 122446,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 27964,
+    "share": 0.4894,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 122446,
+    "sources": {
+     "small": 70785,
+     "large": 46661,
+     "committees": 0,
+     "party": 0,
+     "self": 5000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.86
+   }
+  }
+ ]
+}

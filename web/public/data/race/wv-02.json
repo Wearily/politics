@@ -1,0 +1,305 @@
+{
+ "id": "wv-02",
+ "state": "WV",
+ "name": "West Virginia House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1523,
+   "name": "Riley Moore",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Moore%20Riley%20119th%20Congress%20%28cropped2%29.jpg",
+   "website": null,
+   "raised": 1665534,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "WV",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.07,
+      0.878
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.416,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.985
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.662
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.972
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.878
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.76,
+      0.902
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 144109,
+    "share": 0.5937,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 46,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1665534,
+    "sources": {
+     "small": 238830,
+     "large": 334328,
+     "committees": 707150,
+     "party": 0,
+     "self": 0,
+     "transfers": 384958,
+     "other": 267
+    },
+    "large_in_state_share": 0.283
+   }
+  },
+  {
+   "id": 4112,
+   "name": "Ace Parsi",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 294952,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 98615,
+    "share": 0.4063,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 294952,
+    "sources": {
+     "small": 62284,
+     "large": 229311,
+     "committees": 3244,
+     "party": 0,
+     "self": 100,
+     "transfers": 0,
+     "other": 14
+    },
+    "large_in_state_share": 0.74
+   }
+  },
+  {
+   "id": 4115,
+   "name": "Stephanie Spears Tomana",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17965,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 16961,
+    "share": 0.3787,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 17965,
+    "sources": {
+     "small": 4107,
+     "large": 5875,
+     "committees": 500,
+     "party": 0,
+     "self": 7483,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.677
+   }
+  },
+  {
+   "id": 1524,
+   "name": "Steven Wendelin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 21594,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 10019,
+    "share": 0.2237,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-08",
+    "total": 21594,
+    "sources": {
+     "small": 4231,
+     "large": 10875,
+     "committees": 0,
+     "party": 0,
+     "self": 5470,
+     "transfers": 1000,
+     "other": 18
+    },
+    "large_in_state_share": 0.88
+   }
+  }
+ ]
+}

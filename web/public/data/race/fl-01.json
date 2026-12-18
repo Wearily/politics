@@ -1,0 +1,391 @@
+{
+ "id": "fl-01",
+ "state": "FL",
+ "name": "Florida House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2012,
+   "name": "Jimmy Patronis",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jimmy%20Patronis%2C%20official%20portrait%20%28119th%20Congress%29.jpg",
+   "website": null,
+   "raised": 4581621,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 651,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.408,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.926
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.554,
+      0.944
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.886
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.699
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.862,
+      0.638
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 181972,
+    "share": 0.6251,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 54,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4581621,
+    "sources": {
+     "small": 1015371,
+     "large": 2677612,
+     "committees": 706300,
+     "party": 5000,
+     "self": 12000,
+     "transfers": 157093,
+     "other": 8246
+    },
+    "large_in_state_share": 0.793
+   }
+  },
+  {
+   "id": 1241,
+   "name": "Gay Valimont",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 331266,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 103812,
+    "share": 0.3566,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 331266,
+    "sources": {
+     "small": 196965,
+     "large": 124372,
+     "committees": 8385,
+     "party": 1000,
+     "self": 0,
+     "transfers": 0,
+     "other": 545
+    },
+    "large_in_state_share": 0.823
+   }
+  },
+  {
+   "id": 2015,
+   "name": "John Frankman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 148732,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 17278,
+    "share": 0.1952,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 148732,
+    "sources": {
+     "small": 16310,
+     "large": 41143,
+     "committees": 21600,
+     "party": 0,
+     "self": 69679,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.409
+   }
+  },
+  {
+   "id": 2014,
+   "name": "Douglas C. Chico",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 97627,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8286,
+    "share": 0.0936,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 97627,
+    "sources": {
+     "small": 13550,
+     "large": 33081,
+     "committees": 0,
+     "party": 0,
+     "self": 50500,
+     "transfers": 0,
+     "other": 496
+    },
+    "large_in_state_share": 0.839
+   }
+  },
+  {
+   "id": 2010,
+   "name": "Gene Valentino",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 478960,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-03-04",
+    "total": 478960,
+    "sources": {
+     "small": 1070,
+     "large": 83864,
+     "committees": 0,
+     "party": 0,
+     "self": 393000,
+     "transfers": 0,
+     "other": 1026
+    },
+    "large_in_state_share": 0.782
+   }
+  },
+  {
+   "id": 1242,
+   "name": "Aaron Dimmock",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 50636,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 50636,
+    "sources": {
+     "small": 721,
+     "large": 22144,
+     "committees": 2000,
+     "party": 0,
+     "self": 20000,
+     "transfers": 0,
+     "other": 5772
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1536,
+   "name": "Ralph John Mills III",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 18464,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 18464,
+    "sources": {
+     "small": 787,
+     "large": 1177,
+     "committees": 0,
+     "party": 0,
+     "self": 16500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

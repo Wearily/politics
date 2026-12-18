@@ -1,0 +1,450 @@
+{
+ "id": "az-07",
+ "state": "AZ",
+ "name": "Arizona House district 7 2026",
+ "special": false,
+ "office": "house",
+ "district": "07",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1625,
+   "name": "Adelita Grijalva",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Adelita%20Grijalva%20Official%20Portrait.jpg",
+   "website": "https://www.adelitaforcongress.com",
+   "raised": 2664051,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AZ",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 457,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.441,
+      0.829
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.273,
+      0.977
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.319
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.574
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.299,
+      0.609
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.228
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.537
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.315
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.303,
+      0.507
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 148177,
+    "share": 0.7197,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 56,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2664051,
+    "sources": {
+     "small": 1109241,
+     "large": 995532,
+     "committees": 550939,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 8339
+    },
+    "large_in_state_share": 0.647
+   }
+  },
+  {
+   "id": 1176,
+   "name": "Daniel Butierez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 235103,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 57712,
+    "share": 0.2803,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-02",
+    "total": 235103,
+    "sources": {
+     "small": 21332,
+     "large": 29296,
+     "committees": 2000,
+     "party": 0,
+     "self": 175207,
+     "transfers": 0,
+     "other": 7268
+    },
+    "large_in_state_share": 0.973
+   }
+  },
+  {
+   "id": 906,
+   "name": "Ra\u00fal Grijalva",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Raul%20Grijalva%20Official%20Portrait%2C%202014.jpg",
+   "website": null,
+   "raised": 17388,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AZ",
+    "from": 2003,
+    "to": 2025
+   },
+   "votes_on_record": 6984,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.631,
+      0.608
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.309,
+      0.998
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.613,
+      0.99
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.113,
+      0.54
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.073,
+      0.323
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.299,
+      0.611
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.313,
+      0.83
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.379
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.101,
+      0.397
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.103,
+      0.347
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.687,
+      0.423
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.357,
+      0.801
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.514
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.829,
+      0.703
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.483,
+      0.637
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.255,
+      0.619
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.129,
+      0.438
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.314,
+      0.575
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.209,
+      0.714
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.251
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.972,
+      0.28
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.5,
+      0.589
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.263
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.065,
+      0.462
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 78,
+   "money": null
+  },
+  {
+   "id": 1624,
+   "name": "Jorge Rivas",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 11853,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-07-26",
+    "total": 11853,
+    "sources": {
+     "small": 1953,
+     "large": 4275,
+     "committees": 0,
+     "party": 0,
+     "self": 5625,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

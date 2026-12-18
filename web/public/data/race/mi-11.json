@@ -1,0 +1,594 @@
+{
+ "id": "mi-11",
+ "state": "MI",
+ "name": "Michigan House district 11 2026",
+ "special": false,
+ "office": "house",
+ "district": "11",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 726,
+   "name": "Jeremy Moss",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2006814,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 238953,
+    "share": 0.6087,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2006814,
+    "sources": {
+     "small": 112595,
+     "large": 1481113,
+     "committees": 326130,
+     "party": 0,
+     "self": 7000,
+     "transfers": 55975,
+     "other": 24000
+    },
+    "large_in_state_share": 0.62
+   }
+  },
+  {
+   "id": 735,
+   "name": "Ethan Baker",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 231818,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 144570,
+    "share": 0.3683,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 231818,
+    "sources": {
+     "small": 12017,
+     "large": 218801,
+     "committees": 1000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.925
+   }
+  },
+  {
+   "id": 658,
+   "name": "Anil Kumar",
+   "party": "UN",
+   "party_name": "UN",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 724358,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 3183,
+    "share": 0.0081,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 724358,
+    "sources": {
+     "small": 6403,
+     "large": 85827,
+     "committees": 5000,
+     "party": 0,
+     "self": 620125,
+     "transfers": 0,
+     "other": 7003
+    },
+    "large_in_state_share": 0.669
+   }
+  },
+  {
+   "id": 729,
+   "name": "Aisha Farooqi",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 494013,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 47722,
+    "share": 0.3154,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 494013,
+    "sources": {
+     "small": 220735,
+     "large": 204327,
+     "committees": 17451,
+     "party": 0,
+     "self": 51000,
+     "transfers": 0,
+     "other": 500
+    },
+    "large_in_state_share": 0.281
+   }
+  },
+  {
+   "id": 733,
+   "name": "John Torres",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 151622,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 15627,
+    "share": 0.1033,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 151622,
+    "sources": {
+     "small": 45367,
+     "large": 44935,
+     "committees": 100,
+     "party": 0,
+     "self": 61220,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.311
+   }
+  },
+  {
+   "id": 730,
+   "name": "Don Ufford",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1081720,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 12529,
+    "share": 0.0828,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-11",
+    "total": 1081720,
+    "sources": {
+     "small": 55563,
+     "large": 767128,
+     "committees": 1500,
+     "party": 0,
+     "self": 257000,
+     "transfers": 0,
+     "other": 529
+    },
+    "large_in_state_share": 0.697
+   }
+  },
+  {
+   "id": 343,
+   "name": "Haley Stevens",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Haley%20Stevens%2C%20official%20portrait%2C%20116th%20Congress.jpg",
+   "website": "https://haleystevensforcongress.com/",
+   "raised": 1571873,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MI",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.224,
+      0.969
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.103,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.512,
+      0.991
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.203,
+      0.3
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.577
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.5,
+      0.326
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.333,
+      0.402
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.265,
+      0.955
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.187,
+      0.973
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.624
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.46,
+      0.768
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.428,
+      0.765
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.426,
+      0.739
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.123,
+      0.44
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.269,
+      0.946
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.202,
+      0.89
+     ],
+     "stated": [
+      0.5,
+      0.295
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.108,
+      0.789
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.014,
+      0.648
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 43,
+   "money": null
+  },
+  {
+   "id": 727,
+   "name": "Mike Steger",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 28616,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-14",
+    "total": 28616,
+    "sources": {
+     "small": 1276,
+     "large": 26850,
+     "committees": 0,
+     "party": 0,
+     "self": 13,
+     "transfers": 0,
+     "other": 478
+    },
+    "large_in_state_share": 0.198
+   }
+  },
+  {
+   "id": 731,
+   "name": "Stu Baker",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10735,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 10735,
+    "sources": {
+     "small": 2880,
+     "large": 6355,
+     "committees": 0,
+     "party": 0,
+     "self": 1500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 732,
+   "name": "Antonio J Prieto",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 9000,
+    "sources": {
+     "small": 100,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 8900,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

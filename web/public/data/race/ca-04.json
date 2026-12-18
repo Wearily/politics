@@ -1,0 +1,488 @@
+{
+ "id": "ca-04",
+ "state": "CA",
+ "name": "California House district 4 2026",
+ "special": false,
+ "office": "house",
+ "district": "04",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1664,
+   "name": "Eric Jones",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep-elect%20Eric%20Jones%2C%20New%20Member%20Orientation%20%282026%29.jpg",
+   "website": "https://www.ericjones.us/",
+   "raised": 19174596,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 136450,
+    "share": 0.5251,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 19174596,
+    "sources": {
+     "small": 14299,
+     "large": 3187225,
+     "committees": 0,
+     "party": 0,
+     "self": 15964133,
+     "transfers": 0,
+     "other": 8938
+    },
+    "large_in_state_share": 0.749
+   }
+  },
+  {
+   "id": 4129,
+   "name": "Mike Thompson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Thompson%2C%20official%20portrait%2C%20117th%20Congress%20%28cropped%29.jpg",
+   "website": "http://mikethompson.house.gov",
+   "raised": 6273373,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 1999,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.234,
+      0.957
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.176,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.483,
+      0.993
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.167,
+      0.595
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.076,
+      0.566
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.292,
+      0.425
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.264,
+      0.964
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.288,
+      0.984
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.624
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.272,
+      0.768
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.237,
+      0.569
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.403,
+      0.909
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.403,
+      0.697
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.418,
+      0.347
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.166,
+      0.646
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.143,
+      0.497
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.284,
+      0.967
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.06,
+      0.347
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.073,
+      0.915
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.146,
+      0.867
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.004,
+      0.788
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 123386,
+    "share": 0.4749,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 75,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6273373,
+    "sources": {
+     "small": 239589,
+     "large": 3044611,
+     "committees": 2754505,
+     "party": 11748,
+     "self": 0,
+     "transfers": 43309,
+     "other": 179610
+    },
+    "large_in_state_share": 0.785
+   }
+  },
+  {
+   "id": 1180,
+   "name": "Raymond Riehle",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 115029,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 115029,
+    "sources": {
+     "small": 84326,
+     "large": 30565,
+     "committees": 0,
+     "party": 0,
+     "self": 1,
+     "transfers": 0,
+     "other": 138
+    },
+    "large_in_state_share": 0.715
+   }
+  },
+  {
+   "id": 1661,
+   "name": "Laurie John Mackenzie",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 14229,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 14229,
+    "sources": {
+     "small": 229,
+     "large": 14000,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.5
+   }
+  },
+  {
+   "id": 1662,
+   "name": "Sharon Brown",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-25",
+    "total": 7000,
+    "sources": {
+     "small": 0,
+     "large": 7000,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1684,
+   "name": "Mandy Ghusar",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-20",
+    "total": 7000,
+    "sources": {
+     "small": 0,
+     "large": 7000,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1665,
+   "name": "Trevor Merrell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6435,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 6435,
+    "sources": {
+     "small": 866,
+     "large": 3900,
+     "committees": 0,
+     "party": 0,
+     "self": 1669,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

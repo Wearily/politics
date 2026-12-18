@@ -1,0 +1,203 @@
+{
+ "id": "nj-10",
+ "state": "NJ",
+ "name": "New Jersey House district 10 2026",
+ "special": false,
+ "office": "house",
+ "district": "10",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1388,
+   "name": "LaMonica McIver",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Representative%20LaMonica%20McIver%20119th%20congress.jpg",
+   "website": "https://mciver.house.gov/",
+   "raised": 2647664,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NJ",
+    "from": 2024,
+    "to": null
+   },
+   "votes_on_record": 815,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.426,
+      0.754
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.249,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.838
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.683
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.29,
+      0.607
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 156778,
+    "share": 0.8476,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 40,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2647664,
+    "sources": {
+     "small": 1297950,
+     "large": 655129,
+     "committees": 690875,
+     "party": 485,
+     "self": 0,
+     "transfers": 0,
+     "other": 3224
+    },
+    "large_in_state_share": 0.386
+   }
+  },
+  {
+   "id": 1386,
+   "name": "Carmen Bucco",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8986,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 28198,
+    "share": 0.1524,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 8986,
+    "sources": {
+     "small": 3876,
+     "large": 4200,
+     "committees": 0,
+     "party": 0,
+     "self": 910,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

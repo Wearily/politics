@@ -1,0 +1,338 @@
+{
+ "id": "tx-06",
+ "state": "TX",
+ "name": "Texas House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4235,
+   "name": "Jake Ellzey",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jake%20Ellzey%20Official%20Portrait%20-%20117th%20Congress.jpg",
+   "website": null,
+   "raised": 5705981,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2716,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.858
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.481,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.389,
+      0.972
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.606
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.996
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.55,
+      0.996
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.391
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.851
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.387,
+      0.768
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.929,
+      0.903
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.451,
+      0.712
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.572
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.311,
+      0.905
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.953
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.326
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.645,
+      0.92
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 140444,
+    "share": 0.5216,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 56,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5705981,
+    "sources": {
+     "small": 495402,
+     "large": 1408475,
+     "committees": 1045185,
+     "party": 0,
+     "self": 0,
+     "transfers": 2685363,
+     "other": 71556
+    },
+    "large_in_state_share": 0.224
+   }
+  },
+  {
+   "id": 3781,
+   "name": "Danny Minton",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 147189,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 128817,
+    "share": 0.4784,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 147189,
+    "sources": {
+     "small": 82265,
+     "large": 45925,
+     "committees": 2500,
+     "party": 500,
+     "self": 3955,
+     "transfers": 0,
+     "other": 12044
+    },
+    "large_in_state_share": 0.639
+   }
+  },
+  {
+   "id": 3659,
+   "name": "Brian Stahl",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 189021,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8813,
+    "share": 0.1383,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 189021,
+    "sources": {
+     "small": 1982,
+     "large": 181939,
+     "committees": 5000,
+     "party": 0,
+     "self": 100,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.816
+   }
+  }
+ ]
+}

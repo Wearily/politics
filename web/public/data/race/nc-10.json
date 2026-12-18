@@ -1,0 +1,422 @@
+{
+ "id": "nc-10",
+ "state": "NC",
+ "name": "North Carolina House district 10 2026",
+ "special": false,
+ "office": "house",
+ "district": "10",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1042,
+   "name": "Pat Harrigan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/CongressmanPatHarriganPortrait.jpg",
+   "website": null,
+   "raised": 1502468,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NC",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.43,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.973
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.966
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.607
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.829
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.746,
+      0.775
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 146589,
+    "share": 0.4963,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 39,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1502468,
+    "sources": {
+     "small": 97351,
+     "large": 683387,
+     "committees": 540175,
+     "party": 0,
+     "self": 0,
+     "transfers": 109156,
+     "other": 72399
+    },
+    "large_in_state_share": 0.445
+   }
+  },
+  {
+   "id": 2922,
+   "name": "Ashley Bell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 173006,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 144073,
+    "share": 0.4878,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 173006,
+    "sources": {
+     "small": 63572,
+     "large": 80408,
+     "committees": 7950,
+     "party": 2000,
+     "self": 17048,
+     "transfers": 0,
+     "other": 2028
+    },
+    "large_in_state_share": 0.85
+   }
+  },
+  {
+   "id": 1366,
+   "name": "Steve Feldman",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 88461,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 4711,
+    "share": 0.0159,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 88461,
+    "sources": {
+     "small": 50,
+     "large": 500,
+     "committees": 0,
+     "party": 0,
+     "self": 87911,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 2926,
+   "name": "Matt Sin",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6840,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6509,
+    "share": 0.1233,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 6840,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 6840,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2923,
+   "name": "West Caudle",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 38769,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6404,
+    "share": 0.1556,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 38769,
+    "sources": {
+     "small": 6027,
+     "large": 7735,
+     "committees": 250,
+     "party": 9000,
+     "self": 15758,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.871
+   }
+  },
+  {
+   "id": 2925,
+   "name": "Harry Morley",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 14729,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4672,
+    "share": 0.1135,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 14729,
+    "sources": {
+     "small": 5061,
+     "large": 6345,
+     "committees": 0,
+     "party": 0,
+     "self": 3226,
+     "transfers": 0,
+     "other": 97
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 2927,
+   "name": "Mir Yarfitz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 27125,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3952,
+    "share": 0.096,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 27125,
+    "sources": {
+     "small": 5045,
+     "large": 11875,
+     "committees": 0,
+     "party": 3000,
+     "self": 7205,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.213
+   }
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "id": "ny-01",
+ "state": "NY",
+ "name": "New York House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3138,
+   "name": "Chris Gallant",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1884240,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 151945,
+    "share": 0.3274,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1884240,
+    "sources": {
+     "small": 567983,
+     "large": 1233041,
+     "committees": 48600,
+     "party": 0,
+     "self": 3500,
+     "transfers": 5862,
+     "other": 25255
+    },
+    "large_in_state_share": 0.671
+   }
+  },
+  {
+   "id": 3136,
+   "name": "Lukas Ventouras",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 128283,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7349,
+    "share": 0.3698,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 128283,
+    "sources": {
+     "small": 34806,
+     "large": 86727,
+     "committees": 250,
+     "party": 0,
+     "self": 6500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.711
+   }
+  },
+  {
+   "id": 1058,
+   "name": "Nick LaLota",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nick%20lalota%20portrait.jpg",
+   "website": null,
+   "raised": 4663983,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.016,
+      0.961
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.469,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.849
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.66
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.992
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.692
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.852
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.669,
+      0.738
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.805
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.64,
+      0.927
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 48,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4663983,
+    "sources": {
+     "small": 140494,
+     "large": 1352552,
+     "committees": 1240280,
+     "party": 0,
+     "self": 0,
+     "transfers": 1685800,
+     "other": 244857
+    },
+    "large_in_state_share": 0.613
+   }
+  },
+  {
+   "id": 3141,
+   "name": "Jonathan Lewis Jacobs",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 96970,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-05",
+    "total": 96970,
+    "sources": {
+     "small": 2680,
+     "large": 94290,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.814
+   }
+  },
+  {
+   "id": 3142,
+   "name": "Celina Wilson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5486,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5486,
+    "sources": {
+     "small": 21,
+     "large": 2100,
+     "committees": 0,
+     "party": 0,
+     "self": 3000,
+     "transfers": 0,
+     "other": 365
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3139,
+   "name": "Jordan Smith Maggio",
+   "party": "NNE",
+   "party_name": "No party",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 840,
+   "name": "Luca Nascimbene",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 3137,
+   "name": "Thomas Sorensen",
+   "party": "UN",
+   "party_name": "UN",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "id": "ny-23",
+ "state": "NY",
+ "name": "New York House district 23 2026",
+ "special": false,
+ "office": "house",
+ "district": "23",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1069,
+   "name": "Nick Langworthy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nick%20langworthy%20portrait.jpg",
+   "website": null,
+   "raised": 2821502,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.16,
+      0.93
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.483,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.869
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.688
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.999
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.526,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.837
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.626,
+      0.889
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.358,
+      0.463
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.998
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.973
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.294,
+      0.533
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 184841,
+    "share": 0.3003,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 45,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2821502,
+    "sources": {
+     "small": 70149,
+     "large": 1015786,
+     "committees": 1305073,
+     "party": 7462,
+     "self": 0,
+     "transfers": 341539,
+     "other": 81493
+    },
+    "large_in_state_share": 0.706
+   }
+  },
+  {
+   "id": 3283,
+   "name": "Aaron Gies",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 784741,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 122796,
+    "share": 0.1995,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 784741,
+    "sources": {
+     "small": 228104,
+     "large": 517888,
+     "committees": 32750,
+     "party": 0,
+     "self": 0,
+     "transfers": 6000,
+     "other": 0
+    },
+    "large_in_state_share": 0.966
+   }
+  },
+  {
+   "id": 3281,
+   "name": "Kevin Stocker",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 185809,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 5548,
+    "share": 0.2824,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-13",
+    "total": 185809,
+    "sources": {
+     "small": 2409,
+     "large": 604,
+     "committees": 0,
+     "party": 0,
+     "self": 182796,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3282,
+   "name": "Stephen Collins",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10190,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 10190,
+    "sources": {
+     "small": 190,
+     "large": 10000,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1155,
+   "name": "James George King",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5434,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 5434,
+    "sources": {
+     "small": 444,
+     "large": 490,
+     "committees": 0,
+     "party": 0,
+     "self": 4500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

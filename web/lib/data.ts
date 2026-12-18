@@ -5,8 +5,16 @@ import path from "node:path";
 
 export type RaceSummary = {
   id: string; state: string; name: string; special: boolean; general: string | null;
+  office?: Chamber; district?: string | null;
   held: boolean; has_results: boolean; candidates: number;
   winner?: { name: string; party: string | null; party_name: string } | null;
+};
+export type Chamber = "senate" | "house";
+// A seat as a person's page refers to it.
+export type RaceRef = {
+  id: string; state: string; special: boolean; office?: Chamber; district?: string | null; cycle?: number;
+  party?: string | null; party_name?: string; raised?: number | null; withdrew?: boolean;
+  reached?: Candidate["reached"];
 };
 export type Candidate = {
   id: number; name: string; party: string | null; party_name: string; incumbent: boolean;
@@ -23,6 +31,7 @@ export type Race = {
   positions_trial?: boolean;
   polls: Record<string, ContestPolls>;
   id: string; state: string; name: string; special: boolean;
+  office?: Chamber; district?: string | null; cycle?: number;
   dates: { primary: string | null; primary_runoff: string | null; general: string | null; general_runoff: string | null };
   rules: { primary_type: string; primary_method: string; general_method: string; verified: boolean };
   held: boolean; results: null; candidates: Candidate[];
@@ -38,7 +47,8 @@ export type Vote = {
 export type Office = { title: string; state: string; from: number; to: number | null };
 export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_name" | "incumbent" | "photo" | "website" | "raised" | "reached" | "age"> & {
   money: MoneyDetail | null;
-  race: { id: string; state: string; special: boolean };
+  race: RaceRef;
+  races?: RaceRef[];
   offices: Office[];
   record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; breaks: Vote[]; recent: Vote[] };
   positions: unknown;
@@ -57,6 +67,15 @@ export const race = (id: string): Race => read(`race/${id}.json`);
 export const candidate = (id: string): CandidateDetail => read(`candidate/${id}.json`);
 
 export { longDate, money, years } from "./format";
+
+const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] ?? "th"}`;
+// "7th District", or "At-large" where the whole state is one seat.
+export const districtName = (district: string) => (district === "00" ? "At-large" : `${ordinal(Number(district))} District`);
+// "Michigan Senate", "Michigan 7th District", "Wyoming At-large".
+export const seatName = (seat: { state: string; office?: Chamber; district?: string | null }) =>
+  seat.office === "house" && seat.district ? `${STATE_NAMES[seat.state]} ${districtName(seat.district)}` : `${STATE_NAMES[seat.state]} Senate`;
+export const senateRaces = () => races().filter((item) => (item.office ?? "senate") === "senate");
+export const houseRaces = () => races().filter((item) => item.office === "house");
 
 export const STATE_NAMES: Record<string, string> = {
   AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut",

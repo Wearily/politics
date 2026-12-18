@@ -1,0 +1,408 @@
+{
+ "id": "ny-04",
+ "state": "NY",
+ "name": "New York House district 4 2026",
+ "special": false,
+ "office": "house",
+ "district": "04",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1059,
+   "name": "Laura Gillen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gillen%20Laura%20119th%20Congress%20%28cropped2%29.jpg",
+   "website": null,
+   "raised": 6485667,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.165,
+      0.82
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.154,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.442
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.081,
+      0.931
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.1,
+      0.901
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.398
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.426,
+      0.981
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.528
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.532
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.407,
+      0.788
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.941
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.093,
+      0.668
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 165388,
+    "share": 0.4083,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 57,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6485667,
+    "sources": {
+     "small": 397515,
+     "large": 3520887,
+     "committees": 1414737,
+     "party": 5634,
+     "self": 0,
+     "transfers": 1095760,
+     "other": 51135
+    },
+    "large_in_state_share": 0.483
+   }
+  },
+  {
+   "id": 3157,
+   "name": "Jeanine Driscoll",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 917604,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 126776,
+    "share": 0.313,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 917604,
+    "sources": {
+     "small": 47207,
+     "large": 140606,
+     "committees": 321060,
+     "party": 5000,
+     "self": 0,
+     "transfers": 403475,
+     "other": 255
+    },
+    "large_in_state_share": 0.786
+   }
+  },
+  {
+   "id": 3159,
+   "name": "Blay Tarnoff",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 24572,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 747,
+    "share": 0.0018,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 24572,
+    "sources": {
+     "small": 72,
+     "large": 24500,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 3155,
+   "name": "Marvin Suber Williams",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 137263,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 137263,
+    "sources": {
+     "small": 956,
+     "large": 15305,
+     "committees": 0,
+     "party": 0,
+     "self": 121000,
+     "transfers": 0,
+     "other": 2
+    },
+    "large_in_state_share": 0.752
+   }
+  },
+  {
+   "id": 3156,
+   "name": "Taylor R Darling",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 33870,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 33870,
+    "sources": {
+     "small": 7488,
+     "large": 21700,
+     "committees": 4405,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 277
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3154,
+   "name": "Kiana Bierria-Anderson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 26937,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 26937,
+    "sources": {
+     "small": 7427,
+     "large": 19510,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.743
+   }
+  },
+  {
+   "id": 3153,
+   "name": "Dennis Joseph McGrath",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 10000,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 10000
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1402,
+   "name": "Gian A Jones",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7436,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 7436,
+    "sources": {
+     "small": 400,
+     "large": 5936,
+     "committees": 0,
+     "party": 0,
+     "self": 1100,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

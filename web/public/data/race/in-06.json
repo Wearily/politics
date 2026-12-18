@@ -1,0 +1,344 @@
+{
+ "id": "in-06",
+ "state": "IN",
+ "name": "Indiana House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1305,
+   "name": "Jefferson Shreve",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Jefferson%20Shreve%20official%20photo%2C%20119th%20Congress.jpg",
+   "website": null,
+   "raised": 2563914,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IN",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.451,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.489
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.96
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.829
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.679,
+      0.693
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 111179,
+    "share": 0.5508,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 61,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2563914,
+    "sources": {
+     "small": 3069,
+     "large": 145429,
+     "committees": 398674,
+     "party": 0,
+     "self": 2001000,
+     "transfers": 14624,
+     "other": 1119
+    },
+    "large_in_state_share": 0.553
+   }
+  },
+  {
+   "id": 2547,
+   "name": "Cynthia Wirth",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 114067,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 90672,
+    "share": 0.4492,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 114067,
+    "sources": {
+     "small": 63033,
+     "large": 41459,
+     "committees": 147,
+     "party": 1900,
+     "self": 7068,
+     "transfers": 0,
+     "other": 461
+    },
+    "large_in_state_share": 0.912
+   }
+  },
+  {
+   "id": 2550,
+   "name": "Sarah Janisse Brown",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 22397,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 24559,
+    "share": 0.4689,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 22397,
+    "sources": {
+     "small": 2949,
+     "large": 13115,
+     "committees": 0,
+     "party": 0,
+     "self": 6333,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.979
+   }
+  },
+  {
+   "id": 2551,
+   "name": "Nick Baker",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 19202,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3131,
+    "share": 0.1345,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 19202,
+    "sources": {
+     "small": 1555,
+     "large": 16500,
+     "committees": 0,
+     "party": 0,
+     "self": 1147,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 2549,
+   "name": "David Boyd",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6293,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 2831,
+    "share": 0.1216,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-31",
+    "total": 6293,
+    "sources": {
+     "small": 623,
+     "large": 1799,
+     "committees": 0,
+     "party": 0,
+     "self": 3871,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  }
+ ]
+}

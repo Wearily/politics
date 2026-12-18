@@ -1,0 +1,232 @@
+{
+ "id": "wa-06",
+ "state": "WA",
+ "name": "Washington House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1509,
+   "name": "Emily Randall",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Randall%20Emily%20119th%20Congress.jpg",
+   "website": null,
+   "raised": 1487081,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "WA",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.441,
+      0.829
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.249,
+      0.999
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.383
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.807
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.429
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.587
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.29,
+      0.607
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 225213,
+    "share": 0.6247,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 41,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1487081,
+    "sources": {
+     "small": 280163,
+     "large": 790712,
+     "committees": 408156,
+     "party": 0,
+     "self": 0,
+     "transfers": 1594,
+     "other": 6455
+    },
+    "large_in_state_share": 0.859
+   }
+  },
+  {
+   "id": 4050,
+   "name": "Teresa Fox",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 81164,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 134575,
+    "share": 0.3733,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 81164,
+    "sources": {
+     "small": 17424,
+     "large": 44779,
+     "committees": 0,
+     "party": 3450,
+     "self": 15510,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 4049,
+   "name": "Leon Lawson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 18171,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 18171,
+    "sources": {
+     "small": 0,
+     "large": 18171,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

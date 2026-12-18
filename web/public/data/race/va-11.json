@@ -1,0 +1,646 @@
+{
+ "id": "va-11",
+ "state": "VA",
+ "name": "Virginia House district 11 2026",
+ "special": false,
+ "office": "house",
+ "district": "11",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4001,
+   "name": "James Walkinshaw",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Walkinshaw.jpg",
+   "website": "https://jameswalkinshaw.org/",
+   "raised": 3440825,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "VA",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 495,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.441,
+      0.829
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.015,
+      0.992
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.319
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.54
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.574
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.286,
+      0.728
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.6
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.228
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.614
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.429
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.42
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.431,
+      0.456
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 256593,
+    "share": 0.7434,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 44,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3440825,
+    "sources": {
+     "small": 474346,
+     "large": 1703145,
+     "committees": 1212319,
+     "party": 15000,
+     "self": 0,
+     "transfers": 10000,
+     "other": 26014
+    },
+    "large_in_state_share": 0.774
+   }
+  },
+  {
+   "id": 4008,
+   "name": "Arthur Purves",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 40558,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 83080,
+    "share": 0.2407,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 40558,
+    "sources": {
+     "small": 8808,
+     "large": 18807,
+     "committees": 0,
+     "party": 5000,
+     "self": 4462,
+     "transfers": 0,
+     "other": 3480
+    },
+    "large_in_state_share": 0.706
+   }
+  },
+  {
+   "id": 4005,
+   "name": "Amy Roma",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1285227,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 1285227,
+    "sources": {
+     "small": 20041,
+     "large": 503824,
+     "committees": 6000,
+     "party": 0,
+     "self": 755362,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.268
+   }
+  },
+  {
+   "id": 4249,
+   "name": "Gerry Connolly",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerry%20Connolly%20official%20portrait%202022%20%28cropped%202%29.jpg",
+   "website": "https://connolly.house.gov/",
+   "raised": 718796,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "VA",
+    "from": 2009,
+    "to": 2025
+   },
+   "votes_on_record": 7050,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.558,
+      0.762
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.224,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.577,
+      0.984
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.017,
+      0.573
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.084,
+      0.527
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.396,
+      0.307
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.276,
+      0.83
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.259,
+      0.93
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.624
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.385,
+      0.303
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.246,
+      0.391
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.193,
+      0.472
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.747,
+      0.746
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.357,
+      0.801
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.74,
+      0.811
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.483,
+      0.637
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.028,
+      0.692
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.02,
+      0.485
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.28,
+      0.842
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.178,
+      0.77
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.512
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.25,
+      0.34
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.064,
+      0.683
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 76,
+   "money": null
+  },
+  {
+   "id": 4002,
+   "name": "Stella Pekarsky",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 399216,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 399216,
+    "sources": {
+     "small": 47873,
+     "large": 80993,
+     "committees": 19000,
+     "party": 0,
+     "self": 250000,
+     "transfers": 0,
+     "other": 1349
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 4007,
+   "name": "Bree Fram",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 293388,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 293388,
+    "sources": {
+     "small": 98101,
+     "large": 185193,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 10094
+    },
+    "large_in_state_share": 0.23
+   }
+  },
+  {
+   "id": 4004,
+   "name": "Nathan Headrick",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 252395,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-09-18",
+    "total": 252395,
+    "sources": {
+     "small": 395,
+     "large": 2000,
+     "committees": 0,
+     "party": 0,
+     "self": 250000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 4006,
+   "name": "Daniel Lee",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 137141,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-08-21",
+    "total": 137141,
+    "sources": {
+     "small": 5071,
+     "large": 73150,
+     "committees": 0,
+     "party": 0,
+     "self": 58422,
+     "transfers": 0,
+     "other": 498
+    },
+    "large_in_state_share": 0.196
+   }
+  },
+  {
+   "id": 4003,
+   "name": "Candice Bennett",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 37520,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-07-27",
+    "total": 37520,
+    "sources": {
+     "small": 5815,
+     "large": 23042,
+     "committees": 0,
+     "party": 0,
+     "self": 8663,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.34
+   }
+  },
+  {
+   "id": 1503,
+   "name": "Michael Lewis Van Meter",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4579,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-08-04",
+    "total": 4579,
+    "sources": {
+     "small": 2829,
+     "large": 1750,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

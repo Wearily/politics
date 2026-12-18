@@ -1,0 +1,239 @@
+{
+ "id": "ca-31",
+ "state": "CA",
+ "name": "California House district 31 2026",
+ "special": false,
+ "office": "house",
+ "district": "31",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4138,
+   "name": "Gil Cisneros",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilbert%20Cisneros%2C%20Under%20Secretary%20of%20Defense.jpg",
+   "website": "https://cisnerosforcongress.com/",
+   "raised": 913806,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 1690,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.524,
+      0.92
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.225,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.53,
+      0.862
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.368,
+      0.303
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.305,
+      0.901
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.348,
+      0.581
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.398
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.728
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.316,
+      0.416
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.064,
+      0.314
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.838
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.08,
+      0.632
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.683
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.382,
+      0.567
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.138,
+      0.385
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 158697,
+    "share": 0.6642,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 55,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 913806,
+    "sources": {
+     "small": 36961,
+     "large": 255269,
+     "committees": 602689,
+     "party": 0,
+     "self": 10626,
+     "transfers": 0,
+     "other": 8261
+    },
+    "large_in_state_share": 0.616
+   }
+  },
+  {
+   "id": 936,
+   "name": "Eric Ching",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 97675,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 80246,
+    "share": 0.3358,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 97675,
+    "sources": {
+     "small": 6936,
+     "large": 90488,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 250
+    },
+    "large_in_state_share": 0.902
+   }
+  }
+ ]
+}

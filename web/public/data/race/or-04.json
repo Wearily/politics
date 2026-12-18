@@ -1,0 +1,290 @@
+{
+ "id": "or-04",
+ "state": "OR",
+ "name": "Oregon House district 4 2026",
+ "special": false,
+ "office": "house",
+ "district": "04",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1089,
+   "name": "Val Hoyle",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Val%20Hoyle%20campaign%20headshot.jpg",
+   "website": "https://hoyle.house.gov",
+   "raised": 1733600,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OR",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.413,
+      0.874
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.173,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.707
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.28,
+      0.942
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.059,
+      0.978
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.591
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.31,
+      0.918
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.297,
+      0.669
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 184489,
+    "share": 0.5363,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 62,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1733600,
+    "sources": {
+     "small": 107821,
+     "large": 787890,
+     "committees": 831177,
+     "party": 75,
+     "self": 0,
+     "transfers": 0,
+     "other": 6637
+    },
+    "large_in_state_share": 0.525
+   }
+  },
+  {
+   "id": 3409,
+   "name": "Monique DeSpain",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1011136,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 147069,
+    "share": 0.4275,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1011136,
+    "sources": {
+     "small": 127499,
+     "large": 353091,
+     "committees": 91000,
+     "party": 3499,
+     "self": 30434,
+     "transfers": 405613,
+     "other": 0
+    },
+    "large_in_state_share": 0.819
+   }
+  },
+  {
+   "id": 3407,
+   "name": "Melissa Bird",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 75517,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 19850,
+    "share": 0.2165,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 75517,
+    "sources": {
+     "small": 31638,
+     "large": 42830,
+     "committees": 849,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 199
+    },
+    "large_in_state_share": 0.754
+   }
+  }
+ ]
+}

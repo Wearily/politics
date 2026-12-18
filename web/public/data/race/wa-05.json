@@ -1,0 +1,473 @@
+{
+ "id": "wa-05",
+ "state": "WA",
+ "name": "Washington House district 5 2026",
+ "special": false,
+ "office": "house",
+ "district": "05",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1508,
+   "name": "Michael Baumgartner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/State%20Senator%20Michael%20Baumgartner%20and%20his%20son%20Conrad.jpg",
+   "website": null,
+   "raised": 2377866,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "WA",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.446,
+      0.834
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.426,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.991
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.952
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.878
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.746,
+      0.775
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 173037,
+    "share": 0.5212,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 51,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2377866,
+    "sources": {
+     "small": 253895,
+     "large": 1514501,
+     "committees": 535800,
+     "party": 0,
+     "self": 0,
+     "transfers": 45036,
+     "other": 28635
+    },
+    "large_in_state_share": 0.823
+   }
+  },
+  {
+   "id": 1507,
+   "name": "Carmela Conroy",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 999411,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 157742,
+    "share": 0.4751,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 999411,
+    "sources": {
+     "small": 235036,
+     "large": 691842,
+     "committees": 49190,
+     "party": 2500,
+     "self": 10837,
+     "transfers": 0,
+     "other": 10007
+    },
+    "large_in_state_share": 0.896
+   }
+  },
+  {
+   "id": 4041,
+   "name": "Nate Powell",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 392186,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 392186,
+    "sources": {
+     "small": 81979,
+     "large": 275619,
+     "committees": 32088,
+     "party": 2500,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.541
+   }
+  },
+  {
+   "id": 4039,
+   "name": "David Womack",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 138141,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 138141,
+    "sources": {
+     "small": 3553,
+     "large": 120270,
+     "committees": 0,
+     "party": 1000,
+     "self": 13246,
+     "transfers": 0,
+     "other": 73
+    },
+    "large_in_state_share": 0.726
+   }
+  },
+  {
+   "id": 4040,
+   "name": "Bajun Mavalwalla",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 131632,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 131632,
+    "sources": {
+     "small": 7851,
+     "large": 99962,
+     "committees": 0,
+     "party": 0,
+     "self": 23819,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.634
+   }
+  },
+  {
+   "id": 4042,
+   "name": "Kevin Fagan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 45258,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-01",
+    "total": 45258,
+    "sources": {
+     "small": 13593,
+     "large": 13820,
+     "committees": 0,
+     "party": 0,
+     "self": 17740,
+     "transfers": 0,
+     "other": 104
+    },
+    "large_in_state_share": 0.703
+   }
+  },
+  {
+   "id": 4046,
+   "name": "Richard Freudenberg",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 41764,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 41764,
+    "sources": {
+     "small": 1501,
+     "large": 8318,
+     "committees": 0,
+     "party": 5000,
+     "self": 26944,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.778
+   }
+  },
+  {
+   "id": 4043,
+   "name": "Kyle B Usrey",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 30125,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 30125,
+    "sources": {
+     "small": 125,
+     "large": 30000,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1150,
+   "name": "Ann Marie Danimus",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 16767,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 16767,
+    "sources": {
+     "small": 8916,
+     "large": 2077,
+     "committees": 0,
+     "party": 0,
+     "self": 5746,
+     "transfers": 0,
+     "other": 29
+    },
+    "large_in_state_share": 0.24
+   }
+  },
+  {
+   "id": 4037,
+   "name": "Aaron Matthew Croft",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6710,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-21",
+    "total": 6710,
+    "sources": {
+     "small": 2060,
+     "large": 4650,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  }
+ ]
+}

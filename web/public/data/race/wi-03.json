@@ -1,0 +1,375 @@
+{
+ "id": "wi-03",
+ "state": "WI",
+ "name": "Wisconsin House district 3 2026",
+ "special": false,
+ "office": "house",
+ "district": "03",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1515,
+   "name": "Rebecca Cooke",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13469723,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 173080,
+    "share": 0.5239,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 13469723,
+    "sources": {
+     "small": 3944653,
+     "large": 7628611,
+     "committees": 908621,
+     "party": 10290,
+     "self": 0,
+     "transfers": 976597,
+     "other": 951
+    },
+    "large_in_state_share": 0.284
+   }
+  },
+  {
+   "id": 892,
+   "name": "Derrick Van Orden",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Congressman%20dvo.jpg",
+   "website": "https://vanorden.house.gov",
+   "raised": 9620597,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "WI",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.016,
+      0.961
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.463,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.849
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.994
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.554,
+      0.995
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.616,
+      0.774
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.358,
+      0.463
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.693
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.992
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.044,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 151211,
+    "share": 0.4577,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 57,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 9620597,
+    "sources": {
+     "small": 2131530,
+     "large": 3483598,
+     "committees": 1375125,
+     "party": 21800,
+     "self": 0,
+     "transfers": 2561348,
+     "other": 47197
+    },
+    "large_in_state_share": 0.127
+   }
+  },
+  {
+   "id": 4073,
+   "name": "Emily Berge",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 793270,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 36958,
+    "share": 0.3945,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-17",
+    "total": 793270,
+    "sources": {
+     "small": 482377,
+     "large": 288854,
+     "committees": 4200,
+     "party": 0,
+     "self": 11206,
+     "transfers": 0,
+     "other": 6633
+    },
+    "large_in_state_share": 0.742
+   }
+  },
+  {
+   "id": 4074,
+   "name": "Laura S Benjamin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 32066,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-09-30",
+    "total": 32066,
+    "sources": {
+     "small": 10151,
+     "large": 11767,
+     "committees": 0,
+     "party": 0,
+     "self": 10000,
+     "transfers": 0,
+     "other": 148
+    },
+    "large_in_state_share": 0.45
+   }
+  },
+  {
+   "id": 4075,
+   "name": "Rodney Rave",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

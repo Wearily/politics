@@ -1,0 +1,284 @@
+{
+ "id": "az-08",
+ "state": "AZ",
+ "name": "Arizona House district 8 2026",
+ "special": false,
+ "office": "house",
+ "district": "08",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1178,
+   "name": "Abraham Hamadeh",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Hamadeh.jpg",
+   "website": "https://www.abeforaz.com/",
+   "raised": 1553137,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AZ",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.411,
+      0.661
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.428,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.553,
+      0.946
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.966
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.878
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.763,
+      0.752
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 147023,
+    "share": 0.5119,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 35,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1553137,
+    "sources": {
+     "small": 313049,
+     "large": 465562,
+     "committees": 394460,
+     "party": 0,
+     "self": 0,
+     "transfers": 378611,
+     "other": 1454
+    },
+    "large_in_state_share": 0.435
+   }
+  },
+  {
+   "id": 1177,
+   "name": "Bernadette Greene-Placentia",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 372826,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 140203,
+    "share": 0.4881,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 372826,
+    "sources": {
+     "small": 279533,
+     "large": 93193,
+     "committees": 0,
+     "party": 100,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.505
+   }
+  },
+  {
+   "id": 1630,
+   "name": "Raymond Keeler",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 44565,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 16324,
+    "share": 0.3427,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-03",
+    "total": 44565,
+    "sources": {
+     "small": 4390,
+     "large": 29076,
+     "committees": 0,
+     "party": 0,
+     "self": 11099,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1628,
+   "name": "Jessie Florenzo Martines",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

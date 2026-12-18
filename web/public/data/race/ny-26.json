@@ -1,0 +1,219 @@
+{
+ "id": "ny-26",
+ "state": "NY",
+ "name": "New York House district 26 2026",
+ "special": false,
+ "office": "house",
+ "district": "26",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1416,
+   "name": "Timothy M. Kennedy",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Timothy%20M.%20Kennedy.jpg",
+   "website": "https://www.nysenate.gov/senators/timothy-m-kennedy",
+   "raised": 2995892,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 2024,
+    "to": null
+   },
+   "votes_on_record": 1078,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.425,
+      0.854
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.171,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.54
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.076,
+      0.921
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.432
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.375,
+      0.339
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.6
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.109,
+      0.91
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.232,
+      0.831
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.382,
+      0.567
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 168398,
+    "share": 0.4948,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 50,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2995892,
+    "sources": {
+     "small": 67104,
+     "large": 2060366,
+     "committees": 841889,
+     "party": 0,
+     "self": 0,
+     "transfers": 8886,
+     "other": 17647
+    },
+    "large_in_state_share": 0.857
+   }
+  },
+  {
+   "id": 3295,
+   "name": "Dennis Hannon",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5525,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 85766,
+    "share": 0.252,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 5525,
+    "sources": {
+     "small": 3960,
+     "large": 1380,
+     "committees": 180,
+     "party": 0,
+     "self": 5,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

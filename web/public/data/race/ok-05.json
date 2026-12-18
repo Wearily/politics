@@ -1,0 +1,382 @@
+{
+ "id": "ok-05",
+ "state": "OK",
+ "name": "Oklahoma House district 5 2026",
+ "special": false,
+ "office": "house",
+ "district": "05",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 849,
+   "name": "Stephanie Bice",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephanie%20Bice.jpg",
+   "website": "https://www.biceforcongress.com/",
+   "raised": 2703134,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OK",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.438,
+      0.787
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.477,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.306,
+      0.972
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.496,
+      0.999
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.572,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.787
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.391
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.673,
+      0.8
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.387,
+      0.768
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.884,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.413,
+      0.637
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.572
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.955
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.777,
+      0.887
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 131023,
+    "share": 0.4948,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 53,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2703134,
+    "sources": {
+     "small": 85090,
+     "large": 714234,
+     "committees": 1338500,
+     "party": 0,
+     "self": 0,
+     "transfers": 539362,
+     "other": 25947
+    },
+    "large_in_state_share": 0.41
+   }
+  },
+  {
+   "id": 3389,
+   "name": "Jena Nelson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 905495,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 127687,
+    "share": 0.4822,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 905495,
+    "sources": {
+     "small": 285831,
+     "large": 589841,
+     "committees": 29500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 323
+    },
+    "large_in_state_share": 0.873
+   }
+  },
+  {
+   "id": 3390,
+   "name": "Robert Henri",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6361,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 4027,
+    "share": 0.0152,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6361,
+    "sources": {
+     "small": 150,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 6211,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3391,
+   "name": "Trey Martin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 115315,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 20491,
+    "share": 0.4325,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 115315,
+    "sources": {
+     "small": 72387,
+     "large": 28428,
+     "committees": 13500,
+     "party": 0,
+     "self": 1000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.279
+   }
+  }
+ ]
+}

@@ -1,0 +1,593 @@
+{
+ "id": "mo-06",
+ "state": "MO",
+ "name": "Missouri House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2845,
+   "name": "Chris Stigall",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1159605,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 151461,
+    "share": 0.5865,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1159605,
+    "sources": {
+     "small": 32900,
+     "large": 767316,
+     "committees": 357668,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 1720
+    },
+    "large_in_state_share": 0.675
+   }
+  },
+  {
+   "id": 2840,
+   "name": "Josh Smead",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 174276,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 100731,
+    "share": 0.39,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 174276,
+    "sources": {
+     "small": 63305,
+     "large": 96064,
+     "committees": 3500,
+     "party": 0,
+     "self": 11407,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.884
+   }
+  },
+  {
+   "id": 2843,
+   "name": "Nathan Willett",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 722158,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 33664,
+    "share": 0.343,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 722158,
+    "sources": {
+     "small": 15252,
+     "large": 664223,
+     "committees": 41000,
+     "party": 0,
+     "self": 76,
+     "transfers": 0,
+     "other": 1607
+    },
+    "large_in_state_share": 0.865
+   }
+  },
+  {
+   "id": 2841,
+   "name": "Matt Levine",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 53396,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 16173,
+    "share": 0.3021,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 53396,
+    "sources": {
+     "small": 17026,
+     "large": 32338,
+     "committees": 0,
+     "party": 0,
+     "self": 4032,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.486
+   }
+  },
+  {
+   "id": 2847,
+   "name": "Scot Pondelick",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 50544,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 11847,
+    "share": 0.2213,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 50544,
+    "sources": {
+     "small": 2545,
+     "large": 28000,
+     "committees": 0,
+     "party": 0,
+     "self": 19999,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.134
+   }
+  },
+  {
+   "id": 2839,
+   "name": "Jim Ingram",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 24600,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8841,
+    "share": 0.0901,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-07",
+    "total": 24600,
+    "sources": {
+     "small": 660,
+     "large": 13249,
+     "committees": 0,
+     "party": 0,
+     "self": 6586,
+     "transfers": 0,
+     "other": 4105
+    },
+    "large_in_state_share": 0.577
+   }
+  },
+  {
+   "id": 2846,
+   "name": "Nathanael Schultz",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 170507,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8494,
+    "share": 0.0866,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 170507,
+    "sources": {
+     "small": 1855,
+     "large": 28653,
+     "committees": 0,
+     "party": 0,
+     "self": 140000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.588
+   }
+  },
+  {
+   "id": 2844,
+   "name": "Cody J. Oshel",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7351,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 3828,
+    "share": 0.039,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 7351,
+    "sources": {
+     "small": 451,
+     "large": 1900,
+     "committees": 0,
+     "party": 0,
+     "self": 5000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 828,
+   "name": "Sam Graves",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam%20Graves%20117thCong.jpeg",
+   "website": "https://graves.house.gov",
+   "raised": 1824444,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MO",
+    "from": 2001,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.432,
+      0.842
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.468,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.257,
+      0.991
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.682,
+      0.606
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.093,
+      0.639
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.764
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.293,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.996
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.552,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.076,
+      0.551
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.657,
+      0.829
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.396,
+      0.795
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.14,
+      0.684
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.422,
+      0.265
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.442,
+      0.849
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.609,
+      0.862
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.383,
+      0.635
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.991
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.496
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.461,
+      0.378
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.742,
+      0.781
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.364,
+      0.231
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.028,
+      0.832
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 63,
+   "money": null
+  }
+ ]
+}

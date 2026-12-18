@@ -1,0 +1,279 @@
+{
+ "id": "sc-07",
+ "state": "SC",
+ "name": "South Carolina House district 7 2026",
+ "special": false,
+ "office": "house",
+ "district": "07",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 530,
+   "name": "Russell Fry",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep%20Russell%20Fry%20Official%20Portrait.jpg",
+   "website": "https://russellfrysc.com/",
+   "raised": 2151973,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "SC",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.44,
+      0.796
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.458,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.4,
+      0.88
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.553,
+      0.995
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.851
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.358,
+      0.463
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.693
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.475
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.998
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.935
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.044,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 172439,
+    "share": 0.5671,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 41,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2151973,
+    "sources": {
+     "small": 102693,
+     "large": 821559,
+     "committees": 910664,
+     "party": 250,
+     "self": 0,
+     "transfers": 306714,
+     "other": 10093
+    },
+    "large_in_state_share": 0.585
+   }
+  },
+  {
+   "id": 3547,
+   "name": "John Vincent",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 713650,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 131445,
+    "share": 0.4323,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 713650,
+    "sources": {
+     "small": 413628,
+     "large": 277086,
+     "committees": 11500,
+     "party": 0,
+     "self": 10750,
+     "transfers": 0,
+     "other": 687
+    },
+    "large_in_state_share": 0.729
+   }
+  }
+ ]
+}

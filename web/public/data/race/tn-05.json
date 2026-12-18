@@ -1,0 +1,347 @@
+{
+ "id": "tn-05",
+ "state": "TN",
+ "name": "Tennessee House district 5 2026",
+ "special": false,
+ "office": "house",
+ "district": "05",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3582,
+   "name": "Charlie Hatcher",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlie%20Hatcher%20120th%20%28cropped%29.jpg",
+   "website": "https://charliehatcher.com/",
+   "raised": 1948071,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 110440,
+    "share": 0.5166,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 68,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1948071,
+    "sources": {
+     "small": 29815,
+     "large": 1556482,
+     "committees": 212306,
+     "party": 1250,
+     "self": 144913,
+     "transfers": 3305,
+     "other": 0
+    },
+    "large_in_state_share": 0.927
+   }
+  },
+  {
+   "id": 3581,
+   "name": "Chaz Molder",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3864777,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 99880,
+    "share": 0.4672,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3864777,
+    "sources": {
+     "small": 446863,
+     "large": 2799206,
+     "committees": 356917,
+     "party": 12750,
+     "self": 160000,
+     "transfers": 85562,
+     "other": 3479
+    },
+    "large_in_state_share": 0.825
+   }
+  },
+  {
+   "id": 1099,
+   "name": "Andy Ogles",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Congressman%20Andy%20Ogles%202022.jpg",
+   "website": "https://andyogles.com/",
+   "raised": 790546,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TN",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.44,
+      0.796
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.468,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.362,
+      0.785
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.45
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.705
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.225
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.998
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.553,
+      0.995
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.629
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.577,
+      0.68
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.358,
+      0.463
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.998
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.843
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.848
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.729,
+      0.929
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.044,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 32096,
+    "share": 0.4676,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": 55,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 790546,
+    "sources": {
+     "small": 121160,
+     "large": 440164,
+     "committees": 210500,
+     "party": 0,
+     "self": 0,
+     "transfers": 2000,
+     "other": 16722
+    },
+    "large_in_state_share": 0.494
+   }
+  },
+  {
+   "id": 3584,
+   "name": "Rachel Hurley",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 44141,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4857,
+    "share": 0.111,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 44141,
+    "sources": {
+     "small": 37591,
+     "large": 6550,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.21
+   }
+  }
+ ]
+}

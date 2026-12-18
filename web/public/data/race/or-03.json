@@ -1,0 +1,196 @@
+{
+ "id": "or-03",
+ "state": "OR",
+ "name": "Oregon House district 3 2026",
+ "special": false,
+ "office": "house",
+ "district": "03",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1435,
+   "name": "Maxine Dexter",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dexter%20Maxine%20119th%20Congress.jpg",
+   "website": "https://maxinefororegon.com/",
+   "raised": 1354589,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OR",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.426,
+      0.754
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.249,
+      0.999
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.838
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.683
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.382,
+      0.567
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 239103,
+    "share": 0.7746,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 54,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1354589,
+    "sources": {
+     "small": 122896,
+     "large": 735612,
+     "committees": 480972,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 15109
+    },
+    "large_in_state_share": 0.754
+   }
+  },
+  {
+   "id": 3403,
+   "name": "Jessica Salas",
+   "party": "NNE",
+   "party_name": "No party",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13925,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7513,
+    "share": 0.082,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 13925,
+    "sources": {
+     "small": 7580,
+     "large": 935,
+     "committees": 0,
+     "party": 0,
+     "self": 5410,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.733
+   }
+  }
+ ]
+}

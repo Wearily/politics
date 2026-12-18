@@ -1,0 +1,245 @@
+{
+ "id": "hi-02",
+ "state": "HI",
+ "name": "Hawaii House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 981,
+   "name": "Jill N. Tokuda",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Jill%20Tokuda%20official%20photo%2C%20118th%20Congress.jpg",
+   "website": null,
+   "raised": 1095207,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "HI",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.394,
+      0.819
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.253,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.647
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.551
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.944
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.591
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.288,
+      0.68
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 129931,
+    "share": 0.665,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 50,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1095207,
+    "sources": {
+     "small": 100431,
+     "large": 710474,
+     "committees": 276349,
+     "party": 0,
+     "self": 0,
+     "transfers": 684,
+     "other": 7269
+    },
+    "large_in_state_share": 0.702
+   }
+  },
+  {
+   "id": 2359,
+   "name": "Brenton Awa",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 131429,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 65441,
+    "share": 0.335,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 131429,
+    "sources": {
+     "small": 14342,
+     "large": 97328,
+     "committees": 1000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 18759
+    },
+    "large_in_state_share": 0.922
+   }
+  }
+ ]
+}

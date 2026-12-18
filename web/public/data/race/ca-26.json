@@ -1,0 +1,495 @@
+{
+ "id": "ca-26",
+ "state": "CA",
+ "name": "California House district 26 2026",
+ "special": false,
+ "office": "house",
+ "district": "26",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1784,
+   "name": "Jacqui Irwin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1306816,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 178908,
+    "share": 0.6349,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1306816,
+    "sources": {
+     "small": 25220,
+     "large": 909708,
+     "committees": 360325,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 11563
+    },
+    "large_in_state_share": 0.882
+   }
+  },
+  {
+   "id": 1782,
+   "name": "Sam Gallucci",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 554840,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 102880,
+    "share": 0.3651,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 554840,
+    "sources": {
+     "small": 17674,
+     "large": 238696,
+     "committees": 6000,
+     "party": 0,
+     "self": 292471,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.678
+   }
+  },
+  {
+   "id": 1788,
+   "name": "Chris Espinosa",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 131351,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 19902,
+    "share": 0.103,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-19",
+    "total": 131351,
+    "sources": {
+     "small": 32476,
+     "large": 75319,
+     "committees": 349,
+     "party": 0,
+     "self": 23176,
+     "transfers": 0,
+     "other": 31
+    },
+    "large_in_state_share": 0.636
+   }
+  },
+  {
+   "id": 1198,
+   "name": "Michael S. Koslow",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 87669,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 18454,
+    "share": 0.0955,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-24",
+    "total": 87669,
+    "sources": {
+     "small": 7439,
+     "large": 60085,
+     "committees": 0,
+     "party": 0,
+     "self": 20145,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1783,
+   "name": "William \"Bill\" Scott",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 29749,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 16204,
+    "share": 0.0839,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 29749,
+    "sources": {
+     "small": 200,
+     "large": 10549,
+     "committees": 0,
+     "party": 0,
+     "self": 15142,
+     "transfers": 0,
+     "other": 3858
+    },
+    "large_in_state_share": 0.316
+   }
+  },
+  {
+   "id": 908,
+   "name": "Julia Brownley",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Brownley%20113th%20Congress%20official%20photo.jpg",
+   "website": "http://juliabrownley.house.gov",
+   "raised": 580025,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2013,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.493,
+      0.943
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.27,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.483,
+      0.996
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.194,
+      0.658
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.064,
+      0.627
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.346,
+      0.428
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.266,
+      0.943
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.296,
+      0.986
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.48
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.5,
+      0.358
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.14,
+      0.406
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.237,
+      0.569
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.314,
+      0.711
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.418,
+      0.756
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.113,
+      0.745
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.014,
+      0.539
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.267,
+      0.957
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.06,
+      0.347
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.202,
+      0.89
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.028,
+      0.76
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 74,
+   "money": null
+  },
+  {
+   "id": 1789,
+   "name": "Sonia Devgan-Kacker",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 78214,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-10",
+    "total": 78214,
+    "sources": {
+     "small": 58710,
+     "large": 7902,
+     "committees": 0,
+     "party": 0,
+     "self": 7766,
+     "transfers": 0,
+     "other": 3836
+    },
+    "large_in_state_share": 0.873
+   }
+  }
+ ]
+}

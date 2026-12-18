@@ -1,0 +1,522 @@
+{
+ "id": "ny-17",
+ "state": "NY",
+ "name": "New York House district 17 2026",
+ "special": false,
+ "office": "house",
+ "district": "17",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3251,
+   "name": "Cait Conley",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 12062499,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 168457,
+    "share": 0.2653,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 12062499,
+    "sources": {
+     "small": 2444404,
+     "large": 8013790,
+     "committees": 662313,
+     "party": 23700,
+     "self": 7000,
+     "transfers": 889751,
+     "other": 21541
+    },
+    "large_in_state_share": 0.543
+   }
+  },
+  {
+   "id": 1068,
+   "name": "Mike Lawler",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Mike%20Lawler%20official%20photo.jpg",
+   "website": "https://www.lawler.house.gov",
+   "raised": 11145981,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.081,
+      0.943
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.467,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.849
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.716
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.177,
+      0.475
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.992
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.55,
+      0.996
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.596
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.852
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.789
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.996
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.953
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.372,
+      0.828
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.119,
+      0.484
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 148867,
+    "share": 0.2344,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 40,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 11145981,
+    "sources": {
+     "small": 566046,
+     "large": 3897100,
+     "committees": 2717669,
+     "party": 10270,
+     "self": 0,
+     "transfers": 3820373,
+     "other": 134523
+    },
+    "large_in_state_share": 0.435
+   }
+  },
+  {
+   "id": 3250,
+   "name": "Beth Davidson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2231647,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14938,
+    "share": 0.3182,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 2231647,
+    "sources": {
+     "small": 532032,
+     "large": 1607070,
+     "committees": 9290,
+     "party": 0,
+     "self": 30000,
+     "transfers": 0,
+     "other": 53255
+    },
+    "large_in_state_share": 0.747
+   }
+  },
+  {
+   "id": 3254,
+   "name": "Effie Phillips-Staley",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 815132,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7196,
+    "share": 0.1533,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 3256,
+   "name": "John Cappello",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 79637,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 758,
+    "share": 0.0161,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 79637,
+    "sources": {
+     "small": 14152,
+     "large": 65485,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.032
+   }
+  },
+  {
+   "id": 3252,
+   "name": "Mike Sacks",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.mikesacksforcongress.com",
+   "raised": 298002,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 756,
+    "share": 0.0161,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 298002,
+    "sources": {
+     "small": 80813,
+     "large": 217164,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 25
+    },
+    "large_in_state_share": 0.248
+   }
+  },
+  {
+   "id": 3255,
+   "name": "Peter Chatzky",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 11707922,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 11707922,
+    "sources": {
+     "small": 43046,
+     "large": 306371,
+     "committees": 0,
+     "party": 0,
+     "self": 11358005,
+     "transfers": 0,
+     "other": 500
+    },
+    "large_in_state_share": 0.681
+   }
+  },
+  {
+   "id": 3249,
+   "name": "Jessica Reinmann",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 655476,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-06",
+    "total": 655476,
+    "sources": {
+     "small": 32217,
+     "large": 388005,
+     "committees": 0,
+     "party": 0,
+     "self": 235000,
+     "transfers": 0,
+     "other": 253
+    },
+    "large_in_state_share": 0.82
+   }
+  },
+  {
+   "id": 3253,
+   "name": "John Sullivan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 485609,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 485609,
+    "sources": {
+     "small": 200566,
+     "large": 257065,
+     "committees": 1000,
+     "party": 0,
+     "self": 3657,
+     "transfers": 0,
+     "other": 23321
+    },
+    "large_in_state_share": 0.234
+   }
+  }
+ ]
+}

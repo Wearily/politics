@@ -1,0 +1,436 @@
+{
+ "id": "pa-10",
+ "state": "PA",
+ "name": "Pennsylvania House district 10 2026",
+ "special": false,
+ "office": "house",
+ "district": "10",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1441,
+   "name": "Janelle Stelson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9965364,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 175175,
+    "share": 0.5519,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 9965364,
+    "sources": {
+     "small": 1761196,
+     "large": 6125080,
+     "committees": 893050,
+     "party": 12000,
+     "self": 0,
+     "transfers": 1125054,
+     "other": 48984
+    },
+    "large_in_state_share": 0.353
+   }
+  },
+  {
+   "id": 1091,
+   "name": "Scott Perry",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Perry%20official%20photo.jpg",
+   "website": "http://perry.house.gov",
+   "raised": 7345332,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "PA",
+    "from": 2013,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.45,
+      0.918
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.476,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.285,
+      0.993
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.628
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.021,
+      0.595
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.764
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.389,
+      0.414
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.496,
+      0.999
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.551,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.113,
+      0.487
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.628,
+      0.74
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.376,
+      0.594
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.189,
+      0.737
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.422,
+      0.265
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.429,
+      0.788
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.657,
+      0.847
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.368,
+      0.59
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.995
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.268,
+      0.874
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.496
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.461,
+      0.378
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.037,
+      0.507
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.819
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.047,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.035,
+      0.832
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 142253,
+    "share": 0.4481,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 64,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 7345332,
+    "sources": {
+     "small": 1916874,
+     "large": 2841620,
+     "committees": 898802,
+     "party": 10000,
+     "self": 0,
+     "transfers": 1661529,
+     "other": 16506
+    },
+    "large_in_state_share": 0.283
+   }
+  },
+  {
+   "id": 3478,
+   "name": "Justin Douglas",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 156435,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 20467,
+    "share": 0.3256,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-16",
+    "total": 156435,
+    "sources": {
+     "small": 91820,
+     "large": 64015,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 600
+    },
+    "large_in_state_share": 0.869
+   }
+  },
+  {
+   "id": 3477,
+   "name": "Isabelle A Harman",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 66566,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 66566,
+    "sources": {
+     "small": 2246,
+     "large": 10800,
+     "committees": 0,
+     "party": 0,
+     "self": 51945,
+     "transfers": 0,
+     "other": 1575
+    },
+    "large_in_state_share": 0.075
+   }
+  },
+  {
+   "id": 3480,
+   "name": "Karen Lynn Dalton",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15625,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 15625,
+    "sources": {
+     "small": 1931,
+     "large": 7591,
+     "committees": 0,
+     "party": 0,
+     "self": 6102,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,535 @@
+{
+ "id": "ia-04",
+ "state": "IA",
+ "name": "Iowa House district 4 2026",
+ "special": false,
+ "office": "house",
+ "district": "04",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2380,
+   "name": "Chris McGowan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 906532,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 178960,
+    "share": 0.5897,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 906532,
+    "sources": {
+     "small": 6858,
+     "large": 641776,
+     "committees": 252450,
+     "party": 500,
+     "self": 0,
+     "transfers": 4128,
+     "other": 820
+    },
+    "large_in_state_share": 0.504
+   }
+  },
+  {
+   "id": 2385,
+   "name": "Dave Dawson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 277286,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 124128,
+    "share": 0.409,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-03",
+    "total": 277286,
+    "sources": {
+     "small": 87776,
+     "large": 154832,
+     "committees": 24600,
+     "party": 10074,
+     "self": 0,
+     "transfers": 0,
+     "other": 5
+    },
+    "large_in_state_share": 0.943
+   }
+  },
+  {
+   "id": 2379,
+   "name": "Ashley WolfTornabane",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 25158,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 8782,
+    "share": 0.3038,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 25158,
+    "sources": {
+     "small": 13619,
+     "large": 9539,
+     "committees": 2000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.843
+   }
+  },
+  {
+   "id": 808,
+   "name": "Randy Feenstra",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Randy%20Feenstra%20117th%20U.S%20Congress.jpg",
+   "website": "https://feenstraforgovernor.com",
+   "raised": 1117087,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IA",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.858
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.475,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.384,
+      0.975
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.391
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.851
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.28,
+      0.712
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.448,
+      0.816
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.475
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.495,
+      0.998
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.39,
+      0.861
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.953
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.64,
+      0.927
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.043,
+      0.682
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 57,
+   "money": null
+  },
+  {
+   "id": 2384,
+   "name": "Ryan Rhodes",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 443674,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 443674,
+    "sources": {
+     "small": 193838,
+     "large": 144836,
+     "committees": 5000,
+     "party": 0,
+     "self": 100000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.077
+   }
+  },
+  {
+   "id": 2381,
+   "name": "Matt Windschitl",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 65881,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-11",
+    "total": 65881,
+    "sources": {
+     "small": 3482,
+     "large": 57399,
+     "committees": 5000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.908
+   }
+  },
+  {
+   "id": 2388,
+   "name": "Douglas Jensen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 30110,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 30110,
+    "sources": {
+     "small": 1360,
+     "large": 8750,
+     "committees": 0,
+     "party": 0,
+     "self": 20000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.789
+   }
+  },
+  {
+   "id": 985,
+   "name": "Ryan Michael Appleton Melton",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13890,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 13890,
+    "sources": {
+     "small": 5075,
+     "large": 8450,
+     "committees": 365,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.97
+   }
+  },
+  {
+   "id": 2386,
+   "name": "Christian Schlaefer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7710,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 7710,
+    "sources": {
+     "small": 650,
+     "large": 1258,
+     "committees": 0,
+     "party": 0,
+     "self": 5802,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 2383,
+   "name": "Kyle Larsen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "id": "pa-12",
+ "state": "PA",
+ "name": "Pennsylvania House district 12 2026",
+ "special": false,
+ "office": "house",
+ "district": "12",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1093,
+   "name": "Summer Lee",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Summer%20Lee%20-%20118th%20Congress.jpg",
+   "website": "https://summerforpa.com/",
+   "raised": 1684642,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "PA",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.394,
+      0.819
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.233,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.707
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.551
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.944
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.591
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.297,
+      0.669
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 197115,
+    "share": 0.6568,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 39,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1684642,
+    "sources": {
+     "small": 440190,
+     "large": 855683,
+     "committees": 263605,
+     "party": 0,
+     "self": 0,
+     "transfers": 63500,
+     "other": 61665
+    },
+    "large_in_state_share": 0.237
+   }
+  },
+  {
+   "id": 1443,
+   "name": "James Hayes",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 84780,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 102980,
+    "share": 0.3432,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 84780,
+    "sources": {
+     "small": 22605,
+     "large": 55325,
+     "committees": 6575,
+     "party": 250,
+     "self": 25,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.962
+   }
+  },
+  {
+   "id": 3490,
+   "name": "William Parker",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 20010,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 17437,
+    "share": 0.188,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-29",
+    "total": 20010,
+    "sources": {
+     "small": 10,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 20000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3487,
+   "name": "Adam Robert Forgie",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 27801,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 27801,
+    "sources": {
+     "small": 9656,
+     "large": 17695,
+     "committees": 0,
+     "party": 0,
+     "self": 450,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.769
+   }
+  },
+  {
+   "id": 3488,
+   "name": "Leonard Benson Fechter",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17477,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 17477,
+    "sources": {
+     "small": 979,
+     "large": 16401,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 96
+    },
+    "large_in_state_share": 0.449
+   }
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "id": "al-05",
+ "state": "AL",
+ "name": "Alabama House district 5 2026",
+ "special": false,
+ "office": "house",
+ "district": "05",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 902,
+   "name": "Dale Strong",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dale%20Strong%20official%20House%20portrait.jpg",
+   "website": null,
+   "raised": 1866375,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AL",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.858
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.475,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.4,
+      0.88
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.992
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.787
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.695
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.006,
+      0.568
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.805
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.992
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.743
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.819
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 152386,
+    "share": 0.5482,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 56,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1866375,
+    "sources": {
+     "small": 13586,
+     "large": 900745,
+     "committees": 790170,
+     "party": 0,
+     "self": 0,
+     "transfers": 133936,
+     "other": 27938
+    },
+    "large_in_state_share": 0.597
+   }
+  },
+  {
+   "id": 1550,
+   "name": "Andrew Sneed",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 982370,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 125311,
+    "share": 0.4508,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 982370,
+    "sources": {
+     "small": 139000,
+     "large": 793756,
+     "committees": 23350,
+     "party": 0,
+     "self": 20000,
+     "transfers": 0,
+     "other": 6264
+    },
+    "large_in_state_share": 0.911
+   }
+  },
+  {
+   "id": 1551,
+   "name": "Candace Dollar Duvieilh",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 38333,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "DEM",
+    "votes": 4607,
+    "share": 0.2163,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-29",
+    "total": 38333,
+    "sources": {
+     "small": 14517,
+     "large": 23254,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 562
+    },
+    "large_in_state_share": 0.915
+   }
+  },
+  {
+   "id": 1549,
+   "name": "Jeremy Devito",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 32286,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 10265,
+    "share": 0.2234,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 32286,
+    "sources": {
+     "small": 6027,
+     "large": 26259,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.779
+   }
+  },
+  {
+   "id": 1547,
+   "name": "Greg Howard Jr.",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2776,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-06-30",
+    "total": 2776,
+    "sources": {
+     "small": 500,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 2276,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

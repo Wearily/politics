@@ -1,0 +1,209 @@
+{
+ "id": "ca-27",
+ "state": "CA",
+ "name": "California House district 27 2026",
+ "special": false,
+ "office": "house",
+ "district": "27",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1199,
+   "name": "George T. Whitesides",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitesides%20George%20119th%20Congress.jpg",
+   "website": null,
+   "raised": 4709910,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.426,
+      0.754
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.03,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.059,
+      0.901
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.1,
+      0.901
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.236,
+      0.933
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.407,
+      0.788
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.361,
+      0.859
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.431,
+      0.456
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 149275,
+    "share": 0.6422,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 52,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4709910,
+    "sources": {
+     "small": 432386,
+     "large": 2853732,
+     "committees": 794588,
+     "party": 6911,
+     "self": 0,
+     "transfers": 521109,
+     "other": 101185
+    },
+    "large_in_state_share": 0.547
+   }
+  },
+  {
+   "id": 1791,
+   "name": "Jason Gibbs",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 436446,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 83173,
+    "share": 0.3578,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 436446,
+    "sources": {
+     "small": 7406,
+     "large": 406812,
+     "committees": 19500,
+     "party": 0,
+     "self": 0,
+     "transfers": 2728,
+     "other": 0
+    },
+    "large_in_state_share": 0.969
+   }
+  }
+ ]
+}

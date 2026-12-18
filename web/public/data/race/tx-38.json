@@ -1,0 +1,636 @@
+{
+ "id": "tx-38",
+ "state": "TX",
+ "name": "Texas House district 38 2026",
+ "special": false,
+ "office": "house",
+ "district": "38",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3643,
+   "name": "Jon Bonck",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2288517,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 157590,
+    "share": 0.5152,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2288517,
+    "sources": {
+     "small": 34824,
+     "large": 1096045,
+     "committees": 396247,
+     "party": 0,
+     "self": 451231,
+     "transfers": 206031,
+     "other": 104139
+    },
+    "large_in_state_share": 0.884
+   }
+  },
+  {
+   "id": 1488,
+   "name": "Melissa McDonough",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 142300,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 144833,
+    "share": 0.4735,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 142300,
+    "sources": {
+     "small": 21894,
+     "large": 56488,
+     "committees": 500,
+     "party": 1000,
+     "self": 62418,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.975
+   }
+  },
+  {
+   "id": 3874,
+   "name": "Alex McMenemy",
+   "party": "GRE",
+   "party_name": "Green",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9888,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 3455,
+    "share": 0.0113,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-03",
+    "total": 9888,
+    "sources": {
+     "small": 520,
+     "large": 5260,
+     "committees": 0,
+     "party": 0,
+     "self": 4107,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3869,
+   "name": "Shelly deZevallos",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1143733,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 17340,
+    "share": 0.3525,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-15",
+    "total": 1143733,
+    "sources": {
+     "small": 13324,
+     "large": 584898,
+     "committees": 54000,
+     "party": 0,
+     "self": 484910,
+     "transfers": 0,
+     "other": 6602
+    },
+    "large_in_state_share": 0.882
+   }
+  },
+  {
+   "id": 3866,
+   "name": "Marvalette Hunter",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 137123,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14828,
+    "share": 0.2829,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-18",
+    "total": 137123,
+    "sources": {
+     "small": 15144,
+     "large": 112097,
+     "committees": 8750,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 1132
+    },
+    "large_in_state_share": 0.951
+   }
+  },
+  {
+   "id": 3871,
+   "name": "Michael Pratt",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 374707,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6561,
+    "share": 0.1068,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 374707,
+    "sources": {
+     "small": 6576,
+     "large": 88132,
+     "committees": 0,
+     "party": 0,
+     "self": 280000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.821
+   }
+  },
+  {
+   "id": 3873,
+   "name": "Larry Rubin",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 523615,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4316,
+    "share": 0.0703,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 523615,
+    "sources": {
+     "small": 4920,
+     "large": 97659,
+     "committees": 5000,
+     "party": 0,
+     "self": 415623,
+     "transfers": 0,
+     "other": 414
+    },
+    "large_in_state_share": 0.775
+   }
+  },
+  {
+   "id": 3665,
+   "name": "Jeff Yuna",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 52481,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1422,
+    "share": 0.0232,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 52481,
+    "sources": {
+     "small": 1180,
+     "large": 11722,
+     "committees": 0,
+     "party": 0,
+     "self": 39578,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.893
+   }
+  },
+  {
+   "id": 3870,
+   "name": "Craig Goralski",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6462,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 967,
+    "share": 0.0157,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-03",
+    "total": 6462,
+    "sources": {
+     "small": 859,
+     "large": 4603,
+     "committees": 0,
+     "party": 0,
+     "self": 1000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.6
+   }
+  },
+  {
+   "id": 570,
+   "name": "Wesley Hunt",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Wesley%20Hunt%20official%20photo.jpg",
+   "website": "https://wesleyfortexas.com/",
+   "raised": 2155101,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.44,
+      0.796
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.473,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.362,
+      0.785
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.225
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.998
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.573,
+      0.979
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.553
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.851
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.412,
+      0.338
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.475
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.996
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.69
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.879
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.62,
+      0.828
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.044,
+      0.67
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 45,
+   "money": null
+  },
+  {
+   "id": 1118,
+   "name": "Carmen Montiel",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 147355,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 147355,
+    "sources": {
+     "small": 79714,
+     "large": 50658,
+     "committees": 500,
+     "party": 0,
+     "self": 15500,
+     "transfers": 0,
+     "other": 983
+    },
+    "large_in_state_share": 0.66
+   }
+  },
+  {
+   "id": 3872,
+   "name": "William Miskey Taggart IV",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9995,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-15",
+    "total": 9995,
+    "sources": {
+     "small": 2245,
+     "large": 750,
+     "committees": 0,
+     "party": 0,
+     "self": 7000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.333
+   }
+  }
+ ]
+}

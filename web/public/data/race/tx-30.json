@@ -1,0 +1,401 @@
+{
+ "id": "tx-30",
+ "state": "TX",
+ "name": "Texas House district 30 2026",
+ "special": false,
+ "office": "house",
+ "district": "30",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3806,
+   "name": "Frederick Haynes III",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 773767,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 187119,
+    "share": 0.8264,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 773767,
+    "sources": {
+     "small": 108614,
+     "large": 558888,
+     "committees": 106265,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.473
+   }
+  },
+  {
+   "id": 3803,
+   "name": "Everett Jackson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 27771,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 39306,
+    "share": 0.1736,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 27771,
+    "sources": {
+     "small": 3259,
+     "large": 24312,
+     "committees": 0,
+     "party": 0,
+     "self": 200,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.987
+   }
+  },
+  {
+   "id": 1484,
+   "name": "Sholdon Daniels",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 357415,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 3664,
+    "share": 0.4249,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 357415,
+    "sources": {
+     "small": 191921,
+     "large": 161480,
+     "committees": 691,
+     "party": 0,
+     "self": 2076,
+     "transfers": 0,
+     "other": 1247
+    },
+    "large_in_state_share": 0.4
+   }
+  },
+  {
+   "id": 3797,
+   "name": "Rodney LaBruce",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5520,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4546,
+    "share": 0.043,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 5520,
+    "sources": {
+     "small": 1290,
+     "large": 1105,
+     "committees": 0,
+     "party": 0,
+     "self": 3125,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.774
+   }
+  },
+  {
+   "id": 3800,
+   "name": "Gregor Heise",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 174885,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2767,
+    "share": 0.1943,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 174885,
+    "sources": {
+     "small": 91398,
+     "large": 42339,
+     "committees": 0,
+     "party": 0,
+     "self": 40100,
+     "transfers": 0,
+     "other": 1048
+    },
+    "large_in_state_share": 0.724
+   }
+  },
+  {
+   "id": 574,
+   "name": "Jasmine Crockett",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Jasmine%20Crockett%20-%20118th%20Congress.jpg",
+   "website": "https://www.jasmineforus.com/",
+   "raised": 8276008,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.394,
+      0.819
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.269,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.645
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.551
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.944
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.591
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.364,
+      0.62
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.288,
+      0.68
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 45,
+   "money": null
+  },
+  {
+   "id": 874,
+   "name": "Barbara Mallory Caraway",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 20148,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 20148,
+    "sources": {
+     "small": 1401,
+     "large": 14325,
+     "committees": 0,
+     "party": 0,
+     "self": 4322,
+     "transfers": 0,
+     "other": 100
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

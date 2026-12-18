@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { STATE_NAMES, TILES, longDate, races } from "../../lib/data";
+import { STATE_NAMES, TILES, longDate, senateRaces } from "../../lib/data";
+import { Chambers } from "../../components/Chambers";
 import { RaceList } from "../../components/RaceList";
 import { RaceTiles } from "../../components/RaceTiles";
 import { TopBar } from "../../components/TopBar";
@@ -7,13 +8,14 @@ import { TopBar } from "../../components/TopBar";
 export const metadata = { title: "2026 Senate races · Politics" };
 
 export default function Races() {
-  const all = races();
+  const all = senateRaces();
   const byState = new Map<string, typeof all>();
   for (const item of all) byState.set(item.state, [...(byState.get(item.state) ?? []), item]);
   return (
     <main className="page">
       <TopBar />
-      <h1 className="h" style={{ marginTop: "1.5rem" }}>2026 Senate races</h1>
+      <Chambers current="senate" />
+      <h1 className="h" style={{ marginTop: "1.25rem" }}>2026 Senate races</h1>
       <p className="summary">{all.length} races. Tap a state.</p>
 
       <RaceTiles tiles={Object.entries(TILES).map(([state, [column, row]]) => {

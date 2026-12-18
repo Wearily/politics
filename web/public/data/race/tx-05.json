@@ -1,0 +1,371 @@
+{
+ "id": "tx-05",
+ "state": "TX",
+ "name": "Texas House district 5 2026",
+ "special": false,
+ "office": "house",
+ "district": "05",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4234,
+   "name": "Lance Gooden",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gooden%20New%20Headshot.jpg",
+   "website": "http://lancegooden.com/",
+   "raised": 1622163,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.449,
+      0.915
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.469,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.248,
+      0.985
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.14,
+      0.251
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.658
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.998
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.551,
+      0.994
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.113,
+      0.487
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.626,
+      0.889
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.044,
+      0.602
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.424,
+      0.763
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.237,
+      0.902
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.702,
+      0.95
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.038,
+      0.729
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 130599,
+    "share": 0.5147,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 44,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1622163,
+    "sources": {
+     "small": 6231,
+     "large": 440950,
+     "committees": 670789,
+     "party": 0,
+     "self": 0,
+     "transfers": 454967,
+     "other": 49225
+    },
+    "large_in_state_share": 0.651
+   }
+  },
+  {
+   "id": 3656,
+   "name": "Chelsey Hockett",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 172112,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 123155,
+    "share": 0.4853,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 172112,
+    "sources": {
+     "small": 62298,
+     "large": 109814,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.733
+   }
+  },
+  {
+   "id": 1106,
+   "name": "Ruth Torres",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 20748,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "DEM",
+    "votes": 5023,
+    "share": 0.47,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-06",
+    "total": 20748,
+    "sources": {
+     "small": 298,
+     "large": 450,
+     "committees": 0,
+     "party": 0,
+     "self": 20000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 3655,
+   "name": "Travis Edwards",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17628,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 17628,
+    "sources": {
+     "small": 28,
+     "large": 8000,
+     "committees": 0,
+     "party": 0,
+     "self": 9600,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "id": "tx-22",
+ "state": "TX",
+ "name": "Texas House district 22 2026",
+ "special": false,
+ "office": "house",
+ "district": "22",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3765,
+   "name": "Trever Nehls",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 448112,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 150579,
+    "share": 0.5179,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 448112,
+    "sources": {
+     "small": 3758,
+     "large": 208075,
+     "committees": 224050,
+     "party": 0,
+     "self": 0,
+     "transfers": 11158,
+     "other": 1071
+    },
+    "large_in_state_share": 0.874
+   }
+  },
+  {
+   "id": 1474,
+   "name": "Marquette Greene-Scott",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 72684,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 140154,
+    "share": 0.4821,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 72684,
+    "sources": {
+     "small": 27107,
+     "large": 35444,
+     "committees": 1634,
+     "party": 5000,
+     "self": 3500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.571
+   }
+  },
+  {
+   "id": 3763,
+   "name": "Rebecca Clark",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 51639,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 15379,
+    "share": 0.2433,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-15",
+    "total": 51639,
+    "sources": {
+     "small": 2880,
+     "large": 26634,
+     "committees": 0,
+     "party": 0,
+     "self": 21125,
+     "transfers": 0,
+     "other": 1000
+    },
+    "large_in_state_share": 0.947
+   }
+  },
+  {
+   "id": 866,
+   "name": "Robert Thomas",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5400,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7269,
+    "share": 0.151,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 5400,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 5400,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3766,
+   "name": "Pearl Vuorinen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 21500,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3093,
+    "share": 0.0642,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-11",
+    "total": 21500,
+    "sources": {
+     "small": 0,
+     "large": 5000,
+     "committees": 0,
+     "party": 0,
+     "self": 16500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 871,
+   "name": "Troy Nehls",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Troy%20Nehls%20official%20photo.jpg",
+   "website": "https://nehls.house.gov/",
+   "raised": 429606,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.403,
+      0.629
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.46,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.422,
+      0.966
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.713
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.994
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.561,
+      0.991
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.25,
+      0.384
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.695
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.376,
+      0.594
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.435,
+      0.742
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.495,
+      0.999
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.385,
+      0.915
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.729,
+      0.928
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.044,
+      0.67
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 58,
+   "money": null
+  },
+  {
+   "id": 3764,
+   "name": "Jacey Jetton",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

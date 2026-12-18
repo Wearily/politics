@@ -1,0 +1,549 @@
+{
+ "id": "ky-04",
+ "state": "KY",
+ "name": "Kentucky House district 4 2026",
+ "special": false,
+ "office": "house",
+ "district": "04",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2608,
+   "name": "Ed Gallrein",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4346972,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 137624,
+    "share": 0.5417,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4346972,
+    "sources": {
+     "small": 747476,
+     "large": 3325899,
+     "committees": 226380,
+     "party": 750,
+     "self": 0,
+     "transfers": 45598,
+     "other": 870
+    },
+    "large_in_state_share": 0.049
+   }
+  },
+  {
+   "id": 2609,
+   "name": "Melissa Claire Strange",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 175544,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 103713,
+    "share": 0.4082,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 175544,
+    "sources": {
+     "small": 33403,
+     "large": 113891,
+     "committees": 8250,
+     "party": 0,
+     "self": 20000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.614
+   }
+  },
+  {
+   "id": 1004,
+   "name": "Thomas Massie",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Massie%20Thomas%20119th%20Congress%20%28cropped%202%29.jpg",
+   "website": "https://massie.house.gov",
+   "raised": 8891772,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "KY",
+    "from": 2012,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.432,
+      0.842
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.462,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.206,
+      0.992
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.628
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.022,
+      0.569
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.658
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.293,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.996
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.52,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.732
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.002,
+      0.241
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.466,
+      0.733
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.267,
+      0.704
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.376,
+      0.594
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.472,
+      0.946
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.808,
+      0.711
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.392,
+      0.638
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.513,
+      0.81
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.047,
+      0.567
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.478,
+      0.993
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      0.5,
+      0.224
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.047,
+      0.879
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.496
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.477,
+      0.377
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.758,
+      0.76
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.375,
+      0.226
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.242,
+      0.88
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 47539,
+    "share": 0.4512,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": 55,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 8891772,
+    "sources": {
+     "small": 3291426,
+     "large": 5409061,
+     "committees": 116842,
+     "party": 0,
+     "self": 7,
+     "transfers": 0,
+     "other": 74435
+    },
+    "large_in_state_share": 0.069
+   }
+  },
+  {
+   "id": 2605,
+   "name": "Jesse Russell Brewer",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9681,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 11461,
+    "share": 0.2757,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-29",
+    "total": 9681,
+    "sources": {
+     "small": 1945,
+     "large": 3800,
+     "committees": 0,
+     "party": 0,
+     "self": 3936,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 2606,
+   "name": "Robert Stacy Wells",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 113241,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 113241,
+    "sources": {
+     "small": 200,
+     "large": 13041,
+     "committees": 0,
+     "party": 0,
+     "self": 100000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.882
+   }
+  },
+  {
+   "id": 2610,
+   "name": "Jeremy Ryan Todd",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 46524,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 46524,
+    "sources": {
+     "small": 11365,
+     "large": 25789,
+     "committees": 750,
+     "party": 2417,
+     "self": 6202,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.444
+   }
+  },
+  {
+   "id": 2604,
+   "name": "Monica Dean",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9190,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-06-30",
+    "total": 9190,
+    "sources": {
+     "small": 3462,
+     "large": 2750,
+     "committees": 1000,
+     "party": 0,
+     "self": 1978,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.909
+   }
+  },
+  {
+   "id": 2607,
+   "name": "Jackson Dennis",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2590,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-08",
+    "total": 2590,
+    "sources": {
+     "small": 790,
+     "large": 1800,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.167
+   }
+  },
+  {
+   "id": 2603,
+   "name": "Nicole Lee Ethington",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "id": "ia-01",
+ "state": "IA",
+ "name": "Iowa House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 983,
+   "name": "Christina Bohannan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10382749,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 184011,
+    "share": 0.5297,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 10382749,
+    "sources": {
+     "small": 1806085,
+     "large": 6769278,
+     "committees": 814971,
+     "party": 23561,
+     "self": 7000,
+     "transfers": 921878,
+     "other": 39976
+    },
+    "large_in_state_share": 0.261
+   }
+  },
+  {
+   "id": 4165,
+   "name": "Mariannette Miller-Meeks",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mariannette%20Miller-Meeks%20117th%20U.S%20Congress.jpg",
+   "website": null,
+   "raised": 9723191,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IA",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.24,
+      0.862
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.471,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.375,
+      0.967
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.543
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.785
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.496,
+      0.999
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.554,
+      0.995
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.692
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.391
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.624,
+      0.79
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.28,
+      0.712
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.884,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.435,
+      0.741
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.996
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.419,
+      0.899
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.973
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.378,
+      0.537
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.669,
+      0.886
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 150720,
+    "share": 0.4339,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 71,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 9723191,
+    "sources": {
+     "small": 1530550,
+     "large": 3108065,
+     "committees": 2959680,
+     "party": 10000,
+     "self": 19207,
+     "transfers": 1905804,
+     "other": 189885
+    },
+    "large_in_state_share": 0.364
+   }
+  },
+  {
+   "id": 2364,
+   "name": "Michael Bridgford",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 478682,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 12376,
+    "share": 0.0356,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-02",
+    "total": 478682,
+    "sources": {
+     "small": 2540,
+     "large": 85852,
+     "committees": 5000,
+     "party": 0,
+     "self": 385290,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.058
+   }
+  },
+  {
+   "id": 1286,
+   "name": "David Pautsch",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 58265,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 13957,
+    "share": 0.284,
+    "outcome": null
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-31",
+    "total": 58265,
+    "sources": {
+     "small": 4540,
+     "large": 37225,
+     "committees": 0,
+     "party": 0,
+     "self": 16500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.779
+   }
+  },
+  {
+   "id": 2360,
+   "name": "Travis Terrell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 20957,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9761,
+    "share": 0.1855,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-02",
+    "total": 20957,
+    "sources": {
+     "small": 7662,
+     "large": 11215,
+     "committees": 2000,
+     "party": 0,
+     "self": 80,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.532
+   }
+  },
+  {
+   "id": 2362,
+   "name": "Taylor Wettach",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 697874,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-20",
+    "total": 697874,
+    "sources": {
+     "small": 71219,
+     "large": 626293,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 362
+    },
+    "large_in_state_share": 0.229
+   }
+  },
+  {
+   "id": 2363,
+   "name": "Bob Krause",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

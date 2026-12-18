@@ -1,0 +1,305 @@
+{
+ "id": "nj-03",
+ "state": "NJ",
+ "name": "New Jersey House district 3 2026",
+ "special": false,
+ "office": "house",
+ "district": "03",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1379,
+   "name": "Herb Conaway",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Conaway%20Herb%20119th%20Congress.jpg",
+   "website": null,
+   "raised": 1228216,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NJ",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.456,
+      0.697
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.212,
+      0.999
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.275,
+      0.849
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.02,
+      0.893
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.266,
+      0.818
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.382,
+      0.567
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 176491,
+    "share": 0.6289,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 63,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1228216,
+    "sources": {
+     "small": 74614,
+     "large": 463397,
+     "committees": 686612,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 3592
+    },
+    "large_in_state_share": 0.672
+   }
+  },
+  {
+   "id": 3009,
+   "name": "Michael McGuire",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 224514,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 98613,
+    "share": 0.3514,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 224514,
+    "sources": {
+     "small": 8012,
+     "large": 186252,
+     "committees": 9250,
+     "party": 0,
+     "self": 21000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.33
+   }
+  },
+  {
+   "id": 3010,
+   "name": "Ryan Michael Kelly",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5725,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 3772,
+    "share": 0.0134,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5725,
+    "sources": {
+     "small": 500,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 5219,
+     "transfers": 0,
+     "other": 6
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3008,
+   "name": "Jason Cullen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 78735,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6238,
+    "share": 0.244,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 78735,
+    "sources": {
+     "small": 57851,
+     "large": 11455,
+     "committees": 171,
+     "party": 0,
+     "self": 9095,
+     "transfers": 0,
+     "other": 163
+    },
+    "large_in_state_share": 0.13
+   }
+  },
+  {
+   "id": 3007,
+   "name": "Linda Diane McMahon",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

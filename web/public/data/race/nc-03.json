@@ -1,0 +1,374 @@
+{
+ "id": "nc-03",
+ "state": "NC",
+ "name": "North Carolina House district 3 2026",
+ "special": false,
+ "office": "house",
+ "district": "03",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2895,
+   "name": "Raymond Smith Jr.",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 665686,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 118434,
+    "share": 0.4943,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 665686,
+    "sources": {
+     "small": 140058,
+     "large": 233173,
+     "committees": 50737,
+     "party": 1000,
+     "self": 100,
+     "transfers": 9508,
+     "other": 231111
+    },
+    "large_in_state_share": 0.695
+   }
+  },
+  {
+   "id": 833,
+   "name": "Greg Murphy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Greg%20Murphy%20116th%20Congress%20Portrait.jpg",
+   "website": "http://www.gregmurphymd.com/",
+   "raised": 3539033,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NC",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3391,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.862
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.471,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.274,
+      0.985
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.45,
+      0.27
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.752
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.764
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.494,
+      0.99
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.533,
+      0.991
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.808
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.037,
+      0.446
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.695
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.7,
+      0.807
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.221,
+      0.549
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.853,
+      0.803
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.448,
+      0.816
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.988
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.953
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.5,
+      0.737
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.228,
+      0.735
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 118176,
+    "share": 0.4932,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 63,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3539033,
+    "sources": {
+     "small": 33562,
+     "large": 1227878,
+     "committees": 1418049,
+     "party": 0,
+     "self": 0,
+     "transfers": 480235,
+     "other": 379309
+    },
+    "large_in_state_share": 0.548
+   }
+  },
+  {
+   "id": 2894,
+   "name": "Allison Jaslow",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 273731,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 18020,
+    "share": 0.4335,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 273731,
+    "sources": {
+     "small": 32029,
+     "large": 204201,
+     "committees": 37500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.078
+   }
+  },
+  {
+   "id": 2892,
+   "name": "Chris Schulte",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 54170,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 54170,
+    "sources": {
+     "small": 29701,
+     "large": 24449,
+     "committees": 0,
+     "party": 20,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.93
+   }
+  }
+ ]
+}

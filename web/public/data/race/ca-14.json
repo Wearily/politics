@@ -1,0 +1,603 @@
+{
+ "id": "ca-14",
+ "state": "CA",
+ "name": "California House district 14 2026",
+ "special": false,
+ "office": "house",
+ "district": "14",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 768,
+   "name": "Aisha Wahab",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Aisha%20Wahab%2C%20official%20portrait%20-%202026.jpg",
+   "website": "https://www.aishawahab.com/",
+   "raised": 1307345,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2026,
+    "to": null
+   },
+   "votes_on_record": 86,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.25,
+      0.342
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.298,
+      0.832
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.335
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 122451,
+    "share": 0.5756,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 39,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1307345,
+    "sources": {
+     "small": 133066,
+     "large": 854853,
+     "committees": 279483,
+     "party": 0,
+     "self": 38500,
+     "transfers": 0,
+     "other": 1443
+    },
+    "large_in_state_share": 0.826
+   }
+  },
+  {
+   "id": 1722,
+   "name": "Melissa Hernandez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2131983,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 90268,
+    "share": 0.4244,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2131983,
+    "sources": {
+     "small": 81711,
+     "large": 1913093,
+     "committees": 125500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 11678
+    },
+    "large_in_state_share": 0.561
+   }
+  },
+  {
+   "id": 1720,
+   "name": "Wendy Huang",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 41073,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 20354,
+    "share": 0.1315,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 41073,
+    "sources": {
+     "small": 3498,
+     "large": 7368,
+     "committees": 0,
+     "party": 0,
+     "self": 30207,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.959
+   }
+  },
+  {
+   "id": 1723,
+   "name": "Rakhi Israni Singh",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2400500,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 20041,
+    "share": 0.1295,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 2400500,
+    "sources": {
+     "small": 32488,
+     "large": 943012,
+     "committees": 20000,
+     "party": 0,
+     "self": 1405000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.429
+   }
+  },
+  {
+   "id": 1726,
+   "name": "Dena Maldonado",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 18788,
+    "share": 0.1214,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1721,
+   "name": "Matt Ortega",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 38436,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 2612,
+    "share": 0.0169,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 38436,
+    "sources": {
+     "small": 13747,
+     "large": 19350,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 5339
+    },
+    "large_in_state_share": 0.435
+   }
+  },
+  {
+   "id": 1724,
+   "name": "Carin Elam",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 32693,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 2160,
+    "share": 0.014,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 32693,
+    "sources": {
+     "small": 2324,
+     "large": 4000,
+     "committees": 0,
+     "party": 0,
+     "self": 25175,
+     "transfers": 0,
+     "other": 1194
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 919,
+   "name": "Eric Swalwell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric%20Swalwell%20114th%20official%20photo.jpg",
+   "website": "http://swalwell.house.gov",
+   "raised": 1730927,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2013,
+    "to": 2026
+   },
+   "votes_on_record": 7382,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.36,
+      0.805
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.196,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.522,
+      0.989
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.036,
+      0.612
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.084,
+      0.527
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.396,
+      0.307
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.271,
+      0.894
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.302,
+      0.946
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.631
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.193,
+      0.472
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.747,
+      0.746
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.357,
+      0.801
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.514
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.483,
+      0.637
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.255,
+      0.619
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.257
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.091,
+      0.924
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.192,
+      0.839
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.047,
+      0.836
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.064,
+      0.743
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 46,
+   "money": null
+  },
+  {
+   "id": 1728,
+   "name": "Sheriene Ridenour",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 38590,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 38590,
+    "sources": {
+     "small": 2201,
+     "large": 2551,
+     "committees": 0,
+     "party": 0,
+     "self": 33838,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.494
+   }
+  },
+  {
+   "id": 1719,
+   "name": "Abrar Qadir",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 26938,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-15",
+    "total": 26938,
+    "sources": {
+     "small": 2598,
+     "large": 23201,
+     "committees": 0,
+     "party": 0,
+     "self": 1139,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.923
+   }
+  }
+ ]
+}

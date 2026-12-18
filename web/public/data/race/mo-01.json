@@ -1,0 +1,364 @@
+{
+ "id": "mo-01",
+ "state": "MO",
+ "name": "Missouri House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1340,
+   "name": "Wesley Bell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Wesley%20Bell%2C%20official%20portrait%20%28119th%20Congress%29.jpg",
+   "website": null,
+   "raised": 4062847,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MO",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.441,
+      0.829
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.104,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.605
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.1,
+      0.901
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.6
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.838
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.486
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.683
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.382,
+      0.567
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 189957,
+    "share": 0.8153,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 52,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4062847,
+    "sources": {
+     "small": 86775,
+     "large": 3139288,
+     "committees": 740046,
+     "party": 0,
+     "self": 0,
+     "transfers": 88850,
+     "other": 7889
+    },
+    "large_in_state_share": 0.189
+   }
+  },
+  {
+   "id": 4196,
+   "name": "Cori Bush",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Cori%20Bush%20117th%20U.S%20Congress.jpg",
+   "website": "https://coribush.org/",
+   "raised": 1515883,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MO",
+    "from": 2021,
+    "to": 2025
+   },
+   "votes_on_record": 2231,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.25,
+      0.263
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.308,
+      0.998
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.45,
+      0.954
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.242
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.5,
+      0.326
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.291,
+      0.682
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.289,
+      0.629
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.551
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.302,
+      0.399
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.656,
+      0.482
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.304,
+      0.415
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.514
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.779,
+      0.761
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.5,
+      0.552
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.418,
+      0.347
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.293,
+      0.72
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.091,
+      0.652
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.315
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.472,
+      0.513
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.313,
+      0.567
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 52299,
+    "share": 0.3691,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": 50,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1515883,
+    "sources": {
+     "small": 451793,
+     "large": 995720,
+     "committees": 40291,
+     "party": 0,
+     "self": 0,
+     "transfers": 8274,
+     "other": 19806
+    },
+    "large_in_state_share": 0.113
+   }
+  }
+ ]
+}

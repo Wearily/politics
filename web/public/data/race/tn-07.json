@@ -1,0 +1,641 @@
+{
+ "id": "tn-07",
+ "state": "TN",
+ "name": "Tennessee House district 7 2026",
+ "special": false,
+ "office": "house",
+ "district": "07",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3601,
+   "name": "Matt Van Epps",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Matt%20Van%20Epps%20official%20portrait%2C%20119th%20Congress.jpg",
+   "website": "https://www.mattfortn.com/",
+   "raised": 2725835,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TN",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 427,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.411,
+      0.661
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.441,
+      0.997
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.472
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.758
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.41
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.35
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.723
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.275
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.83,
+      0.671
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 121170,
+    "share": 0.5027,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 43,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2725835,
+    "sources": {
+     "small": 428978,
+     "large": 1470520,
+     "committees": 714800,
+     "party": 10305,
+     "self": 0,
+     "transfers": 96732,
+     "other": 4500
+    },
+    "large_in_state_share": 0.751
+   }
+  },
+  {
+   "id": 3607,
+   "name": "Darden Copeland",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1439255,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 115962,
+    "share": 0.4811,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1439255,
+    "sources": {
+     "small": 186240,
+     "large": 733111,
+     "committees": 3000,
+     "party": 0,
+     "self": 516904,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.714
+   }
+  },
+  {
+   "id": 3599,
+   "name": "Andrew J. Koontz",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5100,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2607,
+    "share": 0.0108,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-15",
+    "total": 5100,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 5100,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3604,
+   "name": "Vincent Dixie",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 265990,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 11387,
+    "share": 0.2724,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 265990,
+    "sources": {
+     "small": 48635,
+     "large": 183880,
+     "committees": 28250,
+     "party": 0,
+     "self": 3500,
+     "transfers": 0,
+     "other": 1725
+    },
+    "large_in_state_share": 0.836
+   }
+  },
+  {
+   "id": 3610,
+   "name": "Saletta Holloway",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 91368,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9985,
+    "share": 0.2389,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 91368,
+    "sources": {
+     "small": 4630,
+     "large": 14500,
+     "committees": 0,
+     "party": 0,
+     "self": 72238,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.879
+   }
+  },
+  {
+   "id": 3603,
+   "name": "Aftyn Behn",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Aftyn%20Behn%20%28cropped%29.jpg",
+   "website": "https://www.aftynforcongress.com/",
+   "raised": 6372890,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 37,
+   "money": null
+  },
+  {
+   "id": 3606,
+   "name": "Stewart Thomas Parks",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 362620,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-04",
+    "total": 362620,
+    "sources": {
+     "small": 2032,
+     "large": 61800,
+     "committees": 0,
+     "party": 0,
+     "self": 298785,
+     "transfers": 0,
+     "other": 3
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 4232,
+   "name": "Mark Green",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Green%2C%20official%20portrait%2C%20116th%20Congress.jpg",
+   "website": "http://www.markgreentn.com",
+   "raised": 270375,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TN",
+    "from": 2019,
+    "to": 2025
+   },
+   "votes_on_record": 3394,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.458,
+      0.515
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.502,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.212,
+      0.972
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.14,
+      0.251
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.37
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.658
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.428,
+      0.3
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.492,
+      0.972
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.549,
+      0.888
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.807
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.113,
+      0.487
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.624,
+      0.79
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.143,
+      0.48
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.075,
+      0.299
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.892,
+      0.769
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.359,
+      0.541
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.372,
+      0.603
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.492,
+      0.983
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.177,
+      0.584
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.775
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.5,
+      0.779
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.198,
+      0.585
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 62,
+   "money": null
+  },
+  {
+   "id": 3602,
+   "name": "Jason Knight",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 46304,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 46304,
+    "sources": {
+     "small": 14591,
+     "large": 10479,
+     "committees": 0,
+     "party": 0,
+     "self": 21200,
+     "transfers": 0,
+     "other": 34
+    },
+    "large_in_state_share": 0.464
+   }
+  },
+  {
+   "id": 3600,
+   "name": "Jonathan Thorp",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 22599,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-08",
+    "total": 22599,
+    "sources": {
+     "small": 1513,
+     "large": 15500,
+     "committees": 0,
+     "party": 0,
+     "self": 5587,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.055
+   }
+  }
+ ]
+}

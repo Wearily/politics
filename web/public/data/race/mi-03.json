@@ -1,0 +1,308 @@
+{
+ "id": "mi-03",
+ "state": "MI",
+ "name": "Michigan House district 3 2026",
+ "special": false,
+ "office": "house",
+ "district": "03",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 626,
+   "name": "Hillary Scholten",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Hillary%20Scholten%20-%20118th%20Congress%20%281%29.jpg",
+   "website": "http://hillaryscholten.com",
+   "raised": 3235862,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MI",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.114,
+      0.97
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.048,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.006,
+      0.974
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.157,
+      0.963
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.224,
+      0.638
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.273,
+      0.993
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.035,
+      0.686
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.31,
+      0.918
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.288,
+      0.68
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 211664,
+    "share": 0.5717,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 44,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3235862,
+    "sources": {
+     "small": 223443,
+     "large": 1923321,
+     "committees": 963690,
+     "party": 1120,
+     "self": 0,
+     "transfers": 93677,
+     "other": 30611
+    },
+    "large_in_state_share": 0.589
+   }
+  },
+  {
+   "id": 679,
+   "name": "Terri DeBoer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 888695,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 153247,
+    "share": 0.4139,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 888695,
+    "sources": {
+     "small": 16804,
+     "large": 743166,
+     "committees": 26500,
+     "party": 3000,
+     "self": 0,
+     "transfers": 99205,
+     "other": 20
+    },
+    "large_in_state_share": 0.96
+   }
+  },
+  {
+   "id": 680,
+   "name": "Ryan Cushman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 116384,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 14804,
+    "share": 0.2144,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-14",
+    "total": 116384,
+    "sources": {
+     "small": 375,
+     "large": 2082,
+     "committees": 0,
+     "party": 0,
+     "self": 113927,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 647,
+   "name": "Michael Jay Markey Jr.",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

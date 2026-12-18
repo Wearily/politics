@@ -1,0 +1,354 @@
+{
+ "id": "mi-07",
+ "state": "MI",
+ "name": "Michigan House district 7 2026",
+ "special": false,
+ "office": "house",
+ "district": "07",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 702,
+   "name": "William Lawrence",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4888418,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 202800,
+    "share": 0.5105,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4888418,
+    "sources": {
+     "small": 1077907,
+     "large": 3307510,
+     "committees": 417480,
+     "party": 10000,
+     "self": 13072,
+     "transfers": 58981,
+     "other": 3468
+    },
+    "large_in_state_share": 0.444
+   }
+  },
+  {
+   "id": 632,
+   "name": "Tom Barrett",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Tom%20Barrett%20official%20photo%2C%20119th%20Congress%20%28cropped%29.jpg",
+   "website": "https://www.tombarrettforcongress.com",
+   "raised": 8766997,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MI",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.416,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.952
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.829
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.746,
+      0.775
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 189500,
+    "share": 0.477,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 45,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 8766997,
+    "sources": {
+     "small": 1989832,
+     "large": 2900542,
+     "committees": 1911013,
+     "party": 11000,
+     "self": 0,
+     "transfers": 1941979,
+     "other": 12631
+    },
+    "large_in_state_share": 0.215
+   }
+  },
+  {
+   "id": 698,
+   "name": "Bridget Brink",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3106350,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 36885,
+    "share": 0.2879,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 3106350,
+    "sources": {
+     "small": 720872,
+     "large": 2283731,
+     "committees": 73023,
+     "party": 0,
+     "self": 20000,
+     "transfers": 0,
+     "other": 8723
+    },
+    "large_in_state_share": 0.116
+   }
+  },
+  {
+   "id": 700,
+   "name": "Matt Maasdam",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2247418,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 35315,
+    "share": 0.2756,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 2247418,
+    "sources": {
+     "small": 515608,
+     "large": 1547011,
+     "committees": 61600,
+     "party": 0,
+     "self": 0,
+     "transfers": 110668,
+     "other": 12530
+    },
+    "large_in_state_share": 0.187
+   }
+  },
+  {
+   "id": 701,
+   "name": "Josh Cowen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 209460,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 209460,
+    "sources": {
+     "small": 38949,
+     "large": 160497,
+     "committees": 10000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 14
+    },
+    "large_in_state_share": 0.471
+   }
+  },
+  {
+   "id": 696,
+   "name": "Muhammad Salman Rais",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

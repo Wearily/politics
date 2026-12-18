@@ -1,0 +1,395 @@
+{
+ "id": "ca-22",
+ "state": "CA",
+ "name": "California House district 22 2026",
+ "special": false,
+ "office": "house",
+ "district": "22",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1764,
+   "name": "Randy Villegas",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6731076,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 103976,
+    "share": 0.682,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6731076,
+    "sources": {
+     "small": 1772076,
+     "large": 3919018,
+     "committees": 660809,
+     "party": 9968,
+     "self": 0,
+     "transfers": 366742,
+     "other": 2463
+    },
+    "large_in_state_share": 0.623
+   }
+  },
+  {
+   "id": 921,
+   "name": "David Valadao",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Valadao%20117th%20U.S%20Congress.jpg",
+   "website": "http://valadao.house.gov",
+   "raised": 6827666,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2013,
+    "to": null
+   },
+   "votes_on_record": 6692,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.323,
+      0.946
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.456,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.316,
+      0.983
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.695,
+      0.614
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.079,
+      0.699
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.389,
+      0.414
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.429,
+      0.461
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.556,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.837
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.391
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.635,
+      0.873
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.387,
+      0.768
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.416,
+      0.623
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.803,
+      0.702
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.422,
+      0.265
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.44,
+      0.769
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.616,
+      0.845
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.538
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.482,
+      0.994
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.11,
+      0.294
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.357,
+      0.932
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.951
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      0.054,
+      0.334
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.166,
+      0.388
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.44,
+      0.385
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.16,
+      0.226
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.197,
+      0.784
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 48471,
+    "share": 0.318,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 49,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6827666,
+    "sources": {
+     "small": 138763,
+     "large": 2398446,
+     "committees": 2423033,
+     "party": 20000,
+     "self": 0,
+     "transfers": 1833805,
+     "other": 13620
+    },
+    "large_in_state_share": 0.5
+   }
+  },
+  {
+   "id": 1765,
+   "name": "Jasmeet Bains",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1580360,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1580360,
+    "sources": {
+     "small": 170293,
+     "large": 1061390,
+     "committees": 245647,
+     "party": 5000,
+     "self": 0,
+     "transfers": 18876,
+     "other": 79154
+    },
+    "large_in_state_share": 0.66
+   }
+  },
+  {
+   "id": 923,
+   "name": "Rudy Salas",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 14049,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 14049,
+    "sources": {
+     "small": 780,
+     "large": 6250,
+     "committees": 7000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 20
+    },
+    "large_in_state_share": 0.2
+   }
+  }
+ ]
+}

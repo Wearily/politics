@@ -1,0 +1,282 @@
+{
+ "id": "or-06",
+ "state": "OR",
+ "name": "Oregon House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1090,
+   "name": "Andrea Salinas",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Salinas%2C%20Official%20Portrait%2C%20118th%20Congress.jpg",
+   "website": null,
+   "raised": 2070265,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OR",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.394,
+      0.819
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.134,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.085,
+      0.98
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.591
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.31,
+      0.918
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.297,
+      0.669
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 180376,
+    "share": 0.5845,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 57,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2070265,
+    "sources": {
+     "small": 252411,
+     "large": 929229,
+     "committees": 860100,
+     "party": 20,
+     "self": 7,
+     "transfers": 5931,
+     "other": 22569
+    },
+    "large_in_state_share": 0.527
+   }
+  },
+  {
+   "id": 1088,
+   "name": "David Russ",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13377,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 127884,
+    "share": 0.4144,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 13377,
+    "sources": {
+     "small": 284,
+     "large": 1093,
+     "committees": 0,
+     "party": 5000,
+     "self": 2000,
+     "transfers": 0,
+     "other": 5000
+    },
+    "large_in_state_share": 0.425
+   }
+  },
+  {
+   "id": 3413,
+   "name": "Jason J Faler",
+   "party": "NPA",
+   "party_name": "No party",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 16418,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 16418,
+    "sources": {
+     "small": 4587,
+     "large": 11100,
+     "committees": 0,
+     "party": 500,
+     "self": 135,
+     "transfers": 0,
+     "other": 96
+    },
+    "large_in_state_share": 0.255
+   }
+  }
+ ]
+}

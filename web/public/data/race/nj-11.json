@@ -1,0 +1,891 @@
+{
+ "id": "nj-11",
+ "state": "NJ",
+ "name": "New Jersey House district 11 2026",
+ "special": false,
+ "office": "house",
+ "district": "11",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3055,
+   "name": "Analilia Mejia",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Analilia%20Mejia%202026%20Official%20Portrait.jpg",
+   "website": "https://mejia.house.gov/",
+   "raised": 2388558,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NJ",
+    "from": 2026,
+    "to": null
+   },
+   "votes_on_record": 253,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.36,
+      0.526
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.282,
+      0.929
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.482
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 176545,
+    "share": 0.6117,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 49,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2388558,
+    "sources": {
+     "small": 722033,
+     "large": 1149054,
+     "committees": 446110,
+     "party": 5600,
+     "self": 10500,
+     "transfers": 22500,
+     "other": 32761
+    },
+    "large_in_state_share": 0.49
+   }
+  },
+  {
+   "id": 3048,
+   "name": "Joe Hathaway",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 864532,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 109459,
+    "share": 0.3793,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 864532,
+    "sources": {
+     "small": 102141,
+     "large": 709356,
+     "committees": 43550,
+     "party": 0,
+     "self": 7400,
+     "transfers": 0,
+     "other": 2085
+    },
+    "large_in_state_share": 0.793
+   }
+  },
+  {
+   "id": 3061,
+   "name": "Donald Cresitello",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 115555,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4443,
+    "share": 0.0686,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-12",
+    "total": 115555,
+    "sources": {
+     "small": 305,
+     "large": 250,
+     "committees": 0,
+     "party": 0,
+     "self": 115000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3044,
+   "name": "Justin Strickland",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 96379,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3929,
+    "share": 0.0606,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 96379,
+    "sources": {
+     "small": 5090,
+     "large": 61985,
+     "committees": 0,
+     "party": 0,
+     "self": 29304,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.266
+   }
+  },
+  {
+   "id": 3057,
+   "name": "Joseph Lewis",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 102800,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3507,
+    "share": 0.0541,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-06",
+    "total": 102800,
+    "sources": {
+     "small": 1540,
+     "large": 1260,
+     "committees": 0,
+     "party": 0,
+     "self": 100000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.405
+   }
+  },
+  {
+   "id": 3051,
+   "name": "Tom Malinowski",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1522901,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1522901,
+    "sources": {
+     "small": 129898,
+     "large": 1336556,
+     "committees": 55500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 946
+    },
+    "large_in_state_share": 0.549
+   }
+  },
+  {
+   "id": 3050,
+   "name": "Brendan W Gill",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1134267,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1134267,
+    "sources": {
+     "small": 22109,
+     "large": 664206,
+     "committees": 79300,
+     "party": 0,
+     "self": 368500,
+     "transfers": 0,
+     "other": 152
+    },
+    "large_in_state_share": 0.889
+   }
+  },
+  {
+   "id": 3058,
+   "name": "Tahesha Way",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 848649,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 848649,
+    "sources": {
+     "small": 68694,
+     "large": 760105,
+     "committees": 15900,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 3950
+    },
+    "large_in_state_share": 0.417
+   }
+  },
+  {
+   "id": 3053,
+   "name": "Zach Beecher",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 661945,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 661945,
+    "sources": {
+     "small": 235141,
+     "large": 404067,
+     "committees": 8000,
+     "party": 0,
+     "self": 14723,
+     "transfers": 0,
+     "other": 14
+    },
+    "large_in_state_share": 0.261
+   }
+  },
+  {
+   "id": 4205,
+   "name": "John Bartlett",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 496163,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 496163,
+    "sources": {
+     "small": 17242,
+     "large": 373432,
+     "committees": 5300,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 100189
+    },
+    "large_in_state_share": 0.567
+   }
+  },
+  {
+   "id": 3046,
+   "name": "Jeff Grayzel",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 484777,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-04",
+    "total": 484777,
+    "sources": {
+     "small": 27941,
+     "large": 332195,
+     "committees": 2150,
+     "party": 0,
+     "self": 122172,
+     "transfers": 0,
+     "other": 319
+    },
+    "large_in_state_share": 0.546
+   }
+  },
+  {
+   "id": 3047,
+   "name": "Cammie L Croft",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 381640,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-27",
+    "total": 381640,
+    "sources": {
+     "small": 36549,
+     "large": 322907,
+     "committees": 0,
+     "party": 0,
+     "self": 21993,
+     "transfers": 0,
+     "other": 191
+    },
+    "large_in_state_share": 0.066
+   }
+  },
+  {
+   "id": 3060,
+   "name": "Vincent Matrisciano",
+   "party": "UN",
+   "party_name": "UN",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 290975,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 290975,
+    "sources": {
+     "small": 725,
+     "large": 250,
+     "committees": 0,
+     "party": 0,
+     "self": 290000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 3049,
+   "name": "Marc Chaaban",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 118917,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-29",
+    "total": 118917,
+    "sources": {
+     "small": 14515,
+     "large": 104400,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 2
+    },
+    "large_in_state_share": 0.563
+   }
+  },
+  {
+   "id": 3056,
+   "name": "Jean-Louis Cauvin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 111156,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 111156,
+    "sources": {
+     "small": 7245,
+     "large": 103911,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.162
+   }
+  },
+  {
+   "id": 3052,
+   "name": "Dean Dafis",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 98442,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-20",
+    "total": 98442,
+    "sources": {
+     "small": 12543,
+     "large": 64161,
+     "committees": 0,
+     "party": 0,
+     "self": 21738,
+     "transfers": 0,
+     "other": 1
+    },
+    "large_in_state_share": 0.896
+   }
+  },
+  {
+   "id": 3045,
+   "name": "Anna Lee Williams",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 26972,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-13",
+    "total": 26972,
+    "sources": {
+     "small": 9146,
+     "large": 17826,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.922
+   }
+  },
+  {
+   "id": 3054,
+   "name": "Kennedy Pivnick",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 25709,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4204,
+   "name": "Mikie Sherrill",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor%20of%20New%20Jersey%20Rebecca%20Michelle%20%22Mikie%22%20Sherrill.jpg",
+   "website": "https://mikiesherrill.com/",
+   "raised": 21556,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NJ",
+    "from": 2019,
+    "to": 2025
+   },
+   "votes_on_record": 3486,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.564,
+      0.756
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.217,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.534,
+      0.99
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.019,
+      0.383
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.242
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.345,
+      0.573
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.5,
+      0.326
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.382,
+      0.276
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.272,
+      0.876
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.318,
+      0.828
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.705
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.302,
+      0.399
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.614,
+      0.593
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.428,
+      0.765
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.74,
+      0.811
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.5,
+      0.612
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.097,
+      0.383
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.116,
+      0.896
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.038,
+      0.884
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.639
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.25,
+      0.34
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.068,
+      0.539
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 54,
+   "money": {
+    "as_of": "2026-01-15",
+    "total": 21556,
+    "sources": {
+     "small": 0,
+     "large": 500,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 21056
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

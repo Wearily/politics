@@ -89,7 +89,7 @@ export function BeliefMap({ bank, profile }: { bank: Bank; profile: Profile }) {
     <section className="beliefmap">
       <h2 className="sub">You among the candidates</h2>
       <p className="soft small">
-        Each dot is a 2026 Senate candidate. The closer two dots are, the more those two agree across the issues.
+        Each dot is a 2026 candidate for Congress. The closer two dots are, the more those two agree across the issues.
         Left, right, up and down mean nothing by themselves.
       </p>
       {file?.trial && <p className="soft small">Trial run: candidates’ positions come from a sample of votes and have not been checked by a person.</p>}

@@ -1,0 +1,137 @@
+{
+ "id": "ca-38",
+ "state": "CA",
+ "name": "California House district 38 2026",
+ "special": false,
+ "office": "house",
+ "district": "38",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 1836,
+   "name": "Hilda Solis",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1581184,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 145577,
+    "share": 0.6746,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1581184,
+    "sources": {
+     "small": 48548,
+     "large": 1202545,
+     "committees": 256249,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 73842
+    },
+    "large_in_state_share": 0.942
+   }
+  },
+  {
+   "id": 1837,
+   "name": "Monica M. Sanchez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 191194,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 18268,
+    "share": 0.1331,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 191194,
+    "sources": {
+     "small": 30940,
+     "large": 152163,
+     "committees": 5040,
+     "party": 0,
+     "self": 3000,
+     "transfers": 0,
+     "other": 50
+    },
+    "large_in_state_share": 0.978
+   }
+  },
+  {
+   "id": 1835,
+   "name": "Thomas Michael Adams-Falconer Jr.",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 33529,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 33529,
+    "sources": {
+     "small": 22569,
+     "large": 8460,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 2500
+    },
+    "large_in_state_share": 0.462
+   }
+  }
+ ]
+}

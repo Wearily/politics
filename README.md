@@ -8,7 +8,7 @@ topic. Start with [PLAN.md](PLAN.md); the detailed design is in [docs/](docs/).
 | Path | What it is |
 |---|---|
 | `data/axes.yaml`, `data/questions.yaml` | The axis list and quiz question bank (draft 1) |
-| `data/elections/` | One file per election: the seats and each state's rules. The 2026 Senate (rules mostly unverified), and Michigan's House seats as a second example |
+| `data/elections/` | One file per election: the seats and each state's rules. The 2026 Senate and all 435 House seats (rules mostly unverified) |
 | `data/judgments/` | Everything a model or a reviewer decided, saved so it is never redone: readings of bills, quotes placed on scales, identity decisions |
 | `data/person_numbers.json` | The number each candidate's page address uses, fixed for good |
 | `db/migrations/` | Database schema |

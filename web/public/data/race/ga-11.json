@@ -1,0 +1,637 @@
+{
+ "id": "ga-11",
+ "state": "GA",
+ "name": "Georgia House district 11 2026",
+ "special": false,
+ "office": "house",
+ "district": "11",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "majority_runoff",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 807,
+   "name": "John Cowan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2892357,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 182230,
+    "share": 0.5532,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2892357,
+    "sources": {
+     "small": 19930,
+     "large": 614081,
+     "committees": 381000,
+     "party": 0,
+     "self": 1750020,
+     "transfers": 127301,
+     "other": 25
+    },
+    "large_in_state_share": 0.65
+   }
+  },
+  {
+   "id": 2295,
+   "name": "Chris Harden",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 148000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 146967,
+    "share": 0.4462,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 148000,
+    "sources": {
+     "small": 35758,
+     "large": 105155,
+     "committees": 7000,
+     "party": 0,
+     "self": 87,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.964
+   }
+  },
+  {
+   "id": 2301,
+   "name": "Rob Adkerson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 373406,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 24140,
+    "share": 0.3502,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-28",
+    "total": 373406,
+    "sources": {
+     "small": 11217,
+     "large": 268689,
+     "committees": 68500,
+     "party": 0,
+     "self": 25000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.942
+   }
+  },
+  {
+   "id": 1282,
+   "name": "Tricia Pridemore",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 618362,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 15200,
+    "share": 0.1896,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 618362,
+    "sources": {
+     "small": 6254,
+     "large": 527013,
+     "committees": 84500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 595
+    },
+    "large_in_state_share": 0.703
+   }
+  },
+  {
+   "id": 2296,
+   "name": "Barry Wolfert",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 48125,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 13230,
+    "share": 0.2523,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 48125,
+    "sources": {
+     "small": 13780,
+     "large": 23560,
+     "committees": 0,
+     "party": 0,
+     "self": 10765,
+     "transfers": 0,
+     "other": 20
+    },
+    "large_in_state_share": 0.424
+   }
+  },
+  {
+   "id": 2297,
+   "name": "Christopher Mora",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 30362,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4121,
+    "share": 0.0514,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 30362,
+    "sources": {
+     "small": 4813,
+     "large": 9822,
+     "committees": 2749,
+     "party": 0,
+     "self": 12979,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.918
+   }
+  },
+  {
+   "id": 2303,
+   "name": "Lisa Carlquist",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 223044,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 3161,
+    "share": 0.0394,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-29",
+    "total": 223044,
+    "sources": {
+     "small": 1253,
+     "large": 21791,
+     "committees": 0,
+     "party": 0,
+     "self": 200000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1281,
+   "name": "Barry Loudermilk",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Barry%20Loudermilk%20official%20photo.jpg",
+   "website": "http://loudermilk.house.gov/",
+   "raised": 263729,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "GA",
+    "from": 2015,
+    "to": null
+   },
+   "votes_on_record": 6450,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.43,
+      0.836
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.465,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.287,
+      0.987
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.747,
+      0.496
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.021,
+      0.595
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.474,
+      0.612
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.372,
+      0.369
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.549,
+      0.995
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.604,
+      0.845
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.038,
+      0.606
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.435,
+      0.814
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.752,
+      0.444
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.372,
+      0.603
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.995
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      0.177,
+      0.283
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.195,
+      0.342
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.461,
+      0.378
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.033,
+      0.779
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 62,
+   "money": null
+  },
+  {
+   "id": 2304,
+   "name": "William Brown",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 37480,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 37480,
+    "sources": {
+     "small": 1280,
+     "large": 36200,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.651
+   }
+  },
+  {
+   "id": 2348,
+   "name": "William Flynn Kelly III",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 35801,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-06",
+    "total": 35801,
+    "sources": {
+     "small": 2125,
+     "large": 23676,
+     "committees": 10000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.789
+   }
+  },
+  {
+   "id": 2305,
+   "name": "Uloma Ekpete Kama",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 12011,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-29",
+    "total": 12011,
+    "sources": {
+     "small": 174,
+     "large": 11837,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

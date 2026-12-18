@@ -1,0 +1,393 @@
+{
+ "id": "in-01",
+ "state": "IN",
+ "name": "Indiana House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 811,
+   "name": "Frank J. Mrvan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Mrvan%20117th%20U.S%20Congress.jpg",
+   "website": null,
+   "raised": 3203525,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IN",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.227,
+      0.908
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.064,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.453,
+      0.979
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.721
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.5,
+      0.326
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.136,
+      0.969
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.157,
+      0.963
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.772
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.383,
+      0.315
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.004,
+      0.609
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.174,
+      0.275
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.399,
+      0.627
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.279,
+      0.993
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.073,
+      0.915
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.378,
+      0.937
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.472,
+      0.513
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.018,
+      0.562
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 142270,
+    "share": 0.6301,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 57,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3203525,
+    "sources": {
+     "small": 238474,
+     "large": 1471625,
+     "committees": 1354919,
+     "party": 8885,
+     "self": 0,
+     "transfers": 123558,
+     "other": 6064
+    },
+    "large_in_state_share": 0.432
+   }
+  },
+  {
+   "id": 2525,
+   "name": "Barb Regnitz",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2789654,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 83468,
+    "share": 0.3696,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2789654,
+    "sources": {
+     "small": 42708,
+     "large": 258654,
+     "committees": 138945,
+     "party": 5924,
+     "self": 2331925,
+     "transfers": 5487,
+     "other": 6011
+    },
+    "large_in_state_share": 0.826
+   }
+  },
+  {
+   "id": 2524,
+   "name": "James Kent Schenke",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 58804,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8562,
+    "share": 0.3013,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 58804,
+    "sources": {
+     "small": 476,
+     "large": 56593,
+     "committees": 0,
+     "party": 0,
+     "self": 1735,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.159
+   }
+  },
+  {
+   "id": 1000,
+   "name": "Jennifer-Ruth Green",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 172055,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 172055,
+    "sources": {
+     "small": 108058,
+     "large": 35323,
+     "committees": 12500,
+     "party": 0,
+     "self": 0,
+     "transfers": 16137,
+     "other": 37
+    },
+    "large_in_state_share": 0.008
+   }
+  }
+ ]
+}

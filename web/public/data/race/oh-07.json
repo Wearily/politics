@@ -1,0 +1,474 @@
+{
+ "id": "oh-07",
+ "state": "OH",
+ "name": "Ohio House district 7 2026",
+ "special": false,
+ "office": "house",
+ "district": "07",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3332,
+   "name": "Brian Poindexter",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4312090,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 183279,
+    "share": 0.5496,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4312090,
+    "sources": {
+     "small": 1053057,
+     "large": 2272136,
+     "committees": 534823,
+     "party": 322,
+     "self": 1421,
+     "transfers": 441756,
+     "other": 8575
+    },
+    "large_in_state_share": 0.145
+   }
+  },
+  {
+   "id": 1082,
+   "name": "Max Miller",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Miller%2C%20official%20portrait%20%28119th%20Congress%29.jpg",
+   "website": "https://www.votemaxmiller.com/",
+   "raised": 3670850,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OH",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.028,
+      0.853
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.481,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.849
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.675
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.633
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.561,
+      0.99
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.695
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.789
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.693
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.992
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.69
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.693,
+      0.903
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.043,
+      0.682
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 149965,
+    "share": 0.4497,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 38,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3670850,
+    "sources": {
+     "small": 193379,
+     "large": 872700,
+     "committees": 764998,
+     "party": 0,
+     "self": 1250000,
+     "transfers": 586455,
+     "other": 3316
+    },
+    "large_in_state_share": 0.177
+   }
+  },
+  {
+   "id": 3330,
+   "name": "Ed FitzGerald",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 281272,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 13505,
+    "share": 0.2157,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 281272,
+    "sources": {
+     "small": 109316,
+     "large": 147280,
+     "committees": 250,
+     "party": 0,
+     "self": 24426,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.845
+   }
+  },
+  {
+   "id": 3333,
+   "name": "Laura Rodriguez-Carbone",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13122,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7719,
+    "share": 0.1233,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 13122,
+    "sources": {
+     "small": 1220,
+     "large": 3493,
+     "committees": 250,
+     "party": 0,
+     "self": 7593,
+     "transfers": 0,
+     "other": 566
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3329,
+   "name": "Michael Eisner",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 69931,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7361,
+    "share": 0.1176,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 69931,
+    "sources": {
+     "small": 16409,
+     "large": 51694,
+     "committees": 100,
+     "party": 0,
+     "self": 1728,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.585
+   }
+  },
+  {
+   "id": 3331,
+   "name": "Scott Schulz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 30866,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 2698,
+    "share": 0.0431,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-08",
+    "total": 30866,
+    "sources": {
+     "small": 8998,
+     "large": 21868,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.808
+   }
+  },
+  {
+   "id": 1083,
+   "name": "Jonah Schulz",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15510,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-10-28",
+    "total": 15510,
+    "sources": {
+     "small": 510,
+     "large": 15000,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

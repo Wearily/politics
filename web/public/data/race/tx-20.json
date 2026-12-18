@@ -1,0 +1,335 @@
+{
+ "id": "tx-20",
+ "state": "TX",
+ "name": "Texas House district 20 2026",
+ "special": false,
+ "office": "house",
+ "district": "20",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1132,
+   "name": "Joaqu\u00edn Castro",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Joaquin%20Castro%2C%20official%20portrait%2C%20113th%20Congress.jpg",
+   "website": "https://castro.house.gov/",
+   "raised": 623751,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2013,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.492,
+      0.917
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.281,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.532,
+      0.993
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.015,
+      0.535
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.076,
+      0.566
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.346,
+      0.428
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.265,
+      0.959
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.248,
+      0.979
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.624
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.237,
+      0.569
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.361,
+      0.81
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.418,
+      0.756
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.239,
+      0.596
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.182,
+      0.417
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.267,
+      0.957
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.06,
+      0.347
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.202,
+      0.89
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.115,
+      0.648
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 151209,
+    "share": 0.7763,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 52,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 623751,
+    "sources": {
+     "small": 48701,
+     "large": 382046,
+     "committees": 193000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 3
+    },
+    "large_in_state_share": 0.778
+   }
+  },
+  {
+   "id": 3743,
+   "name": "Edgardo Baez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 69695,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 43582,
+    "share": 0.2237,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 69695,
+    "sources": {
+     "small": 4530,
+     "large": 22680,
+     "committees": 500,
+     "party": 0,
+     "self": 41985,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.915
+   }
+  }
+ ]
+}

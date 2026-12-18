@@ -1,0 +1,523 @@
+{
+ "id": "ny-21",
+ "state": "NY",
+ "name": "New York House district 21 2026",
+ "special": false,
+ "office": "house",
+ "district": "21",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3266,
+   "name": "Anthony Constantino",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15715363,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 142858,
+    "share": 0.3358,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 15715363,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 7000,
+     "party": 0,
+     "self": 15550000,
+     "transfers": 0,
+     "other": 158363
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3267,
+   "name": "Blake Gendebien",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8388032,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 139002,
+    "share": 0.3267,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 8388032,
+    "sources": {
+     "small": 3237349,
+     "large": 4505663,
+     "committees": 351301,
+     "party": 4175,
+     "self": 125,
+     "transfers": 217811,
+     "other": 71608
+    },
+    "large_in_state_share": 0.569
+   }
+  },
+  {
+   "id": 3269,
+   "name": "Robert Smullen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1348637,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 18192,
+    "share": 0.4027,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1348637,
+    "sources": {
+     "small": 84688,
+     "large": 174921,
+     "committees": 73550,
+     "party": 0,
+     "self": 1000000,
+     "transfers": 15479,
+     "other": 0
+    },
+    "large_in_state_share": 0.612
+   }
+  },
+  {
+   "id": 3270,
+   "name": "Stuart Amoriell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 137556,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 8359,
+    "share": 0.3497,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-03",
+    "total": 137556,
+    "sources": {
+     "small": 15396,
+     "large": 6685,
+     "committees": 0,
+     "party": 0,
+     "self": 115005,
+     "transfers": 0,
+     "other": 471
+    },
+    "large_in_state_share": 0.919
+   }
+  },
+  {
+   "id": 1411,
+   "name": "Elise Stefanik",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Elise%20Stefanik%2C%20115th%20official%20photo.jpg",
+   "website": "https://eliseforcongress.com",
+   "raised": 5005266,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 2015,
+    "to": null
+   },
+   "votes_on_record": 6450,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.449,
+      0.915
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.452,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.115,
+      0.992
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.039,
+      0.477
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.093,
+      0.639
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.472,
+      0.823
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.419,
+      0.518
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.428,
+      0.3
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.994
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.475,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.807
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.5,
+      0.343
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.626,
+      0.889
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.219,
+      0.683
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.315,
+      0.693
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.442,
+      0.849
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.752,
+      0.444
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.354,
+      0.554
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.994
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.914
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      0.177,
+      0.283
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.195,
+      0.342
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.461,
+      0.378
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.643,
+      0.771
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.196,
+      0.786
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 42,
+   "money": null
+  },
+  {
+   "id": 3268,
+   "name": "Dylan Hewitt",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 351852,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 351852,
+    "sources": {
+     "small": 92852,
+     "large": 248787,
+     "committees": 250,
+     "party": 0,
+     "self": 7000,
+     "transfers": 0,
+     "other": 2963
+    },
+    "large_in_state_share": 0.446
+   }
+  },
+  {
+   "id": 1413,
+   "name": "Paula Collins",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13513,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-05-20",
+    "total": 13513,
+    "sources": {
+     "small": 8828,
+     "large": 3650,
+     "committees": 0,
+     "party": 0,
+     "self": 1000,
+     "transfers": 0,
+     "other": 35
+    },
+    "large_in_state_share": 0.137
+   }
+  },
+  {
+   "id": 3280,
+   "name": "Maylon Justin Haller",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 3271,
+   "name": "Christopher Schmidt",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

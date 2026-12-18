@@ -1,0 +1,401 @@
+{
+ "id": "ut-01",
+ "state": "UT",
+ "name": "Utah House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4245,
+   "name": "Ben McAdams",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20McAdams%2C%20official%20portrait%2C%20116th%20Congress.jpg",
+   "website": "http://benmcadams.com/",
+   "raised": 3028551,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "UT",
+    "from": 2019,
+    "to": 2021
+   },
+   "votes_on_record": 952,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.36,
+      0.277
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.083,
+      0.383
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.416,
+      0.652
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.5,
+      0.276
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.5,
+      0.274
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.124,
+      0.25
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.379,
+      0.591
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.0,
+      0.255
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 181258,
+    "share": 0.7045,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 52,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3028551,
+    "sources": {
+     "small": 324986,
+     "large": 2196312,
+     "committees": 413291,
+     "party": 0,
+     "self": 0,
+     "transfers": 89575,
+     "other": 4387
+    },
+    "large_in_state_share": 0.754
+   }
+  },
+  {
+   "id": 3885,
+   "name": "Riley Owen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 181637,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 66222,
+    "share": 0.2574,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 181637,
+    "sources": {
+     "small": 7476,
+     "large": 121274,
+     "committees": 19500,
+     "party": 0,
+     "self": 30000,
+     "transfers": 0,
+     "other": 3387
+    },
+    "large_in_state_share": 0.582
+   }
+  },
+  {
+   "id": 3878,
+   "name": "Nate Blouin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 708561,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 15771,
+    "share": 0.2753,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 708561,
+    "sources": {
+     "small": 261286,
+     "large": 387609,
+     "committees": 50379,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 9287
+    },
+    "large_in_state_share": 0.573
+   }
+  },
+  {
+   "id": 3883,
+   "name": "Liban Mohamed",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 303973,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9542,
+    "share": 0.1665,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 303973,
+    "sources": {
+     "small": 58463,
+     "large": 189432,
+     "committees": 10000,
+     "party": 0,
+     "self": 46066,
+     "transfers": 0,
+     "other": 12
+    },
+    "large_in_state_share": 0.325
+   }
+  },
+  {
+   "id": 3884,
+   "name": "Michael Farrell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 323016,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 2245,
+    "share": 0.0392,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 323016,
+    "sources": {
+     "small": 1184,
+     "large": 51678,
+     "committees": 0,
+     "party": 0,
+     "self": 250000,
+     "transfers": 0,
+     "other": 20153
+    },
+    "large_in_state_share": 0.338
+   }
+  },
+  {
+   "id": 1491,
+   "name": "Kathleen Riebe",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 125124,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 125124,
+    "sources": {
+     "small": 25222,
+     "large": 67315,
+     "committees": 0,
+     "party": 0,
+     "self": 32587,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.689
+   }
+  },
+  {
+   "id": 3880,
+   "name": "Derek Kitchen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 59242,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-09",
+    "total": 59242,
+    "sources": {
+     "small": 17712,
+     "large": 41505,
+     "committees": 0,
+     "party": 0,
+     "self": 25,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.298
+   }
+  },
+  {
+   "id": 3882,
+   "name": "Eva Lopez Chavez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 52800,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 52800,
+    "sources": {
+     "small": 7500,
+     "large": 45300,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.872
+   }
+  },
+  {
+   "id": 3876,
+   "name": "Anthony Tomkins",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 120,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-09-30",
+    "total": 120,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 120,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

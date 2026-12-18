@@ -1,0 +1,572 @@
+{
+ "id": "va-02",
+ "state": "VA",
+ "name": "Virginia House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3931,
+   "name": "Elaine Luria",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9035092,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 182933,
+    "share": 0.5325,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 9035092,
+    "sources": {
+     "small": 1523487,
+     "large": 5450093,
+     "committees": 784613,
+     "party": 11011,
+     "self": 8010,
+     "transfers": 1257313,
+     "other": 564
+    },
+    "large_in_state_share": 0.404
+   }
+  },
+  {
+   "id": 1140,
+   "name": "Jen Kiggans",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Jen%20Kiggans%20official%20photo%20%28cropped%29.jpg",
+   "website": "https://jenforcongress.com/",
+   "raised": 8130028,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "VA",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.858
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.457,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.849
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.675
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.837
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.673,
+      0.8
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.789
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.992
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.885
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 152130,
+    "share": 0.4428,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 55,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 8130028,
+    "sources": {
+     "small": 1040726,
+     "large": 3358969,
+     "committees": 1687606,
+     "party": 11530,
+     "self": 0,
+     "transfers": 2018591,
+     "other": 12607
+    },
+    "large_in_state_share": 0.619
+   }
+  },
+  {
+   "id": 3937,
+   "name": "Matt Baker",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9354,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 4913,
+    "share": 0.0143,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 9354,
+    "sources": {
+     "small": 6067,
+     "large": 3287,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.437
+   }
+  },
+  {
+   "id": 3929,
+   "name": "Nila Devanath",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 289832,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6857,
+    "share": 0.1635,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 289832,
+    "sources": {
+     "small": 35937,
+     "large": 228488,
+     "committees": 2500,
+     "party": 0,
+     "self": 21378,
+     "transfers": 0,
+     "other": 1529
+    },
+    "large_in_state_share": 0.51
+   }
+  },
+  {
+   "id": 3936,
+   "name": "Bill Fleming",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 55200,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 855,
+    "share": 0.0204,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 55200,
+    "sources": {
+     "small": 200,
+     "large": 55000,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3928,
+   "name": "Patrick Mosolf",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 169271,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 566,
+    "share": 0.0135,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 169271,
+    "sources": {
+     "small": 2283,
+     "large": 6650,
+     "committees": 0,
+     "party": 0,
+     "self": 154697,
+     "transfers": 0,
+     "other": 5641
+    },
+    "large_in_state_share": 0.158
+   }
+  },
+  {
+   "id": 3926,
+   "name": "James Osyf",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 413007,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 413007,
+    "sources": {
+     "small": 53569,
+     "large": 320086,
+     "committees": 29500,
+     "party": 0,
+     "self": 7000,
+     "transfers": 0,
+     "other": 2852
+    },
+    "large_in_state_share": 0.228
+   }
+  },
+  {
+   "id": 3927,
+   "name": "Michael Williamson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 352643,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-19",
+    "total": 352643,
+    "sources": {
+     "small": 223137,
+     "large": 119663,
+     "committees": 500,
+     "party": 0,
+     "self": 2903,
+     "transfers": 0,
+     "other": 6440
+    },
+    "large_in_state_share": 0.388
+   }
+  },
+  {
+   "id": 3930,
+   "name": "Matt Strickler",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 313160,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 313160,
+    "sources": {
+     "small": 39554,
+     "large": 265228,
+     "committees": 1000,
+     "party": 0,
+     "self": 7377,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.438
+   }
+  },
+  {
+   "id": 1141,
+   "name": "Nicolaus Sleister",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5426,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-20",
+    "total": 5426,
+    "sources": {
+     "small": 759,
+     "large": 1375,
+     "committees": 0,
+     "party": 0,
+     "self": 3292,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.727
+   }
+  },
+  {
+   "id": 3925,
+   "name": "John Burk Stringfellow",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

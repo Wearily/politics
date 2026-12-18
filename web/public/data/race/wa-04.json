@@ -1,0 +1,440 @@
+{
+ "id": "wa-04",
+ "state": "WA",
+ "name": "Washington House district 4 2026",
+ "special": false,
+ "office": "house",
+ "district": "04",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4030,
+   "name": "Amanda McKinney",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1630347,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1630347,
+    "sources": {
+     "small": 336887,
+     "large": 796605,
+     "committees": 303500,
+     "party": 0,
+     "self": 63792,
+     "transfers": 110235,
+     "other": 19327
+    },
+    "large_in_state_share": 0.708
+   }
+  },
+  {
+   "id": 1506,
+   "name": "Dan Newhouse",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Newhouse%20official%20congressional%20photo.jpg",
+   "website": "https://newhouse.house.gov/",
+   "raised": 724106,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "WA",
+    "from": 2015,
+    "to": null
+   },
+   "votes_on_record": 6450,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.442,
+      0.886
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.473,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.227,
+      0.991
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.747,
+      0.496
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.016,
+      0.699
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.764
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.419,
+      0.282
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.562,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.871
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.668,
+      0.809
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.735,
+      0.845
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.446,
+      0.868
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.779,
+      0.411
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.372,
+      0.603
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.407,
+      0.906
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.912
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      0.177,
+      0.283
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.195,
+      0.342
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.44,
+      0.385
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.663,
+      0.896
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.196,
+      0.786
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 71,
+   "money": null
+  },
+  {
+   "id": 1149,
+   "name": "Jerrod Sessler",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 634407,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 634407,
+    "sources": {
+     "small": 166949,
+     "large": 138977,
+     "committees": 7550,
+     "party": 2952,
+     "self": 312968,
+     "transfers": 5000,
+     "other": 11
+    },
+    "large_in_state_share": 0.562
+   }
+  },
+  {
+   "id": 4028,
+   "name": "John Duresky",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 501727,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 501727,
+    "sources": {
+     "small": 149592,
+     "large": 342037,
+     "committees": 6700,
+     "party": 2000,
+     "self": 897,
+     "transfers": 0,
+     "other": 501
+    },
+    "large_in_state_share": 0.957
+   }
+  },
+  {
+   "id": 4031,
+   "name": "Matthew Boehnke",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 222630,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-13",
+    "total": 222630,
+    "sources": {
+     "small": 11728,
+     "large": 178041,
+     "committees": 20500,
+     "party": 0,
+     "self": 11996,
+     "transfers": 0,
+     "other": 365
+    },
+    "large_in_state_share": 0.985
+   }
+  },
+  {
+   "id": 4034,
+   "name": "Favian Valencia",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 20411,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-18",
+    "total": 20411,
+    "sources": {
+     "small": 200,
+     "large": 14363,
+     "committees": 0,
+     "party": 0,
+     "self": 5848,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.959
+   }
+  },
+  {
+   "id": 4033,
+   "name": "Carmen Elizabeth Black",
+   "party": "NON",
+   "party_name": "NON",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

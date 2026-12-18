@@ -1,0 +1,410 @@
+{
+ "id": "nc-01",
+ "state": "NC",
+ "name": "North Carolina House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1035,
+   "name": "Donald G. Davis",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Congressman%20Don%20Davis.jpg",
+   "website": "https://dondavis.house.gov",
+   "raised": 6277699,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NC",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.117,
+      0.97
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.367,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.029,
+      0.656
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.656
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.315
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.426,
+      0.998
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.063,
+      0.983
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.78
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.831
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.398
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.283,
+      0.643
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.322
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.629
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.171,
+      0.349
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.471,
+      0.999
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.893
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.968
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.333
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.854,
+      0.763
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.316,
+      0.707
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 157485,
+    "share": 0.5014,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 55,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6277699,
+    "sources": {
+     "small": 635496,
+     "large": 2964355,
+     "committees": 2063969,
+     "party": 8532,
+     "self": 0,
+     "transfers": 581122,
+     "other": 24226
+    },
+    "large_in_state_share": 0.133
+   }
+  },
+  {
+   "id": 1357,
+   "name": "Laurie Buckhout",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5120139,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 146685,
+    "share": 0.467,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5120139,
+    "sources": {
+     "small": 175988,
+     "large": 1088733,
+     "committees": 596930,
+     "party": 6200,
+     "self": 2402740,
+     "transfers": 849054,
+     "other": 495
+    },
+    "large_in_state_share": 0.555
+   }
+  },
+  {
+   "id": 2888,
+   "name": "Asa Buck",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 339405,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 23227,
+    "share": 0.3447,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 339405,
+    "sources": {
+     "small": 12170,
+     "large": 268235,
+     "committees": 0,
+     "party": 0,
+     "self": 59000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.983
+   }
+  },
+  {
+   "id": 2885,
+   "name": "Bobby Hanig",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 361096,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 10924,
+    "share": 0.1621,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 361096,
+    "sources": {
+     "small": 8416,
+     "large": 226280,
+     "committees": 25900,
+     "party": 0,
+     "self": 100500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.935
+   }
+  },
+  {
+   "id": 2886,
+   "name": "Ashley-Nicole Russell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 221698,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2975,
+    "share": 0.0442,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 221698,
+    "sources": {
+     "small": 2275,
+     "large": 62411,
+     "committees": 0,
+     "party": 0,
+     "self": 156904,
+     "transfers": 0,
+     "other": 108
+    },
+    "large_in_state_share": 0.982
+   }
+  },
+  {
+   "id": 1034,
+   "name": "Sandy Roberson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3539477,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 3539477,
+    "sources": {
+     "small": 12627,
+     "large": 513850,
+     "committees": 13000,
+     "party": 0,
+     "self": 3000000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.891
+   }
+  }
+ ]
+}

@@ -1,0 +1,443 @@
+{
+ "id": "ca-47",
+ "state": "CA",
+ "name": "California House district 47 2026",
+ "special": false,
+ "office": "house",
+ "district": "47",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1218,
+   "name": "Dave Min",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Min%20Dave%20119th%20Congress.jpg",
+   "website": "https://www.law.uci.edu/faculty/full-time/min/",
+   "raised": 3984964,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.153,
+      0.779
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.179,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.442
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.072,
+      0.914
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.28,
+      0.722
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.439,
+      0.893
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.29,
+      0.607
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 167221,
+    "share": 0.5859,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 50,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3984964,
+    "sources": {
+     "small": 406618,
+     "large": 2652992,
+     "committees": 686029,
+     "party": 13617,
+     "self": 0,
+     "transfers": 209289,
+     "other": 16418
+    },
+    "large_in_state_share": 0.731
+   }
+  },
+  {
+   "id": 1888,
+   "name": "Jenny Le Roux",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 679817,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 118186,
+    "share": 0.4141,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 679817,
+    "sources": {
+     "small": 83649,
+     "large": 363500,
+     "committees": 29000,
+     "party": 750,
+     "self": 150500,
+     "transfers": 51632,
+     "other": 786
+    },
+    "large_in_state_share": 0.934
+   }
+  },
+  {
+   "id": 1885,
+   "name": "Hunter Garcia Miranda",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 20603,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 16858,
+    "share": 0.0856,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-02",
+    "total": 20603,
+    "sources": {
+     "small": 3909,
+     "large": 16694,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.97
+   }
+  },
+  {
+   "id": 1884,
+   "name": "Michael Maxsenti",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 253743,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 13763,
+    "share": 0.0699,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 253743,
+    "sources": {
+     "small": 4417,
+     "large": 59324,
+     "committees": 0,
+     "party": 0,
+     "self": 190002,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.946
+   }
+  },
+  {
+   "id": 1889,
+   "name": "Bill Brough",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7150,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 11773,
+    "share": 0.0598,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 7150,
+    "sources": {
+     "small": 208,
+     "large": 6750,
+     "committees": 0,
+     "party": 0,
+     "self": 167,
+     "transfers": 0,
+     "other": 25
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1890,
+   "name": "Christopher J. Gonzales",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 27656,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 9813,
+    "share": 0.0498,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 27656,
+    "sources": {
+     "small": 1563,
+     "large": 19718,
+     "committees": 0,
+     "party": 0,
+     "self": 5351,
+     "transfers": 1025,
+     "other": 0
+    },
+    "large_in_state_share": 0.939
+   }
+  },
+  {
+   "id": 1886,
+   "name": "Eric Troutman",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 273391,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 3948,
+    "share": 0.02,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 273391,
+    "sources": {
+     "small": 8177,
+     "large": 97614,
+     "committees": 0,
+     "party": 0,
+     "self": 160000,
+     "transfers": 0,
+     "other": 7600
+    },
+    "large_in_state_share": 0.295
+   }
+  },
+  {
+   "id": 1887,
+   "name": "Derrick Michael Reid",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 12731,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 1291,
+    "share": 0.0066,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 12731,
+    "sources": {
+     "small": 0,
+     "large": 7276,
+     "committees": 0,
+     "party": 0,
+     "self": 5405,
+     "transfers": 0,
+     "other": 49
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "id": "me-02",
+ "state": "ME",
+ "name": "Maine House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "ranked_choice",
+  "general_method": "ranked_choice",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2759,
+   "name": "Paul LePage",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3491586,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 69233,
+    "share": 1.0,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3491586,
+    "sources": {
+     "small": 219458,
+     "large": 1538411,
+     "committees": 697537,
+     "party": 5000,
+     "self": 0,
+     "transfers": 945191,
+     "other": 85989
+    },
+    "large_in_state_share": 0.729
+   }
+  },
+  {
+   "id": 322,
+   "name": "Jordan Wood",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6391430,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 6391430,
+    "sources": {
+     "small": 3966369,
+     "large": 1784997,
+     "committees": 37600,
+     "party": 0,
+     "self": 528752,
+     "transfers": 0,
+     "other": 73711
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2761,
+   "name": "Matt Dunlap",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3272911,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3272911,
+    "sources": {
+     "small": 1085029,
+     "large": 1898751,
+     "committees": 256248,
+     "party": 5000,
+     "self": 10000,
+     "transfers": 15768,
+     "other": 2114
+    },
+    "large_in_state_share": 0.6
+   }
+  },
+  {
+   "id": 4193,
+   "name": "Jared Golden",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Jared%20Golden%2C%20official%20portrait%2C%20116th%20congress.jpg",
+   "website": "https://jaredgoldenforcongress.com/",
+   "raised": 2583025,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "ME",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.339,
+      0.95
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.284,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.356,
+      0.991
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.102,
+      0.275
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.721
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.303,
+      0.806
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.178,
+      0.314
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.333,
+      0.402
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.391,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.283,
+      0.994
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.847
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.189,
+      0.658
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.831
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.84
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.614
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.005,
+      0.925
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.322
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.215,
+      0.815
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.394,
+      0.455
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.123,
+      0.44
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.416,
+      0.999
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.377,
+      0.961
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.968
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.869,
+      0.33
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.42
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.496
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.082,
+      0.559
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.042,
+      0.824
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 44,
+   "money": null
+  },
+  {
+   "id": 2765,
+   "name": "Joseph Baldacci",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 664974,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 664974,
+    "sources": {
+     "small": 61516,
+     "large": 437102,
+     "committees": 74050,
+     "party": 4702,
+     "self": 73313,
+     "transfers": 0,
+     "other": 14292
+    },
+    "large_in_state_share": 0.493
+   }
+  },
+  {
+   "id": 332,
+   "name": "Paige Loud",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 61919,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 61919,
+    "sources": {
+     "small": 13755,
+     "large": 12041,
+     "committees": 3500,
+     "party": 0,
+     "self": 31663,
+     "transfers": 0,
+     "other": 960
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2762,
+   "name": "James L Clark",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 600,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 600,
+    "sources": {
+     "small": 100,
+     "large": 500,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 2760,
+   "name": "Louis Sigel",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "id": "al-01",
+ "state": "AL",
+ "name": "Alabama House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 755,
+   "name": "Jerry Carl",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerry%20Carl%20117th%20U.S%20Congress.jpg",
+   "website": null,
+   "raised": 1556831,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AL",
+    "from": 2021,
+    "to": 2025
+   },
+   "votes_on_record": 2231,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.5,
+      0.551
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.508,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.328,
+      0.915
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.37
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.225
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.486,
+      0.863
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.564,
+      0.867
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.577,
+      0.68
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.254,
+      0.485
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.693,
+      0.541
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.25,
+      0.298
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.269
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.483,
+      0.849
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.12,
+      0.525
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.593
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.5,
+      0.491
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.502
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 137025,
+    "share": 0.5902,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 68,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1556831,
+    "sources": {
+     "small": 46033,
+     "large": 721994,
+     "committees": 599809,
+     "party": 0,
+     "self": 0,
+     "transfers": 186954,
+     "other": 2040
+    },
+    "large_in_state_share": 0.709
+   }
+  },
+  {
+   "id": 1532,
+   "name": "Clyde Jones",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 218569,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 94940,
+    "share": 0.4089,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 218569,
+    "sources": {
+     "small": 114629,
+     "large": 90274,
+     "committees": 13600,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 66
+    },
+    "large_in_state_share": 0.775
+   }
+  },
+  {
+   "id": 103,
+   "name": "Barry Moore",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Barry%20Moore%20117th%20U.S%20Congress.jpg",
+   "website": "https://barrymooreforalabama.com/",
+   "raised": 3815414,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AL",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.858
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.466,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.325,
+      0.974
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.494,
+      0.993
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.25,
+      0.384
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.617,
+      0.772
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.376,
+      0.594
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.448,
+      0.816
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.475
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.495,
+      0.999
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.385,
+      0.915
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.738,
+      0.922
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.044,
+      0.67
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 60,
+   "money": null
+  },
+  {
+   "id": 1533,
+   "name": "Austin Sidwell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 203902,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 203902,
+    "sources": {
+     "small": 6680,
+     "large": 58300,
+     "committees": 0,
+     "party": 0,
+     "self": 138822,
+     "transfers": 0,
+     "other": 100
+    },
+    "large_in_state_share": 0.699
+   }
+  },
+  {
+   "id": 1536,
+   "name": "Ralph John Mills III",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 18464,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 18464,
+    "sources": {
+     "small": 787,
+     "large": 1177,
+     "committees": 0,
+     "party": 0,
+     "self": 16500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

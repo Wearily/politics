@@ -1,0 +1,509 @@
+{
+ "id": "tx-23",
+ "state": "TX",
+ "name": "Texas House district 23 2026",
+ "special": false,
+ "office": "house",
+ "district": "23",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3773,
+   "name": "Katy Padilla Stout",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1331095,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 143381,
+    "share": 0.5219,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1331095,
+    "sources": {
+     "small": 444784,
+     "large": 738046,
+     "committees": 114649,
+     "party": 0,
+     "self": 9792,
+     "transfers": 19508,
+     "other": 4315
+    },
+    "large_in_state_share": 0.473
+   }
+  },
+  {
+   "id": 1475,
+   "name": "Brandon Herrera",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3708887,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 120691,
+    "share": 0.4393,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3708887,
+    "sources": {
+     "small": 28225,
+     "large": 127060,
+     "committees": 178690,
+     "party": 0,
+     "self": 520000,
+     "transfers": 2815956,
+     "other": 38956
+    },
+    "large_in_state_share": 0.71
+   }
+  },
+  {
+   "id": 879,
+   "name": "Tony Gonzales",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tony-Gonzales-Congress.jpg",
+   "website": "https://gonzales.house.gov/",
+   "raised": 2270926,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2021,
+    "to": 2026
+   },
+   "votes_on_record": 2701,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.501
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.487,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.267,
+      0.935
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.37
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.225
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.492,
+      0.975
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.559,
+      0.992
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.391
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.624,
+      0.79
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.623,
+      0.565
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.372,
+      0.5
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.269
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.988
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.308,
+      0.918
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.951
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.686,
+      0.862
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.119,
+      0.484
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 23073,
+    "share": 0.4175,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": 46,
+   "money": null
+  },
+  {
+   "id": 1476,
+   "name": "Santos Limon",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 356755,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 16077,
+    "share": 0.2715,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-06-30",
+    "total": 356755,
+    "sources": {
+     "small": 337,
+     "large": 2018,
+     "committees": 0,
+     "party": 0,
+     "self": 354400,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.591
+   }
+  },
+  {
+   "id": 3771,
+   "name": "Gretel Enck",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 98534,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 5349,
+    "share": 0.0903,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 98534,
+    "sources": {
+     "small": 19366,
+     "large": 31548,
+     "committees": 0,
+     "party": 0,
+     "self": 47620,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.519
+   }
+  },
+  {
+   "id": 1482,
+   "name": "Quico Canseco",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Quico%20Canseco%2C%20official%20portrait%2C%20112th%20Congress.jpg",
+   "website": null,
+   "raised": 80050,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2011,
+    "to": 2013
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 3562,
+    "share": 0.0645,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": 77,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 80050,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 80050,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3769,
+   "name": "Susan Storey Rubio",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 418519,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-10-24",
+    "total": 418519,
+    "sources": {
+     "small": 2555,
+     "large": 65579,
+     "committees": 0,
+     "party": 0,
+     "self": 350000,
+     "transfers": 0,
+     "other": 385
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3775,
+   "name": "Veronica Williams",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 12150,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 12150,
+    "sources": {
+     "small": 3637,
+     "large": 8468,
+     "committees": 0,
+     "party": 0,
+     "self": 46,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.752
+   }
+  }
+ ]
+}

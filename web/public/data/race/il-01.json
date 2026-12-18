@@ -1,0 +1,251 @@
+{
+ "id": "il-01",
+ "state": "IL",
+ "name": "Illinois House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 987,
+   "name": "Jonathan Jackson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonathan%20Jackson%2C%20official%20portrait%20-%202025.jpg",
+   "website": "https://jonathanjackson.house.gov/",
+   "raised": 613703,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IL",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.413,
+      0.874
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.177,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.577
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.551
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.266,
+      0.432
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.302,
+      0.411
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.933
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.591
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.047,
+      0.836
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.287,
+      0.635
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.297,
+      0.669
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 176852,
+    "share": 0.7254,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 60,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 613703,
+    "sources": {
+     "small": 13064,
+     "large": 325887,
+     "committees": 254072,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 20679
+    },
+    "large_in_state_share": 0.37
+   }
+  },
+  {
+   "id": 2402,
+   "name": "Christian Maxwell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 94709,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 66964,
+    "share": 0.2746,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 94709,
+    "sources": {
+     "small": 33450,
+     "large": 61259,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.565
+   }
+  }
+ ]
+}

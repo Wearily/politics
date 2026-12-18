@@ -1,0 +1,506 @@
+{
+ "id": "mo-02",
+ "state": "MO",
+ "name": "Missouri House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2815,
+   "name": "Fred Wellman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fred%20Wellman%2C%20August%202025.png",
+   "website": "https://www.wellmanformo.com",
+   "raised": 2587301,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 169791,
+    "share": 0.5116,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 61,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2587301,
+    "sources": {
+     "small": 899826,
+     "large": 1488397,
+     "committees": 196225,
+     "party": 0,
+     "self": 1378,
+     "transfers": 0,
+     "other": 1474
+    },
+    "large_in_state_share": 0.593
+   }
+  },
+  {
+   "id": 1023,
+   "name": "Ann Wagner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ann%20Wagner%20113th%20Congress%20official%20photo.jpg",
+   "website": "http://wagner.house.gov",
+   "raised": 4428841,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MO",
+    "from": 2013,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.436,
+      0.859
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.471,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.234,
+      0.994
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.628
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.093,
+      0.639
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.658
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.389,
+      0.414
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.552,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.657,
+      0.829
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.387,
+      0.768
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.185,
+      0.673
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.422,
+      0.265
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.429,
+      0.788
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.394,
+      0.333
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.631,
+      0.846
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.383,
+      0.635
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.994
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.293,
+      0.375
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.935
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.043,
+      0.389
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.141,
+      0.439
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.44,
+      0.385
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.677,
+      0.874
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.364,
+      0.231
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.173,
+      0.826
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 153285,
+    "share": 0.4619,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 64,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4428841,
+    "sources": {
+     "small": 795119,
+     "large": 1654744,
+     "committees": 1570214,
+     "party": 0,
+     "self": 0,
+     "transfers": 224163,
+     "other": 184600
+    },
+    "large_in_state_share": 0.52
+   }
+  },
+  {
+   "id": 2817,
+   "name": "Joan VonDras",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 368537,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 36942,
+    "share": 0.4303,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 368537,
+    "sources": {
+     "small": 27005,
+     "large": 75912,
+     "committees": 0,
+     "party": 0,
+     "self": 260000,
+     "transfers": 0,
+     "other": 5620
+    },
+    "large_in_state_share": 0.838
+   }
+  },
+  {
+   "id": 941,
+   "name": "Tim Bilash",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5454,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9562,
+    "share": 0.1114,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 5454,
+    "sources": {
+     "small": 72,
+     "large": 100,
+     "committees": 0,
+     "party": 0,
+     "self": 4672,
+     "transfers": 0,
+     "other": 610
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2816,
+   "name": "Nicholas Vivio",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 168081,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 168081,
+    "sources": {
+     "small": 15258,
+     "large": 101775,
+     "committees": 0,
+     "party": 0,
+     "self": 51048,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.516
+   }
+  },
+  {
+   "id": 2814,
+   "name": "Ryan Sheridan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 120290,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 120290,
+    "sources": {
+     "small": 5464,
+     "large": 54957,
+     "committees": 0,
+     "party": 0,
+     "self": 59870,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.518
+   }
+  },
+  {
+   "id": 1343,
+   "name": "Charles David Summers",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 16948,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-12",
+    "total": 16948,
+    "sources": {
+     "small": 3448,
+     "large": 500,
+     "committees": 250,
+     "party": 0,
+     "self": 12750,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

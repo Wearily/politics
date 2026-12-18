@@ -1,0 +1,603 @@
+{
+ "id": "ma-06",
+ "state": "MA",
+ "name": "Massachusetts House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4188,
+   "name": "Dan Koh",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5709601,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 211483,
+    "share": 0.6339,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5709601,
+    "sources": {
+     "small": 276092,
+     "large": 4737079,
+     "committees": 252350,
+     "party": 1350,
+     "self": 260318,
+     "transfers": 170500,
+     "other": 11912
+    },
+    "large_in_state_share": 0.522
+   }
+  },
+  {
+   "id": 2691,
+   "name": "Micah Jones",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 657043,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 121683,
+    "share": 0.3647,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 657043,
+    "sources": {
+     "small": 44392,
+     "large": 595301,
+     "committees": 17350,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.734
+   }
+  },
+  {
+   "id": 2687,
+   "name": "Tram Nguyen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1079060,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 34324,
+    "share": 0.2936,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1079060,
+    "sources": {
+     "small": 219634,
+     "large": 805951,
+     "committees": 53475,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.846
+   }
+  },
+  {
+   "id": 2686,
+   "name": "John Beccia",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5197587,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14215,
+    "share": 0.1216,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 5197587,
+    "sources": {
+     "small": 19978,
+     "large": 440057,
+     "committees": 12500,
+     "party": 0,
+     "self": 4724675,
+     "transfers": 0,
+     "other": 378
+    },
+    "large_in_state_share": 0.209
+   }
+  },
+  {
+   "id": 820,
+   "name": "Jamie Belsito",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 371507,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 11268,
+    "share": 0.0964,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 371507,
+    "sources": {
+     "small": 132132,
+     "large": 206016,
+     "committees": 5054,
+     "party": 0,
+     "self": 26454,
+     "transfers": 0,
+     "other": 1853
+    },
+    "large_in_state_share": 0.673
+   }
+  },
+  {
+   "id": 2689,
+   "name": "Mariah Lancaster",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 383828,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4725,
+    "share": 0.0404,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 383828,
+    "sources": {
+     "small": 58311,
+     "large": 308517,
+     "committees": 2000,
+     "party": 0,
+     "self": 15000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.373
+   }
+  },
+  {
+   "id": 2685,
+   "name": "Beth Andres-Beck",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 389868,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4385,
+    "share": 0.0375,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 389868,
+    "sources": {
+     "small": 84887,
+     "large": 95633,
+     "committees": 0,
+     "party": 0,
+     "self": 209133,
+     "transfers": 0,
+     "other": 216
+    },
+    "large_in_state_share": 0.559
+   }
+  },
+  {
+   "id": 311,
+   "name": "Seth Moulton",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Seth%20Moulton.jpg",
+   "website": "http://moulton.house.gov/",
+   "raised": 6669668,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MA",
+    "from": 2015,
+    "to": null
+   },
+   "votes_on_record": 6450,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.495,
+      0.941
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.168,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.515,
+      0.993
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.066,
+      0.439
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.064,
+      0.627
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.436,
+      0.411
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.333,
+      0.402
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.265,
+      0.952
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.296,
+      0.973
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.561
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.385,
+      0.303
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.286,
+      0.79
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.302,
+      0.399
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.45,
+      0.879
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.418,
+      0.756
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.376,
+      0.297
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.156,
+      0.325
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.271,
+      0.927
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.202,
+      0.89
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.821,
+      0.492
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.469,
+      0.594
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.201,
+      0.805
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 48,
+   "money": null
+  },
+  {
+   "id": 2688,
+   "name": "Rick Jakious",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 358164,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 358164,
+    "sources": {
+     "small": 12654,
+     "large": 289665,
+     "committees": 1500,
+     "party": 0,
+     "self": 50000,
+     "transfers": 0,
+     "other": 4345
+    },
+    "large_in_state_share": 0.805
+   }
+  },
+  {
+   "id": 2692,
+   "name": "Rachel Creemers",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 2684,
+   "name": "Kevin Larivee",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

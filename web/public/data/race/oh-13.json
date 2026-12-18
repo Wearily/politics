@@ -1,0 +1,425 @@
+{
+ "id": "oh-13",
+ "state": "OH",
+ "name": "Ohio House district 13 2026",
+ "special": false,
+ "office": "house",
+ "district": "13",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1079,
+   "name": "Emilia Sykes",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Emilia%20Sykes%20-%20118th%20Congress%20%281.jpg",
+   "website": "http://emiliasykes.com/",
+   "raised": 4197091,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OH",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.394,
+      0.819
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.188,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.029,
+      0.656
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.266,
+      0.941
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.322
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.251,
+      0.989
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.035,
+      0.686
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.31,
+      0.918
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.288,
+      0.68
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 194874,
+    "share": 0.6018,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 40,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4197091,
+    "sources": {
+     "small": 576270,
+     "large": 2046139,
+     "committees": 1337354,
+     "party": 7194,
+     "self": 0,
+     "transfers": 195407,
+     "other": 34727
+    },
+    "large_in_state_share": 0.384
+   }
+  },
+  {
+   "id": 3361,
+   "name": "Carey Coleman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 173616,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 123702,
+    "share": 0.382,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 173616,
+    "sources": {
+     "small": 45277,
+     "large": 65162,
+     "committees": 8500,
+     "party": 0,
+     "self": 51000,
+     "transfers": 2920,
+     "other": 757
+    },
+    "large_in_state_share": 0.845
+   }
+  },
+  {
+   "id": 3358,
+   "name": "Sandeep Dixit",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 93072,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 5231,
+    "share": 0.0162,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 93072,
+    "sources": {
+     "small": 9544,
+     "large": 59507,
+     "committees": 0,
+     "party": 0,
+     "self": 24021,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.641
+   }
+  },
+  {
+   "id": 3359,
+   "name": "Kevin Siembida",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 50659,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8062,
+    "share": 0.1875,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 50659,
+    "sources": {
+     "small": 1061,
+     "large": 7473,
+     "committees": 0,
+     "party": 0,
+     "self": 42125,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.933
+   }
+  },
+  {
+   "id": 3357,
+   "name": "Margaret Briem",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7720,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 7274,
+    "share": 0.1692,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-16",
+    "total": 7720,
+    "sources": {
+     "small": 2768,
+     "large": 4851,
+     "committees": 0,
+     "party": 0,
+     "self": 100,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.687
+   }
+  },
+  {
+   "id": 3360,
+   "name": "Neil Patel",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 46486,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6238,
+    "share": 0.1451,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 46486,
+    "sources": {
+     "small": 1707,
+     "large": 26394,
+     "committees": 500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 17885
+    },
+    "large_in_state_share": 0.942
+   }
+  },
+  {
+   "id": 1424,
+   "name": "Kevin Coughlin",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

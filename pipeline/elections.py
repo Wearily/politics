@@ -28,11 +28,10 @@ class Office:
 
 OFFICES = {
     "us_senate": Office("us_senate", "U.S. Senator", "Senate", "S", False, frozenset()),
-    # The Wikipedia stages read one page per race; House races share one page per
-    # state, which they cannot yet take apart. The official calendar and the
-    # count on the night are filtered for the Senate.
+    # House results come from each state's one Wikipedia page, cut up by
+    # district. Polls and the official calendar are still read for the Senate only.
     "us_house": Office("us_house", "U.S. Representative", "House", "H", True,
-                       frozenset({"calendar", "wiki-results", "polls", "results", "publish"})),
+                       frozenset({"calendar", "polls"})),
 }
 
 

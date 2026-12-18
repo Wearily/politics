@@ -1,0 +1,762 @@
+{
+ "id": "ga-01",
+ "state": "GA",
+ "name": "Georgia House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "majority_runoff",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2243,
+   "name": "Jim Kingston",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2457914,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 140266,
+    "share": 0.514,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2457914,
+    "sources": {
+     "small": 25572,
+     "large": 1961512,
+     "committees": 470755,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 75
+    },
+    "large_in_state_share": 0.868
+   }
+  },
+  {
+   "id": 2246,
+   "name": "Amanda Hollowell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 280455,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 132611,
+    "share": 0.486,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 280455,
+    "sources": {
+     "small": 82914,
+     "large": 147360,
+     "committees": 13250,
+     "party": 0,
+     "self": 32512,
+     "transfers": 0,
+     "other": 4419
+    },
+    "large_in_state_share": 0.813
+   }
+  },
+  {
+   "id": 799,
+   "name": "Joyce Griggs",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 40103,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "DEM",
+    "votes": 11206,
+    "share": 0.4704,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 40103,
+    "sources": {
+     "small": 2682,
+     "large": 4555,
+     "committees": 0,
+     "party": 0,
+     "self": 32022,
+     "transfers": 0,
+     "other": 844
+    },
+    "large_in_state_share": 0.741
+   }
+  },
+  {
+   "id": 2241,
+   "name": "Patrick Farrell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 663243,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 12193,
+    "share": 0.1725,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 663243,
+    "sources": {
+     "small": 7467,
+     "large": 155526,
+     "committees": 250,
+     "party": 0,
+     "self": 500000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.974
+   }
+  },
+  {
+   "id": 2240,
+   "name": "Kandiss Taylor",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 129854,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8875,
+    "share": 0.1255,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 129854,
+    "sources": {
+     "small": 22408,
+     "large": 93845,
+     "committees": 0,
+     "party": 0,
+     "self": 13600,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.9
+   }
+  },
+  {
+   "id": 2247,
+   "name": "Brian Montgomery",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 248746,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 7088,
+    "share": 0.1003,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 248746,
+    "sources": {
+     "small": 13217,
+     "large": 206215,
+     "committees": 8500,
+     "party": 0,
+     "self": 20815,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.738
+   }
+  },
+  {
+   "id": 2253,
+   "name": "Patrick Wilver",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 70239,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4003,
+    "share": 0.07,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-13",
+    "total": 70239,
+    "sources": {
+     "small": 33287,
+     "large": 30261,
+     "committees": 0,
+     "party": 0,
+     "self": 3331,
+     "transfers": 0,
+     "other": 3360
+    },
+    "large_in_state_share": 0.596
+   }
+  },
+  {
+   "id": 2245,
+   "name": "Michael McCord",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 224654,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3140,
+    "share": 0.0549,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 224654,
+    "sources": {
+     "small": 1748,
+     "large": 92906,
+     "committees": 0,
+     "party": 0,
+     "self": 130000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.377
+   }
+  },
+  {
+   "id": 1283,
+   "name": "Eugene Yu",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 143070,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 3083,
+    "share": 0.0436,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 143070,
+    "sources": {
+     "small": 4871,
+     "large": 138199,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.872
+   }
+  },
+  {
+   "id": 2242,
+   "name": "Krista Penn",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 21469,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2428,
+    "share": 0.0343,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 21469,
+    "sources": {
+     "small": 2521,
+     "large": 11058,
+     "committees": 1000,
+     "party": 0,
+     "self": 6890,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.796
+   }
+  },
+  {
+   "id": 2248,
+   "name": "Randy Zurcher",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 12219,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1517,
+    "share": 0.0265,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 12219,
+    "sources": {
+     "small": 3419,
+     "large": 8700,
+     "committees": 0,
+     "party": 0,
+     "self": 100,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.971
+   }
+  },
+  {
+   "id": 190,
+   "name": "Buddy Carter",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Buddy%20Carter%2C%20Official%20Portrait%2C%20114th%20Congress.jpg",
+   "website": "http://www.buddycarterforcongress.com/",
+   "raised": 7323301,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "GA",
+    "from": 2015,
+    "to": null
+   },
+   "votes_on_record": 6450,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.462,
+      0.867
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.462,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.184,
+      0.992
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.747,
+      0.496
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.021,
+      0.595
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.658
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.372,
+      0.369
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      1.0
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.542,
+      0.998
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.807
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.673,
+      0.8
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.28,
+      0.712
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.429,
+      0.788
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.752,
+      0.444
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.453,
+      0.612
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.392,
+      0.927
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.95
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      0.177,
+      0.283
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.195,
+      0.342
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.461,
+      0.378
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.661,
+      0.938
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.032,
+      0.789
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 69,
+   "money": null
+  },
+  {
+   "id": 2252,
+   "name": "Monte Eugene Gee T Monteleone",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 18056,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-28",
+    "total": 18056,
+    "sources": {
+     "small": 252,
+     "large": 3500,
+     "committees": 0,
+     "party": 0,
+     "self": 14304,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 2251,
+   "name": "Sharon Stokes-Williamson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6835,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-22",
+    "total": 6835,
+    "sources": {
+     "small": 3485,
+     "large": 550,
+     "committees": 0,
+     "party": 0,
+     "self": 2800,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  }
+ ]
+}

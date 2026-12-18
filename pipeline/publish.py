@@ -22,8 +22,14 @@ PARTY_NAMES = {
 OFFICE_NAMES = {"us_senate": "U.S. Senator", "us_house": "U.S. Representative"}
 
 
-def slug(state: str, special: bool) -> str:
-    return state.lower() + ("-special" if special else "")
+OFFICE_SHORT = {"us_senate": "senate", "us_house": "house"}
+PUBLISHED_OFFICES = tuple(OFFICE_SHORT)
+
+
+def slug(state: str, special: bool, district: str | None = None) -> str:
+    """'tx' for a Senate seat, 'tx-07' for a House district, 'wy-al' where the state is one district."""
+    seat = "" if district is None else "-al" if district == "00" else f"-{district}"
+    return state.lower() + seat + ("-special" if special else "")
 
 
 def _left(end, today) -> int | None:
@@ -102,7 +108,7 @@ def stands(conn: psycopg.Connection, person_id: int) -> list[dict]:
 
 def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     (race_id, state, special, name, primary_type, primary_method, general_method,
-     primary_runoff, general_runoff, verified) = race
+     primary_runoff, general_runoff, verified, office, district, cycle) = race
     from .polls import for_race          # here, not at the top: that module reads this one
     contests = conn.execute(
         "select stage, party, held_on from contest where race_id = %s order by held_on nulls last, party",
@@ -155,7 +161,8 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     stage_rank = {"general_runoff": 0, "general": 1, "primary_runoff": 2, "primary": 3}
     candidates.sort(key=lambda c: (stage_rank[c["reached"]["stage"]], -(c["reached"]["votes"] or 0)) if c["reached"] else (9, 0))
     return {
-        "id": slug(state, special), "state": state, "name": name, "special": special,
+        "id": slug(state, special, district), "state": state, "name": name, "special": special,
+        "office": OFFICE_SHORT[office], "district": district, "cycle": cycle,
         "dates": {"primary": primary and primary.isoformat(),
                   "primary_runoff": primary_runoff and primary_runoff.isoformat(),
                   "general": general and general.isoformat(),
@@ -304,7 +311,18 @@ def money_detail(conn: psycopg.Connection, race_id: int, person_id: int) -> dict
             "employers": employers}
 
 
-def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today, race_id: int) -> dict:
+def race_ref(race: dict, person: dict) -> dict:
+    """One race as it appears on a person's page."""
+    return {"id": race["id"], "state": race["state"], "special": race["special"], "office": race["office"],
+            "district": race["district"], "cycle": race["cycle"], "party": person["party"],
+            "party_name": person["party_name"], "raised": person["raised"], "reached": person["reached"],
+            "withdrew": person["withdrew"]}
+
+
+def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today, race_id: int,
+                   races: list[dict] | None = None) -> dict:
+    """One file per person, however many races they are in. `race` is the one
+    the page leads with; `races` lists them all, newest and biggest first."""
     person_id = person["id"]
     offices = [{"title": OFFICE_NAMES.get(office, office), "state": state, "from": start.year,
                 "to": _left(end, today)}
@@ -327,7 +345,9 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today, ra
                   "recent": vote_rows(conn, person_id, only_breaks=False)}
     return {**{k: person[k] for k in ("id", "name", "party", "party_name", "incumbent", "photo", "website", "raised", "reached", "age")},
             "money": money_detail(conn, race_id, person_id),
-            "race": {"id": race["id"], "state": race["state"], "special": race["special"]},
+            "race": {"id": race["id"], "state": race["state"], "special": race["special"],
+                     "office": race["office"], "district": race["district"], "cycle": race["cycle"]},
+            "races": races or [race_ref(race, person)],
             "offices": offices, "record": record,
             "positions": person["positions"], "stands": stands(conn, person_id)}
 
@@ -336,35 +356,48 @@ MAP_MIN_POSITIONS = 4
 
 
 def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
+    """Every race of the cycle in an office the site draws, whichever election
+    file brought it in. A person in more than one race gets one page."""
     today = conn.execute("select current_date").fetchone()[0]
     races = conn.execute(
         "select id, state, is_special, name, primary_type, primary_method, general_method, "
-        "primary_runoff_date, general_runoff_date, rules_verified from race "
-        "where cycle = %s and office = 'us_senate' order by state, is_special", (cycle,)).fetchall()
+        "primary_runoff_date, general_runoff_date, rules_verified, office, district, cycle from race r "
+        "where cycle = %s and office = any(%s) "
+        "and exists (select 1 from race_candidate rc where rc.race_id = r.id) "
+        "order by array_position(%s, office), state, district nulls first, is_special",
+        (cycle, list(PUBLISHED_OFFICES), list(PUBLISHED_OFFICES))).fetchall()
     for folder in ("race", "candidate"):          # start clean so nobody dropped from the roster lingers
         shutil.rmtree(OUT / folder, ignore_errors=True)
         (OUT / folder).mkdir(parents=True)
     index = []
     people_on_map, race_trial = [], {}
+    entries: dict[int, list[tuple]] = {}          # person id -> (person as listed, race file, race id)
     for race in races:
         data = race_file(conn, race, today)
         race_trial[data["id"]] = data["positions_trial"]
-        # The belief map draws everyone with enough positions to be placed.
-        people_on_map += [{"id": c["id"], "name": c["name"], "party_name": c["party_name"], "state": data["state"],
-                           "race": data["id"], "positions": c["positions"]}
-                          for c in data["candidates"] if len(c["positions"]) >= MAP_MIN_POSITIONS]
         (OUT / "race" / f"{data['id']}.json").write_text(json.dumps(data, indent=1) + "\n")
         for person in data["candidates"]:
-            (OUT / "candidate" / f"{person['id']}.json").write_text(
-                json.dumps(candidate_file(conn, person, data, today, race[0]), indent=1) + "\n")
+            entries.setdefault(person["id"], []).append((person, data, race[0]))
         index.append({"id": data["id"], "state": data["state"], "name": data["name"],
+                      "office": data["office"], "district": data["district"],
                       "special": data["special"], "general": data["dates"]["general"],
                       "held": data["held"], "has_results": data["results"] is not None,
                       "candidates": len(data["candidates"]),
                       "winner": next(({"name": c["name"], "party": c["party"], "party_name": c["party_name"]}
                                       for c in data["candidates"] if (c["reached"] or {}).get("outcome") == "won"), None)})
+    for person_id, listed in entries.items():
+        # The race they are still in leads; then the one they raised most for.
+        listed.sort(key=lambda item: (item[0]["withdrew"], -(item[0]["raised"] or 0)))
+        person, data, race_id = listed[0]
+        (OUT / "candidate" / f"{person_id}.json").write_text(json.dumps(
+            candidate_file(conn, person, data, today, race_id, [race_ref(d, p) for p, d, _ in listed]),
+            separators=(",", ":")) + "\n")
+        # The belief map draws everyone with enough positions to be placed.
+        if len(person["positions"]) >= MAP_MIN_POSITIONS:
+            people_on_map.append({"id": person_id, "name": person["name"], "party_name": person["party_name"],
+                                  "state": data["state"], "race": data["id"], "positions": person["positions"]})
     (OUT / "people.json").write_text(json.dumps({
         "trial": any(race_trial.values()),
         "people": sorted(people_on_map, key=lambda person: person["id"])}, indent=1) + "\n")
     (OUT / "races.json").write_text(json.dumps({"cycle": cycle, "races": index}, indent=1) + "\n")
-    return {"races": len(index), "candidates": sum(r["candidates"] for r in index)}
+    return {"races": len(index), "candidates": sum(r["candidates"] for r in index), "people": len(entries)}

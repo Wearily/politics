@@ -333,8 +333,10 @@ pollster track records, and any forecast, which this site will not make.
   if a race has no candidates or no date, a position is off its scale or has
   no evidence, or anything on the site would shrink by more than a quarter.
 - **Fixed page addresses** (`data/person_numbers.json`).
-- **A second office.** Michigan's 13 House seats load through the same
-  stages; the Wikipedia readers and the race pages are still Senate-only.
+- **The House.** All 435 seats (`data/elections/us-house-2026.yaml`) load
+  through the same stages and have pages: `/house`, `/house/<state>` and
+  `/race/<state>-<district>`. No polls or primary dates for them yet. A
+  person in more than one race has one page listing each.
 - **Scheduled refresh** (`.github/workflows/refresh.yml`), started by hand
   until it has run cleanly once.
 - **Issue grid with reasons** (`web/components/RaceIssues.tsx`). The Issues

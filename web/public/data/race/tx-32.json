@@ -1,0 +1,473 @@
+{
+ "id": "tx-32",
+ "state": "TX",
+ "name": "Texas House district 32 2026",
+ "special": false,
+ "office": "house",
+ "district": "32",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 3831,
+   "name": "Jace Yarbrough",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1517917,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 143098,
+    "share": 0.5144,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1517917,
+    "sources": {
+     "small": 146764,
+     "large": 543806,
+     "committees": 477800,
+     "party": 0,
+     "self": 207000,
+     "transfers": 129108,
+     "other": 13438
+    },
+    "large_in_state_share": 0.715
+   }
+  },
+  {
+   "id": 3830,
+   "name": "Dan Barrios",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 185700,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 135099,
+    "share": 0.4856,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 185700,
+    "sources": {
+     "small": 49447,
+     "large": 126619,
+     "committees": 0,
+     "party": 750,
+     "self": 0,
+     "transfers": 0,
+     "other": 8885
+    },
+    "large_in_state_share": 0.948
+   }
+  },
+  {
+   "id": 3824,
+   "name": "Ryan Binkley",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3218073,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 15028,
+    "share": 0.2172,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-02",
+    "total": 3218073,
+    "sources": {
+     "small": 53881,
+     "large": 399291,
+     "committees": 8500,
+     "party": 0,
+     "self": 2754000,
+     "transfers": 0,
+     "other": 2400
+    },
+    "large_in_state_share": 0.843
+   }
+  },
+  {
+   "id": 3828,
+   "name": "Paul Bondar",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3202937,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 9586,
+    "share": 0.1385,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 3202937,
+    "sources": {
+     "small": 1266,
+     "large": 5103,
+     "committees": 10600,
+     "party": 0,
+     "self": 3177664,
+     "transfers": 0,
+     "other": 8304
+    },
+    "large_in_state_share": 0.4
+   }
+  },
+  {
+   "id": 1124,
+   "name": "Darrell Day",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 116812,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4030,
+    "share": 0.0582,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 116812,
+    "sources": {
+     "small": 2012,
+     "large": 37850,
+     "committees": 0,
+     "party": 25,
+     "self": 76773,
+     "transfers": 0,
+     "other": 152
+    },
+    "large_in_state_share": 0.987
+   }
+  },
+  {
+   "id": 3822,
+   "name": "Aimee Carrasco",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 34575,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1834,
+    "share": 0.0265,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 34575,
+    "sources": {
+     "small": 575,
+     "large": 1000,
+     "committees": 0,
+     "party": 0,
+     "self": 33000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.5
+   }
+  },
+  {
+   "id": 2644,
+   "name": "Gordon Heslop",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 128720,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1470,
+    "share": 0.0212,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 128720,
+    "sources": {
+     "small": 683,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 128037,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3821,
+   "name": "Monty Montanez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 47046,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 867,
+    "share": 0.0125,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-29",
+    "total": 47046,
+    "sources": {
+     "small": 1564,
+     "large": 17645,
+     "committees": 1100,
+     "party": 0,
+     "self": 25737,
+     "transfers": 0,
+     "other": 999
+    },
+    "large_in_state_share": 0.971
+   }
+  },
+  {
+   "id": 3829,
+   "name": "Abteen Vaziri",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 120370,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 541,
+    "share": 0.0078,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 120370,
+    "sources": {
+     "small": 0,
+     "large": 70784,
+     "committees": 46461,
+     "party": 0,
+     "self": 3125,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.858
+   }
+  },
+  {
+   "id": 1460,
+   "name": "Alex Cornwallis",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 58931,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-03-29",
+    "total": 58931,
+    "sources": {
+     "small": 0,
+     "large": 58931,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3823,
+   "name": "Eric Niehaus",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 35269,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 35269,
+    "sources": {
+     "small": 1284,
+     "large": 3985,
+     "committees": 0,
+     "party": 0,
+     "self": 30000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3820,
+   "name": "Zain Shaito",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8988,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-10-21",
+    "total": 8988,
+    "sources": {
+     "small": 467,
+     "large": 8520,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

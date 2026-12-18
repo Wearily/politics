@@ -1,0 +1,417 @@
+{
+ "id": "sc-05",
+ "state": "SC",
+ "name": "South Carolina House district 5 2026",
+ "special": false,
+ "office": "house",
+ "district": "05",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3539,
+   "name": "Wes Climer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1220264,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 151497,
+    "share": 0.5281,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1220264,
+    "sources": {
+     "small": 23365,
+     "large": 781706,
+     "committees": 404250,
+     "party": 0,
+     "self": 7586,
+     "transfers": 3305,
+     "other": 51
+    },
+    "large_in_state_share": 0.708
+   }
+  },
+  {
+   "id": 3541,
+   "name": "Mallory Dittmer",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 232195,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 135203,
+    "share": 0.4713,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 232195,
+    "sources": {
+     "small": 63803,
+     "large": 163550,
+     "committees": 1100,
+     "party": 0,
+     "self": 1449,
+     "transfers": 2000,
+     "other": 293
+    },
+    "large_in_state_share": 0.91
+   }
+  },
+  {
+   "id": 3538,
+   "name": "Andrew Clough",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6539,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 20138,
+    "share": 0.442,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-20",
+    "total": 6539,
+    "sources": {
+     "small": 739,
+     "large": 800,
+     "committees": 0,
+     "party": 0,
+     "self": 5000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 534,
+   "name": "Ralph Norman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralph%20Norman%20official%20photo%20%28cropped%203%29.jpg",
+   "website": "https://norman.house.gov",
+   "raised": 101114,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "SC",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 4806,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.461,
+      0.861
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.464,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.272,
+      0.99
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.459
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.459,
+      0.698
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.258,
+      0.576
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.994
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.544,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.223,
+      0.482
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.503,
+      0.687
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.323,
+      0.469
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.139,
+      0.618
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.4,
+      0.667
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.777,
+      0.887
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.18,
+      0.621
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 73,
+   "money": null
+  },
+  {
+   "id": 3540,
+   "name": "Bill Bledsoe",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 50003,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-24",
+    "total": 50003,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 50000,
+     "transfers": 0,
+     "other": 3
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3537,
+   "name": "Alex Harper",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 23137,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-20",
+    "total": 23137,
+    "sources": {
+     "small": 3787,
+     "large": 18774,
+     "committees": 0,
+     "party": 0,
+     "self": 576,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.64
+   }
+  }
+ ]
+}

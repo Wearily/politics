@@ -21,19 +21,27 @@ PUBLISHED = Path(__file__).resolve().parent.parent / "web" / "public" / "data"
 MAX_DROP = 0.25          # losing more than a quarter of anything since the last publish is not believed
 
 
-def published_counts() -> dict | None:
-    """What the site shows now: candidates on race pages and people with positions."""
+def published_counts(office: str = "senate") -> dict | None:
+    """What the site shows now for one office: candidates on race pages, photos, donor detail."""
     try:
-        races = json.loads((PUBLISHED / "races.json").read_text())["races"]
-        people = json.loads((PUBLISHED / "people.json").read_text())["people"]
+        races = [race for race in json.loads((PUBLISHED / "races.json").read_text())["races"]
+                 if race.get("office", "senate") == office]
+        files = [json.loads((PUBLISHED / "race" / f"{race['id']}.json").read_text()) for race in races]
     except (FileNotFoundError, KeyError, json.JSONDecodeError):
         return None
-    photos = sum(bool(candidate.get("photo")) for path in (PUBLISHED / "race").glob("*.json")
-                 for candidate in json.loads(path.read_text())["candidates"])
-    donors = sum(bool((json.loads(path.read_text()).get("money") or {}).get("employers"))
-                 for path in (PUBLISHED / "candidate").glob("*.json"))
+    if not races:
+        return None
+    people = {candidate["id"]: candidate for file in files for candidate in file["candidates"]}
+    donors = 0
+    for person_id in people:
+        try:
+            detail = json.loads((PUBLISHED / "candidate" / f"{person_id}.json").read_text())
+        except FileNotFoundError:
+            continue
+        donors += bool((detail.get("money") or {}).get("employers"))
     return {"races": len(races), "candidates": sum(race["candidates"] for race in races),
-            "people_on_map": len(people), "candidates_with_a_photo": photos,
+            "people_on_map": sum(len(person["positions"]) >= 4 for person in people.values()),
+            "candidates_with_a_photo": sum(bool(c.get("photo")) for file in files for c in file["candidates"]),
             "candidates_with_donor_employers": donors}
 
 
@@ -61,7 +69,8 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None) ->
             "left join race_candidate rc on rc.race_id = r.id where r.cycle = %s and r.office = %s "
             "group by r.id, r.name order by r.name", where):
         if active == 0:
-            errors.append(f"{name}: no active candidates")
+            # A House seat can go to someone who raised too little to be listed; a Senate seat cannot.
+            (warnings if election.office.by_district else errors).append(f"{name}: no active candidates")
         elif active == 1:
             warnings.append(f"{name}: only one active candidate")
     for (name,) in conn.execute(
@@ -74,7 +83,8 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None) ->
             "select coalesce(p.display_name, p.full_name), count(*) from race_candidate rc "
             "join race r on r.id = rc.race_id join person p on p.id = rc.person_id "
             "where r.cycle = %s and r.office = %s and rc.is_active group by p.id having count(*) > 1", where):
-        errors.append(f"{name} is an active candidate in {count} races")
+        # Moving to another district mid-cycle happens; standing for two Senate seats does not.
+        (warnings if election.office.by_district else errors).append(f"{name} is an active candidate in {count} races")
 
     # Positions are on the scale, on scales that exist, and rest on evidence.
     bad = one("select count(*) from position where value < -1 or value > 1 or confidence <= 0 or confidence > 1")
@@ -92,7 +102,7 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None) ->
         errors.append(f"{bad} stated positions have no quote or no saved page")
 
     # Compared with what is published now.
-    before = published_counts() if election.id == elections.DEFAULT else None
+    before = published_counts(election.office.body.lower())
     if before:
         now = {
             "races": len(in_db),

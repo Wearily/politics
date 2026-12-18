@@ -1,0 +1,334 @@
+{
+ "id": "tx-25",
+ "state": "TX",
+ "name": "Texas House district 25 2026",
+ "special": false,
+ "office": "house",
+ "district": "25",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1125,
+   "name": "Roger Williams",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger%20williams.jpg",
+   "website": "http://www.rogerforcongress.com/",
+   "raised": 1719581,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2013,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.45,
+      0.918
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.474,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.29,
+      0.989
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.681,
+      0.606
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.021,
+      0.595
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.757
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.389,
+      0.414
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.351,
+      0.372
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.496,
+      0.999
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.998
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.685
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.657,
+      0.829
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.289,
+      0.598
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.189,
+      0.737
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.932,
+      0.901
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.458,
+      0.437
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.435,
+      0.814
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.674,
+      0.792
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.37,
+      0.597
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.308,
+      0.918
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.951
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.06,
+      0.4
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.137,
+      0.45
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.459,
+      0.379
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.819
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.364,
+      0.231
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.028,
+      0.827
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 142982,
+    "share": 0.5373,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 77,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1719581,
+    "sources": {
+     "small": 1197,
+     "large": 97278,
+     "committees": 637028,
+     "party": 0,
+     "self": 0,
+     "transfers": 959949,
+     "other": 24129
+    },
+    "large_in_state_share": 0.614
+   }
+  },
+  {
+   "id": 3782,
+   "name": "William Marks",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 79055,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 21135,
+    "share": 0.3949,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-31",
+    "total": 79055,
+    "sources": {
+     "small": 23123,
+     "large": 24487,
+     "committees": 0,
+     "party": 0,
+     "self": 31000,
+     "transfers": 0,
+     "other": 445
+    },
+    "large_in_state_share": 0.739
+   }
+  }
+ ]
+}

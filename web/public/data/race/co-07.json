@@ -1,0 +1,263 @@
+{
+ "id": "co-07",
+ "state": "CO",
+ "name": "Colorado House district 7 2026",
+ "special": false,
+ "office": "house",
+ "district": "07",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4148,
+   "name": "Brittany Pettersen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Brittany%20Pettersen%20118th%20Congress.jpg",
+   "website": "http://www.brittanypettersen.com/",
+   "raised": 2362543,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CO",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.413,
+      0.874
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.126,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.92
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.281,
+      0.934
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.019,
+      0.955
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.035,
+      0.686
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.037,
+      0.734
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.292,
+      0.591
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.018,
+      0.562
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 230042,
+    "share": 0.6071,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 45,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2362543,
+    "sources": {
+     "small": 264137,
+     "large": 816124,
+     "committees": 1247205,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 35076
+    },
+    "large_in_state_share": 0.51
+   }
+  },
+  {
+   "id": 1972,
+   "name": "Tim Bennett",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 112735,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 136990,
+    "share": 0.3615,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 112735,
+    "sources": {
+     "small": 8576,
+     "large": 61963,
+     "committees": 4499,
+     "party": 0,
+     "self": 29800,
+     "transfers": 0,
+     "other": 7898
+    },
+    "large_in_state_share": 0.85
+   }
+  },
+  {
+   "id": 1923,
+   "name": "Amanda Capobianco",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "id": "co-08",
+ "state": "CO",
+ "name": "Colorado House district 8 2026",
+ "special": false,
+ "office": "house",
+ "district": "08",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1974,
+   "name": "Manny Rutinel",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10578523,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 160955,
+    "share": 0.5551,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 10578523,
+    "sources": {
+     "small": 3915709,
+     "large": 5230005,
+     "committees": 620747,
+     "party": 100,
+     "self": 0,
+     "transfers": 805143,
+     "other": 6819
+    },
+    "large_in_state_share": 0.207
+   }
+  },
+  {
+   "id": 1234,
+   "name": "Gabe Evans",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Gabe%20Evans%20official%20photo%2C%20119th%20Congress.jpg",
+   "website": null,
+   "raised": 7802333,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CO",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.201,
+      0.822
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.396,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.979
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.96
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.878
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.345,
+      0.766
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 117709,
+    "share": 0.406,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 40,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 7802333,
+    "sources": {
+     "small": 1380671,
+     "large": 2290513,
+     "committees": 1856702,
+     "party": 10000,
+     "self": 0,
+     "transfers": 2169900,
+     "other": 94547
+    },
+    "large_in_state_share": 0.417
+   }
+  },
+  {
+   "id": 1976,
+   "name": "Shannon Bird",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2371837,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 26122,
+    "share": 0.3254,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 2371837,
+    "sources": {
+     "small": 187770,
+     "large": 1992786,
+     "committees": 165100,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 26180
+    },
+    "large_in_state_share": 0.732
+   }
+  },
+  {
+   "id": 1980,
+   "name": "Evan Munsing",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 623140,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3717,
+    "share": 0.0463,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 623140,
+    "sources": {
+     "small": 71687,
+     "large": 533294,
+     "committees": 13000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 5159
+    },
+    "large_in_state_share": 0.156
+   }
+  },
+  {
+   "id": 945,
+   "name": "Yadira Caraveo",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Yadira%20Caraveo%20-%20118th%20Congress.jpg",
+   "website": "https://caraveoforcolorado.com",
+   "raised": 259154,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CO",
+    "from": 2023,
+    "to": 2025
+   },
+   "votes_on_record": 1235,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.25,
+      0.263
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.254,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.189,
+      0.416
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.242
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.203,
+      0.778
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.207,
+      0.8
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.729
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.302,
+      0.399
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.5,
+      0.446
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.424,
+      0.899
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.612
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.0,
+      0.294
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 45,
+   "money": {
+    "as_of": "2026-06-09",
+    "total": 259154,
+    "sources": {
+     "small": 52717,
+     "large": 141141,
+     "committees": 6500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 58797
+    },
+    "large_in_state_share": 0.477
+   }
+  },
+  {
+   "id": 1977,
+   "name": "David L Young",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 196586,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-16",
+    "total": 196586,
+    "sources": {
+     "small": 46780,
+     "large": 148540,
+     "committees": 150,
+     "party": 0,
+     "self": 234,
+     "transfers": 0,
+     "other": 882
+    },
+    "large_in_state_share": 0.933
+   }
+  },
+  {
+   "id": 1978,
+   "name": "Amie Baca-Oehlert",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 134648,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 134648,
+    "sources": {
+     "small": 66984,
+     "large": 57264,
+     "committees": 10000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 400
+    },
+    "large_in_state_share": 0.689
+   }
+  },
+  {
+   "id": 1982,
+   "name": "Adam Derito",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 29694,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 29694,
+    "sources": {
+     "small": 2016,
+     "large": 8226,
+     "committees": 0,
+     "party": 0,
+     "self": 19452,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.54
+   }
+  },
+  {
+   "id": 1981,
+   "name": "Daniel Shane Hassler",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5624,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 5624,
+    "sources": {
+     "small": 2469,
+     "large": 1700,
+     "committees": 0,
+     "party": 0,
+     "self": 1455,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.265
+   }
+  },
+  {
+   "id": 1233,
+   "name": "Larry Johnson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1975,
+   "name": "John Francis Szemler",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

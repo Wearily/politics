@@ -1,0 +1,760 @@
+{
+ "id": "nh-01",
+ "state": "NH",
+ "name": "New Hampshire House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2982,
+   "name": "Stefany Shaheen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3717302,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 180763,
+    "share": 0.5695,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3717302,
+    "sources": {
+     "small": 587332,
+     "large": 2628095,
+     "committees": 418930,
+     "party": 0,
+     "self": 57000,
+     "transfers": 23000,
+     "other": 2945
+    },
+    "large_in_state_share": 0.426
+   }
+  },
+  {
+   "id": 2991,
+   "name": "Anthony DiLorenzo",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8101121,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 136115,
+    "share": 0.4288,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 8101121,
+    "sources": {
+     "small": 147277,
+     "large": 898095,
+     "committees": 164150,
+     "party": 5000,
+     "self": 6700000,
+     "transfers": 183409,
+     "other": 3189
+    },
+    "large_in_state_share": 0.744
+   }
+  },
+  {
+   "id": 4200,
+   "name": "Maura Sullivan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4107139,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 27859,
+    "share": 0.3475,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 4107139,
+    "sources": {
+     "small": 674898,
+     "large": 3232512,
+     "committees": 95850,
+     "party": 0,
+     "self": 7000,
+     "transfers": 66982,
+     "other": 29896
+    },
+    "large_in_state_share": 0.112
+   }
+  },
+  {
+   "id": 2983,
+   "name": "Carleigh Beriont",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 652034,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 18032,
+    "share": 0.2249,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 652034,
+    "sources": {
+     "small": 171149,
+     "large": 452206,
+     "committees": 2350,
+     "party": 0,
+     "self": 25750,
+     "transfers": 0,
+     "other": 579
+    },
+    "large_in_state_share": 0.353
+   }
+  },
+  {
+   "id": 2990,
+   "name": "Hollie Noveletsky",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 604475,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 14980,
+    "share": 0.2622,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 604475,
+    "sources": {
+     "small": 14139,
+     "large": 437613,
+     "committees": 22100,
+     "party": 0,
+     "self": 128481,
+     "transfers": 2142,
+     "other": 0
+    },
+    "large_in_state_share": 0.636
+   }
+  },
+  {
+   "id": 2988,
+   "name": "Brian Cole",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 487963,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8050,
+    "share": 0.1409,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-31",
+    "total": 487963,
+    "sources": {
+     "small": 11895,
+     "large": 38827,
+     "committees": 2000,
+     "party": 0,
+     "self": 433848,
+     "transfers": 0,
+     "other": 1392
+    },
+    "large_in_state_share": 0.913
+   }
+  },
+  {
+   "id": 2984,
+   "name": "Melissa Bailey",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 250318,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2313,
+    "share": 0.0405,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 250318,
+    "sources": {
+     "small": 7348,
+     "large": 78467,
+     "committees": 0,
+     "party": 0,
+     "self": 164374,
+     "transfers": 0,
+     "other": 129
+    },
+    "large_in_state_share": 0.508
+   }
+  },
+  {
+   "id": 2992,
+   "name": "Lindsey Anderson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 80829,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1935,
+    "share": 0.0339,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 80829,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 77301,
+     "transfers": 0,
+     "other": 3528
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2985,
+   "name": "Christian Urrutia",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1357905,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1220,
+    "share": 0.0152,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1357905,
+    "sources": {
+     "small": 746701,
+     "large": 443389,
+     "committees": 1891,
+     "party": 0,
+     "self": 164486,
+     "transfers": 0,
+     "other": 1437
+    },
+    "large_in_state_share": 0.14
+   }
+  },
+  {
+   "id": 2986,
+   "name": "Sarah Chadzynski",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 114031,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1170,
+    "share": 0.0146,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 114031,
+    "sources": {
+     "small": 25483,
+     "large": 85067,
+     "committees": 1600,
+     "party": 0,
+     "self": 838,
+     "transfers": 0,
+     "other": 1044
+    },
+    "large_in_state_share": 0.181
+   }
+  },
+  {
+   "id": 2987,
+   "name": "Heath Howard",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 54567,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 848,
+    "share": 0.0106,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 54567,
+    "sources": {
+     "small": 25616,
+     "large": 27451,
+     "committees": 1500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.651
+   }
+  },
+  {
+   "id": 430,
+   "name": "Chris Pappas",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Pappas%2C%20official%20portrait%2C%20116th%20Congress.jpg",
+   "website": "https://chrispappas.org/",
+   "raised": 26373742,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NH",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.509,
+      0.914
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.03,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.512,
+      0.993
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.431,
+      0.293
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.709
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.5,
+      0.326
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.333,
+      0.402
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.265,
+      0.955
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.187,
+      0.973
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.705
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.004,
+      0.609
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.809,
+      0.837
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.415,
+      0.709
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.614
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.412,
+      0.676
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.101,
+      0.515
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.273,
+      0.995
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.272,
+      0.959
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.378,
+      0.937
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.014,
+      0.648
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 46,
+   "money": null
+  },
+  {
+   "id": 2989,
+   "name": "Elizabeth Girard",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 177620,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-01-30",
+    "total": 177620,
+    "sources": {
+     "small": 8451,
+     "large": 47350,
+     "committees": 1000,
+     "party": 0,
+     "self": 120802,
+     "transfers": 0,
+     "other": 17
+    },
+    "large_in_state_share": 0.099
+   }
+  },
+  {
+   "id": 1376,
+   "name": "Chris Bright",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 24604,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 24604,
+    "sources": {
+     "small": 826,
+     "large": 1771,
+     "committees": 0,
+     "party": 0,
+     "self": 21460,
+     "transfers": 0,
+     "other": 547
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

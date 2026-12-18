@@ -1,0 +1,227 @@
+{
+ "id": "ks-02",
+ "state": "KS",
+ "name": "Kansas House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1309,
+   "name": "Derek Schmidt",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Schmidt%20Derek%20119th%20Congress.jpg",
+   "website": "https://ag.ks.gov/",
+   "raised": 1845648,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "KS",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.44,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.983
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.476,
+      0.963
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.49
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.991
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.914
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.763,
+      0.752
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 127189,
+    "share": 0.5106,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 58,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1845648,
+    "sources": {
+     "small": 74323,
+     "large": 1014985,
+     "committees": 687750,
+     "party": 0,
+     "self": 0,
+     "transfers": 53245,
+     "other": 15346
+    },
+    "large_in_state_share": 0.874
+   }
+  },
+  {
+   "id": 2575,
+   "name": "Don Coover",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1555125,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 112472,
+    "share": 0.4515,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1555125,
+    "sources": {
+     "small": 509328,
+     "large": 950645,
+     "committees": 81500,
+     "party": 0,
+     "self": 8750,
+     "transfers": 4814,
+     "other": 89
+    },
+    "large_in_state_share": 0.834
+   }
+  }
+ ]
+}

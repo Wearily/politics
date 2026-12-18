@@ -1,0 +1,641 @@
+{
+ "id": "tx-18",
+ "state": "TX",
+ "name": "Texas House district 18 2026",
+ "special": false,
+ "office": "house",
+ "district": "18",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3725,
+   "name": "Christian Menefee",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Menefee%2C%20official%20portrait%20%28119th%20Congress%29.jpg",
+   "website": "https://menefee.house.gov/",
+   "raised": 3805429,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2026,
+    "to": null
+   },
+   "votes_on_record": 329,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.36,
+      0.526
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.28,
+      0.942
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.35
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.574
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.228
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.442
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 193768,
+    "share": 0.8604,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 38,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3805429,
+    "sources": {
+     "small": 717158,
+     "large": 2760898,
+     "committees": 320368,
+     "party": 0,
+     "self": 100,
+     "transfers": 0,
+     "other": 6905
+    },
+    "large_in_state_share": 0.829
+   }
+  },
+  {
+   "id": 1462,
+   "name": "Al Green",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Green%2C%20official%20photo%20portrait%2C%20color.jpg",
+   "website": "http://algreen.house.gov",
+   "raised": 1730401,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2005,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.492,
+      0.917
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.269,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.485,
+      0.993
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.113,
+      0.54
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.076,
+      0.566
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.346,
+      0.428
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.264,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.096,
+      0.991
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.615
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.116,
+      0.489
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.237,
+      0.569
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.357,
+      0.801
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.418,
+      0.756
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.255,
+      0.6
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.143,
+      0.497
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.267,
+      0.957
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.06,
+      0.347
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.224,
+      0.863
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.183,
+      0.814
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "DEM",
+    "votes": 15101,
+    "share": 0.307,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM"
+   ],
+   "withdrew": false,
+   "age": 79,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1730401,
+    "sources": {
+     "small": 316584,
+     "large": 917997,
+     "committees": 84000,
+     "party": 0,
+     "self": 400000,
+     "transfers": 3137,
+     "other": 8683
+    },
+    "large_in_state_share": 0.779
+   }
+  },
+  {
+   "id": 1467,
+   "name": "Amanda Edwards",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1895212,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7339,
+    "share": 0.0772,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-28",
+    "total": 1895212,
+    "sources": {
+     "small": 99657,
+     "large": 1708896,
+     "committees": 64350,
+     "party": 0,
+     "self": 21885,
+     "transfers": 169,
+     "other": 255
+    },
+    "large_in_state_share": 0.828
+   }
+  },
+  {
+   "id": 3732,
+   "name": "Elizabeth Vences",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4301,
+    "share": 0.4489,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 3731,
+   "name": "Gretchen Brown",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17588,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1941,
+    "share": 0.0204,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 17588,
+    "sources": {
+     "small": 1328,
+     "large": 5500,
+     "committees": 0,
+     "party": 0,
+     "self": 10760,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.636
+   }
+  },
+  {
+   "id": 1468,
+   "name": "Isaiah Martin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1223942,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 1223942,
+    "sources": {
+     "small": 1019295,
+     "large": 202692,
+     "committees": 1500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 455
+    },
+    "large_in_state_share": 0.167
+   }
+  },
+  {
+   "id": 3728,
+   "name": "Stephen Huey",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 37857,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-09-30",
+    "total": 37857,
+    "sources": {
+     "small": 14582,
+     "large": 23275,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.867
+   }
+  },
+  {
+   "id": 1470,
+   "name": "Sylvester Turner",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner%20Sylvester%20119th%20Congress%20%28cropped1%29.jpg",
+   "website": "http://www.sylvesterturner.com/",
+   "raised": 29184,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2025,
+    "to": 2025
+   },
+   "votes_on_record": 56,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.25,
+      0.331
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.345
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.404
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.288
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 72,
+   "money": null
+  },
+  {
+   "id": 3727,
+   "name": "Allen D Berry",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8512,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 8512,
+    "sources": {
+     "small": 261,
+     "large": 5000,
+     "committees": 0,
+     "party": 0,
+     "self": 2704,
+     "transfers": 0,
+     "other": 547
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

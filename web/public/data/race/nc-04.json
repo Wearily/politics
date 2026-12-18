@@ -1,0 +1,283 @@
+{
+ "id": "nc-04",
+ "state": "NC",
+ "name": "North Carolina House district 4 2026",
+ "special": false,
+ "office": "house",
+ "district": "04",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1039,
+   "name": "Valerie Foushee",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Valerie%20Foushee%20118th%20Congress%203.jpg",
+   "website": null,
+   "raised": 1098670,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NC",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.409,
+      0.788
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.253,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.507
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.931
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.551
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.944
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.591
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.108,
+      0.789
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.297,
+      0.669
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 284548,
+    "share": 0.7914,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 70,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1098670,
+    "sources": {
+     "small": 100452,
+     "large": 371959,
+     "committees": 611635,
+     "party": 6000,
+     "self": 0,
+     "transfers": 0,
+     "other": 8624
+    },
+    "large_in_state_share": 0.793
+   }
+  },
+  {
+   "id": 1038,
+   "name": "Max Ganorkar",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 23416,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 68019,
+    "share": 0.1892,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 23416,
+    "sources": {
+     "small": 3317,
+     "large": 7377,
+     "committees": 3350,
+     "party": 0,
+     "self": 9269,
+     "transfers": 0,
+     "other": 103
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1037,
+   "name": "Nida Allam",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Night%20Out%202021%20%28cropped%29.jpg",
+   "website": "https://nidaallam.com/",
+   "raised": 1125636,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 60605,
+    "share": 0.4823,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": 33,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 1125636,
+    "sources": {
+     "small": 416425,
+     "large": 608403,
+     "committees": 34266,
+     "party": 3000,
+     "self": 0,
+     "transfers": 0,
+     "other": 63543
+    },
+    "large_in_state_share": 0.286
+   }
+  }
+ ]
+}

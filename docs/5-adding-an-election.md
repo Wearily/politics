@@ -9,7 +9,7 @@ ordinary code that gives the same answer every time it is run.
 
     python -m pipeline run                       # the 2026 Senate, from whatever is cached
     python -m pipeline run --refresh             # download every source again first
-    python -m pipeline run --election us-house-2026-mi
+    python -m pipeline run --election us-house-2026
     python -m pipeline status                    # when each stage last worked; what waits on a person
     python -m pipeline check                     # would this be published as it stands?
 
@@ -120,10 +120,29 @@ for its office. For the House those are:
 
 | Stage | Why | What it needs |
 |---|---|---|
-| wiki-results, polls | Wikipedia has one page per Senate race but one per state for House races | a reader for the per-state page |
-| calendar | the FEC calendar is requested for the Senate | pass the office through |
-| results | the election-night count is keyed by state | key it by seat |
-| publish, and the site | race addresses (`/race/mi`) and the map assume one seat per state | addresses by seat, and a page that lists a state's races |
+| polls | no reader for House polls yet | a reader for the per-state page's poll tables |
+| calendar | the FEC calendar is requested for the Senate | pass the office through; until then House pages show only the general date |
+
+House results are read from each state's one Wikipedia page, cut up by its
+"District N" headings (`wikipedia.district_sections`). Race addresses are by
+seat: `/race/mi` for a Senate seat, `/race/mi-07` for a district, `/race/wy-al`
+where the state is one district. `python -m pipeline publish` writes every
+office the site draws in one go, and `python -m pipeline results publish`
+writes the counts.
+
+### One person, one page
+
+A person's page lists every race they are in (`races` in their file). Two
+things keep one person from becoming two when they run for different offices:
+
+- Anyone who has served in Congress is matched through the list of every FEC
+  number they have held, House, Senate or presidential.
+- Anyone else is joined when two registrations for different seats share a
+  campaign committee and a last name (`roster.link_by_committee`). The later
+  record is folded into the earlier and its page number retired.
+
+A challenger who starts a brand-new committee for a new office is not caught
+by either; that case goes to a reviewer as a name match.
 
 The roster, identity, enrich, votes, bills, readings, positions, money and
 donors stages already work for any office the FEC registers candidates for.
@@ -161,7 +180,7 @@ that stays a deliberate, costed step.
   rebuild; evidence, positions and polls listed in whatever order the database
   returned them; which of two equally central provisions spoke for a bill; and
   a second pass needed to fetch photos for people linked late.
-- `python -m pipeline run --election us-house-2026-mi` on the same database:
+- `python -m pipeline run --election us-house-2026` on the same database:
   13 races, 131 filers, 13 matched to members of Congress.
 - `python -m pipeline run --refresh` on that database: every source was
   downloaded again and the checks passed. Two sources were busy: the FEC

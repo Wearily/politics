@@ -1,0 +1,305 @@
+{
+ "id": "ms-03",
+ "state": "MS",
+ "name": "Mississippi House district 3 2026",
+ "special": false,
+ "office": "house",
+ "district": "03",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4197,
+   "name": "Michael Guest",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Guest%20portrait%20116th%20congress2.jpg",
+   "website": "https://guest.house.gov/",
+   "raised": 1197921,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MS",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.43,
+      0.836
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.472,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.263,
+      0.987
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.45,
+      0.27
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.472,
+      0.823
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.551,
+      0.994
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.772
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.626,
+      0.889
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.038,
+      0.606
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.882,
+      0.868
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.424,
+      0.763
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.994
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.385,
+      0.915
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.336,
+      0.325
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.702,
+      0.95
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.228,
+      0.735
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 147295,
+    "share": 0.5728,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 56,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1197921,
+    "sources": {
+     "small": 7282,
+     "large": 677683,
+     "committees": 511750,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 1206
+    },
+    "large_in_state_share": 0.644
+   }
+  },
+  {
+   "id": 2866,
+   "name": "Michael Chiaradio",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 242608,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 106650,
+    "share": 0.4147,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 242608,
+    "sources": {
+     "small": 104676,
+     "large": 111520,
+     "committees": 5000,
+     "party": 3636,
+     "self": 17776,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.187
+   }
+  }
+ ]
+}

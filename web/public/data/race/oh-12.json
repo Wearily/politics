@@ -1,0 +1,305 @@
+{
+ "id": "oh-12",
+ "state": "OH",
+ "name": "Ohio House district 12 2026",
+ "special": false,
+ "office": "house",
+ "district": "12",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4218,
+   "name": "Troy Balderson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Troy%20Balderson%2C%20official%20portrait%2C%20116th%20Congress.jpg",
+   "website": "https://balderson.house.gov/",
+   "raised": 2354143,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OH",
+    "from": 2018,
+    "to": null
+   },
+   "votes_on_record": 4037,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.44,
+      0.877
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.475,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.141,
+      0.989
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.45,
+      0.27
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.464,
+      0.743
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.497,
+      1.0
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.538,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.807
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.626,
+      0.889
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.219,
+      0.683
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.417,
+      0.629
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.285,
+      0.423
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.95
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.677,
+      0.874
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.221,
+      0.637
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 194548,
+    "share": 0.5926,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 64,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2354143,
+    "sources": {
+     "small": 24391,
+     "large": 885063,
+     "committees": 1349275,
+     "party": 0,
+     "self": 0,
+     "transfers": 81262,
+     "other": 14152
+    },
+    "large_in_state_share": 0.711
+   }
+  },
+  {
+   "id": 1423,
+   "name": "Jerrad Christian",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 150654,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 133768,
+    "share": 0.4074,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 150654,
+    "sources": {
+     "small": 88904,
+     "large": 56004,
+     "committees": 250,
+     "party": 5496,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.897
+   }
+  }
+ ]
+}

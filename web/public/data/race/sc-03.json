@@ -1,0 +1,232 @@
+{
+ "id": "sc-03",
+ "state": "SC",
+ "name": "South Carolina House district 3 2026",
+ "special": false,
+ "office": "house",
+ "district": "03",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1449,
+   "name": "Sheri Biggs",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Sheri%20Biggs%20official%20photo%2C%20119th%20Congress%20%283x4%20full%20crop%29.jpg",
+   "website": "https://sheribiggs.house.gov/",
+   "raised": 769451,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "SC",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.411,
+      0.661
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.446,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.976
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.796
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.878
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.699,
+      0.843
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 173960,
+    "share": 0.6368,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 56,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 769451,
+    "sources": {
+     "small": 9187,
+     "large": 114303,
+     "committees": 394226,
+     "party": 0,
+     "self": 0,
+     "transfers": 237826,
+     "other": 13909
+    },
+    "large_in_state_share": 0.552
+   }
+  },
+  {
+   "id": 3531,
+   "name": "Eunice Lehmacher",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 104054,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 93955,
+    "share": 0.3439,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-27",
+    "total": 104054,
+    "sources": {
+     "small": 39271,
+     "large": 57336,
+     "committees": 1333,
+     "party": 5900,
+     "self": 100,
+     "transfers": 0,
+     "other": 114
+    },
+    "large_in_state_share": 0.859
+   }
+  }
+ ]
+}

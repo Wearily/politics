@@ -1,0 +1,814 @@
+{
+ "id": "fl-06",
+ "state": "FL",
+ "name": "Florida House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2058,
+   "name": "Randy Fine",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Randy%20Fine%2C%20official%20portrait%2C%202026%20%28full%20body%20crop%29.jpg",
+   "website": "https://www.voterandyfine.com/",
+   "raised": 4862931,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 651,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.403,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.926
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.56,
+      0.924
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.283
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.886
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.79
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.899,
+      0.602
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 195391,
+    "share": 0.5893,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 52,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4862931,
+    "sources": {
+     "small": 609903,
+     "large": 2201734,
+     "committees": 549110,
+     "party": 0,
+     "self": 950000,
+     "transfers": 543894,
+     "other": 8290
+    },
+    "large_in_state_share": 0.63
+   }
+  },
+  {
+   "id": 2063,
+   "name": "Eric Yonce",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 734227,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 132393,
+    "share": 0.3993,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 734227,
+    "sources": {
+     "small": 538969,
+     "large": 192519,
+     "committees": 250,
+     "party": 25,
+     "self": 2065,
+     "transfers": 0,
+     "other": 400
+    },
+    "large_in_state_share": 0.399
+   }
+  },
+  {
+   "id": 2070,
+   "name": "Dan Bilzerian",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1241450,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 16776,
+    "share": 0.1892,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1241450,
+    "sources": {
+     "small": 15508,
+     "large": 20476,
+     "committees": 0,
+     "party": 0,
+     "self": 1000000,
+     "transfers": 205465,
+     "other": 0
+    },
+    "large_in_state_share": 0.251
+   }
+  },
+  {
+   "id": 2061,
+   "name": "Aaron Baker",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 109151,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 12074,
+    "share": 0.1362,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 109151,
+    "sources": {
+     "small": 15103,
+     "large": 46443,
+     "committees": 33969,
+     "party": 1500,
+     "self": 11802,
+     "transfers": 0,
+     "other": 333
+    },
+    "large_in_state_share": 0.776
+   }
+  },
+  {
+   "id": 2062,
+   "name": "Ronnie Murchinson-Rivera",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 191377,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 11260,
+    "share": 0.2687,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 191377,
+    "sources": {
+     "small": 167875,
+     "large": 21402,
+     "committees": 100,
+     "party": 0,
+     "self": 2000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.423
+   }
+  },
+  {
+   "id": 2069,
+   "name": "Steve Morgan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10555,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9763,
+    "share": 0.233,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 10555,
+    "sources": {
+     "small": 2145,
+     "large": 3400,
+     "committees": 0,
+     "party": 0,
+     "self": 5010,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 2064,
+   "name": "Charles Gambaro",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 357898,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8716,
+    "share": 0.0983,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 357898,
+    "sources": {
+     "small": 2620,
+     "large": 93150,
+     "committees": 0,
+     "party": 0,
+     "self": 262128,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.758
+   }
+  },
+  {
+   "id": 2067,
+   "name": "Robert Cooper",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 81088,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7414,
+    "share": 0.1769,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 81088,
+    "sources": {
+     "small": 41180,
+     "large": 15908,
+     "committees": 0,
+     "party": 0,
+     "self": 19000,
+     "transfers": 0,
+     "other": 5000
+    },
+    "large_in_state_share": 0.646
+   }
+  },
+  {
+   "id": 951,
+   "name": "Manuel Asensio",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 50003,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 50003,
+    "sources": {
+     "small": 3,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 50000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2066,
+   "name": "Will Furry",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 43703,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-12",
+    "total": 43703,
+    "sources": {
+     "small": 5838,
+     "large": 21674,
+     "committees": 0,
+     "party": 0,
+     "self": 16191,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.807
+   }
+  },
+  {
+   "id": 2059,
+   "name": "Purva Bangdiwala",
+   "party": "NPA",
+   "party_name": "No party",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13265,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 13265,
+    "sources": {
+     "small": 625,
+     "large": 12640,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.959
+   }
+  },
+  {
+   "id": 2071,
+   "name": "Michael Gist",
+   "party": "NPA",
+   "party_name": "No party",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7949,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-17",
+    "total": 7949,
+    "sources": {
+     "small": 161,
+     "large": 586,
+     "committees": 0,
+     "party": 0,
+     "self": 7202,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 4156,
+   "name": "Mike Waltz",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official%20Portrait%20of%20UN%20Ambassador%20Mike%20Waltz%20%28cropped%201%29.jpg",
+   "website": null,
+   "raised": 3186,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2019,
+    "to": 2025
+   },
+   "votes_on_record": 3199,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.458,
+      0.515
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.485,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.002,
+      0.959
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.14,
+      0.251
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.37
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.441,
+      0.562
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.225
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.484,
+      0.82
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.561,
+      0.825
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.381,
+      0.319
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.624,
+      0.79
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.438,
+      0.585
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      -0.028,
+      0.545
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.801,
+      0.699
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.118,
+      0.463
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.283,
+      0.252
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.285,
+      0.423
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.483,
+      0.849
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.177,
+      0.584
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.468
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.5,
+      0.652
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.089,
+      0.585
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 52,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3186,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 3109,
+     "other": 77
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2189,
+   "name": "Amr Metwally",
+   "party": "OTH",
+   "party_name": "Other party",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

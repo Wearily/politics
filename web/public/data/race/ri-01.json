@@ -1,0 +1,284 @@
+{
+ "id": "ri-01",
+ "state": "RI",
+ "name": "Rhode Island House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1448,
+   "name": "Gabe Amo",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabe%20Amo%20118th%20Cong.jpg",
+   "website": "https://amo.house.gov/",
+   "raised": 2155121,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "RI",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1335,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.413,
+      0.874
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.207,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.549
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.54
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.925
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.149,
+      0.952
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.276
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.342,
+      0.432
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.862,
+      0.718
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.322
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.931
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.072,
+      0.812
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.29,
+      0.607
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.288,
+      0.68
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 112112,
+    "share": 0.6859,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 39,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2155121,
+    "sources": {
+     "small": 44189,
+     "large": 1193056,
+     "committees": 894422,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 23454
+    },
+    "large_in_state_share": 0.451
+   }
+  },
+  {
+   "id": 3501,
+   "name": "Kellie Keenan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15753,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 44902,
+    "share": 0.2747,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 15753,
+    "sources": {
+     "small": 2874,
+     "large": 2729,
+     "committees": 1800,
+     "party": 250,
+     "self": 8100,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.8
+   }
+  },
+  {
+   "id": 3502,
+   "name": "Pedro DeSouza",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13183,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 6212,
+    "share": 0.038,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 13183,
+    "sources": {
+     "small": 3358,
+     "large": 354,
+     "committees": 0,
+     "party": 0,
+     "self": 9470,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.706
+   }
+  }
+ ]
+}

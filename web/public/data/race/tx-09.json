@@ -1,0 +1,582 @@
+{
+ "id": "tx-09",
+ "state": "TX",
+ "name": "Texas House district 9 2026",
+ "special": false,
+ "office": "house",
+ "district": "09",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3683,
+   "name": "Leticia Gutierrez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 303944,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 98283,
+    "share": 0.5755,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 303944,
+    "sources": {
+     "small": 59730,
+     "large": 229641,
+     "committees": 13500,
+     "party": 0,
+     "self": 500,
+     "transfers": 0,
+     "other": 573
+    },
+    "large_in_state_share": 0.865
+   }
+  },
+  {
+   "id": 3675,
+   "name": "Alex Mealer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3050544,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 72489,
+    "share": 0.4245,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3050544,
+    "sources": {
+     "small": 62082,
+     "large": 1986528,
+     "committees": 579800,
+     "party": 0,
+     "self": 4850,
+     "transfers": 417283,
+     "other": 0
+    },
+    "large_in_state_share": 0.91
+   }
+  },
+  {
+   "id": 3674,
+   "name": "Briscoe Cain",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 621334,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 7257,
+    "share": 0.3171,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 621334,
+    "sources": {
+     "small": 16519,
+     "large": 373856,
+     "committees": 52337,
+     "party": 0,
+     "self": 105000,
+     "transfers": 66616,
+     "other": 7006
+    },
+    "large_in_state_share": 0.967
+   }
+  },
+  {
+   "id": 863,
+   "name": "Steve Stockman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve%20stockman%20cong-bio-image.jpg",
+   "website": null,
+   "raised": 251777,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 1995,
+    "to": 2015
+   },
+   "votes_on_record": 1202,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.516,
+      0.886
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.599,
+      0.657
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.306
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.606,
+      0.749
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.165,
+      0.244
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 5196,
+    "share": 0.164,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": 70,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 251777,
+    "sources": {
+     "small": 60,
+     "large": 12000,
+     "committees": 0,
+     "party": 0,
+     "self": 204541,
+     "transfers": 0,
+     "other": 35176
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 562,
+   "name": "Terry Virts",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 666754,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 5095,
+    "share": 0.1461,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 666754,
+    "sources": {
+     "small": 249913,
+     "large": 332892,
+     "committees": 5000,
+     "party": 0,
+     "self": 53125,
+     "transfers": 0,
+     "other": 25824
+    },
+    "large_in_state_share": 0.345
+   }
+  },
+  {
+   "id": 3677,
+   "name": "Dan Mims",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 425385,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2608,
+    "share": 0.0823,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 425385,
+    "sources": {
+     "small": 6575,
+     "large": 38350,
+     "committees": 0,
+     "party": 0,
+     "self": 380460,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.935
+   }
+  },
+  {
+   "id": 3682,
+   "name": "Todd Ivey",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 192630,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 2462,
+    "share": 0.0706,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 192630,
+    "sources": {
+     "small": 6603,
+     "large": 165300,
+     "committees": 16000,
+     "party": 0,
+     "self": 4726,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.944
+   }
+  },
+  {
+   "id": 3680,
+   "name": "Crystal DeLeon-Sarmiento",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 79458,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 788,
+    "share": 0.0249,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 79458,
+    "sources": {
+     "small": 999,
+     "large": 65458,
+     "committees": 1000,
+     "party": 0,
+     "self": 12000,
+     "transfers": 0,
+     "other": 2
+    },
+    "large_in_state_share": 0.975
+   }
+  },
+  {
+   "id": 3676,
+   "name": "Dwayne Stovall",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 27696,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 724,
+    "share": 0.0228,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-14",
+    "total": 27696,
+    "sources": {
+     "small": 2490,
+     "large": 10706,
+     "committees": 0,
+     "party": 0,
+     "self": 13500,
+     "transfers": 0,
+     "other": 1000
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 4244,
+   "name": "Jaimy Blanco",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 121906,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 498,
+    "share": 0.0157,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 121906,
+    "sources": {
+     "small": 3642,
+     "large": 106352,
+     "committees": 12840,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.199
+   }
+  },
+  {
+   "id": 3679,
+   "name": "Terry Thain",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5250,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 291,
+    "share": 0.0092,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 5250,
+    "sources": {
+     "small": 50,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 5200,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1461,
+   "name": "James Buford",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 72951,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-01",
+    "total": 72951,
+    "sources": {
+     "small": 1151,
+     "large": 15500,
+     "committees": 0,
+     "party": 0,
+     "self": 56300,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3678,
+   "name": "Roy Morales",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6108,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 6108,
+    "sources": {
+     "small": 100,
+     "large": 1000,
+     "committees": 0,
+     "party": 0,
+     "self": 5008,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3673,
+   "name": "Alexandria Butler",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

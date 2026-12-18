@@ -1,0 +1,507 @@
+{
+ "id": "la-06",
+ "state": "LA",
+ "name": "Louisiana House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 290,
+   "name": "Blake Miguez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8284362,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general_runoff",
+    "party": null,
+    "votes": 80132,
+    "share": 0.5634,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:",
+    "general_runoff:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-22",
+    "total": 8284362,
+    "sources": {
+     "small": 647334,
+     "large": 3396776,
+     "committees": 299058,
+     "party": 0,
+     "self": 3514561,
+     "transfers": 380407,
+     "other": 46225
+    },
+    "large_in_state_share": 0.827
+   }
+  },
+  {
+   "id": 2664,
+   "name": "Chauna Banks",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 327592,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general_runoff",
+    "party": null,
+    "votes": 62091,
+    "share": 0.4366,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:",
+    "general_runoff:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-22",
+    "total": 327592,
+    "sources": {
+     "small": 246070,
+     "large": 78419,
+     "committees": 0,
+     "party": 0,
+     "self": 3103,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2651,
+   "name": "Rick Edmonds",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 787960,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 49420,
+    "share": 0.1882,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 787960,
+    "sources": {
+     "small": -165,
+     "large": 591767,
+     "committees": 41200,
+     "party": 0,
+     "self": 155000,
+     "transfers": 0,
+     "other": 158
+    },
+    "large_in_state_share": 0.938
+   }
+  },
+  {
+   "id": 2658,
+   "name": "Lindsay Garcia",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 105427,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 33632,
+    "share": 0.1281,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 105427,
+    "sources": {
+     "small": 72734,
+     "large": 22379,
+     "committees": 5000,
+     "party": 0,
+     "self": 2965,
+     "transfers": 0,
+     "other": 2350
+    },
+    "large_in_state_share": 0.522
+   }
+  },
+  {
+   "id": 2665,
+   "name": "Stephen Wagley",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1142445,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 28239,
+    "share": 0.1075,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1142445,
+    "sources": {
+     "small": 1515,
+     "large": 28430,
+     "committees": 0,
+     "party": 0,
+     "self": 1112500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.078
+   }
+  },
+  {
+   "id": 2666,
+   "name": "Pat Forbes",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 192087,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 23869,
+    "share": 0.0909,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 192087,
+    "sources": {
+     "small": 52264,
+     "large": 126444,
+     "committees": 3500,
+     "party": 0,
+     "self": 9856,
+     "transfers": 0,
+     "other": 22
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2645,
+   "name": "Larry Davis",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 36542,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 11388,
+    "share": 0.0434,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-03",
+    "total": 36542,
+    "sources": {
+     "small": 5305,
+     "large": 24640,
+     "committees": 2000,
+     "party": 0,
+     "self": 4147,
+     "transfers": 0,
+     "other": 450
+    },
+    "large_in_state_share": 0.965
+   }
+  },
+  {
+   "id": 2663,
+   "name": "Monique Appeaning",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 109183,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 8139,
+    "share": 0.031,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 109183,
+    "sources": {
+     "small": 450,
+     "large": 49760,
+     "committees": 50,
+     "party": 0,
+     "self": 50667,
+     "transfers": 0,
+     "other": 8256
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 2654,
+   "name": "Michael Mebruer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 70714,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 3167,
+    "share": 0.0121,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-05",
+    "total": 70714,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 70714,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1318,
+   "name": "Cleo Fields",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fields%20Cleo%20119th%20Congress%20%284x5%20cropped%29.jpg",
+   "website": "https://fields.house.gov",
+   "raised": 858008,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "LA",
+    "from": 1993,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.235,
+      0.829
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.157,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.54
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.859
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.6
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.809
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.126,
+      0.761
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.071,
+      0.559
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 64,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 858008,
+    "sources": {
+     "small": 295934,
+     "large": 368362,
+     "committees": 181000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 12712
+    },
+    "large_in_state_share": 0.837
+   }
+  }
+ ]
+}

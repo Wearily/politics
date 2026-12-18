@@ -1,0 +1,411 @@
+{
+ "id": "mi-04",
+ "state": "MI",
+ "name": "Michigan House district 4 2026",
+ "special": false,
+ "office": "house",
+ "district": "04",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 684,
+   "name": "Sean McCann",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5331581,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 184338,
+    "share": 0.5012,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5331581,
+    "sources": {
+     "small": 925141,
+     "large": 3561134,
+     "committees": 681101,
+     "party": 9779,
+     "self": 5,
+     "transfers": 124309,
+     "other": 30111
+    },
+    "large_in_state_share": 0.465
+   }
+  },
+  {
+   "id": 625,
+   "name": "Bill Huizenga",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Bill%20Huizenga%20-%20118th%20Congress%20%28portrait%20crop%29.jpg",
+   "website": "https://huizenga.house.gov/",
+   "raised": 5862749,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MI",
+    "from": 2011,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.436,
+      0.859
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.463,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.276,
+      0.99
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.652,
+      0.671
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.093,
+      0.639
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.658
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.389,
+      0.414
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.496,
+      0.998
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.558,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.628,
+      0.74
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.041,
+      0.676
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.207,
+      0.758
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.367,
+      0.298
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.442,
+      0.849
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.629,
+      0.897
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.368,
+      0.59
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.496
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.455,
+      0.384
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.663,
+      0.896
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.275,
+      0.294
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.028,
+      0.829
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 177785,
+    "share": 0.4834,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 57,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5862749,
+    "sources": {
+     "small": 262489,
+     "large": 2126364,
+     "committees": 2263950,
+     "party": 5900,
+     "self": 0,
+     "transfers": 1203762,
+     "other": 285
+    },
+    "large_in_state_share": 0.629
+   }
+  },
+  {
+   "id": 683,
+   "name": "Diop Harris",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 163737,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 34283,
+    "share": 0.3433,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 163737,
+    "sources": {
+     "small": 44841,
+     "large": 114029,
+     "committees": 0,
+     "party": 205,
+     "self": 4063,
+     "transfers": 0,
+     "other": 600
+    },
+    "large_in_state_share": 0.739
+   }
+  },
+  {
+   "id": 650,
+   "name": "Jessica Swartz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 341607,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-11",
+    "total": 341607,
+    "sources": {
+     "small": 124934,
+     "large": 211695,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 4978
+    },
+    "large_in_state_share": 0.708
+   }
+  }
+ ]
+}

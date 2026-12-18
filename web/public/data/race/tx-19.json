@@ -1,0 +1,563 @@
+{
+ "id": "tx-19",
+ "state": "TX",
+ "name": "Texas House district 19 2026",
+ "special": false,
+ "office": "house",
+ "district": "19",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3736,
+   "name": "Tom Sell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2613280,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 154464,
+    "share": 0.6944,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2613280,
+    "sources": {
+     "small": 9368,
+     "large": 1699872,
+     "committees": 763839,
+     "party": 0,
+     "self": 0,
+     "transfers": 137701,
+     "other": 2500
+    },
+    "large_in_state_share": 0.816
+   }
+  },
+  {
+   "id": 3735,
+   "name": "Kyle Rable",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 52541,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 67977,
+    "share": 0.3056,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 52541,
+    "sources": {
+     "small": 23108,
+     "large": 28233,
+     "committees": 1000,
+     "party": 0,
+     "self": 200,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.972
+   }
+  },
+  {
+   "id": 3738,
+   "name": "Abraham Enriquez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 703968,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 17939,
+    "share": 0.3575,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-24",
+    "total": 703968,
+    "sources": {
+     "small": 39426,
+     "large": 559154,
+     "committees": 3500,
+     "party": 0,
+     "self": 100000,
+     "transfers": 0,
+     "other": 1888
+    },
+    "large_in_state_share": 0.929
+   }
+  },
+  {
+   "id": 3742,
+   "name": "Matt Smith",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 376368,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 14399,
+    "share": 0.1851,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 376368,
+    "sources": {
+     "small": 3515,
+     "large": 46853,
+     "committees": 6000,
+     "party": 0,
+     "self": 320000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.968
+   }
+  },
+  {
+   "id": 3741,
+   "name": "Jason Corley",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 41661,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8123,
+    "share": 0.1044,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-25",
+    "total": 41661,
+    "sources": {
+     "small": 2090,
+     "large": 34600,
+     "committees": 100,
+     "party": 0,
+     "self": 4871,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.978
+   }
+  },
+  {
+   "id": 1472,
+   "name": "Ryan Zink",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 53825,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1998,
+    "share": 0.0257,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 53825,
+    "sources": {
+     "small": 28024,
+     "large": 25802,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.274
+   }
+  },
+  {
+   "id": 3740,
+   "name": "James Barbee",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 16000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1826,
+    "share": 0.0235,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-11",
+    "total": 16000,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 16000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3734,
+   "name": "Jodey Arrington",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jodey%20Arrington%20115th%20congress%20photo.jpg",
+   "website": "https://arrington.house.gov",
+   "raised": 1711179,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 5128,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.442,
+      0.886
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.459,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.309,
+      0.992
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.747,
+      0.496
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.764
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.419,
+      0.518
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.523,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.817
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.617,
+      0.772
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.289,
+      0.598
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.139,
+      0.618
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.45,
+      0.79
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.5,
+      0.253
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.391,
+      0.662
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.994
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.361,
+      0.869
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.645,
+      0.92
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.034,
+      0.766
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 54,
+   "money": null
+  },
+  {
+   "id": 3739,
+   "name": "Donald R May",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 254579,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 254579,
+    "sources": {
+     "small": 304,
+     "large": 4275,
+     "committees": 0,
+     "party": 0,
+     "self": 250000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

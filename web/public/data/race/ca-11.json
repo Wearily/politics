@@ -1,0 +1,488 @@
+{
+ "id": "ca-11",
+ "state": "CA",
+ "name": "California House district 11 2026",
+ "special": false,
+ "office": "house",
+ "district": "11",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4134,
+   "name": "Scott Wiener",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6161149,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 161057,
+    "share": 0.533,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6161149,
+    "sources": {
+     "small": 235175,
+     "large": 5665457,
+     "committees": 168380,
+     "party": 0,
+     "self": 10,
+     "transfers": 0,
+     "other": 92127
+    },
+    "large_in_state_share": 0.848
+   }
+  },
+  {
+   "id": 1702,
+   "name": "Connie Chan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2564694,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 141136,
+    "share": 0.467,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2564694,
+    "sources": {
+     "small": 235951,
+     "large": 2053095,
+     "committees": 272022,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 3626
+    },
+    "large_in_state_share": 0.857
+   }
+  },
+  {
+   "id": 1698,
+   "name": "Saikat Chakrabarti",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13010426,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 42060,
+    "share": 0.1787,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1706,
+   "name": "Marie Hurabiell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 863783,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 9410,
+    "share": 0.04,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 863783,
+    "sources": {
+     "small": 33792,
+     "large": 440204,
+     "committees": -600,
+     "party": 0,
+     "self": 388000,
+     "transfers": 0,
+     "other": 2387
+    },
+    "large_in_state_share": 0.911
+   }
+  },
+  {
+   "id": 1704,
+   "name": "Omed Hamid",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 44997,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 401,
+    "share": 0.0017,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 44997,
+    "sources": {
+     "small": 7447,
+     "large": 2582,
+     "committees": 0,
+     "party": 0,
+     "self": 34968,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.806
+   }
+  },
+  {
+   "id": 4131,
+   "name": "Nancy Pelosi",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official%20photo%20of%20Speaker%20Nancy%20Pelosi%20in%202019.jpg",
+   "website": "https://pelosi.house.gov",
+   "raised": 2467979,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 1987,
+    "to": null
+   },
+   "votes_on_record": 5923,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.454,
+      0.902
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.23,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.444,
+      0.956
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.052,
+      0.489
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.064,
+      0.627
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.375,
+      0.301
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.278,
+      0.321
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.957
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.279,
+      0.981
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.615
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.087,
+      0.274
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.237,
+      0.569
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.762,
+      0.711
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.273,
+      0.577
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.309,
+      0.454
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.418,
+      0.347
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.255,
+      0.6
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.182,
+      0.417
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.91
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.06,
+      0.347
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.343,
+      0.76
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.091,
+      0.75
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.647,
+      0.394
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.423,
+      0.475
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.538,
+      0.247
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.46,
+      0.4
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.292,
+      0.591
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.053,
+      0.726
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 86,
+   "money": null
+  },
+  {
+   "id": 1701,
+   "name": "Darren Wayne Helton",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5247,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 5247,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 5247,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1703,
+   "name": "Daniel Wheeler",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,579 @@
+{
+ "id": "nc-11",
+ "state": "NC",
+ "name": "North Carolina House district 11 2026",
+ "special": false,
+ "office": "house",
+ "district": "11",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2932,
+   "name": "Jamie Ager",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6394865,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 196252,
+    "share": 0.5713,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6394865,
+    "sources": {
+     "small": 1270172,
+     "large": 4182244,
+     "committees": 465320,
+     "party": 8232,
+     "self": 0,
+     "transfers": 459851,
+     "other": 9047
+    },
+    "large_in_state_share": 0.475
+   }
+  },
+  {
+   "id": 2940,
+   "name": "Jennifer Balkcom",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 524753,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 141886,
+    "share": 0.4131,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 524753,
+    "sources": {
+     "small": 14864,
+     "large": 167689,
+     "committees": 294009,
+     "party": 6000,
+     "self": 0,
+     "transfers": 42190,
+     "other": 0
+    },
+    "large_in_state_share": 0.643
+   }
+  },
+  {
+   "id": 1043,
+   "name": "Chuck Edwards",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Chuck%20Edwards%20119th%20Congress.jpg",
+   "website": null,
+   "raised": 1025828,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NC",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.457,
+      0.894
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.482,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.849
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.725
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.994
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.554,
+      0.995
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.837
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.851
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.098,
+      0.608
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.572
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.996
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.807
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.93
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.043,
+      0.682
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 47795,
+    "share": 0.701,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": 66,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 1025828,
+    "sources": {
+     "small": 23726,
+     "large": 570169,
+     "committees": 380750,
+     "party": 2000,
+     "self": 0,
+     "transfers": 45613,
+     "other": 3570
+    },
+    "large_in_state_share": 0.566
+   }
+  },
+  {
+   "id": 2934,
+   "name": "Adam Smith",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 67449,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 20389,
+    "share": 0.299,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 67449,
+    "sources": {
+     "small": 7881,
+     "large": 49555,
+     "committees": 10000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 13
+    },
+    "large_in_state_share": 0.454
+   }
+  },
+  {
+   "id": 2933,
+   "name": "Richard Hudspeth",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 217241,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 12063,
+    "share": 0.1585,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-05",
+    "total": 217241,
+    "sources": {
+     "small": 34320,
+     "large": 120610,
+     "committees": 5000,
+     "party": 6000,
+     "self": 51246,
+     "transfers": 0,
+     "other": 65
+    },
+    "large_in_state_share": 0.859
+   }
+  },
+  {
+   "id": 2929,
+   "name": "Zelda Briarwood",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 39219,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9893,
+    "share": 0.13,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 39219,
+    "sources": {
+     "small": 4657,
+     "large": 17292,
+     "committees": 250,
+     "party": 0,
+     "self": 17020,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.899
+   }
+  },
+  {
+   "id": 2935,
+   "name": "Paul Maddox",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 94638,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3857,
+    "share": 0.0507,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 2930,
+   "name": "Morris D COL. Davis",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 111369,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-09-30",
+    "total": 111369,
+    "sources": {
+     "small": 69878,
+     "large": 36241,
+     "committees": 5000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 250
+    },
+    "large_in_state_share": 0.62
+   }
+  },
+  {
+   "id": 2928,
+   "name": "Christopher John Harjes",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 73748,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-01-21",
+    "total": 73748,
+    "sources": {
+     "small": 1825,
+     "large": 20040,
+     "committees": 0,
+     "party": 0,
+     "self": 51882,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.345
+   }
+  },
+  {
+   "id": 2931,
+   "name": "Jacob Lawrence",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 42727,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-01-31",
+    "total": 42727,
+    "sources": {
+     "small": 9627,
+     "large": 8950,
+     "committees": 0,
+     "party": 0,
+     "self": 24150,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.777
+   }
+  },
+  {
+   "id": 2938,
+   "name": "John William Rogers III",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

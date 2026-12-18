@@ -1,0 +1,519 @@
+{
+ "id": "wy-al",
+ "state": "WY",
+ "name": "Wyoming House 2026",
+ "special": false,
+ "office": "house",
+ "district": "00",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4116,
+   "name": "Chuck Gray",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://chuckforwyoming.com/",
+   "raised": 2460784,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 99906,
+    "share": 0.5422,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2460784,
+    "sources": {
+     "small": 12650,
+     "large": 287963,
+     "committees": 136000,
+     "party": 2500,
+     "self": 2010600,
+     "transfers": 10165,
+     "other": 906
+    },
+    "large_in_state_share": 0.724
+   }
+  },
+  {
+   "id": 4125,
+   "name": "Lisa Kinney",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://lisakinneyforcongress.com/",
+   "raised": 119874,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 61689,
+    "share": 0.3348,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-15",
+    "total": 119874,
+    "sources": {
+     "small": 43317,
+     "large": 73364,
+     "committees": 0,
+     "party": 2472,
+     "self": 720,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.8
+   }
+  },
+  {
+   "id": 4124,
+   "name": "Steve Friess",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3582733,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 25059,
+    "share": 0.204,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 3582733,
+    "sources": {
+     "small": 1698,
+     "large": 125373,
+     "committees": 36000,
+     "party": 0,
+     "self": 3200000,
+     "transfers": 218140,
+     "other": 1523
+    },
+    "large_in_state_share": 0.4
+   }
+  },
+  {
+   "id": 4122,
+   "name": "Kevin Christensen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 43300,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 21633,
+    "share": 0.1761,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-13",
+    "total": 43300,
+    "sources": {
+     "small": 5146,
+     "large": 18398,
+     "committees": 0,
+     "party": 0,
+     "self": 19756,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.959
+   }
+  },
+  {
+   "id": 4117,
+   "name": "Jillian Balow",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 184153,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 12591,
+    "share": 0.1025,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-01",
+    "total": 184153,
+    "sources": {
+     "small": 3493,
+     "large": 55659,
+     "committees": 0,
+     "party": 0,
+     "self": 125000,
+     "transfers": 0,
+     "other": 2
+    },
+    "large_in_state_share": 0.85
+   }
+  },
+  {
+   "id": 4118,
+   "name": "David Giralt",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 286501,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 10131,
+    "share": 0.0825,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 286501,
+    "sources": {
+     "small": 5482,
+     "large": 106019,
+     "committees": 50000,
+     "party": 0,
+     "self": 125000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.144
+   }
+  },
+  {
+   "id": 4119,
+   "name": "Bo Biteman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 122427,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6257,
+    "share": 0.0509,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 122427,
+    "sources": {
+     "small": 32752,
+     "large": 84138,
+     "committees": 5500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 37
+    },
+    "large_in_state_share": 0.741
+   }
+  },
+  {
+   "id": 605,
+   "name": "Harriet Hageman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official-harriet-hageman-wy00.jpg",
+   "website": "https://www.hagemanforwyoming.com/",
+   "raised": 3083741,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "WY",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.452,
+      0.863
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.448,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.385,
+      0.844
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.785
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.543,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.787
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.673,
+      0.8
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.358,
+      0.463
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.996
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.702,
+      0.95
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.258,
+      0.655
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 64,
+   "money": null
+  },
+  {
+   "id": 4123,
+   "name": "Frank Chapman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1191245,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-16",
+    "total": 1191245,
+    "sources": {
+     "small": 2271,
+     "large": 29105,
+     "committees": 0,
+     "party": 0,
+     "self": 1060768,
+     "transfers": 0,
+     "other": 99101
+    },
+    "large_in_state_share": 0.011
+   }
+  }
+ ]
+}

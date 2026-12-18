@@ -1,0 +1,500 @@
+{
+ "id": "mt-01",
+ "state": "MT",
+ "name": "Montana House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2876,
+   "name": "Sam Forstag",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5220936,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 135132,
+    "share": 0.5048,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5220936,
+    "sources": {
+     "small": 1480059,
+     "large": 2751128,
+     "committees": 519800,
+     "party": 6360,
+     "self": 1347,
+     "transfers": 449773,
+     "other": 12468
+    },
+    "large_in_state_share": 0.314
+   }
+  },
+  {
+   "id": 2878,
+   "name": "Aaron Flint",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3379014,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 124854,
+    "share": 0.4664,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3379014,
+    "sources": {
+     "small": 489446,
+     "large": 1760071,
+     "committees": 699450,
+     "party": 5000,
+     "self": 0,
+     "transfers": 408069,
+     "other": 16979
+    },
+    "large_in_state_share": 0.523
+   }
+  },
+  {
+   "id": 2877,
+   "name": "Ryan Busse",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 790340,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 23196,
+    "share": 0.3303,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 790340,
+    "sources": {
+     "small": 332170,
+     "large": 430904,
+     "committees": 26050,
+     "party": 150,
+     "self": 0,
+     "transfers": 0,
+     "other": 1066
+    },
+    "large_in_state_share": 0.534
+   }
+  },
+  {
+   "id": 2879,
+   "name": "Christi Jacobsen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 552743,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 18877,
+    "share": 0.2296,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 552743,
+    "sources": {
+     "small": 1846,
+     "large": 221845,
+     "committees": 15500,
+     "party": 0,
+     "self": 313553,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.567
+   }
+  },
+  {
+   "id": 1033,
+   "name": "Al Olszewski",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 426973,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 16686,
+    "share": 0.203,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 426973,
+    "sources": {
+     "small": 11729,
+     "large": 217292,
+     "committees": 16250,
+     "party": 0,
+     "self": 181701,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.773
+   }
+  },
+  {
+   "id": 2875,
+   "name": "Russell Cleveland",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 457635,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 15238,
+    "share": 0.217,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 457635,
+    "sources": {
+     "small": 194967,
+     "large": 246940,
+     "committees": 4250,
+     "party": 400,
+     "self": 10920,
+     "transfers": 0,
+     "other": 158
+    },
+    "large_in_state_share": 0.806
+   }
+  },
+  {
+   "id": 831,
+   "name": "Matt Rains",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 272761,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 5518,
+    "share": 0.0786,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 272761,
+    "sources": {
+     "small": 99838,
+     "large": 167217,
+     "committees": 2000,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 3706
+    },
+    "large_in_state_share": 0.378
+   }
+  },
+  {
+   "id": 1355,
+   "name": "Ryan Zinke",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Ryan%20Zinke%20official%20photo%2C%20118th%20Congress.jpg",
+   "website": "https://www.zinke.house.gov",
+   "raised": 5269643,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MT",
+    "from": 2015,
+    "to": null
+   },
+   "votes_on_record": 3402,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.44,
+      0.796
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.457,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.385,
+      0.844
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.021,
+      0.595
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.994
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.508,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.774
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.851
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.358,
+      0.463
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.693
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.779,
+      0.411
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.654
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.995
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.936
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.67,
+      0.885
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.259,
+      0.689
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 65,
+   "money": null
+  }
+ ]
+}

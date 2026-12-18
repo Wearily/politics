@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { STATE_NAMES, candidate, longDate, money, races, race, years } from "../../../lib/data";
+import { candidate, longDate, money, races, race, seatName, years } from "../../../lib/data";
 import type { Vote } from "../../../lib/data";
 import { SectionNav } from "../../../components/SectionNav";
 import { Money } from "../../../components/Money";
@@ -33,7 +33,9 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
     <main className="page">
       <TopBar />
       <p className="crumb">
-        <Link href={`/race/${person.race.id}`}>{STATE_NAMES[person.race.state]} Senate{person.race.special && " (special)"}</Link>
+        {(person.races ?? [person.race]).map((seat) => (
+          <Link key={seat.id} href={`/race/${seat.id}`}>{seatName(seat)}{seat.special && " (special)"}{seat.cycle ? ` ${seat.cycle}` : ""}</Link>
+        ))}
       </p>
       <header className="who">
         {person.photo

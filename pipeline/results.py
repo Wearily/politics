@@ -19,7 +19,7 @@ from pathlib import Path
 
 import psycopg
 
-from .publish import OUT, slug
+from .publish import OUT, PUBLISHED_OFFICES, slug
 
 RESULTS = OUT / "results"
 STAGE_ORDER = ["primary", "primary_runoff", "general", "general_runoff"]
@@ -106,9 +106,10 @@ def publish(conn: psycopg.Connection, as_of: datetime | None = None, cycle: int 
     as_of = as_of or datetime.now(timezone.utc)
     RESULTS.mkdir(parents=True, exist_ok=True)
     index = {}
-    for race_id, state, special in conn.execute(
-            "select id, state, is_special from race where cycle = %s and office = 'us_senate'", (cycle,)):
-        race_slug = slug(state, special)
+    for race_id, state, special, district in conn.execute(
+            "select id, state, is_special, district from race where cycle = %s and office = any(%s)",
+            (cycle, list(PUBLISHED_OFFICES))).fetchall():
+        race_slug = slug(state, special, district)
         data = race_results(conn, race_id, as_of)
         path = RESULTS / f"{race_slug}.json"
         if data is None:

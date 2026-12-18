@@ -1,0 +1,396 @@
+{
+ "id": "ny-02",
+ "state": "NY",
+ "name": "New York House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 841,
+   "name": "Andrew Garbarino",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Garbarino%20117th%20U.S%20Congress.jpg",
+   "website": "http://garbarino.house.gov",
+   "raised": 4222654,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.024,
+      0.92
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.463,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.219,
+      0.982
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.66
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.446,
+      0.994
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.561,
+      0.991
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.596
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.391
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.642,
+      0.859
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.735,
+      0.845
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.413,
+      0.637
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.394,
+      0.333
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.996
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.39,
+      0.97
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.819
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 130371,
+    "share": 0.2558,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 42,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4222654,
+    "sources": {
+     "small": 6213,
+     "large": 858571,
+     "committees": 2372000,
+     "party": 0,
+     "self": 0,
+     "transfers": 906788,
+     "other": 79082
+    },
+    "large_in_state_share": 0.351
+   }
+  },
+  {
+   "id": 3144,
+   "name": "Patrick Halpin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 627726,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 124382,
+    "share": 0.244,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 627726,
+    "sources": {
+     "small": 78746,
+     "large": 508918,
+     "committees": 14950,
+     "party": 0,
+     "self": 7100,
+     "transfers": 16012,
+     "other": 2000
+    },
+    "large_in_state_share": 0.795
+   }
+  },
+  {
+   "id": 3147,
+   "name": "Jessica Nicole Murphy",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 95774,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 95774,
+    "sources": {
+     "small": 10033,
+     "large": 17802,
+     "committees": 0,
+     "party": 0,
+     "self": 67938,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.721
+   }
+  },
+  {
+   "id": 3146,
+   "name": "Garrett Petersen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 23797,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-17",
+    "total": 23797,
+    "sources": {
+     "small": 10972,
+     "large": 11325,
+     "committees": 0,
+     "party": 0,
+     "self": 1500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.931
+   }
+  },
+  {
+   "id": 3143,
+   "name": "Joshua J Taveras",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1528,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1528,
+    "sources": {
+     "small": 1503,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 25,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

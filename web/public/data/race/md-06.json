@@ -1,0 +1,684 @@
+{
+ "id": "md-06",
+ "state": "MD",
+ "name": "Maryland House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1332,
+   "name": "April McClain-Delaney",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/McClain%20Delaney%20April%20119th%20Congress.jpg",
+   "website": "https://www.aprilmcclaindelaneyforcongress.com/",
+   "raised": 12685681,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MD",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.441,
+      0.829
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.122,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.54
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.059,
+      0.901
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.273,
+      0.864
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.6
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.123,
+      0.926
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.521
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.258,
+      0.815
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.29,
+      0.607
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 165031,
+    "share": 0.5932,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 62,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 12685681,
+    "sources": {
+     "small": 46924,
+     "large": 1044174,
+     "committees": 522750,
+     "party": 2053,
+     "self": 11000000,
+     "transfers": 54640,
+     "other": 15140
+    },
+    "large_in_state_share": 0.424
+   }
+  },
+  {
+   "id": 2741,
+   "name": "Robin Ficker",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1652503,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 104682,
+    "share": 0.3763,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1652503,
+    "sources": {
+     "small": 2655,
+     "large": 0,
+     "committees": 250,
+     "party": 0,
+     "self": 1649597,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2749,
+   "name": "David Trone",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Trone%20official%20photo.jpg",
+   "website": "https://www.davidtrone.com/",
+   "raised": 26216747,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MD",
+    "from": 2019,
+    "to": 2025
+   },
+   "votes_on_record": 3183,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.718,
+      0.533
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.278,
+      0.998
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.556,
+      0.986
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.019,
+      0.383
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.5,
+      0.326
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.382,
+      0.276
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.558
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.351,
+      0.549
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.492
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.101,
+      0.397
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.25,
+      0.257
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.614,
+      0.593
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.428,
+      0.765
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.779,
+      0.761
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.5,
+      0.612
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.097,
+      0.383
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.307,
+      0.616
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.085,
+      0.818
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.251
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.068,
+      0.539
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 23383,
+    "share": 0.3699,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": 71,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 26216747,
+    "sources": {
+     "small": 8640,
+     "large": 188725,
+     "committees": 0,
+     "party": 0,
+     "self": 25406107,
+     "transfers": 0,
+     "other": 613275
+    },
+    "large_in_state_share": 0.187
+   }
+  },
+  {
+   "id": 2740,
+   "name": "Chris Burnett",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 102242,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 14562,
+    "share": 0.3738,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 102242,
+    "sources": {
+     "small": 15751,
+     "large": 78693,
+     "committees": 0,
+     "party": 0,
+     "self": 6023,
+     "transfers": 0,
+     "other": 1775
+    },
+    "large_in_state_share": 0.635
+   }
+  },
+  {
+   "id": 1018,
+   "name": "Mariela Roca",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 26926,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8115,
+    "share": 0.2083,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 26926,
+    "sources": {
+     "small": 4882,
+     "large": 20283,
+     "committees": 0,
+     "party": 0,
+     "self": 761,
+     "transfers": 1000,
+     "other": 0
+    },
+    "large_in_state_share": 0.899
+   }
+  },
+  {
+   "id": 2743,
+   "name": "Alexis Goldstein",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 51864,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6201,
+    "share": 0.0981,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 51864,
+    "sources": {
+     "small": 18584,
+     "large": 33280,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.102
+   }
+  },
+  {
+   "id": 2742,
+   "name": "Ethan Wechtaluk",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15247,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3469,
+    "share": 0.0549,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 15247,
+    "sources": {
+     "small": 0,
+     "large": 12852,
+     "committees": 0,
+     "party": 0,
+     "self": 2395,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.256
+   }
+  },
+  {
+   "id": 1017,
+   "name": "George Gluck",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 102176,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 933,
+    "share": 0.0148,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-10",
+    "total": 102176,
+    "sources": {
+     "small": 533,
+     "large": 26,
+     "committees": 0,
+     "party": 0,
+     "self": 101618,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 823,
+   "name": "Neil Conrad Parrott",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10136,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 10136,
+    "sources": {
+     "small": 3193,
+     "large": 6425,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 518
+    },
+    "large_in_state_share": 0.222
+   }
+  },
+  {
+   "id": 1331,
+   "name": "Chris Hyser",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

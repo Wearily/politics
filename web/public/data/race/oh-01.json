@@ -1,0 +1,405 @@
+{
+ "id": "oh-01",
+ "state": "OH",
+ "name": "Ohio House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1071,
+   "name": "Greg Landsman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Greg%20Landsman%20Official%20Portrait%20118th%20Congress.jpg",
+   "website": "https://landsman.house.gov/",
+   "raised": 5875332,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OH",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.426,
+      0.853
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.068,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.701
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.115,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.178,
+      0.961
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.831
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.804,
+      0.778
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.322
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.171,
+      0.349
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.373,
+      0.997
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.035,
+      0.686
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.31,
+      0.918
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.018,
+      0.562
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 181306,
+    "share": 0.5471,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 50,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5875332,
+    "sources": {
+     "small": 355198,
+     "large": 3310528,
+     "committees": 1289971,
+     "party": 6140,
+     "self": 0,
+     "transfers": 897537,
+     "other": 15958
+    },
+    "large_in_state_share": 0.323
+   }
+  },
+  {
+   "id": 3299,
+   "name": "Eric Conroy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2549018,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 141155,
+    "share": 0.426,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2549018,
+    "sources": {
+     "small": 506855,
+     "large": 599920,
+     "committees": 404979,
+     "party": 5000,
+     "self": 326142,
+     "transfers": 705513,
+     "other": 608
+    },
+    "large_in_state_share": 0.33
+   }
+  },
+  {
+   "id": 3303,
+   "name": "Damon Lynch IV",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13630,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 17483,
+    "share": 0.321,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-22",
+    "total": 13630,
+    "sources": {
+     "small": 1973,
+     "large": 11657,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.355
+   }
+  },
+  {
+   "id": 3304,
+   "name": "Holly Adams",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 412794,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 7020,
+    "share": 0.1971,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-22",
+    "total": 412794,
+    "sources": {
+     "small": 1643,
+     "large": 4654,
+     "committees": 0,
+     "party": 0,
+     "self": 402217,
+     "transfers": 0,
+     "other": 4281
+    },
+    "large_in_state_share": 0.843
+   }
+  },
+  {
+   "id": 3300,
+   "name": "Rosemary Oglesby-Henry",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 44090,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2994,
+    "share": 0.0841,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-15",
+    "total": 44090,
+    "sources": {
+     "small": 2169,
+     "large": 38519,
+     "committees": 0,
+     "party": 0,
+     "self": 2502,
+     "transfers": 0,
+     "other": 900
+    },
+    "large_in_state_share": 0.902
+   }
+  },
+  {
+   "id": 3301,
+   "name": "Steven Erbeck",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 834934,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 834934,
+    "sources": {
+     "small": 5130,
+     "large": 204014,
+     "committees": 10000,
+     "party": 0,
+     "self": 424287,
+     "transfers": 0,
+     "other": 191503
+    },
+    "large_in_state_share": 0.63
+   }
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "id": "nm-02",
+ "state": "NM",
+ "name": "New Mexico House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1054,
+   "name": "Gabe Vasquez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep%20Gabriel%20Vasquez%20Official%20Portrait.jpg",
+   "website": "https://gabeforcongress.com/",
+   "raised": 5869860,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NM",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.394,
+      0.819
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.023,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.577
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.13,
+      0.985
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.032,
+      0.975
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.283,
+      0.499
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.171,
+      0.349
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.237,
+      0.991
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.063,
+      0.663
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.378,
+      0.937
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.018,
+      0.562
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 123757,
+    "share": 0.5876,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 42,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5869860,
+    "sources": {
+     "small": 702218,
+     "large": 3269592,
+     "committees": 1468045,
+     "party": 9752,
+     "self": 0,
+     "transfers": 411735,
+     "other": 8518
+    },
+    "large_in_state_share": 0.367
+   }
+  },
+  {
+   "id": 3084,
+   "name": "Greg Cunningham",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2862228,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 86875,
+    "share": 0.4124,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2862228,
+    "sources": {
+     "small": 383695,
+     "large": 1478879,
+     "committees": 305592,
+     "party": 7000,
+     "self": 0,
+     "transfers": 687014,
+     "other": 48
+    },
+    "large_in_state_share": 0.86
+   }
+  },
+  {
+   "id": 3085,
+   "name": "Jose Orozco",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 218755,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4910,
+    "share": 0.1547,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 218755,
+    "sources": {
+     "small": 1124,
+     "large": 217631,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.298
+   }
+  }
+ ]
+}

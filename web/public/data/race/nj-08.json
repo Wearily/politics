@@ -1,0 +1,429 @@
+{
+ "id": "nj-08",
+ "state": "NJ",
+ "name": "New Jersey House district 8 2026",
+ "special": false,
+ "office": "house",
+ "district": "08",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3038,
+   "name": "Mussab Ali",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 277637,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 12930,
+    "share": 0.312,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-26",
+    "total": 277637,
+    "sources": {
+     "small": 59312,
+     "large": 209950,
+     "committees": 5000,
+     "party": 0,
+     "self": 3375,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.421
+   }
+  },
+  {
+   "id": 1049,
+   "name": "Rob Menendez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Rob%20Menendez%20Jr.%20-%20118th%20Congress.jpg",
+   "website": "https://menendez.house.gov/",
+   "raised": 2399411,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NJ",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.394,
+      0.819
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.243,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.701
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.278,
+      0.95
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.551
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.004,
+      0.609
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.804,
+      0.778
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.25,
+      0.247
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.25,
+      0.944
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.591
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.018,
+      0.562
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 41,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2399411,
+    "sources": {
+     "small": 29501,
+     "large": 1314167,
+     "committees": 956109,
+     "party": 53,
+     "self": 368,
+     "transfers": 83900,
+     "other": 15312
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1052,
+   "name": "Bob Menendez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Menendez%20official%20Senate%20portrait.jpg",
+   "website": null,
+   "raised": 2399411,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "NJ",
+    "from": 2006,
+    "to": 2024
+   },
+   "votes_on_record": 4009,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.264,
+      0.985
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.475,
+      0.971
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.288,
+      0.278
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.331,
+      0.391
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.359,
+      0.815
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.25,
+      0.325
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.336
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.165,
+      0.333
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.139,
+      0.715
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.448,
+      0.56
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.798,
+      0.433
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.853
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.756
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.841,
+      0.643
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.09,
+      0.686
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.089,
+      0.352
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -0.632,
+      0.439
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.597,
+      0.298
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.354,
+      0.323
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.5,
+      0.355
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.01,
+      0.614
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 72,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2399411,
+    "sources": {
+     "small": 29501,
+     "large": 1314167,
+     "committees": 956109,
+     "party": 53,
+     "self": 368,
+     "transfers": 83900,
+     "other": 15312
+    },
+    "large_in_state_share": 0.434
+   }
+  },
+  {
+   "id": 3037,
+   "name": "Richard Joseph Barilla",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5600,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-14",
+    "total": 5600,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 5600,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "id": "ca-13",
+ "state": "CA",
+ "name": "California House district 13 2026",
+ "special": false,
+ "office": "house",
+ "district": "13",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 917,
+   "name": "Adam Gray",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray%20Adam%20119th%20Congress.jpg",
+   "website": "http://asmdc.org/members/a21/",
+   "raised": 5517128,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.088,
+      0.909
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.344,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.25,
+      0.514
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.442
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.177,
+      0.952
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.111,
+      0.904
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.36
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.389
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.629
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.465,
+      0.986
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.75
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.797
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.382,
+      0.567
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.25,
+      0.235
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 110254,
+    "share": 0.6286,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 49,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5517128,
+    "sources": {
+     "small": 575972,
+     "large": 2565186,
+     "committees": 1688075,
+     "party": 8481,
+     "self": 0,
+     "transfers": 652819,
+     "other": 26596
+    },
+    "large_in_state_share": 0.509
+   }
+  },
+  {
+   "id": 1181,
+   "name": "Kevin Lincoln",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3226782,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 65137,
+    "share": 0.3714,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3226782,
+    "sources": {
+     "small": 641528,
+     "large": 1186565,
+     "committees": 382592,
+     "party": 0,
+     "self": 0,
+     "transfers": 1012750,
+     "other": 3347
+    },
+    "large_in_state_share": 0.643
+   }
+  },
+  {
+   "id": 1187,
+   "name": "Vin Kruttiventi",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3688103,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 14867,
+    "share": 0.1519,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 3688103,
+    "sources": {
+     "small": 61312,
+     "large": 262608,
+     "committees": 10000,
+     "party": 0,
+     "self": 3351828,
+     "transfers": 0,
+     "other": 2355
+    },
+    "large_in_state_share": 0.586
+   }
+  },
+  {
+   "id": 1714,
+   "name": "Javier B Lopez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 146135,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 146135,
+    "sources": {
+     "small": 43872,
+     "large": 76253,
+     "committees": 26010,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.909
+   }
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "id": "oh-10",
+ "state": "OH",
+ "name": "Ohio House district 10 2026",
+ "special": false,
+ "office": "house",
+ "district": "10",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3348,
+   "name": "Kristina Knickerbocker",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1338565,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 153660,
+    "share": 0.4961,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1338565,
+    "sources": {
+     "small": 272545,
+     "large": 847433,
+     "committees": 187000,
+     "party": 0,
+     "self": 7028,
+     "transfers": 24499,
+     "other": 60
+    },
+    "large_in_state_share": 0.25
+   }
+  },
+  {
+   "id": 1072,
+   "name": "Mike Turner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Turner%20118th%20Congress.jpeg",
+   "website": "https://turner.house.gov",
+   "raised": 1412728,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OH",
+    "from": 2003,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.017,
+      0.937
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.466,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.052,
+      0.993
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.667,
+      0.637
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.087,
+      0.662
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.658
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.389,
+      0.414
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.996
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.559,
+      0.998
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.683
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.5,
+      0.343
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.328,
+      0.477
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.628,
+      0.74
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.735,
+      0.845
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.145,
+      0.623
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.367,
+      0.298
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.409,
+      0.702
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.607,
+      0.843
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.383,
+      0.635
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.992
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.13,
+      0.481
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.297,
+      0.906
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.885
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.496
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.461,
+      0.378
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.364,
+      0.231
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.06,
+      0.729
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 146906,
+    "share": 0.4743,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 66,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1412728,
+    "sources": {
+     "small": 59588,
+     "large": 569147,
+     "committees": 660600,
+     "party": 0,
+     "self": 0,
+     "transfers": 122582,
+     "other": 810
+    },
+    "large_in_state_share": 0.67
+   }
+  },
+  {
+   "id": 3349,
+   "name": "Janice Beckett",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 29827,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 11766,
+    "share": 0.2593,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 29827,
+    "sources": {
+     "small": 9551,
+     "large": 10635,
+     "committees": 0,
+     "party": 0,
+     "self": 9641,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.671
+   }
+  },
+  {
+   "id": 3350,
+   "name": "Jan Kinner",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 14728,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 5601,
+    "share": 0.1234,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-13",
+    "total": 14728,
+    "sources": {
+     "small": 555,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 14173,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1422,
+   "name": "Tony Pombo",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 162774,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3754,
+    "share": 0.0827,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 162774,
+    "sources": {
+     "small": 1646,
+     "large": 36128,
+     "committees": 0,
+     "party": 0,
+     "self": 125000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.44
+   }
+  }
+ ]
+}

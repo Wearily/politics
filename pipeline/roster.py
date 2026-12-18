@@ -25,14 +25,16 @@ from .names import ParsedName, match_key, name_tokens, parse_fec_name
 ACTIVE_THRESHOLD = 5000
 
 STATE_NAMES = {
-    "AL": "Alabama", "AK": "Alaska", "AR": "Arkansas", "CO": "Colorado", "DE": "Delaware",
-    "FL": "Florida", "GA": "Georgia", "ID": "Idaho", "IL": "Illinois", "IA": "Iowa",
-    "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MA": "Massachusetts",
-    "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi", "MT": "Montana", "NE": "Nebraska",
-    "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NC": "North Carolina",
-    "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon", "RI": "Rhode Island", "SC": "South Carolina",
-    "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "VA": "Virginia",
-    "WV": "West Virginia", "WY": "Wyoming",
+    "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
+    "CT": "Connecticut", "DE": "Delaware", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho",
+    "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana",
+    "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota",
+    "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada",
+    "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York", "NC": "North Carolina",
+    "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon", "PA": "Pennsylvania",
+    "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas",
+    "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia",
+    "WI": "Wisconsin", "WY": "Wyoming",
 }
 
 LEGISLATOR_ID_SCHEMES = ("bioguide", "wikidata", "govtrack", "icpsr", "lis", "votesmart", "ballotpedia")
@@ -276,6 +278,57 @@ def save_numbers(conn: psycopg.Connection, numbers: dict[str, int]) -> None:
     PERSON_NUMBERS.write_text(json.dumps(dict(sorted(numbers.items())), indent=0) + "\n")
 
 
+def merge_people(conn: psycopg.Connection, keep: int, drop: int) -> None:
+    """Fold one person's rows into another's: every table that points at a
+    person is moved over. Where both already hold the same row (the same
+    position, say), the kept person's stands."""
+    tables = conn.execute(
+        "select c.conrelid::regclass::text, a.attname from pg_constraint c join pg_attribute a "
+        "on a.attrelid = c.conrelid and a.attnum = any(c.conkey) "
+        "where c.confrelid = 'person'::regclass and c.contype = 'f'").fetchall()
+    for table, column in tables:
+        try:
+            with conn.transaction():
+                conn.execute(f"update {table} set {column} = %s where {column} = %s", (keep, drop))
+        except psycopg.errors.UniqueViolation:
+            conn.execute(f"delete from {table} where {column} = %s", (drop,))
+    conn.execute("delete from person where id = %s", (drop,))
+
+
+def link_by_committee(conn: psycopg.Connection, numbers: dict[str, int] | None = None,
+                      cycle: int | None = None) -> int:
+    """One person, one page, whatever they run for. The FEC gives a new
+    candidate number for each office, so someone who files for the House and
+    then the Senate (or, later, for president) looks like two people. When two
+    registrations for different seats share a campaign committee and a last
+    name, they are one person: the later-made record is folded into the
+    earlier. People who have served in Congress are already joined through
+    the list of every number they have held."""
+    pairs = conn.execute(
+        """
+        select distinct a.person_id, b.person_id
+        from race_candidate a join race_candidate b
+          on a.committee_id = b.committee_id and a.person_id < b.person_id and a.race_id <> b.race_id
+        join person pa on pa.id = a.person_id join person pb on pb.id = b.person_id
+        join race ra on ra.id = a.race_id
+        where lower(pa.last_name) = lower(pb.last_name) and (%s::int is null or ra.cycle = %s) order by 1, 2
+        """, (cycle, cycle)).fetchall()
+    merged, now_is = 0, {}
+    for keep, drop in pairs:
+        keep, drop = now_is.get(keep, keep), now_is.get(drop, drop)
+        if keep == drop:
+            continue
+        keep, drop = min(keep, drop), max(keep, drop)
+        merge_people(conn, keep, drop)
+        now_is[drop] = keep
+        if numbers is not None:
+            for fec_id, person_id in list(numbers.items()):
+                if person_id == drop:
+                    numbers[fec_id] = keep
+        merged += 1
+    return merged
+
+
 def upsert_person(conn: psycopg.Connection, entry: RosterEntry, numbers: dict[str, int] | None = None) -> int:
     birth = (entry.legislator or {}).get("bio", {}).get("birthday")
     person_id = _find_person(conn, entry.external_ids)
@@ -417,6 +470,8 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
     }
     conn.execute("update pipeline_run set finished_at = now(), summary = %s where id = %s",
                  (json.dumps(summary), run_id))
+    conn.commit()
+    summary["people_joined_across_seats"] = link_by_committee(conn, numbers)
     conn.commit()
     save_numbers(conn, numbers)
     summary["people_newly_numbered"] = len(set(numbers.values())) - numbered_before

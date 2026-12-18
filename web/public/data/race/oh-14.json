@@ -1,0 +1,419 @@
+{
+ "id": "oh-14",
+ "state": "OH",
+ "name": "Ohio House district 14 2026",
+ "special": false,
+ "office": "house",
+ "district": "14",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1080,
+   "name": "David Joyce",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Joyce.jpg",
+   "website": "http://joyce.house.gov",
+   "raised": 1952757,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "OH",
+    "from": 2013,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.169,
+      0.954
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.468,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.095,
+      0.995
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.667,
+      0.637
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.072,
+      0.731
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.464,
+      0.743
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.293,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.553,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.5,
+      0.343
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.653,
+      0.837
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.735,
+      0.845
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.111,
+      0.656
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.422,
+      0.265
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.429,
+      0.788
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.394,
+      0.333
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.624,
+      0.872
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.368,
+      0.59
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.357,
+      0.932
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.895
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.496
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.44,
+      0.385
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.819
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.364,
+      0.231
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.173,
+      0.826
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 181429,
+    "share": 0.5495,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 69,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1952757,
+    "sources": {
+     "small": 24670,
+     "large": 541900,
+     "committees": 1305817,
+     "party": 0,
+     "self": 0,
+     "transfers": 5000,
+     "other": 75370
+    },
+    "large_in_state_share": 0.44
+   }
+  },
+  {
+   "id": 3365,
+   "name": "Maria Jukic",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 127860,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 148749,
+    "share": 0.4505,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 127860,
+    "sources": {
+     "small": 43519,
+     "large": 83970,
+     "committees": 0,
+     "party": 292,
+     "self": 80,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.646
+   }
+  },
+  {
+   "id": 3363,
+   "name": "Nicole Frenchko",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 40606,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 20744,
+    "share": 0.2969,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 40606,
+    "sources": {
+     "small": 5204,
+     "large": 15351,
+     "committees": 0,
+     "party": 0,
+     "self": 20051,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3364,
+   "name": "Carl Setzer",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 18262,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6651,
+    "share": 0.1344,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 18262,
+    "sources": {
+     "small": 5533,
+     "large": 10950,
+     "committees": 1779,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.721
+   }
+  }
+ ]
+}

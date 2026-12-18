@@ -1,0 +1,582 @@
+{
+ "id": "fl-07",
+ "state": "FL",
+ "name": "Florida House district 7 2026",
+ "special": false,
+ "office": "house",
+ "district": "07",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2079,
+   "name": "Ryan Elijah",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1012511,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 161303,
+    "share": 0.4971,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1012511,
+    "sources": {
+     "small": 21923,
+     "large": 621482,
+     "committees": 178500,
+     "party": 0,
+     "self": 134100,
+     "transfers": 56505,
+     "other": 0
+    },
+    "large_in_state_share": 0.927
+   }
+  },
+  {
+   "id": 2077,
+   "name": "Bale Dalton",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2600980,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 159689,
+    "share": 0.4921,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2600980,
+    "sources": {
+     "small": 284315,
+     "large": 1843747,
+     "committees": 400425,
+     "party": 4779,
+     "self": 0,
+     "transfers": 63494,
+     "other": 4219
+    },
+    "large_in_state_share": 0.393
+   }
+  },
+  {
+   "id": 2080,
+   "name": "Christopher Dennison",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10500,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 3486,
+    "share": 0.0107,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 10500,
+    "sources": {
+     "small": 0,
+     "large": 10500,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.333
+   }
+  },
+  {
+   "id": 953,
+   "name": "Cory Mills",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Representative%20Cory%20Mills%20Cropped%20Portrait.jpg",
+   "website": null,
+   "raised": 899203,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.423,
+      0.711
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.486,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.385,
+      0.844
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.483
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.785
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.979
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.519,
+      0.712
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.358,
+      0.463
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.994
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.914
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.819
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.044,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 22753,
+    "share": 0.341,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": 46,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 899203,
+    "sources": {
+     "small": 487652,
+     "large": 231148,
+     "committees": 55500,
+     "party": 0,
+     "self": 0,
+     "transfers": 121055,
+     "other": 3848
+    },
+    "large_in_state_share": 0.284
+   }
+  },
+  {
+   "id": 2072,
+   "name": "Marialana Kinter",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 606215,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 17022,
+    "share": 0.3556,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 606215,
+    "sources": {
+     "small": 492406,
+     "large": 108321,
+     "committees": 5250,
+     "party": 0,
+     "self": 178,
+     "transfers": 0,
+     "other": 60
+    },
+    "large_in_state_share": 0.414
+   }
+  },
+  {
+   "id": 22,
+   "name": "Alan Grayson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Grayson%20Updated%20Headshot.jpg",
+   "website": "http://grayson.house.gov",
+   "raised": 743097,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2009,
+    "to": 2017
+   },
+   "votes_on_record": 2524,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.226,
+      0.818
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.294,
+      0.519
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.256,
+      0.547
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.113,
+      0.298
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9071,
+    "share": 0.1895,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": 68,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 743097,
+    "sources": {
+     "small": 17521,
+     "large": 68467,
+     "committees": 10000,
+     "party": 0,
+     "self": 647103,
+     "transfers": 0,
+     "other": 6
+    },
+    "large_in_state_share": 0.072
+   }
+  },
+  {
+   "id": 2078,
+   "name": "Sarah Ulrich",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 19776,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 7010,
+    "share": 0.105,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 19776,
+    "sources": {
+     "small": 2836,
+     "large": 6500,
+     "committees": 0,
+     "party": 0,
+     "self": 10440,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.923
+   }
+  },
+  {
+   "id": 1249,
+   "name": "Mike Johnson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 63246,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 5411,
+    "share": 0.0811,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 63246,
+    "sources": {
+     "small": 29,
+     "large": 2500,
+     "committees": 482,
+     "party": 0,
+     "self": 59934,
+     "transfers": 0,
+     "other": 300
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 2073,
+   "name": "Noah Widmann",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 647718,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1248,
+   "name": "Jennifer Adams",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 35056,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-06-30",
+    "total": 35056,
+    "sources": {
+     "small": 12554,
+     "large": 20500,
+     "committees": 1500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 502
+    },
+    "large_in_state_share": 0.744
+   }
+  }
+ ]
+}

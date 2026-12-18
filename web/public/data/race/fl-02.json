@@ -1,0 +1,719 @@
+{
+ "id": "fl-02",
+ "state": "FL",
+ "name": "Florida House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2025,
+   "name": "Austin Rogers",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1605218,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 161191,
+    "share": 0.5208,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1605218,
+    "sources": {
+     "small": 22459,
+     "large": 902603,
+     "committees": 274750,
+     "party": 0,
+     "self": 375000,
+     "transfers": 30019,
+     "other": 387
+    },
+    "large_in_state_share": 0.696
+   }
+  },
+  {
+   "id": 2021,
+   "name": "Amanda Green",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 762681,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 148322,
+    "share": 0.4792,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-02",
+    "total": 762681,
+    "sources": {
+     "small": 87489,
+     "large": 621374,
+     "committees": 49508,
+     "party": 1425,
+     "self": 2577,
+     "transfers": 0,
+     "other": 308
+    },
+    "large_in_state_share": 0.797
+   }
+  },
+  {
+   "id": 1244,
+   "name": "Yen Bailey",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 184389,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 17924,
+    "share": 0.2797,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 184389,
+    "sources": {
+     "small": 100376,
+     "large": 67139,
+     "committees": 1000,
+     "party": 0,
+     "self": 15871,
+     "transfers": 0,
+     "other": 4
+    },
+    "large_in_state_share": 0.854
+   }
+  },
+  {
+   "id": 2030,
+   "name": "Brice Barnes",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 451257,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 17273,
+    "share": 0.2695,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 451257,
+    "sources": {
+     "small": 37891,
+     "large": 74316,
+     "committees": 0,
+     "party": 0,
+     "self": 339050,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.762
+   }
+  },
+  {
+   "id": 1243,
+   "name": "Keith Gross",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 12340831,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 14381,
+    "share": 0.164,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 12340831,
+    "sources": {
+     "small": 6439,
+     "large": 91750,
+     "committees": 7000,
+     "party": 0,
+     "self": 12235420,
+     "transfers": 0,
+     "other": 221
+    },
+    "large_in_state_share": 0.158
+   }
+  },
+  {
+   "id": 2023,
+   "name": "Evan Power",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 846452,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 13842,
+    "share": 0.1578,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 846452,
+    "sources": {
+     "small": 208774,
+     "large": 443840,
+     "committees": 26750,
+     "party": 0,
+     "self": 150000,
+     "transfers": 0,
+     "other": 17088
+    },
+    "large_in_state_share": 0.509
+   }
+  },
+  {
+   "id": 2028,
+   "name": "Luke Murphy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 300841,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 13461,
+    "share": 0.1535,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 300841,
+    "sources": {
+     "small": 12305,
+     "large": 285347,
+     "committees": 0,
+     "party": 3000,
+     "self": 0,
+     "transfers": 0,
+     "other": 189
+    },
+    "large_in_state_share": 0.935
+   }
+  },
+  {
+   "id": 2027,
+   "name": "Jim Norton",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 422186,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 11420,
+    "share": 0.1302,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-15",
+    "total": 422186,
+    "sources": {
+     "small": 13520,
+     "large": 406666,
+     "committees": 0,
+     "party": 0,
+     "self": 2000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.851
+   }
+  },
+  {
+   "id": 2020,
+   "name": "Nicholas Zateslo",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 488081,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7424,
+    "share": 0.1158,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 488081,
+    "sources": {
+     "small": 62521,
+     "large": 248246,
+     "committees": 0,
+     "party": 0,
+     "self": 176118,
+     "transfers": 0,
+     "other": 1197
+    },
+    "large_in_state_share": 0.763
+   }
+  },
+  {
+   "id": 2026,
+   "name": "Audie Rowell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 124831,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4773,
+    "share": 0.0544,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 124831,
+    "sources": {
+     "small": 7669,
+     "large": 115295,
+     "committees": 0,
+     "party": 0,
+     "self": 1818,
+     "transfers": 0,
+     "other": 49
+    },
+    "large_in_state_share": 0.903
+   }
+  },
+  {
+   "id": 2029,
+   "name": "Lee Jones",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 53039,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1821,
+    "share": 0.0208,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-15",
+    "total": 53039,
+    "sources": {
+     "small": 800,
+     "large": 2000,
+     "committees": 0,
+     "party": 0,
+     "self": 40239,
+     "transfers": 0,
+     "other": 10000
+    },
+    "large_in_state_share": 0.75
+   }
+  },
+  {
+   "id": 2024,
+   "name": "Nick Lewis",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 107001,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1281,
+    "share": 0.0146,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-31",
+    "total": 107001,
+    "sources": {
+     "small": 1,
+     "large": 1000,
+     "committees": 0,
+     "party": 0,
+     "self": 106000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.5
+   }
+  },
+  {
+   "id": 2019,
+   "name": "Neal Dunn",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Neal%20Dunn%2C%20official%20portrait%2C%20115th%20Congress.jpg",
+   "website": "http://nealdunn.com/",
+   "raised": 831031,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 5128,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.44,
+      0.72
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.488,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.145,
+      0.99
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.747,
+      0.496
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.483
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.464,
+      0.743
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.372,
+      0.369
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.225
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.538,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.807
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.624,
+      0.79
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.387,
+      0.768
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      -0.25,
+      0.23
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.222,
+      0.752
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.288,
+      0.253
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.5,
+      0.253
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.492,
+      0.987
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.933
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.318
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.645,
+      0.92
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.034,
+      0.766
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 73,
+   "money": null
+  }
+ ]
+}

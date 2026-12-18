@@ -67,7 +67,7 @@ STAGES = [
     Stage("stated", "replay saved quotes -> stated positions",
           lambda conn, e, o: judgments.apply_stated(conn)),
     Stage("wiki-results", "results, withdrawals and campaign sites from each race's Wikipedia page",
-          lambda conn, e, o: wikipedia.run(conn, cycle=e.cycle, refresh=o.refresh), downloads=True, optional=True),
+          lambda conn, e, o: wikipedia.run(conn, cycle=e.cycle, refresh=o.refresh, office=e.office.code), downloads=True, optional=True),
     Stage("enrich-linked", "photos and birth dates for people the race pages just linked to Wikidata",
           lambda conn, e, o: enrich.run(conn, refresh=o.refresh), downloads=True, optional=True),
     Stage("money", "where each campaign's money came from, and outside spending",

@@ -1,0 +1,527 @@
+{
+ "id": "ca-01",
+ "state": "CA",
+ "name": "California House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1640,
+   "name": "Mike McGuire",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": null,
+   "website": null,
+   "raised": 2476493,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 171254,
+    "share": 0.5898,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2476493,
+    "sources": {
+     "small": 598080,
+     "large": 1362459,
+     "committees": 473803,
+     "party": 0,
+     "self": 0,
+     "transfers": 35000,
+     "other": 7151
+    },
+    "large_in_state_share": 0.917
+   }
+  },
+  {
+   "id": 1642,
+   "name": "James Gallagher",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Gallagher%2C%20official%20portrait%20%28119th%20Congress%29.jpg",
+   "website": "http://ad03.asmrc.org/",
+   "raised": 2143172,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2026,
+    "to": null
+   },
+   "votes_on_record": 162,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.5,
+      0.502
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.424,
+      0.988
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.795
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.294
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.283
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 119107,
+    "share": 0.4102,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 45,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2143172,
+    "sources": {
+     "small": 84509,
+     "large": 1040260,
+     "committees": 413363,
+     "party": 12000,
+     "self": 0,
+     "transfers": 591223,
+     "other": 1817
+    },
+    "large_in_state_share": 0.93
+   }
+  },
+  {
+   "id": 1639,
+   "name": "Audrey Denney",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 908847,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 31378,
+    "share": 0.1422,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 908847,
+    "sources": {
+     "small": 307208,
+     "large": 543753,
+     "committees": 18000,
+     "party": 0,
+     "self": 1,
+     "transfers": 9022,
+     "other": 30863
+    },
+    "large_in_state_share": 0.9
+   }
+  },
+  {
+   "id": 913,
+   "name": "Doug LaMalfa",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Doug%20LaMalfa%20113th%20Congress%20official%20photo.jpg",
+   "website": "https://lamalfa.house.gov/",
+   "raised": 770890,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2013,
+    "to": 2026
+   },
+   "votes_on_record": 7275,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.389,
+      0.5
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.485,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.126,
+      0.985
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.699,
+      0.572
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.062,
+      0.263
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.764
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.434,
+      0.334
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.328,
+      0.33
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.565,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.682
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.612,
+      0.821
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.438,
+      0.585
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.218,
+      0.771
+     ]
+    },
+    "gov_money": {
+     "record": [
+      -0.25,
+      0.23
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.796,
+      0.69
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.422,
+      0.265
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.147,
+      0.666
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.288,
+      0.253
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.643,
+      0.873
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.361,
+      0.571
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.492,
+      0.984
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.5,
+      0.24
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.354,
+      0.856
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.496
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.44,
+      0.385
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.695,
+      0.849
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.364,
+      0.231
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.158,
+      0.752
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 66,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 770890,
+    "sources": {
+     "small": 39855,
+     "large": 447734,
+     "committees": 282438,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 863
+    },
+    "large_in_state_share": 0.798
+   }
+  },
+  {
+   "id": 1638,
+   "name": "James Salegui",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8824,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 8824,
+    "sources": {
+     "small": 894,
+     "large": 7930,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1648,
+   "name": "Kyle Wilson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5428,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-05",
+    "total": 5428,
+    "sources": {
+     "small": 1483,
+     "large": 3743,
+     "committees": 0,
+     "party": 0,
+     "self": 102,
+     "transfers": 0,
+     "other": 100
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

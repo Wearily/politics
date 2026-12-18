@@ -1,0 +1,368 @@
+{
+ "id": "nc-06",
+ "state": "NC",
+ "name": "North Carolina House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2905,
+   "name": "Cyril Jefferson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 286388,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 140707,
+    "share": 0.512,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 286388,
+    "sources": {
+     "small": 53363,
+     "large": 195415,
+     "committees": 21700,
+     "party": 4500,
+     "self": 0,
+     "transfers": 0,
+     "other": 11410
+    },
+    "large_in_state_share": 0.894
+   }
+  },
+  {
+   "id": 1362,
+   "name": "Addison McDowell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Addison%20McDowell%20119th%20congress.jpg",
+   "website": null,
+   "raised": 1549304,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NC",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.433,
+      0.764
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.446,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.972
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.769
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.807,
+      0.86
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 134103,
+    "share": 0.488,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 32,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1549304,
+    "sources": {
+     "small": 18980,
+     "large": 650771,
+     "committees": 743755,
+     "party": 0,
+     "self": 0,
+     "transfers": 97023,
+     "other": 38775
+    },
+    "large_in_state_share": 0.777
+   }
+  },
+  {
+   "id": 2907,
+   "name": "Alysa Kassay",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 30697,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 13316,
+    "share": 0.3414,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 30697,
+    "sources": {
+     "small": 6811,
+     "large": 5971,
+     "committees": 0,
+     "party": 0,
+     "self": 17915,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.544
+   }
+  },
+  {
+   "id": 1364,
+   "name": "Keith Davenport",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 12486,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6569,
+    "share": 0.1684,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 12486,
+    "sources": {
+     "small": 1270,
+     "large": 5420,
+     "committees": 0,
+     "party": 0,
+     "self": 5796,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.109
+   }
+  },
+  {
+   "id": 2904,
+   "name": "Beau Blair",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 27997,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3848,
+    "share": 0.0986,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 27997,
+    "sources": {
+     "small": 13839,
+     "large": 4410,
+     "committees": 0,
+     "party": 6000,
+     "self": 3748,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.92
+   }
+  },
+  {
+   "id": 2906,
+   "name": "Tavin Felton-Stackhouse",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7594,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-10",
+    "total": 7594,
+    "sources": {
+     "small": 3243,
+     "large": 4350,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 1
+    },
+    "large_in_state_share": 0.287
+   }
+  }
+ ]
+}

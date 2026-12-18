@@ -1,0 +1,398 @@
+{
+ "id": "co-04",
+ "state": "CO",
+ "name": "Colorado House district 4 2026",
+ "special": false,
+ "office": "house",
+ "district": "04",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1947,
+   "name": "Eileen Laubacher",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15542123,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 187752,
+    "share": 0.4879,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 15542123,
+    "sources": {
+     "small": 10409299,
+     "large": 4988394,
+     "committees": 52444,
+     "party": 0,
+     "self": 0,
+     "transfers": 19087,
+     "other": 72898
+    },
+    "large_in_state_share": 0.305
+   }
+  },
+  {
+   "id": 782,
+   "name": "Lauren Boebert",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lauren%20Boebert%20117th%20U.S%20Congress.jpg",
+   "website": "https://laurenforcolorado.com/",
+   "raised": 1354386,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CO",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.444,
+      0.818
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.454,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.414,
+      0.954
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.713
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.545,
+      0.998
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.25,
+      0.384
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.395,
+      0.555
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.376,
+      0.594
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.435,
+      0.742
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.572
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.996
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.386,
+      0.917
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.883
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.709,
+      0.828
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.258,
+      0.655
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 184226,
+    "share": 0.4787,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 40,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1354386,
+    "sources": {
+     "small": 462270,
+     "large": 561897,
+     "committees": 228198,
+     "party": 0,
+     "self": 0,
+     "transfers": 76282,
+     "other": 25739
+    },
+    "large_in_state_share": 0.529
+   }
+  },
+  {
+   "id": 1229,
+   "name": "Trisha Calvarese",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2234308,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1949,
+   "name": "Jenna Michalik Preston",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 100509,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-15",
+    "total": 100509,
+    "sources": {
+     "small": 49082,
+     "large": 45710,
+     "committees": 1000,
+     "party": 0,
+     "self": 4717,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.198
+   }
+  },
+  {
+   "id": 1227,
+   "name": "John J Padora Jr.",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 93970,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 93970,
+    "sources": {
+     "small": 75538,
+     "large": 16687,
+     "committees": 0,
+     "party": 0,
+     "self": 244,
+     "transfers": 0,
+     "other": 1500
+    },
+    "large_in_state_share": 0.631
+   }
+  },
+  {
+   "id": 1951,
+   "name": "Timothy Veldhuizen",
+   "party": "UN",
+   "party_name": "UN",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 20506,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 20506,
+    "sources": {
+     "small": 1256,
+     "large": 19250,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.74
+   }
+  }
+ ]
+}

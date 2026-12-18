@@ -1,0 +1,532 @@
+{
+ "id": "mn-02",
+ "state": "MN",
+ "name": "Minnesota House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2772,
+   "name": "Matt Little",
+   "party": "DFL",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1614059,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 214282,
+    "share": 0.571,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1614059,
+    "sources": {
+     "small": 228475,
+     "large": 982003,
+     "committees": 180250,
+     "party": 11370,
+     "self": 211948,
+     "transfers": 0,
+     "other": 13
+    },
+    "large_in_state_share": 0.756
+   }
+  },
+  {
+   "id": 2775,
+   "name": "Eric Pratt",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 850737,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 160646,
+    "share": 0.4281,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 850737,
+    "sources": {
+     "small": 63563,
+     "large": 444404,
+     "committees": 133000,
+     "party": 10000,
+     "self": 112137,
+     "transfers": 87585,
+     "other": 48
+    },
+    "large_in_state_share": 0.865
+   }
+  },
+  {
+   "id": 2773,
+   "name": "Matt Klein",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1484433,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 26898,
+    "share": 0.304,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1484433,
+    "sources": {
+     "small": 128008,
+     "large": 1229137,
+     "committees": 99750,
+     "party": 0,
+     "self": 605,
+     "transfers": 15800,
+     "other": 11133
+    },
+    "large_in_state_share": 0.404
+   }
+  },
+  {
+   "id": 2776,
+   "name": "Kaela Berg",
+   "party": "DFL",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 433779,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14743,
+    "share": 0.1666,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 433779,
+    "sources": {
+     "small": 80803,
+     "large": 212449,
+     "committees": 130067,
+     "party": 0,
+     "self": 1000,
+     "transfers": 9000,
+     "other": 461
+    },
+    "large_in_state_share": 0.416
+   }
+  },
+  {
+   "id": 2778,
+   "name": "Hugh McTavish",
+   "party": "DFL",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 189079,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 2292,
+    "share": 0.0259,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 189079,
+    "sources": {
+     "small": 2429,
+     "large": 4506,
+     "committees": 821,
+     "party": 0,
+     "self": 181318,
+     "transfers": 0,
+     "other": 5
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 365,
+   "name": "Angie Craig",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Angie%20Craig%2C%20official%20portrait%2C%20116th%20Congress.jpg",
+   "website": "https://craig.house.gov/",
+   "raised": 1402824,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MN",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.494,
+      0.926
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.056,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.585,
+      0.988
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.019,
+      0.383
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.589
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.393,
+      0.587
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.5,
+      0.326
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.333,
+      0.402
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.266,
+      0.945
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.187,
+      0.973
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.705
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.469,
+      0.771
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.415,
+      0.709
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.614
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.322
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.426,
+      0.739
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.123,
+      0.44
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.231,
+      0.994
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.034,
+      0.931
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.345,
+      0.928
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.371,
+      0.598
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.014,
+      0.648
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 54,
+   "money": null
+  },
+  {
+   "id": 2774,
+   "name": "Tyler Kistner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 431827,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 431827,
+    "sources": {
+     "small": 203864,
+     "large": 118500,
+     "committees": 23811,
+     "party": 0,
+     "self": 0,
+     "transfers": 81142,
+     "other": 4510
+    },
+    "large_in_state_share": 0.62
+   }
+  },
+  {
+   "id": 2779,
+   "name": "Jeremy Westby",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 38563,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 38563,
+    "sources": {
+     "small": 1016,
+     "large": 24271,
+     "committees": 6000,
+     "party": 0,
+     "self": 7276,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.463
+   }
+  }
+ ]
+}

@@ -1,0 +1,877 @@
+{
+ "id": "az-01",
+ "state": "AZ",
+ "name": "Arizona House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1167,
+   "name": "Amish Shah",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6271109,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 185813,
+    "share": 0.5239,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6271109,
+    "sources": {
+     "small": 900516,
+     "large": 3693658,
+     "committees": 665271,
+     "party": 5000,
+     "self": 466653,
+     "transfers": 537255,
+     "other": 2756
+    },
+    "large_in_state_share": 0.432
+   }
+  },
+  {
+   "id": 1604,
+   "name": "Jay Feely",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4060652,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 161118,
+    "share": 0.4543,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4060652,
+    "sources": {
+     "small": 87626,
+     "large": 1904819,
+     "committees": 580610,
+     "party": 5000,
+     "self": 416460,
+     "transfers": 1047395,
+     "other": 18741
+    },
+    "large_in_state_share": 0.592
+   }
+  },
+  {
+   "id": 1591,
+   "name": "Monica Alponte",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9741,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 7700,
+    "share": 0.0217,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 9741,
+    "sources": {
+     "small": 349,
+     "large": 7250,
+     "committees": 0,
+     "party": 0,
+     "self": 2142,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 1588,
+   "name": "Joseph Chaplik",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 713996,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 31347,
+    "share": 0.3571,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 713996,
+    "sources": {
+     "small": 18863,
+     "large": 320218,
+     "committees": 500,
+     "party": 0,
+     "self": 372000,
+     "transfers": 0,
+     "other": 2414
+    },
+    "large_in_state_share": 0.931
+   }
+  },
+  {
+   "id": 1168,
+   "name": "Marlene Gal\u00e1n-Woods",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2403530,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 25267,
+    "share": 0.3437,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 2403530,
+    "sources": {
+     "small": 354552,
+     "large": 1755192,
+     "committees": 274650,
+     "party": 0,
+     "self": 7410,
+     "transfers": 0,
+     "other": 11726
+    },
+    "large_in_state_share": 0.573
+   }
+  },
+  {
+   "id": 1573,
+   "name": "Jonathan Treble",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4463614,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 13006,
+    "share": 0.1769,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-22",
+    "total": 4463614,
+    "sources": {
+     "small": 123636,
+     "large": 1517109,
+     "committees": 19550,
+     "party": 0,
+     "self": 2707208,
+     "transfers": 0,
+     "other": 96110
+    },
+    "large_in_state_share": 0.292
+   }
+  },
+  {
+   "id": 1587,
+   "name": "John Trobough",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1140107,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 12718,
+    "share": 0.1449,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1140107,
+    "sources": {
+     "small": 1166,
+     "large": 122008,
+     "committees": 0,
+     "party": 0,
+     "self": 1014461,
+     "transfers": 0,
+     "other": 2472
+    },
+    "large_in_state_share": 0.693
+   }
+  },
+  {
+   "id": 1574,
+   "name": "Rick McCartney",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1465222,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6248,
+    "share": 0.085,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1465222,
+    "sources": {
+     "small": 99300,
+     "large": 422307,
+     "committees": 5000,
+     "party": 0,
+     "self": 934241,
+     "transfers": 0,
+     "other": 4374
+    },
+    "large_in_state_share": 0.901
+   }
+  },
+  {
+   "id": 1175,
+   "name": "David Schweikert",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Schweikert%20official%20portrait%20116th%20Congress.jpg",
+   "website": "http://schweikert.house.gov",
+   "raised": 1704713,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AZ",
+    "from": 2011,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.432,
+      0.842
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.453,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.296,
+      0.995
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.709,
+      0.687
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.021,
+      0.595
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.658
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.389,
+      0.414
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.553,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.451,
+      0.606
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.628,
+      0.74
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.338,
+      0.766
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.312,
+      0.772
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.367,
+      0.298
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.418,
+      0.739
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.394,
+      0.333
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.657,
+      0.847
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.368,
+      0.59
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.496
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.477,
+      0.377
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.364,
+      0.231
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.035,
+      0.835
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": 64,
+   "money": null
+  },
+  {
+   "id": 1575,
+   "name": "Mark Robert Gordon",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 306852,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 306852,
+    "sources": {
+     "small": 75081,
+     "large": 206105,
+     "committees": 10250,
+     "party": 0,
+     "self": 14317,
+     "transfers": 0,
+     "other": 1100
+    },
+    "large_in_state_share": 0.58
+   }
+  },
+  {
+   "id": 1583,
+   "name": "Gina Swoboda",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 222185,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-05-08",
+    "total": 222185,
+    "sources": {
+     "small": 1805,
+     "large": 211650,
+     "committees": 6000,
+     "party": 0,
+     "self": 2730,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.851
+   }
+  },
+  {
+   "id": 1581,
+   "name": "Paul C Reevs",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 110600,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-01-26",
+    "total": 110600,
+    "sources": {
+     "small": 200,
+     "large": 22500,
+     "committees": 0,
+     "party": 0,
+     "self": 87900,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1580,
+   "name": "Brandon Sowers",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17877,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-10",
+    "total": 17877,
+    "sources": {
+     "small": 260,
+     "large": 4373,
+     "committees": 0,
+     "party": 0,
+     "self": 13244,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.477
+   }
+  },
+  {
+   "id": 1572,
+   "name": "Brian A Del Vecchio",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15333,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-08-17",
+    "total": 15333,
+    "sources": {
+     "small": 1085,
+     "large": 8750,
+     "committees": 0,
+     "party": 0,
+     "self": 5498,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 1584,
+   "name": "Angie Montoya",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5423,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 5423,
+    "sources": {
+     "small": 1313,
+     "large": 1000,
+     "committees": 0,
+     "party": 0,
+     "self": 3111,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  },
+  {
+   "id": 1586,
+   "name": "Christopher Ajluni",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3513,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 3513,
+    "sources": {
+     "small": 200,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 3313,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1577,
+   "name": "Daniel Lee Lucio",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2826,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-31",
+    "total": 2826,
+    "sources": {
+     "small": 935,
+     "large": 500,
+     "committees": 0,
+     "party": 0,
+     "self": 1352,
+     "transfers": 0,
+     "other": 39
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1582,
+   "name": "Jason S Duey",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1589,
+   "name": "Victor H Weintraub",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

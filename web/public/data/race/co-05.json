@@ -1,0 +1,359 @@
+{
+ "id": "co-05",
+ "state": "CO",
+ "name": "Colorado House district 5 2026",
+ "special": false,
+ "office": "house",
+ "district": "05",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1959,
+   "name": "Jessica Killin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6213709,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 157803,
+    "share": 0.5066,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6213709,
+    "sources": {
+     "small": 596910,
+     "large": 3848715,
+     "committees": 536490,
+     "party": 7439,
+     "self": 1057457,
+     "transfers": 150602,
+     "other": 16097
+    },
+    "large_in_state_share": 0.274
+   }
+  },
+  {
+   "id": 1954,
+   "name": "Jeff Crank",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeff%20Crank%20119th%20Congress.jpg",
+   "website": null,
+   "raised": 3002472,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CO",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.446,
+      0.834
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.406,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.976
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.952
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.829
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.699,
+      0.843
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 141986,
+    "share": 0.4558,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 59,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3002472,
+    "sources": {
+     "small": 183588,
+     "large": 969220,
+     "committees": 1120350,
+     "party": 0,
+     "self": 0,
+     "transfers": 701322,
+     "other": 27992
+    },
+    "large_in_state_share": 0.629
+   }
+  },
+  {
+   "id": 1232,
+   "name": "Joe Reagan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 303788,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 28864,
+    "share": 0.3881,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 303788,
+    "sources": {
+     "small": 40838,
+     "large": 103950,
+     "committees": 0,
+     "party": 0,
+     "self": 159000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.878
+   }
+  },
+  {
+   "id": 1960,
+   "name": "Matthew Cavanaugh",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 164829,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 164829,
+    "sources": {
+     "small": 6929,
+     "large": 123830,
+     "committees": 7000,
+     "party": 0,
+     "self": 27070,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.297
+   }
+  },
+  {
+   "id": 1958,
+   "name": "Jamey Lee Smith",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 50311,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 50311,
+    "sources": {
+     "small": 30640,
+     "large": 16235,
+     "committees": 0,
+     "party": 0,
+     "self": 3436,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.754
+   }
+  },
+  {
+   "id": 1957,
+   "name": "Zurit Zuriel Horowitz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 31169,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 31169,
+    "sources": {
+     "small": 10037,
+     "large": 20570,
+     "committees": 0,
+     "party": 0,
+     "self": 562,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.384
+   }
+  }
+ ]
+}

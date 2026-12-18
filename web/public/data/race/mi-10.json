@@ -1,0 +1,581 @@
+{
+ "id": "mi-10",
+ "state": "MI",
+ "name": "Michigan House district 10 2026",
+ "special": false,
+ "office": "house",
+ "district": "10",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 715,
+   "name": "Christina Hines",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4807875,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 188207,
+    "share": 0.5245,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4807875,
+    "sources": {
+     "small": 853763,
+     "large": 2972488,
+     "committees": 516910,
+     "party": 7000,
+     "self": 0,
+     "transfers": 456622,
+     "other": 1092
+    },
+    "large_in_state_share": 0.332
+   }
+  },
+  {
+   "id": 723,
+   "name": "Michael Bouchard",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3317914,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 162380,
+    "share": 0.4525,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3317914,
+    "sources": {
+     "small": 234341,
+     "large": 1825211,
+     "committees": 594463,
+     "party": 13950,
+     "self": 0,
+     "transfers": 641519,
+     "other": 8430
+    },
+    "large_in_state_share": 0.85
+   }
+  },
+  {
+   "id": 717,
+   "name": "Eric Chung",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2064520,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 29662,
+    "share": 0.2967,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 2064520,
+    "sources": {
+     "small": 262718,
+     "large": 1677980,
+     "committees": 103978,
+     "party": 0,
+     "self": 7000,
+     "transfers": 0,
+     "other": 12843
+    },
+    "large_in_state_share": 0.069
+   }
+  },
+  {
+   "id": 716,
+   "name": "Tim Greimel",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1338450,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 23315,
+    "share": 0.2332,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1338450,
+    "sources": {
+     "small": 111492,
+     "large": 1085269,
+     "committees": 113800,
+     "party": 0,
+     "self": 7000,
+     "transfers": 2002,
+     "other": 18888
+    },
+    "large_in_state_share": 0.843
+   }
+  },
+  {
+   "id": 721,
+   "name": "Justin Kirk",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 464708,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 11391,
+    "share": 0.1809,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 464708,
+    "sources": {
+     "small": 2975,
+     "large": 127214,
+     "committees": 2026,
+     "party": 0,
+     "self": 299100,
+     "transfers": 33392,
+     "other": 0
+    },
+    "large_in_state_share": 0.95
+   }
+  },
+  {
+   "id": 720,
+   "name": "Robert Lulgjuraj",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1289611,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 3676,
+    "share": 0.0584,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1289611,
+    "sources": {
+     "small": 37790,
+     "large": 1240249,
+     "committees": 5400,
+     "party": 500,
+     "self": 5671,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.779
+   }
+  },
+  {
+   "id": 724,
+   "name": "Steffan Demetropoulos",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6870,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2432,
+    "share": 0.0386,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-15",
+    "total": 6870,
+    "sources": {
+     "small": 1056,
+     "large": 5364,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 450
+    },
+    "large_in_state_share": 0.814
+   }
+  },
+  {
+   "id": 635,
+   "name": "John James",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20John%20James%20official%20photo%2C%20118th%20Congress.jpg",
+   "website": "https://james.house.gov",
+   "raised": 554400,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MI",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.859
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.483,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.884
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.999
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.673,
+      0.8
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.268,
+      0.684
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.693
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.279
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.994
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 45,
+   "money": null
+  },
+  {
+   "id": 714,
+   "name": "Alexander Hawkins",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 376391,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-09-30",
+    "total": 376391,
+    "sources": {
+     "small": 268157,
+     "large": 83020,
+     "committees": 0,
+     "party": 0,
+     "self": 25130,
+     "transfers": 0,
+     "other": 85
+    },
+    "large_in_state_share": 0.464
+   }
+  },
+  {
+   "id": 718,
+   "name": "George Adams",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 198121,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-06-30",
+    "total": 198121,
+    "sources": {
+     "small": 17836,
+     "large": 180285,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.184
+   }
+  },
+  {
+   "id": 641,
+   "name": "Steven Elliott",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 47760,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-11",
+    "total": 47760,
+    "sources": {
+     "small": 3086,
+     "large": 34400,
+     "committees": 0,
+     "party": 0,
+     "self": 10200,
+     "transfers": 0,
+     "other": 74
+    },
+    "large_in_state_share": 0.811
+   }
+  }
+ ]
+}

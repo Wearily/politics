@@ -1,0 +1,551 @@
+{
+ "id": "ny-07",
+ "state": "NY",
+ "name": "New York House district 7 2026",
+ "special": false,
+ "office": "house",
+ "district": "07",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3172,
+   "name": "Claire Valdez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1990235,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 151437,
+    "share": 0.4221,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1990235,
+    "sources": {
+     "small": 674809,
+     "large": 1087852,
+     "committees": 135655,
+     "party": 0,
+     "self": 0,
+     "transfers": 82317,
+     "other": 9602
+    },
+    "large_in_state_share": 0.656
+   }
+  },
+  {
+   "id": 3177,
+   "name": "Melvin Rivera",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 26452,
+    "share": 0.0737,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 3176,
+   "name": "Priscilla Ghaznavi",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 40055,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2404,
+    "share": 0.0067,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 40055,
+    "sources": {
+     "small": 0,
+     "large": 9585,
+     "committees": 0,
+     "party": 0,
+     "self": 30000,
+     "transfers": 0,
+     "other": 470
+    },
+    "large_in_state_share": 0.087
+   }
+  },
+  {
+   "id": 3168,
+   "name": "Antonio Reynoso",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1016694,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 25127,
+    "share": 0.3565,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1016694,
+    "sources": {
+     "small": 75279,
+     "large": 871964,
+     "committees": 66450,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 3000
+    },
+    "large_in_state_share": 0.843
+   }
+  },
+  {
+   "id": 3175,
+   "name": "Julie Won",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 988935,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4438,
+    "share": 0.063,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 988935,
+    "sources": {
+     "small": 36192,
+     "large": 911105,
+     "committees": 29500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 12138
+    },
+    "large_in_state_share": 0.838
+   }
+  },
+  {
+   "id": 3174,
+   "name": "Vichal Kumar",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 191064,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1187,
+    "share": 0.0168,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 191064,
+    "sources": {
+     "small": 10648,
+     "large": 118405,
+     "committees": 0,
+     "party": 0,
+     "self": 62011,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.104
+   }
+  },
+  {
+   "id": 1057,
+   "name": "Nydia M. Vel\u00e1zquez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nydia%20Vel%C3%A1zquez%20official%20portrait.jpg",
+   "website": "http://velazquez.house.gov",
+   "raised": 180257,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 1993,
+    "to": null
+   },
+   "votes_on_record": 7647,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.514,
+      0.898
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.256,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.576,
+      0.994
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.113,
+      0.54
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.076,
+      0.566
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.062,
+      0.295
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.265,
+      0.959
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.297,
+      0.986
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.615
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.116,
+      0.489
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.193,
+      0.472
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.375,
+      0.792
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.426,
+      0.739
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.255,
+      0.619
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.146,
+      0.49
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.267,
+      0.957
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.06,
+      0.347
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.202,
+      0.89
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.738,
+      0.383
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.263
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.193,
+      0.8
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 73,
+   "money": null
+  },
+  {
+   "id": 1405,
+   "name": "Evan Hale Hutchison",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15397,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 15397,
+    "sources": {
+     "small": 5052,
+     "large": 2275,
+     "committees": 0,
+     "party": 0,
+     "self": 8070,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.44
+   }
+  },
+  {
+   "id": 3145,
+   "name": "Edwin Osorio",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4690,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 4690,
+    "sources": {
+     "small": 990,
+     "large": 1200,
+     "committees": 0,
+     "party": 0,
+     "self": 2500,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "id": "pa-07",
+ "state": "PA",
+ "name": "Pennsylvania House district 7 2026",
+ "special": false,
+ "office": "house",
+ "district": "07",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3463,
+   "name": "Bob Brooks",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5779870,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 166667,
+    "share": 0.5629,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5779870,
+    "sources": {
+     "small": 1268948,
+     "large": 3157424,
+     "committees": 772750,
+     "party": 9779,
+     "self": 3500,
+     "transfers": 551004,
+     "other": 16466
+    },
+    "large_in_state_share": 0.181
+   }
+  },
+  {
+   "id": 4225,
+   "name": "Ryan Mackenzie",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Ryan%20Mackenzie%20official%20photo%2C%20119th%20Congress.jpg",
+   "website": "http://ryanforpa.com/",
+   "raised": 5617975,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "PA",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.084,
+      0.874
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.397,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.7
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.273
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.962
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.964
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.56
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.96
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.829
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.746,
+      0.775
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 129432,
+    "share": 0.4371,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 44,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5617975,
+    "sources": {
+     "small": 699128,
+     "large": 1370716,
+     "committees": 1378286,
+     "party": 15000,
+     "self": 0,
+     "transfers": 2104857,
+     "other": 49988
+    },
+    "large_in_state_share": 0.433
+   }
+  },
+  {
+   "id": 3461,
+   "name": "Ryan Crosswell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1872528,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14660,
+    "share": 0.2129,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 1872528,
+    "sources": {
+     "small": 407479,
+     "large": 1386937,
+     "committees": 24750,
+     "party": 0,
+     "self": 0,
+     "transfers": 49523,
+     "other": 3840
+    },
+    "large_in_state_share": 0.264
+   }
+  },
+  {
+   "id": 3459,
+   "name": "Lamont McClure",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 515144,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 13736,
+    "share": 0.1995,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 515144,
+    "sources": {
+     "small": 54881,
+     "large": 191159,
+     "committees": 45100,
+     "party": 0,
+     "self": 224000,
+     "transfers": 0,
+     "other": 5
+    },
+    "large_in_state_share": 0.779
+   }
+  },
+  {
+   "id": 3460,
+   "name": "Carol Obando-Derstine",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 593313,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 12237,
+    "share": 0.1777,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 593313,
+    "sources": {
+     "small": 131454,
+     "large": 353816,
+     "committees": 53135,
+     "party": 0,
+     "self": 41802,
+     "transfers": 10890,
+     "other": 2216
+    },
+    "large_in_state_share": 0.641
+   }
+  },
+  {
+   "id": 3462,
+   "name": "Mark Pinsley",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 179912,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-29",
+    "total": 179912,
+    "sources": {
+     "small": 83715,
+     "large": 95696,
+     "committees": 500,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.326
+   }
+  }
+ ]
+}

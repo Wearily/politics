@@ -1,0 +1,760 @@
+{
+ "id": "va-01",
+ "state": "VA",
+ "name": "Virginia House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3921,
+   "name": "Shannon Taylor",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5341094,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 212154,
+    "share": 0.5134,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5341094,
+    "sources": {
+     "small": 863926,
+     "large": 3222512,
+     "committees": 753980,
+     "party": 15911,
+     "self": 0,
+     "transfers": 445419,
+     "other": 39347
+    },
+    "large_in_state_share": 0.518
+   }
+  },
+  {
+   "id": 4246,
+   "name": "Rob Wittman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rob%20Wittman%20official%20portrait%2C%20118th%20Congress%20%28cropped%29.jpg",
+   "website": "https://wittman.house.gov",
+   "raised": 6086603,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "VA",
+    "from": 2007,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.443,
+      0.89
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.462,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.231,
+      0.991
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.667,
+      0.637
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.021,
+      0.595
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.464,
+      0.743
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.389,
+      0.414
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.494,
+      0.993
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.564,
+      1.0
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.807
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.249
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.657,
+      0.829
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.28,
+      0.712
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.207,
+      0.758
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.882,
+      0.868
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.367,
+      0.298
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.418,
+      0.739
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.645,
+      0.848
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.383,
+      0.635
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.935
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.496
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.44,
+      0.385
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.669,
+      0.886
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.364,
+      0.231
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.002,
+      0.844
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 200047,
+    "share": 0.4841,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 67,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 6086603,
+    "sources": {
+     "small": 93490,
+     "large": 2145438,
+     "committees": 1725411,
+     "party": 0,
+     "self": 0,
+     "transfers": 2002694,
+     "other": 119569
+    },
+    "large_in_state_share": 0.613
+   }
+  },
+  {
+   "id": 3917,
+   "name": "Salaam Bhatti",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 330090,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 9606,
+    "share": 0.1987,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 330090,
+    "sources": {
+     "small": 84480,
+     "large": 243587,
+     "committees": 1750,
+     "party": 0,
+     "self": 110,
+     "transfers": 0,
+     "other": 164
+    },
+    "large_in_state_share": 0.401
+   }
+  },
+  {
+   "id": 3922,
+   "name": "Jason Knapp",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 612016,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4806,
+    "share": 0.0994,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 612016,
+    "sources": {
+     "small": 171402,
+     "large": 184089,
+     "committees": 1000,
+     "party": 0,
+     "self": 255525,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.187
+   }
+  },
+  {
+   "id": 3923,
+   "name": "Elizabeth Dempsey Beggs",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 198744,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3477,
+    "share": 0.0719,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-28",
+    "total": 198744,
+    "sources": {
+     "small": 90538,
+     "large": 60130,
+     "committees": 0,
+     "party": 25,
+     "self": 48046,
+     "transfers": 0,
+     "other": 5
+    },
+    "large_in_state_share": 0.7
+   }
+  },
+  {
+   "id": 3914,
+   "name": "Mel Tull",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 293545,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 2085,
+    "share": 0.0431,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 293545,
+    "sources": {
+     "small": 42961,
+     "large": 164456,
+     "committees": 0,
+     "party": 0,
+     "self": 85000,
+     "transfers": 0,
+     "other": 1128
+    },
+    "large_in_state_share": 0.765
+   }
+  },
+  {
+   "id": 3920,
+   "name": "Tim Cywinski",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 35750,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1466,
+    "share": 0.0303,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 35750,
+    "sources": {
+     "small": 14985,
+     "large": 20000,
+     "committees": 0,
+     "party": 0,
+     "self": 765,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.9
+   }
+  },
+  {
+   "id": 3918,
+   "name": "Ericka Kopp",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 16024,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 1366,
+    "share": 0.0283,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 16024,
+    "sources": {
+     "small": 5791,
+     "large": 9882,
+     "committees": 0,
+     "party": 0,
+     "self": 351,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3913,
+   "name": "Lisa Vedernikova Khanna",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 277648,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-01-30",
+    "total": 277648,
+    "sources": {
+     "small": 61021,
+     "large": 216508,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 119
+    },
+    "large_in_state_share": 0.232
+   }
+  },
+  {
+   "id": 3919,
+   "name": "Sean Sublette",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 66111,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-08",
+    "total": 66111,
+    "sources": {
+     "small": 37771,
+     "large": 28201,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 139
+    },
+    "large_in_state_share": 0.403
+   }
+  },
+  {
+   "id": 3915,
+   "name": "Andrew Lucchetti",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 57728,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-08-22",
+    "total": 57728,
+    "sources": {
+     "small": 3587,
+     "large": 27750,
+     "committees": 0,
+     "party": 0,
+     "self": 26391,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.94
+   }
+  },
+  {
+   "id": 3912,
+   "name": "Amanda Pohl",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 51418,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-27",
+    "total": 51418,
+    "sources": {
+     "small": 10670,
+     "large": 40630,
+     "committees": 0,
+     "party": 100,
+     "self": 0,
+     "transfers": 0,
+     "other": 18
+    },
+    "large_in_state_share": 0.718
+   }
+  },
+  {
+   "id": 3924,
+   "name": "Lewis Littlepage",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6900,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 6900,
+    "sources": {
+     "small": 424,
+     "large": 1050,
+     "committees": 0,
+     "party": 0,
+     "self": 5425,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3916,
+   "name": "James Michael Shea",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2660,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 2660,
+    "sources": {
+     "small": 1310,
+     "large": 100,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 1250
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

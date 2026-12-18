@@ -1,0 +1,226 @@
+{
+ "id": "tx-12",
+ "state": "TX",
+ "name": "Texas House district 12 2026",
+ "special": false,
+ "office": "house",
+ "district": "12",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1465,
+   "name": "Craig Goldman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Representative%20Craig%20Goldman%20Official%20Portrait.jpg",
+   "website": "http://www.craiggoldman.org/",
+   "raised": 2024646,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 738,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.411,
+      0.661
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.435,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.808
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.307
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.535
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.989
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.542,
+      0.974
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.75,
+      0.287
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.5,
+      0.235
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.721
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.632
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.966
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.707
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.913
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.699,
+      0.843
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.5,
+      0.361
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 144714,
+    "share": 0.531,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 58,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2024646,
+    "sources": {
+     "small": 9517,
+     "large": 446647,
+     "committees": 792350,
+     "party": 0,
+     "self": 0,
+     "transfers": 776120,
+     "other": 11
+    },
+    "large_in_state_share": 0.583
+   }
+  },
+  {
+   "id": 4237,
+   "name": "Kenneth Morgan-Aguilera",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10350,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 20770,
+    "share": 0.4021,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-03",
+    "total": 10350,
+    "sources": {
+     "small": 3445,
+     "large": 205,
+     "committees": 0,
+     "party": 0,
+     "self": 6700,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.0
+   }
+  }
+ ]
+}

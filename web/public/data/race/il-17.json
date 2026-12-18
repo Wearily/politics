@@ -1,0 +1,290 @@
+{
+ "id": "il-17",
+ "state": "IL",
+ "name": "Illinois House district 17 2026",
+ "special": false,
+ "office": "house",
+ "district": "17",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 999,
+   "name": "Eric Sorensen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sorensen%20House%20Photo.jpg",
+   "website": "https://sorensen.house.gov",
+   "raised": 2761534,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IL",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.413,
+      0.874
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.052,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.062,
+      0.716
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.589
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.291
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.25,
+      0.946
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.157,
+      0.963
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.655
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.004,
+      0.609
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.715,
+      0.645
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.507
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.25,
+      0.327
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.171,
+      0.349
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.373,
+      0.997
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.426,
+      0.857
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.345,
+      0.928
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.018,
+      0.562
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 143279,
+    "share": 0.6026,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 50,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2761534,
+    "sources": {
+     "small": 232052,
+     "large": 1306406,
+     "committees": 1080282,
+     "party": 0,
+     "self": 0,
+     "transfers": 95500,
+     "other": 47293
+    },
+    "large_in_state_share": 0.444
+   }
+  },
+  {
+   "id": 2519,
+   "name": "Dillan Vancil",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 436180,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 94485,
+    "share": 0.3974,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 436180,
+    "sources": {
+     "small": 145741,
+     "large": 255174,
+     "committees": 17200,
+     "party": 0,
+     "self": 16542,
+     "transfers": 0,
+     "other": 1523
+    },
+    "large_in_state_share": 0.82
+   }
+  },
+  {
+   "id": 2521,
+   "name": "Julie Bickelhaupt",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 81765,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 13903,
+    "share": 0.4158,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-01",
+    "total": 81765,
+    "sources": {
+     "small": 40661,
+     "large": 30021,
+     "committees": 300,
+     "party": 0,
+     "self": 10691,
+     "transfers": 0,
+     "other": 91
+    },
+    "large_in_state_share": 0.837
+   }
+  }
+ ]
+}

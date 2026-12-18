@@ -1,0 +1,326 @@
+{
+ "id": "mn-01",
+ "state": "MN",
+ "name": "Minnesota House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 2766,
+   "name": "Jake Johnson",
+   "party": "DFL",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4290170,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 163154,
+    "share": 0.4999,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4290170,
+    "sources": {
+     "small": 1099070,
+     "large": 2361990,
+     "committees": 479986,
+     "party": 20998,
+     "self": 5372,
+     "transfers": 107340,
+     "other": 215415
+    },
+    "large_in_state_share": 0.724
+   }
+  },
+  {
+   "id": 1019,
+   "name": "Brad Finstad",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Brad%20Finstad%20%28R-MN%29%2C%20Official%20Portrait%2C%20119th%20Congress.jpg",
+   "website": "https://finstad.house.gov/",
+   "raised": 3153453,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MN",
+    "from": 2022,
+    "to": null
+   },
+   "votes_on_record": 2105,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.463,
+      0.925
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.466,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.36,
+      0.862
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.713
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.996
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.551,
+      0.996
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.852
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.358,
+      0.463
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.738
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.238
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.475
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.455,
+      0.848
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.907
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.376,
+      0.234
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.702,
+      0.95
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.044,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 162837,
+    "share": 0.4989,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 50,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3153453,
+    "sources": {
+     "small": 198723,
+     "large": 914938,
+     "committees": 1561914,
+     "party": 0,
+     "self": 0,
+     "transfers": 418878,
+     "other": 59000
+    },
+    "large_in_state_share": 0.681
+   }
+  },
+  {
+   "id": 2770,
+   "name": "Alex Eaton",
+   "party": "DFL",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 108876,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 10616,
+    "share": 0.1834,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-07",
+    "total": 108876,
+    "sources": {
+     "small": 621,
+     "large": 2250,
+     "committees": 0,
+     "party": 0,
+     "self": 106005,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

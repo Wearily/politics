@@ -1,0 +1,453 @@
+{
+ "id": "tx-02",
+ "state": "TX",
+ "name": "Texas House district 2 2026",
+ "special": false,
+ "office": "house",
+ "district": "02",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3663,
+   "name": "Steve Toth",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 1115214,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 145012,
+    "share": 0.5095,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1115214,
+    "sources": {
+     "small": 65159,
+     "large": 761679,
+     "committees": 224810,
+     "party": 0,
+     "self": 13000,
+     "transfers": 49200,
+     "other": 1365
+    },
+    "large_in_state_share": 0.929
+   }
+  },
+  {
+   "id": 3644,
+   "name": "Shaun Finnie",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3189587,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 139590,
+    "share": 0.4905,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3189587,
+    "sources": {
+     "small": 92617,
+     "large": 827736,
+     "committees": 12000,
+     "party": 0,
+     "self": 1961000,
+     "transfers": 17500,
+     "other": 278734
+    },
+    "large_in_state_share": 0.429
+   }
+  },
+  {
+   "id": 4233,
+   "name": "Dan Crenshaw",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Dan%20Crenshaw%2C%20official%20portrait%2C%20118th%20Congress.jpg",
+   "website": "https://crenshaw.house.gov/",
+   "raised": 2837269,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.419,
+      0.789
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.474,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.166,
+      0.99
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.45,
+      0.27
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.472,
+      0.823
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.464,
+      0.511
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.497,
+      1.0
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.543,
+      0.998
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.67
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.597,
+      0.831
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.387,
+      0.768
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.072,
+      0.302
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.887,
+      0.88
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.438,
+      0.831
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.334,
+      0.9
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.95
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.738,
+      0.967
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.228,
+      0.735
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 26859,
+    "share": 0.4069,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": 42,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 2837269,
+    "sources": {
+     "small": 359751,
+     "large": 1098793,
+     "committees": 638410,
+     "party": 0,
+     "self": 0,
+     "transfers": 616312,
+     "other": 124003
+    },
+    "large_in_state_share": 0.435
+   }
+  },
+  {
+   "id": 1115,
+   "name": "Martin Etwop",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13788,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1216,
+    "share": 0.0184,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-30",
+    "total": 13788,
+    "sources": {
+     "small": 1867,
+     "large": 7826,
+     "committees": 0,
+     "party": 0,
+     "self": 3000,
+     "transfers": 0,
+     "other": 1095
+    },
+    "large_in_state_share": 0.669
+   }
+  },
+  {
+   "id": 3642,
+   "name": "Nicholas Lee Plumb",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9245,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1106,
+    "share": 0.0168,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 9245,
+    "sources": {
+     "small": 1694,
+     "large": 4199,
+     "committees": 0,
+     "party": 0,
+     "self": 3352,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 1113,
+   "name": "Jameson Ellis",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 6340,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-03-31",
+    "total": 6340,
+    "sources": {
+     "small": 2040,
+     "large": 4300,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  }
+ ]
+}

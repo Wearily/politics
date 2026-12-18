@@ -1,0 +1,488 @@
+{
+ "id": "ct-01",
+ "state": "CT",
+ "name": "Connecticut House district 1 2026",
+ "special": false,
+ "office": "house",
+ "district": "01",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1985,
+   "name": "Luke Bronin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4392828,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 170477,
+    "share": 0.6728,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4392828,
+    "sources": {
+     "small": 154980,
+     "large": 4101052,
+     "committees": 135850,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 945
+    },
+    "large_in_state_share": 0.578
+   }
+  },
+  {
+   "id": 949,
+   "name": "Amy Chai",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 21972,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 78461,
+    "share": 0.3096,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 21972,
+    "sources": {
+     "small": 2505,
+     "large": 2709,
+     "committees": 0,
+     "party": 0,
+     "self": 16736,
+     "transfers": 0,
+     "other": 22
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 4149,
+   "name": "John B. Larson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Larson%20Democratic%20Caucus%20Portrait%20%28cropped%29.jpg",
+   "website": "http://larson.house.gov",
+   "raised": 2978584,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CT",
+    "from": 1999,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.492,
+      0.917
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.248,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.55,
+      0.995
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.027,
+      0.658
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.076,
+      0.566
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.422,
+      0.436
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.346,
+      0.428
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.265,
+      0.956
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.297,
+      0.985
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.624
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.5,
+      0.358
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.237,
+      0.569
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.335,
+      0.754
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.418,
+      0.756
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.513
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.031,
+      0.681
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.143,
+      0.497
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.269,
+      0.947
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.034,
+      0.312
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.345
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.202,
+      0.89
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.146,
+      0.867
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.738,
+      0.383
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.049,
+      0.754
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 18221,
+    "share": 0.3345,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": 78,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 2978584,
+    "sources": {
+     "small": 143946,
+     "large": 1474595,
+     "committees": 1337209,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 22833
+    },
+    "large_in_state_share": 0.552
+   }
+  },
+  {
+   "id": 1986,
+   "name": "Jillian Gilchrest",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 166103,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4468,
+    "share": 0.082,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-13",
+    "total": 166103,
+    "sources": {
+     "small": 53856,
+     "large": 100098,
+     "committees": 5000,
+     "party": 0,
+     "self": 7108,
+     "transfers": 0,
+     "other": 41
+    },
+    "large_in_state_share": 0.844
+   }
+  },
+  {
+   "id": 1983,
+   "name": "Ruth Fortune",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 111454,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 2568,
+    "share": 0.0471,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 111454,
+    "sources": {
+     "small": 17356,
+     "large": 68929,
+     "committees": 0,
+     "party": 0,
+     "self": 25169,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.792
+   }
+  },
+  {
+   "id": 1984,
+   "name": "Jack Perry",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 532427,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 532427,
+    "sources": {
+     "small": 4377,
+     "large": 28050,
+     "committees": 0,
+     "party": 0,
+     "self": 500000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.847
+   }
+  }
+ ]
+}

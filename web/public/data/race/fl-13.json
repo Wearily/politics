@@ -1,0 +1,532 @@
+{
+ "id": "fl-13",
+ "state": "FL",
+ "name": "Florida House district 13 2026",
+ "special": false,
+ "office": "house",
+ "district": "13",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 790,
+   "name": "Anna Paulina Luna",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20Paulina%20Luna.jpg",
+   "website": "https://luna.house.gov/",
+   "raised": 4829048,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.44,
+      0.796
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.468,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.349,
+      0.756
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.348
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.431
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.986
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.558,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.629
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.601,
+      0.566
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.39,
+      0.38
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.872
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.283
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.5,
+      0.397
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.384
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.994
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.866
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.971
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.786,
+      0.933
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.263,
+      0.484
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 155193,
+    "share": 0.4947,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 37,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4829048,
+    "sources": {
+     "small": 1790565,
+     "large": 1377063,
+     "committees": 245526,
+     "party": 0,
+     "self": 97,
+     "transfers": 1397487,
+     "other": 18310
+    },
+    "large_in_state_share": 0.45
+   }
+  },
+  {
+   "id": 2123,
+   "name": "Leela Gray",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 3524059,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 152731,
+    "share": 0.4869,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 3524059,
+    "sources": {
+     "small": 611624,
+     "large": 2310815,
+     "committees": 428334,
+     "party": 5000,
+     "self": 7115,
+     "transfers": 154687,
+     "other": 6484
+    },
+    "large_in_state_share": 0.542
+   }
+  },
+  {
+   "id": 1257,
+   "name": "Tony D'Arrigo",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 34653,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 5783,
+    "share": 0.0184,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 34653,
+    "sources": {
+     "small": 0,
+     "large": 27693,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 6960
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 2118,
+   "name": "Timothy Brandt Robinson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 111374,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 13279,
+    "share": 0.2639,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-31",
+    "total": 111374,
+    "sources": {
+     "small": 63810,
+     "large": 45595,
+     "committees": 1969,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.604
+   }
+  },
+  {
+   "id": 1256,
+   "name": "John Liccione",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 16695,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4327,
+    "share": 0.086,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 16695,
+    "sources": {
+     "small": 1065,
+     "large": 2000,
+     "committees": 0,
+     "party": 0,
+     "self": 13473,
+     "transfers": 0,
+     "other": 158
+    },
+    "large_in_state_share": 0.75
+   }
+  },
+  {
+   "id": 2116,
+   "name": "Earle Ford",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 689951,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 689951,
+    "sources": {
+     "small": 545250,
+     "large": 129479,
+     "committees": 5000,
+     "party": 0,
+     "self": 10000,
+     "transfers": 0,
+     "other": 222
+    },
+    "large_in_state_share": 0.511
+   }
+  },
+  {
+   "id": 2117,
+   "name": "Reginald Paros",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 15864,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 15864,
+    "sources": {
+     "small": 5923,
+     "large": 6054,
+     "committees": 0,
+     "party": 0,
+     "self": 3887,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.132
+   }
+  },
+  {
+   "id": 2119,
+   "name": "Karla Kemp",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 10639,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 10639,
+    "sources": {
+     "small": 70,
+     "large": 7251,
+     "committees": 0,
+     "party": 0,
+     "self": 3318,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 4157,
+   "name": "Susan Rochelle Leff",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 2125,
+   "name": "Amaro Lionheart",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 2115,
+   "name": "Jeffrey Moore",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  }
+ ]
+}

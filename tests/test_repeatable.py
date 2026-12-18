@@ -134,3 +134,61 @@ def test_a_busy_wikipedia_falls_back_to_the_saved_page_and_says_so(tmp_path, mon
     with pytest.raises(requests.HTTPError):                   # nothing saved: there is no fallback
         monkeypatch.setattr(wikipedia, "_busy_in_a_row", 0)
         wikipedia.fetch("Never seen", refresh=True)
+
+
+def test_house_file_has_every_seat():
+    house = elections.load("us-house-2026")
+    assert len(house.seats) == 435
+    assert ("WY", "00") in house.seats and ("TX", "38") in house.seats
+
+
+def test_a_state_house_page_is_cut_into_districts():
+    from pipeline import wikipedia
+    page = "intro\n== District 1 ==\n=== General election ===\nA\n== District 2 ==\n=== General election ===\nB\n== Notes ==\nend"
+    parts = wikipedia.district_sections(page)
+    assert sorted(parts) == ["01", "02"]
+    assert "== General election ==" in parts["02"] and "B" in parts["02"] and "end" not in parts["02"]
+    assert wikipedia.district_sections("== General election ==\nX") == {"00": "== General election ==\nX"}
+
+
+def test_race_addresses():
+    from pipeline.publish import slug
+    assert slug("TX", False) == "tx" and slug("TX", False, "07") == "tx-07" and slug("WY", False, "00") == "wy-al"
+    assert slug("FL", True) == "fl-special"
+
+
+@pytest.fixture
+def conn():
+    from pipeline import db
+    try:
+        connection = db.connect()
+        connection.execute("select 1 from race_candidate limit 1")
+    except Exception:
+        pytest.skip("no local database")
+    yield connection
+    connection.rollback()
+    connection.close()
+
+
+def test_one_person_filing_for_two_seats_becomes_one_record(conn):
+    def person(name, last):
+        return conn.execute("insert into person (full_name, first_name, last_name) values (%s, %s, %s) returning id",
+                            (name, name.split()[0], last)).fetchone()[0]
+
+    def race(office, state, district):
+        return conn.execute(
+            "insert into race (cycle, office, state, district, name, primary_type, primary_method, general_method) "
+            "values (2090, %s, %s, %s, %s, 'partisan', 'plurality', 'plurality') returning id",
+            (office, state, district, f"{state} {office} {district}")).fetchone()[0]
+
+    first, second, other = person("Pat Example", "Example"), person("Pat Q Example", "Example"), person("Sam Else", "Else")
+    senate, house = race("us_senate", "MI", None), race("us_house", "MI", "07")
+    for race_id, person_id, fec, committee in ((senate, first, "S0XX1", "C1"), (house, second, "H0XX1", "C1"),
+                                               (house, other, "H0XX2", "C1")):
+        conn.execute("insert into race_candidate (race_id, person_id, fec_candidate_id, committee_id) "
+                     "values (%s, %s, %s, %s)", (race_id, person_id, fec, committee))
+    numbers = {"S0XX1": first, "H0XX1": second, "H0XX2": other}
+    assert roster.link_by_committee(conn, numbers, cycle=2090) == 1
+    assert numbers == {"S0XX1": first, "H0XX1": first, "H0XX2": other}      # a different surname is left alone
+    assert conn.execute("select count(*) from race_candidate where person_id = %s", (first,)).fetchone()[0] == 2
+    assert conn.execute("select count(*) from person where id = %s", (second,)).fetchone()[0] == 0

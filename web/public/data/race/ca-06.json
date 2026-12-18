@@ -1,0 +1,470 @@
+{
+ "id": "ca-06",
+ "state": "CA",
+ "name": "California House district 6 2026",
+ "special": false,
+ "office": "house",
+ "district": "06",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1656,
+   "name": "Richard Pan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2955802,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 164078,
+    "share": 0.5888,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 2955802,
+    "sources": {
+     "small": 600204,
+     "large": 1358120,
+     "committees": 738645,
+     "party": 7072,
+     "self": 0,
+     "transfers": 244279,
+     "other": 7482
+    },
+    "large_in_state_share": 0.759
+   }
+  },
+  {
+   "id": 914,
+   "name": "Kevin Kiley",
+   "party": "OTH",
+   "party_name": "Other party",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Kevin%20Kiley%20official%20photo%2C%20118th%20Congress%202.jpg",
+   "website": "https://ad06.asmrc.org/",
+   "raised": 4095605,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.464,
+      0.932
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.472,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.849
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.617
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.585
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.437
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.998
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.774
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.255
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.852
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.668,
+      0.736
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.805
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.468,
+      0.991
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.277
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.461
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.935
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.237
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.693,
+      0.851
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 114581,
+    "share": 0.4112,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 41,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4095605,
+    "sources": {
+     "small": 546539,
+     "large": 1937048,
+     "committees": 495991,
+     "party": 10250,
+     "self": 25,
+     "transfers": 1100207,
+     "other": 5545
+    },
+    "large_in_state_share": 0.873
+   }
+  },
+  {
+   "id": 1676,
+   "name": "Michael Stansfield",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 17441,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 39118,
+    "share": 0.2014,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 17441,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 0,
+     "party": 0,
+     "self": 17441,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1674,
+   "name": "Lauren Babb Tomlinson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 566728,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 23857,
+    "share": 0.1228,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-15",
+    "total": 566728,
+    "sources": {
+     "small": 109402,
+     "large": 348529,
+     "committees": 101433,
+     "party": 0,
+     "self": 5700,
+     "transfers": 0,
+     "other": 1664
+    },
+    "large_in_state_share": 0.751
+   }
+  },
+  {
+   "id": 1675,
+   "name": "Thien Ho",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 911698,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 20715,
+    "share": 0.1067,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 911698,
+    "sources": {
+     "small": 66522,
+     "large": 798857,
+     "committees": 42999,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 3321
+    },
+    "large_in_state_share": 0.966
+   }
+  },
+  {
+   "id": 1677,
+   "name": "Martha Guerrero",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 204970,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 15296,
+    "share": 0.0788,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-07-24",
+    "total": 204970,
+    "sources": {
+     "small": 16331,
+     "large": 137376,
+     "committees": 9501,
+     "party": 0,
+     "self": 41762,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.846
+   }
+  },
+  {
+   "id": 1655,
+   "name": "Tyler Vandenberg",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 122558,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 3058,
+    "share": 0.0157,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 122558,
+    "sources": {
+     "small": 35377,
+     "large": 53225,
+     "committees": 0,
+     "party": 0,
+     "self": 33955,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.702
+   }
+  }
+ ]
+}

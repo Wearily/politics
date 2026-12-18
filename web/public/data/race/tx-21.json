@@ -1,0 +1,694 @@
+{
+ "id": "tx-21",
+ "state": "TX",
+ "name": "Texas House district 21 2026",
+ "special": false,
+ "office": "house",
+ "district": "21",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 3750,
+   "name": "Mark Teixeira",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 4570540,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 196330,
+    "share": 0.5451,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 4570540,
+    "sources": {
+     "small": 30499,
+     "large": 864796,
+     "committees": 518571,
+     "party": 0,
+     "self": 2750000,
+     "transfers": 406674,
+     "other": 0
+    },
+    "large_in_state_share": 0.593
+   }
+  },
+  {
+   "id": 1473,
+   "name": "Kristin Hook",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 410098,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 163814,
+    "share": 0.4549,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 410098,
+    "sources": {
+     "small": 116668,
+     "large": 284033,
+     "committees": 6570,
+     "party": 200,
+     "self": 0,
+     "transfers": 0,
+     "other": 2627
+    },
+    "large_in_state_share": 0.748
+   }
+  },
+  {
+   "id": 3747,
+   "name": "Regina Vanburg",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 13892,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 18614,
+    "share": 0.281,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 13892,
+    "sources": {
+     "small": 2936,
+     "large": 7766,
+     "committees": 0,
+     "party": 0,
+     "self": 3190,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.897
+   }
+  },
+  {
+   "id": 3755,
+   "name": "Jason Cahill",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 382589,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 9043,
+    "share": 0.0947,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 382589,
+    "sources": {
+     "small": 725,
+     "large": 73550,
+     "committees": 0,
+     "party": 0,
+     "self": 260000,
+     "transfers": 48246,
+     "other": 68
+    },
+    "large_in_state_share": 0.983
+   }
+  },
+  {
+   "id": 3757,
+   "name": "Trey Trainor",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 151643,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 8497,
+    "share": 0.089,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-19",
+    "total": 151643,
+    "sources": {
+     "small": 7820,
+     "large": 135527,
+     "committees": 8000,
+     "party": 0,
+     "self": 296,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.752
+   }
+  },
+  {
+   "id": 3746,
+   "name": "Gary Taylor",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 16737,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7847,
+    "share": 0.1185,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-03",
+    "total": 16737,
+    "sources": {
+     "small": 3967,
+     "large": 5420,
+     "committees": 0,
+     "party": 0,
+     "self": 7350,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.732
+   }
+  },
+  {
+   "id": 3751,
+   "name": "Michael Wheeler",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 344226,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6593,
+    "share": 0.069,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 344226,
+    "sources": {
+     "small": 7968,
+     "large": 110399,
+     "committees": 0,
+     "party": 0,
+     "self": 225859,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.829
+   }
+  },
+  {
+   "id": 3760,
+   "name": "Weston Martinez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 26384,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2320,
+    "share": 0.0243,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-04-12",
+    "total": 26384,
+    "sources": {
+     "small": 2290,
+     "large": 5000,
+     "committees": 5000,
+     "party": 0,
+     "self": 14094,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3756,
+   "name": "Kyle Sinclair",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1947,
+    "share": 0.0204,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 3749,
+   "name": "Daniel Betts",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 177457,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1941,
+    "share": 0.0203,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 177457,
+    "sources": {
+     "small": 2379,
+     "large": 174753,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 325
+    },
+    "large_in_state_share": 0.657
+   }
+  },
+  {
+   "id": 3758,
+   "name": "Paul Rojas",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 165026,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1559,
+    "share": 0.0163,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-02-11",
+    "total": 165026,
+    "sources": {
+     "small": 726,
+     "large": 33300,
+     "committees": 1000,
+     "party": 0,
+     "self": 130000,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.94
+   }
+  },
+  {
+   "id": 3767,
+   "name": "Zeke Enriquez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 114590,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1302,
+    "share": 0.0136,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-08-25",
+    "total": 114590,
+    "sources": {
+     "small": 6756,
+     "large": 53912,
+     "committees": 0,
+     "party": 0,
+     "self": 53922,
+     "transfers": 0,
+     "other": 1
+    },
+    "large_in_state_share": 0.354
+   }
+  },
+  {
+   "id": 4239,
+   "name": "Chip Roy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Chip%20Roy%2C%20official%20portrait%2C%20116th%20Congress%20%28cropped%202%29.jpg",
+   "website": "https://roy.house.gov/",
+   "raised": 783177,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.434,
+      0.853
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.45,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.358,
+      0.974
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.14,
+      0.251
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.556
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.482,
+      0.74
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.505,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.351,
+      0.545
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.503,
+      0.687
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.376,
+      0.594
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.204,
+      0.694
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.911,
+      0.933
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.46,
+      0.696
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.341,
+      0.501
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.302,
+      0.912
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.758,
+      0.76
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.218,
+      0.717
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "age": 54,
+   "money": null
+  }
+ ]
+}

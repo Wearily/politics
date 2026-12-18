@@ -1,0 +1,363 @@
+{
+ "id": "tx-17",
+ "state": "TX",
+ "name": "Texas House district 17 2026",
+ "special": false,
+ "office": "house",
+ "district": "17",
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1104,
+   "name": "Pete Sessions",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pete%20Sessions%20official%20photo.jpg",
+   "website": "https://sessions.house.gov",
+   "raised": 1397073,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TX",
+    "from": 1997,
+    "to": null
+   },
+   "votes_on_record": 6700,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.445,
+      0.823
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.474,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.394,
+      0.989
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.732,
+      0.55
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.021,
+      0.595
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.688
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.426,
+      0.552
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.429,
+      0.461
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.496,
+      0.999
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.549,
+      1.0
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.262,
+      0.571
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.631,
+      0.88
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.186,
+      0.764
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.427,
+      0.675
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.367,
+      0.298
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.445,
+      0.798
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.64,
+      0.878
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.682
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.06,
+      0.4
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.137,
+      0.45
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.318
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.047,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.197,
+      0.784
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 144169,
+    "share": 0.5358,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": 71,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1397073,
+    "sources": {
+     "small": 5758,
+     "large": 644355,
+     "committees": 700470,
+     "party": 0,
+     "self": 10,
+     "transfers": 0,
+     "other": 46480
+    },
+    "large_in_state_share": 0.564
+   }
+  },
+  {
+   "id": 3724,
+   "name": "Casey Shepard",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 93531,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 124901,
+    "share": 0.4642,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "primary_runoff:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 93531,
+    "sources": {
+     "small": 4041,
+     "large": 84087,
+     "committees": 100,
+     "party": 0,
+     "self": 5302,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 1.0
+   }
+  },
+  {
+   "id": 3722,
+   "name": "James Gordon Mitchell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 19378,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 12000,
+    "share": 0.2501,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "age": null,
+   "money": {
+    "as_of": "2026-03-31",
+    "total": 19378,
+    "sources": {
+     "small": 1608,
+     "large": 5675,
+     "committees": 0,
+     "party": 0,
+     "self": 12095,
+     "transfers": 0,
+     "other": 0
+    },
+    "large_in_state_share": 0.982
+   }
+  }
+ ]
+}
