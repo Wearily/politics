@@ -212,10 +212,15 @@ details[open] .votetitle { display: block; }
   .racegrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 0 3rem; align-items: start; margin-top: 0.5rem; }
   .racegrid .panel { display: block; }
   .racegrid .p-results { grid-column: 1; grid-row: 1; }
-  .racegrid .p-polls { grid-column: 1; grid-row: 2; }
-  .racegrid .p-match { grid-column: 1; grid-row: 3; }
+  .racegrid .p-match { grid-column: 1; grid-row: 2; }
+  .racegrid .p-polls { grid-column: 1 / -1; grid-row: 3; }
+  /* Polls fill the full width as two balanced columns, so no side is left empty. */
+  .racegrid .polls { columns: 2; column-gap: 3rem; }
+  .racegrid .polls > .sub { column-span: all; }
+  .racegrid .polls > *, .racegrid .polls li { break-inside: avoid; }
+  .racegrid .polls > ul, .racegrid .polls > section, .racegrid .polls > details, .racegrid .polls > div:not(.notice) { break-inside: auto; }
   .racegrid .p-issues { grid-column: 1 / -1; grid-row: 4; }
-  .racegrid .p-people { grid-column: 2; grid-row: 1 / span 3; }
+  .racegrid .p-people { grid-column: 2; grid-row: 1 / span 2; }
   .racegrid .sub { border-bottom: 1.5px solid var(--ink); margin-top: 1.75rem; }
   .racegrid .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; }
 }
