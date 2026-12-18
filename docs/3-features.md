@@ -337,3 +337,7 @@ pollster track records, and any forecast, which this site will not make.
   stages; the Wikipedia readers and the race pages are still Senate-only.
 - **Scheduled refresh** (`.github/workflows/refresh.yml`), started by hand
   until it has run cleanly once.
+- **Issue grid with reasons** (`web/components/RaceIssues.tsx`). The Issues
+  panel is a grid of cards across the full page. Each dot is a button: it
+  opens the position in words, the votes, bills or quotes it rests on with a
+  source link for each, and a link to the candidate's page.

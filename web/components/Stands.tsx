@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { Axis } from "../lib/quiz";
 import type { Stand, StandEvidence } from "../lib/data";
-import { longDate } from "../lib/data";
+import { StandItem as Item } from "./StandItem";
 
 // Where a candidate stands, issue by issue: what their votes and bills show,
 // what they say, and the items each rests on. Wording comes from the same
@@ -80,25 +80,5 @@ function Row({ axis, stand }: { axis: Axis; stand: Stand }) {
         {record && record.count > stand.evidence.filter((item) => item.kind === "record").length && <p className="soft small">Newest shown.</p>}
       </details>
     </div>
-  );
-}
-
-const ACTION: Record<string, string> = { sponsorship: "Sponsored", cosponsorship: "Co-sponsored" };
-
-function Item({ item }: { item: StandEvidence }) {
-  if (item.type === "passage") {
-    return (
-      <li>
-        <span>“{item.quote}”</span>
-        <span className="soft small"> {item.reported ? "As reported on Wikipedia, not their own words" : "Their campaign site"}{item.url && <> · <a href={item.url}>Source</a></>}</span>
-      </li>
-    );
-  }
-  const action = item.type === "vote" ? (item.vote === "yea" ? "Voted yes" : "Voted no") : ACTION[item.type];
-  return (
-    <li>
-      <span>{action}: {item.title ?? item.bill ?? "untitled measure"}</span>
-      <span className="soft small"> {[item.title && item.bill, item.date && longDate(item.date)].filter(Boolean).join(" · ")}{item.url && <> · <a href={item.url}>Source</a></>}</span>
-    </li>
   );
 }

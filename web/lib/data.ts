@@ -56,7 +56,7 @@ export const races = (): RaceSummary[] => read("races.json").races;
 export const race = (id: string): Race => read(`race/${id}.json`);
 export const candidate = (id: string): CandidateDetail => read(`candidate/${id}.json`);
 
-export { money, years } from "./format";
+export { longDate, money, years } from "./format";
 
 export const STATE_NAMES: Record<string, string> = {
   AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut",
@@ -81,10 +81,6 @@ export const TILES: Record<string, [number, number]> = {
   HI: [0, 7], TX: [3, 7], FL: [8, 7],
 };
 
-export function longDate(iso: string | null): string {
-  if (!iso) return "Date not known";
-  return new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
-}
 
 export type MoneySummary = {
   as_of: string | null; total: number; large_in_state_share: number | null;

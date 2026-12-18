@@ -9,3 +9,8 @@ export const years = (office: Office) => (office.to ? `${office.from}–${office
 // The same amount in the fewest characters, for big figures set side by side.
 export const moneyShort = (amount: number) =>
   amount >= 1e6 ? `$${(amount / 1e6).toFixed(1)}M` : amount >= 1e3 ? `$${Math.round(amount / 1e3)}K` : `$${amount}`;
+
+export function longDate(iso: string | null): string {
+  if (!iso) return "Date not known";
+  return new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+}
