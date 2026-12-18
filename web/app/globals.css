@@ -320,3 +320,6 @@ a.wordmark { display: inline-block; padding: 0.35rem 0; color: inherit; }
 .pairs li { display: grid; gap: 0.1rem; }
 .pairs b { font-size: 0.95rem; }
 .racelist .closest { flex-basis: 100%; }
+
+/* The small picture before an issue's title */
+h3 .icon { display: inline-block; width: 1.5em; font-style: normal; }
