@@ -36,21 +36,38 @@ def page_url(title: str) -> str:
     return "https://en.wikipedia.org/wiki/" + title.replace(" ", "_")
 
 
+NOT_REFRESHED: list[str] = []      # pages served from an older copy this run, for the report
+GIVE_UP_AFTER = 3                   # busy this many pages in a row: stop asking, use what is saved
+_busy_in_a_row = 0
+
+
 def fetch(title: str, refresh: bool = False) -> str | None:
-    """The page's source text, or None if there is no such page."""
+    """The page's source text, or None if there is no such page. When a fresh
+    copy cannot be had and an older one is saved, the older one is used and
+    the page is listed in NOT_REFRESHED."""
+    global _busy_in_a_row
     CACHE.mkdir(parents=True, exist_ok=True)
     path = CACHE / (re.sub(r"[^a-z0-9]+", "-", title.lower()) + ".json")
-    if refresh or not path.exists():
-        for attempt in range(5):
-            response = requests.get(API, timeout=120, headers={"User-Agent": "candidate-data-pipeline/0.1"}, params={
-                "action": "parse", "page": title, "prop": "wikitext", "redirects": 1,
-                "format": "json", "formatversion": 2})
-            if response.status_code != 429:
-                break
-            time.sleep(int(response.headers.get("Retry-After", 0)) or 30 * (attempt + 1))
-        response.raise_for_status()
-        path.write_text(response.text)
-        time.sleep(6)
+    if refresh and path.exists() and _busy_in_a_row >= GIVE_UP_AFTER:
+        NOT_REFRESHED.append(title)
+    elif refresh or not path.exists():
+        try:
+            for attempt in range(4):
+                response = requests.get(API, timeout=120, headers={"User-Agent": "candidate-data-pipeline/0.1"},
+                                        params={"action": "parse", "page": title, "prop": "wikitext",
+                                                "redirects": 1, "format": "json", "formatversion": 2})
+                if response.status_code != 429:
+                    break
+                time.sleep(min(int(response.headers.get("Retry-After", 0)) or 20 * (attempt + 1), 60))
+            response.raise_for_status()
+            path.write_text(response.text)
+            _busy_in_a_row = 0
+            time.sleep(6)
+        except requests.RequestException:
+            if not path.exists():
+                raise
+            _busy_in_a_row += 1
+            NOT_REFRESHED.append(title)
     return json.loads(path.read_text()).get("parse", {}).get("wikitext")
 
 
@@ -388,6 +405,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
             report["wikidata_links_added"] += conn.execute(
                 "insert into person_external_id (person_id, scheme, value) values (%s, 'wikidata', %s) "
                 "on conflict (scheme, value) do nothing", (person_id, ids[title])).rowcount
+    if refresh:
+        report["pages_not_refreshed"] = sorted(set(NOT_REFRESHED))
     # The name on the ballot is the name people know a candidate by.
     report["names_taken_from_ballot"] = conn.execute(
         """

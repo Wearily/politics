@@ -107,3 +107,30 @@ def test_a_sharp_fall_since_the_last_publish_is_not_believed():
     assert checks.dropped("candidates", 339, 338) is None
     assert checks.dropped("candidates", 339, 200) == "candidates fell from 339 to 200 since the last publish"
     assert checks.dropped("candidates", 0, 0) is None
+
+
+def test_a_busy_wikipedia_falls_back_to_the_saved_page_and_says_so(tmp_path, monkeypatch):
+    import json
+    import requests
+    from pipeline import wikipedia
+
+    class Busy:
+        status_code, headers, text = 429, {"Retry-After": "0"}, ""
+
+        def raise_for_status(self):
+            raise requests.HTTPError("429 Too Many Requests")
+
+    monkeypatch.setattr(wikipedia, "CACHE", tmp_path)
+    monkeypatch.setattr(wikipedia, "NOT_REFRESHED", [])
+    monkeypatch.setattr(wikipedia, "_busy_in_a_row", 0)
+    monkeypatch.setattr(wikipedia.time, "sleep", lambda seconds: None)
+    calls = []
+    monkeypatch.setattr(wikipedia.requests, "get", lambda *a, **k: calls.append(1) or Busy())
+    for number in range(5):
+        (tmp_path / f"page-{number}.json").write_text(json.dumps({"parse": {"wikitext": f"old {number}"}}))
+    assert [wikipedia.fetch(f"Page {n}", refresh=True) for n in range(5)] == [f"old {n}" for n in range(5)]
+    assert wikipedia.NOT_REFRESHED == [f"Page {n}" for n in range(5)]
+    assert len(calls) == 4 * wikipedia.GIVE_UP_AFTER          # after three busy pages it stops asking
+    with pytest.raises(requests.HTTPError):                   # nothing saved: there is no fallback
+        monkeypatch.setattr(wikipedia, "_busy_in_a_row", 0)
+        wikipedia.fetch("Never seen", refresh=True)

@@ -163,6 +163,12 @@ that stays a deliberate, costed step.
   a second pass needed to fetch photos for people linked late.
 - `python -m pipeline run --election us-house-2026-mi` on the same database:
   13 races, 131 filers, 13 matched to members of Congress.
+- `python -m pipeline run --refresh` on that database: every source was
+  downloaded again and the checks passed. Two sources were busy: the FEC
+  calendar's shared key (the stage fell back to its saved copy) and Wikipedia,
+  which answered slowly enough that 35 race pages took 21 minutes from this
+  network. When Wikipedia stays busy three pages running, the run stops asking
+  and uses the saved pages, and lists them under `pages_not_refreshed`.
 - `tests/test_repeatable.py` covers election files, the saved-judgment rules,
   the stage order and the publishing checks, and validates every saved reading
   and quote in the repository.
