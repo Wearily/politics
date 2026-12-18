@@ -268,54 +268,54 @@
  "offices": [],
  "record": null,
  "positions": {
-  "health_coverage": {
+  "econ_labor": {
    "stated": [
-    1.0,
-    0.231
+    0.5,
+    0.23
    ]
   },
   "foreign_israel": {
    "stated": [
     -1.0,
-    0.231
+    0.23
+   ]
+  },
+  "health_coverage": {
+   "stated": [
+    1.0,
+    0.23
    ]
   },
   "imm_enforcement": {
    "stated": [
     -1.0,
-    0.231
-   ]
-  },
-  "econ_labor": {
-   "stated": [
-    0.5,
-    0.231
+    0.23
    ]
   },
   "tech_ai": {
    "stated": [
     -0.5,
-    0.231
+    0.23
    ]
   }
  },
  "stands": [
   {
-   "axis": "health_coverage",
+   "axis": "econ_labor",
    "evidence": [
     {
      "kind": "stated",
      "type": "passage",
-     "value": 1.0,
+     "value": 0.5,
      "date": "2026-12-15",
-     "quote": "He supports creating a government-run health insurance system that gives all Americans health insurance.",
+     "quote": "He has expressed support for the Protecting the Right to Organize Act",
      "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed",
      "reported": true
     }
    ],
    "stated": {
-    "value": 1.0,
-    "confidence": 0.231,
+    "value": 0.5,
+    "confidence": 0.23,
     "count": 1
    }
   },
@@ -334,7 +334,26 @@
    ],
    "stated": {
     "value": -1.0,
-    "confidence": 0.231,
+    "confidence": 0.23,
+    "count": 1
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 1.0,
+     "date": "2026-12-15",
+     "quote": "He supports creating a government-run health insurance system that gives all Americans health insurance.",
+     "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed",
+     "reported": true
+    }
+   ],
+   "stated": {
+    "value": 1.0,
+    "confidence": 0.23,
     "count": 1
    }
   },
@@ -353,26 +372,7 @@
    ],
    "stated": {
     "value": -1.0,
-    "confidence": 0.231,
-    "count": 1
-   }
-  },
-  {
-   "axis": "econ_labor",
-   "evidence": [
-    {
-     "kind": "stated",
-     "type": "passage",
-     "value": 0.5,
-     "date": "2026-12-15",
-     "quote": "He has expressed support for the Protecting the Right to Organize Act",
-     "url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed",
-     "reported": true
-    }
-   ],
-   "stated": {
-    "value": 0.5,
-    "confidence": 0.231,
+    "confidence": 0.23,
     "count": 1
    }
   },
@@ -391,7 +391,7 @@
    ],
    "stated": {
     "value": -0.5,
-    "confidence": 0.231,
+    "confidence": 0.23,
     "count": 1
    }
   }

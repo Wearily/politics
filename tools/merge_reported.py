@@ -1,5 +1,5 @@
 """Merge two independent readings of candidates' Wikipedia articles into
-pilot/reported_wikipedia.json and load them. See pilot/README.md.
+data/judgments/stated/reported_wikipedia.json and load them. See pilot/README.md.
 
     python -m tools.merge_reported <folder with out_a_N.json / out_b_N.json> <index.json> [<index.json> ...]
 
@@ -15,10 +15,11 @@ from pathlib import Path
 
 from engine import bank as bank_module
 from pipeline.db import connect
-from pipeline.stated import agreeing, missing_quotes, run
+from pipeline import judgments
+from pipeline.stated import agreeing, missing_quotes
 
 PER_AXIS = 2
-OUT = Path("pilot/reported_wikipedia.json")
+OUT = judgments.ROOT / "stated" / "reported_wikipedia.json"
 NOTE = ("Reported positions for candidates with no voting record in Congress. Each item is a sentence copied "
         "word for word from the candidate's Wikipedia article, found by two independent AI readers inside a "
         "working session who were shown only the article; an item is kept only when both placed the person on "
@@ -48,12 +49,15 @@ def main(folder: Path, indexes: list[Path]) -> None:
         seen[(item["person_id"], item["axis_id"])] += 1
         if seen[(item["person_id"], item["axis_id"])] <= PER_AXIS:
             kept.append(item)
-    for person in {item["person_id"] for item in kept}:
-        Path(f"pilot/pages/wiki_{person}.txt").write_text(pages[url(person)])
-    OUT.write_text(json.dumps({"note": NOTE, "fetched_on": date.today().isoformat(), "items": kept,
-                               "read_but_not_scored": []}, indent=1) + "\n")
     with connect() as conn:
-        loaded = run(conn, OUT, pages)
+        key = {person: judgments.person_key(conn, person) for person in {item["person_id"] for item in kept}}
+        for person in key:           # the page each quote is on, saved beside it
+            judgments.save_page(url(person), f"wiki_{key[person]}.txt", pages[url(person)])
+        saved = [{"person": key[item["person_id"]], **{k: v for k, v in item.items() if k != "person_id"}}
+                 for item in kept]
+        OUT.write_text(json.dumps({"note": NOTE, "fetched_on": date.today().isoformat(), "items": saved,
+                                   "read_but_not_scored": []}, indent=1) + "\n")
+        loaded = judgments.apply_stated(conn)
     print({"reader_one": len(first) + len(off_page), "reader_two": len(second), "quotes_not_on_page": len(off_page),
            "kept": len(kept), **loaded})
 

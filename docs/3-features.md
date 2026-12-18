@@ -318,3 +318,22 @@ pollster track records, and any forecast, which this site will not make.
   candidate page once the quiz is done: the agreement number, how many
   issues it rests on, and the three issues where the two are closest and
   furthest apart, in the scale's fixed wording.
+
+## Repeatable runs
+
+- **One command per election** (`python -m pipeline run`, `pipeline/run.py`).
+  Elections are files in `data/elections/`; the run works on an empty
+  database and changes nothing when run twice. See
+  `docs/5-adding-an-election.md`.
+- **Saved judgments** (`data/judgments/`, `pipeline/judgments.py`). Readings
+  of bills, quotes placed on scales and reviewers' identity decisions are
+  files keyed by bill number and FEC id. A model reads a bill once; a rebuild
+  replays the file.
+- **Checks before publishing** (`pipeline/checks.py`). Nothing is published
+  if a race has no candidates or no date, a position is off its scale or has
+  no evidence, or anything on the site would shrink by more than a quarter.
+- **Fixed page addresses** (`data/person_numbers.json`).
+- **A second office.** Michigan's 13 House seats load through the same
+  stages; the Wikipedia readers and the race pages are still Senate-only.
+- **Scheduled refresh** (`.github/workflows/refresh.yml`), started by hand
+  until it has run cleanly once.

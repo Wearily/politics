@@ -54,6 +54,7 @@ class FecCandidate:
     disbursements: float | None = None
     finance_as_of: date | None = None
     committee_id: str | None = None     # the campaign committee, for looking up its website
+    district: str | None = None         # two digits for a House seat, None for a statewide office
 
 
 def converted_committee_money(links: list[list[str]], committees: list[list[str]],
@@ -80,9 +81,10 @@ def converted_committee_money(links: list[list[str]], committees: list[list[str]
     return money
 
 
-def fec_senate_candidates(cycle: int, refresh: bool = False) -> list[FecCandidate]:
-    """Everyone registered with the FEC for a Senate seat in this cycle, with
-    their campaign's money totals where the FEC has a summary."""
+def fec_candidates(cycle: int, office: str = "S", refresh: bool = False) -> list[FecCandidate]:
+    """Everyone registered with the FEC for this office ("S" Senate, "H"
+    House) in this cycle, with their campaign's money totals where the FEC
+    has a summary."""
     yy = str(cycle)[-2:]
     master = _zip_lines(fetch(f"{FEC_BULK}/{cycle}/cn{yy}.zip", f"cn{yy}.zip", refresh))
     summary = _zip_lines(fetch(f"{FEC_BULK}/{cycle}/weball{yy}.zip", f"weball{yy}.zip", refresh))
@@ -105,12 +107,13 @@ def fec_senate_candidates(cycle: int, refresh: bool = False) -> list[FecCandidat
 
     candidates = []
     for row in master:
-        fec_id, name, party, year, state, office = row[0], row[1], row[2], row[3], row[4], row[5]
-        if office != "S" or year != str(cycle):
+        fec_id, name, party, year, state = row[0], row[1], row[2], row[3], row[4]
+        if row[5] != office or year != str(cycle):
             continue
         receipts, disbursements, as_of = money.get(fec_id, (None, None, None))
         candidates.append(FecCandidate(
             fec_id=fec_id, name=name, party=party or None, state=state,
+            district=(row[6] or "00").zfill(2) if office == "H" else None,
             incumbency=INCUMBENCY.get(row[7]),
             receipts=receipts, disbursements=disbursements, finance_as_of=as_of,
             committee_id=row[9] or own_committee.get(fec_id),
@@ -130,4 +133,6 @@ def legislators(refresh: bool = False) -> list[dict]:
 
 
 def race_file(cycle: int) -> dict:
-    return yaml.safe_load((ROOT / f"data/senate_{cycle}.yaml").read_text())
+    """The Senate election file for a cycle. Stages that only read Senate
+    races use this; the rest are handed an Election (pipeline/elections.py)."""
+    return yaml.safe_load((ROOT / f"data/elections/us-senate-{cycle}.yaml").read_text())

@@ -8,7 +8,7 @@ import json
 
 import psycopg
 
-from . import roster, sources
+from . import judgments, roster, sources
 
 
 def list_open(conn: psycopg.Connection, kind: str | None = None) -> list[dict]:
@@ -43,6 +43,10 @@ def decide(conn: psycopg.Connection, item_id: int, approve: bool, note: str | No
             raise SystemExit(f"No member of Congress with id {subject['bioguide']}")
         roster.attach_legislator(conn, subject["person_id"], member)
         applied = f"attached {subject['bioguide']} to person {subject['person_id']}"
+    if kind == "identity_match" and subject.get("bioguide"):
+        # Saved to a file as well, so a rebuilt database gets the same answer without asking again.
+        judgments.record_identity(judgments.person_key(conn, subject["person_id"]), subject["bioguide"],
+                                  approve, note)
     conn.execute(
         "update review_item set status = %s, resolved_at = now(), resolution = %s where id = %s",
         ("approved" if approve else "rejected",

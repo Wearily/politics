@@ -1295,46 +1295,16 @@
   ]
  },
  "positions": {
-  "econ_trade": {
-   "record": [
-    0.0,
-    0.242
-   ]
-  },
-  "foreign_china": {
-   "record": [
-    0.0,
-    0.242
-   ]
-  },
-  "imm_enforcement": {
-   "record": [
-    0.36,
-    0.873
-   ]
-  },
-  "energy_emissions": {
+  "econ_labor": {
    "record": [
     0.25,
-    0.327
+    0.263
    ]
   },
   "econ_regulation": {
    "record": [
-    -0.252,
-    0.919
-   ]
-  },
-  "edu_college": {
-   "record": [
-    -0.25,
-    0.41
-   ]
-  },
-  "justice_sentencing": {
-   "record": [
-    0.418,
-    0.557
+    -0.059,
+    0.997
    ]
   },
   "econ_spending": {
@@ -1343,22 +1313,70 @@
     0.416
    ]
   },
+  "econ_top_tax": {
+   "record": [
+    0.5,
+    0.222
+   ]
+  },
+  "econ_trade": {
+   "record": [
+    0.0,
+    0.242
+   ]
+  },
+  "edu_college": {
+   "record": [
+    -0.25,
+    0.41
+   ]
+  },
+  "energy_emissions": {
+   "record": [
+    0.25,
+    0.618
+   ]
+  },
   "energy_fossil": {
    "record": [
     0.25,
-    0.25
+    0.567
    ]
   },
-  "tech_privacy": {
+  "foreign_china": {
    "record": [
-    -0.094,
-    0.428
+    0.0,
+    0.561
    ]
   },
-  "econ_labor": {
+  "foreign_israel": {
    "record": [
-    0.25,
-    0.263
+    0.099,
+    0.52
+   ]
+  },
+  "foreign_ukraine": {
+   "record": [
+    -0.5,
+    0.446
+   ]
+  },
+  "imm_enforcement": {
+   "record": [
+    0.36,
+    0.873
+   ]
+  },
+  "justice_policing": {
+   "record": [
+    -0.5,
+    0.327
+   ]
+  },
+  "justice_sentencing": {
+   "record": [
+    0.418,
+    0.556
    ]
   },
   "safety_family": {
@@ -1367,14 +1385,164 @@
     0.222
    ]
   },
-  "econ_top_tax": {
+  "tech_privacy": {
    "record": [
-    0.5,
-    0.222
+    -0.094,
+    0.428
    ]
   }
  },
  "stands": [
+  {
+   "axis": "econ_labor",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-05-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://clerk.house.gov/Votes/2024185",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-01-12",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
+     "bill": "H.J.Res. 98",
+     "url": "https://clerk.house.gov/Votes/202410",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.25,
+    "confidence": 0.263,
+    "count": 2
+   }
+  },
+  {
+   "axis": "econ_regulation",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-12-17",
+     "title": "Midnight Rules Relief Act",
+     "bill": "H.R. 115",
+     "url": "https://clerk.house.gov/Votes/2024509",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-12-11",
+     "title": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
+     "bill": "H.R. 5009",
+     "url": "https://clerk.house.gov/Votes/2024500",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-12-10",
+     "title": "Liberty in Laundry Act",
+     "bill": "H.R. 7673",
+     "url": "https://clerk.house.gov/Votes/2024497",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-12-05",
+     "title": "Prove It Act of 2024",
+     "bill": "H.R. 7198",
+     "url": "https://clerk.house.gov/Votes/2024489",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.059,
+    "confidence": 0.997,
+    "count": 31
+   }
+  },
+  {
+   "axis": "econ_spending",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-02-07",
+     "title": "Protecting Health Care for All Patients Act of 2023",
+     "bill": "H.R. 485",
+     "url": "https://clerk.house.gov/Votes/202440",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2023-06-21",
+     "title": "CHOICE Arrangement Act",
+     "bill": "H.R. 3799",
+     "url": "https://clerk.house.gov/Votes/2023282",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2023-05-31",
+     "title": "Fiscal Responsibility Act of 2023",
+     "bill": "H.R. 3746",
+     "url": "https://clerk.house.gov/Votes/2023243",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2023-01-09",
+     "title": "Family and Small Business Taxpayer Protection Act",
+     "bill": "H.R. 23",
+     "url": "https://clerk.house.gov/Votes/202325",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.189,
+    "confidence": 0.416,
+    "count": 4
+   }
+  },
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-01-31",
+     "title": "Tax Relief for American Families and Workers Act of 2024",
+     "bill": "H.R. 7024",
+     "url": "https://clerk.house.gov/Votes/202430",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.222,
+    "count": 1
+   }
+  },
   {
    "axis": "econ_trade",
    "evidence": [
@@ -1406,8 +1574,168 @@
    }
   },
   {
+   "axis": "edu_college",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-12-07",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2023705",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-06-21",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://clerk.house.gov/Votes/2023277",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-05-24",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://clerk.house.gov/Votes/2023234",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.25,
+    "confidence": 0.41,
+    "count": 3
+   }
+  },
+  {
+   "axis": "energy_emissions",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-09-20",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Multi-Pollutant Emissions Standards for Model Years 2027 and Later Light-Duty and Medium-Duty Vehicles\".",
+     "bill": "H.J.Res. 136",
+     "url": "https://clerk.house.gov/Votes/2024438",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-03-22",
+     "title": "Cutting Green Corruption and Taxes Act",
+     "bill": "H.R. 1023",
+     "url": "https://clerk.house.gov/Votes/2024104",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2023-12-06",
+     "title": "Choice in Automobile Retail Sales Act of 2023",
+     "bill": "H.R. 4468",
+     "url": "https://clerk.house.gov/Votes/2023703",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2023-09-14",
+     "title": "Preserving Choice in Vehicle Purchases Act",
+     "bill": "H.R. 1435",
+     "url": "https://clerk.house.gov/Votes/2023391",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.25,
+    "confidence": 0.618,
+    "count": 5
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-03-20",
+     "title": "Restoring American Energy Dominance Act",
+     "bill": "H.R. 6009",
+     "url": "https://clerk.house.gov/Votes/202495",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-03-20",
+     "title": "Protecting American Energy Production Act",
+     "bill": "H.R. 1121",
+     "url": "https://clerk.house.gov/Votes/202493",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2024-02-15",
+     "title": "Unlocking our Domestic LNG Potential Act of 2024",
+     "bill": "H.R. 7176",
+     "url": "https://clerk.house.gov/Votes/202452",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2023-03-30",
+     "title": "Lower Energy Costs Act",
+     "bill": "H.R. 1",
+     "url": "https://clerk.house.gov/Votes/2023182",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.25,
+    "confidence": 0.567,
+    "count": 5
+   }
+  },
+  {
    "axis": "foreign_china",
    "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2024-09-12",
+     "title": "End Chinese Dominance of Electric Vehicles in America Act of 2024",
+     "bill": "H.R. 7980",
+     "url": "https://clerk.house.gov/Votes/2024417",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2024-09-11",
+     "title": "Protecting American Agriculture from Foreign Adversaries Act of 2024",
+     "bill": "H.R. 9456",
+     "url": "https://clerk.house.gov/Votes/2024415",
+     "vote": "nay"
+    },
     {
      "kind": "record",
      "type": "vote",
@@ -1431,7 +1759,77 @@
    ],
    "record": {
     "value": 0.0,
-    "confidence": 0.242,
+    "confidence": 0.561,
+    "count": 5
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.38,
+     "date": "2024-05-16",
+     "title": "Israel Security Assistance Support Act",
+     "bill": "H.R. 8369",
+     "url": "https://clerk.house.gov/Votes/2024217",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-02-06",
+     "title": "Israel Security Supplemental Appropriations Act, 2024",
+     "bill": "H.R. 7217",
+     "url": "https://clerk.house.gov/Votes/202438",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-11-02",
+     "title": "Israel Security Supplemental Appropriations Act, 2024",
+     "bill": "H.R. 6126",
+     "url": "https://clerk.house.gov/Votes/2023577",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.099,
+    "confidence": 0.52,
+    "count": 3
+   }
+  },
+  {
+   "axis": "foreign_ukraine",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2024-04-20",
+     "title": "Ukraine Security Supplemental Appropriations Act, 2024",
+     "bill": "H.R. 8035",
+     "url": "https://clerk.house.gov/Votes/2024151",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2023-09-28",
+     "title": "Ukraine Security Assistance and Oversight Supplemental Appropriations Act, 2024",
+     "bill": "H.R. 5692",
+     "url": "https://clerk.house.gov/Votes/2023503",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.5,
+    "confidence": 0.446,
     "count": 2
    }
   },
@@ -1486,123 +1884,33 @@
    }
   },
   {
-   "axis": "energy_emissions",
+   "axis": "justice_policing",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.25,
-     "date": "2024-03-22",
-     "title": "Cutting Green Corruption and Taxes Act",
-     "bill": "H.R. 1023",
-     "url": "https://clerk.house.gov/Votes/2024104",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2023-05-23",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\".",
-     "bill": "S.J.Res. 11",
-     "url": "https://clerk.house.gov/Votes/2023232",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.25,
-    "confidence": 0.327,
-    "count": 2
-   }
-  },
-  {
-   "axis": "econ_regulation",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2024-12-17",
-     "title": "Midnight Rules Relief Act",
-     "bill": "H.R. 115",
-     "url": "https://clerk.house.gov/Votes/2024509",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2024-12-11",
-     "title": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
-     "bill": "H.R. 5009",
-     "url": "https://clerk.house.gov/Votes/2024500",
+     "value": -0.5,
+     "date": "2023-06-13",
+     "title": "Disapproving the action of the District of Columbia Council in approving the Comprehensive Policing and Justice Reform Amendment Act of 2022.",
+     "bill": "H.J.Res. 42",
+     "url": "https://clerk.house.gov/Votes/2023253",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.25,
-     "date": "2024-12-10",
-     "title": "Liberty in Laundry Act",
-     "bill": "H.R. 7673",
-     "url": "https://clerk.house.gov/Votes/2024497",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2024-12-05",
-     "title": "Prove It Act of 2024",
-     "bill": "H.R. 7198",
-     "url": "https://clerk.house.gov/Votes/2024489",
-     "vote": "nay"
+     "value": -0.5,
+     "date": "2023-04-19",
+     "title": "Disapproving the action of the District of Columbia Council in approving the Comprehensive Policing and Justice Reform Amendment Act of 2022.",
+     "bill": "H.J.Res. 42",
+     "url": "https://clerk.house.gov/Votes/2023188",
+     "vote": "yea"
     }
    ],
    "record": {
-    "value": -0.252,
-    "confidence": 0.919,
-    "count": 16
-   }
-  },
-  {
-   "axis": "edu_college",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-12-07",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
-     "bill": "H.J.Res. 88",
-     "url": "https://clerk.house.gov/Votes/2023705",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-06-21",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://clerk.house.gov/Votes/2023277",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-05-24",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://clerk.house.gov/Votes/2023234",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": -0.25,
-    "confidence": 0.41,
-    "count": 3
+    "value": -0.5,
+    "confidence": 0.327,
+    "count": 2
    }
   },
   {
@@ -1641,88 +1949,28 @@
    ],
    "record": {
     "value": 0.418,
-    "confidence": 0.557,
+    "confidence": 0.556,
     "count": 3
    }
   },
   {
-   "axis": "econ_spending",
+   "axis": "safety_family",
    "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2024-02-07",
-     "title": "Protecting Health Care for All Patients Act of 2023",
-     "bill": "H.R. 485",
-     "url": "https://clerk.house.gov/Votes/202440",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2023-06-21",
-     "title": "CHOICE Arrangement Act",
-     "bill": "H.R. 3799",
-     "url": "https://clerk.house.gov/Votes/2023282",
-     "vote": "nay"
-    },
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2023-05-31",
-     "title": "Fiscal Responsibility Act of 2023",
-     "bill": "H.R. 3746",
-     "url": "https://clerk.house.gov/Votes/2023243",
+     "date": "2024-01-31",
+     "title": "Tax Relief for American Families and Workers Act of 2024",
+     "bill": "H.R. 7024",
+     "url": "https://clerk.house.gov/Votes/202430",
      "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2023-01-09",
-     "title": "Family and Small Business Taxpayer Protection Act",
-     "bill": "H.R. 23",
-     "url": "https://clerk.house.gov/Votes/202325",
-     "vote": "nay"
     }
    ],
    "record": {
-    "value": -0.189,
-    "confidence": 0.416,
-    "count": 4
-   }
-  },
-  {
-   "axis": "energy_fossil",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2024-03-20",
-     "title": "Restoring American Energy Dominance Act",
-     "bill": "H.R. 6009",
-     "url": "https://clerk.house.gov/Votes/202495",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2023-01-27",
-     "title": "Strategic Production Response Act",
-     "bill": "H.R. 21",
-     "url": "https://clerk.house.gov/Votes/202393",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.25,
-    "confidence": 0.25,
-    "count": 2
+    "value": -0.5,
+    "confidence": 0.222,
+    "count": 1
    }
   },
   {
@@ -1753,76 +2001,6 @@
     "value": -0.094,
     "confidence": 0.428,
     "count": 2
-   }
-  },
-  {
-   "axis": "econ_labor",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2024-05-07",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
-     "bill": "H.J.Res. 98",
-     "url": "https://clerk.house.gov/Votes/2024185",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2024-01-12",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
-     "bill": "H.J.Res. 98",
-     "url": "https://clerk.house.gov/Votes/202410",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.25,
-    "confidence": 0.263,
-    "count": 2
-   }
-  },
-  {
-   "axis": "safety_family",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2024-01-31",
-     "title": "Tax Relief for American Families and Workers Act of 2024",
-     "bill": "H.R. 7024",
-     "url": "https://clerk.house.gov/Votes/202430",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.5,
-    "confidence": 0.222,
-    "count": 1
-   }
-  },
-  {
-   "axis": "econ_top_tax",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2024-01-31",
-     "title": "Tax Relief for American Families and Workers Act of 2024",
-     "bill": "H.R. 7024",
-     "url": "https://clerk.house.gov/Votes/202430",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.5,
-    "confidence": 0.222,
-    "count": 1
    }
   }
  ]

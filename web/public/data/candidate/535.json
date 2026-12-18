@@ -1212,34 +1212,22 @@
   ]
  },
  "positions": {
-  "health_coverage": {
-   "record": [
-    -0.63,
-    0.709
-   ]
-  },
-  "energy_fossil": {
-   "record": [
-    -0.248,
-    0.656
-   ]
-  },
   "econ_regulation": {
    "record": [
-    0.468,
-    0.932
+    0.422,
+    0.983
    ]
   },
-  "repro_legality": {
-   "record": [
-    0.0,
-    0.301
-   ]
-  },
-  "repro_federal": {
+  "econ_spending": {
    "record": [
     -0.5,
-    0.301
+    0.267
+   ]
+  },
+  "econ_top_tax": {
+   "record": [
+    0.764,
+    0.503
    ]
   },
   "edu_federal": {
@@ -1248,22 +1236,28 @@
     0.258
    ]
   },
+  "energy_emissions": {
+   "record": [
+    -0.5,
+    0.312
+   ]
+  },
+  "energy_fossil": {
+   "record": [
+    -0.233,
+    0.793
+   ]
+  },
   "gov_executive": {
    "record": [
     0.5,
     0.245
    ]
   },
-  "tech_privacy": {
+  "health_coverage": {
    "record": [
-    0.063,
-    0.354
-   ]
-  },
-  "econ_top_tax": {
-   "record": [
-    0.5,
-    0.281
+    -0.622,
+    0.731
    ]
   },
   "imm_asylum": {
@@ -1271,12 +1265,90 @@
     -0.5,
     0.258
    ]
+  },
+  "repro_federal": {
+   "record": [
+    -0.5,
+    0.301
+   ]
+  },
+  "repro_legality": {
+   "record": [
+    0.0,
+    0.301
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    0.063,
+    0.354
+   ]
   }
  },
  "stands": [
   {
-   "axis": "health_coverage",
+   "axis": "econ_regulation",
    "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2018-05-22",
+     "title": "Economic Growth, Regulatory Relief, and Consumer Protection Act",
+     "bill": "S. 2155",
+     "url": "https://clerk.house.gov/Votes/2018216",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2018-05-08",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by Bureau of Consumer Financial Protection relating to \"Indirect Auto Lending and Compliance with the Equal Credit Opportunity Act\".",
+     "bill": "S.J.Res. 57",
+     "url": "https://clerk.house.gov/Votes/2018171",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2017-07-25",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by Bureau of Consumer Financial Protection relating to \"Arbitration Agreements\".",
+     "bill": "H.J.Res. 111",
+     "url": "https://clerk.house.gov/Votes/2017412",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2017-03-28",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\".",
+     "bill": "S.J.Res. 34",
+     "url": "https://clerk.house.gov/Votes/2017202",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.422,
+    "confidence": 0.983,
+    "count": 41
+   }
+  },
+  {
+   "axis": "econ_spending",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2018-06-07",
+     "title": "Spending Cuts to Expired and Unnecessary Programs Act",
+     "bill": "H.R. 3",
+     "url": "https://clerk.house.gov/Votes/2018243",
+     "vote": "yea"
+    },
     {
      "kind": "record",
      "type": "vote",
@@ -1290,238 +1362,68 @@
     {
      "kind": "record",
      "type": "vote",
-     "value": -1.0,
-     "date": "2016-02-02",
-     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
-     "bill": "H.R. 3762",
-     "url": "https://clerk.house.gov/Votes/201653",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -1.0,
-     "date": "2016-01-06",
-     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
-     "bill": "H.R. 3762",
-     "url": "https://clerk.house.gov/Votes/20166",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -1.0,
-     "date": "2015-10-23",
-     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
-     "bill": "H.R. 3762",
-     "url": "https://clerk.house.gov/Votes/2015568",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.63,
-    "confidence": 0.709,
-    "count": 14
-   }
-  },
-  {
-   "axis": "energy_fossil",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
      "value": -0.5,
-     "date": "2014-11-14",
-     "title": "To approve the Keystone XL Pipeline.",
-     "bill": "H.R. 5682",
-     "url": "https://clerk.house.gov/Votes/2014519",
+     "date": "2013-09-19",
+     "title": "Nutrition Reform and Work Opportunity Act of 2013",
+     "bill": "H.R. 3102",
+     "url": "https://clerk.house.gov/Votes/2013476",
      "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2014-09-18",
-     "title": "American Energy Solutions for Lower Costs and More American Jobs Act",
-     "bill": "H.R. 2",
-     "url": "https://clerk.house.gov/Votes/2014515",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-06-26",
-     "title": "Lowering Gasoline Prices to Fuel an America That Works Act of 2014",
-     "bill": "H.R. 4899",
-     "url": "https://clerk.house.gov/Votes/2014368",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-06-25",
-     "title": "Domestic Prosperity and Global Freedom Act",
-     "bill": "H.R. 6",
-     "url": "https://clerk.house.gov/Votes/2014359",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.248,
-    "confidence": 0.656,
-    "count": 11
-   }
-  },
-  {
-   "axis": "econ_regulation",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2017-03-28",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Communications Commission relating to \"Protecting the Privacy of Customers of Broadband and Other Telecommunications Services\".",
-     "bill": "S.J.Res. 34",
-     "url": "https://clerk.house.gov/Votes/2017202",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2017-03-01",
-     "title": "Disapproving the rule submitted by the Department of Labor relating to \"Clarification of Employer's Continuing Obligation to Make and Maintain an Accurate Record of Each Recordable Injury and Illness\".",
-     "bill": "H.J.Res. 83",
-     "url": "https://clerk.house.gov/Votes/2017121",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2017-02-02",
-     "title": "Disapproving the rule submitted by the Department of Defense, the General Services Administration, and the National Aeronautics and Space Administration relating to the Federal Acquisition Regulation.",
-     "bill": "H.J.Res. 37",
-     "url": "https://clerk.house.gov/Votes/201776",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2016-04-28",
-     "title": "Disapproving the rule submitted by the Department of Labor relating to the definition of the term \"Fiduciary\".",
-     "bill": "H.J.Res. 88",
-     "url": "https://clerk.house.gov/Votes/2016176",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.468,
-    "confidence": 0.932,
-    "count": 31
-   }
-  },
-  {
-   "axis": "repro_legality",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2015-05-13",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 36",
-     "url": "https://clerk.house.gov/Votes/2015223",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.0,
-     "date": "2015-01-06",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 36",
-     "url": null,
-     "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2013-06-18",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": "https://clerk.house.gov/Votes/2013251",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.0,
-     "date": "2013-04-26",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": 0.0,
-    "confidence": 0.301,
-    "count": 4
-   }
-  },
-  {
-   "axis": "repro_federal",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2015-05-13",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 36",
-     "url": "https://clerk.house.gov/Votes/2015223",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2015-01-06",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 36",
-     "url": null,
-     "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2013-06-18",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": "https://clerk.house.gov/Votes/2013251",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2013-04-26",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": null,
-     "vote": null
     }
    ],
    "record": {
     "value": -0.5,
-    "confidence": 0.301,
-    "count": 4
+    "confidence": 0.267,
+    "count": 3
+   }
+  },
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 1.0,
+     "date": "2017-12-20",
+     "title": "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+     "bill": "H.R. 1",
+     "url": "https://clerk.house.gov/Votes/2017699",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 1.0,
+     "date": "2017-12-19",
+     "title": "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+     "bill": "H.R. 1",
+     "url": "https://clerk.house.gov/Votes/2017692",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 1.0,
+     "date": "2017-11-16",
+     "title": "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+     "bill": "H.R. 1",
+     "url": "https://clerk.house.gov/Votes/2017637",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-07-11",
+     "title": "To amend the Internal Revenue Code of 1986 to modify and make permanent bonus depreciation.",
+     "bill": "H.R. 4718",
+     "url": "https://clerk.house.gov/Votes/2014404",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.764,
+    "confidence": 0.503,
+    "count": 7
    }
   },
   {
@@ -1562,6 +1464,96 @@
     "value": -0.5,
     "confidence": 0.258,
     "count": 3
+   }
+  },
+  {
+   "axis": "energy_emissions",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-12-01",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of a rule submitted by the Environmental Protection Agency relating to \"Standards of Performance for Greenhouse Gas Emissions from New, Modified, and Reconstructed Stationary Sources: Electric Utility Generating Units\".",
+     "bill": "S.J.Res. 23",
+     "url": "https://clerk.house.gov/Votes/2015651",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-12-01",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of a rule submitted by the Environmental Protection Agency relating to \"Carbon Pollution Emission Guidelines for Existing Stationary Sources: Electric Utility Generating Units\".",
+     "bill": "S.J.Res. 24",
+     "url": "https://clerk.house.gov/Votes/2015650",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-03-06",
+     "title": "Electricity Security and Affordability Act",
+     "bill": "H.R. 3826",
+     "url": "https://clerk.house.gov/Votes/2014106",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.5,
+    "confidence": 0.312,
+    "count": 3
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2017-12-20",
+     "title": "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+     "bill": "H.R. 1",
+     "url": "https://clerk.house.gov/Votes/2017699",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2017-12-19",
+     "title": "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+     "bill": "H.R. 1",
+     "url": "https://clerk.house.gov/Votes/2017692",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2017-11-16",
+     "title": "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+     "bill": "H.R. 1",
+     "url": "https://clerk.house.gov/Votes/2017637",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2017-02-03",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Bureau of Land Management relating to \"Waste Prevention, Production Subject to Royalties, and Resource Conservation\".",
+     "bill": "H.J.Res. 36",
+     "url": "https://clerk.house.gov/Votes/201778",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.233,
+    "confidence": 0.793,
+    "count": 17
    }
   },
   {
@@ -1615,6 +1607,196 @@
    }
   },
   {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2017-05-04",
+     "title": "American Health Care Act of 2017",
+     "bill": "H.R. 1628",
+     "url": "https://clerk.house.gov/Votes/2017256",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2016-02-02",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/201653",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2016-01-06",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/20166",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2015-10-23",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/2015568",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.622,
+    "confidence": 0.731,
+    "count": 15
+   }
+  },
+  {
+   "axis": "imm_asylum",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-11-19",
+     "title": "American Security Against Foreign Enemies Act of 2015",
+     "bill": "H.R. 4038",
+     "url": "https://clerk.house.gov/Votes/2015643",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2015-11-17",
+     "title": "American Security Against Foreign Enemies Act of 2015",
+     "bill": "H.R. 4038",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-08-01",
+     "title": "Making supplemental appropriations for the fiscal year ending September 30, 2014, and for other purposes.",
+     "bill": "H.R. 5230",
+     "url": "https://clerk.house.gov/Votes/2014478",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.5,
+    "confidence": 0.258,
+    "count": 3
+   }
+  },
+  {
+   "axis": "repro_federal",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-05-13",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2015-01-06",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2013-06-18",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": "https://clerk.house.gov/Votes/2013251",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2013-04-26",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": -0.5,
+    "confidence": 0.301,
+    "count": 4
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2015-05-13",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2015-01-06",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2013-06-18",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": "https://clerk.house.gov/Votes/2013251",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2013-04-26",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": 0.0,
+    "confidence": 0.301,
+    "count": 4
+   }
+  },
+  {
    "axis": "tech_privacy",
    "evidence": [
     {
@@ -1662,96 +1844,6 @@
     "value": 0.063,
     "confidence": 0.354,
     "count": 6
-   }
-  },
-  {
-   "axis": "econ_top_tax",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-07-11",
-     "title": "To amend the Internal Revenue Code of 1986 to modify and make permanent bonus depreciation.",
-     "bill": "H.R. 4718",
-     "url": "https://clerk.house.gov/Votes/2014404",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-06-12",
-     "title": "America's Small Business Tax Relief Act of 2014",
-     "bill": "H.R. 4457",
-     "url": "https://clerk.house.gov/Votes/2014309",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-06-12",
-     "title": "S Corporation Permanent Tax Relief Act of 2014",
-     "bill": "H.R. 4453",
-     "url": "https://clerk.house.gov/Votes/2014311",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-05-09",
-     "title": "American Research and Competitiveness Act of 2014",
-     "bill": "H.R. 4438",
-     "url": "https://clerk.house.gov/Votes/2014211",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.5,
-    "confidence": 0.281,
-    "count": 4
-   }
-  },
-  {
-   "axis": "imm_asylum",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2015-11-19",
-     "title": "American Security Against Foreign Enemies Act of 2015",
-     "bill": "H.R. 4038",
-     "url": "https://clerk.house.gov/Votes/2015643",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2015-11-17",
-     "title": "American Security Against Foreign Enemies Act of 2015",
-     "bill": "H.R. 4038",
-     "url": null,
-     "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-08-01",
-     "title": "Making supplemental appropriations for the fiscal year ending September 30, 2014, and for other purposes.",
-     "bill": "H.R. 5230",
-     "url": "https://clerk.house.gov/Votes/2014478",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.5,
-    "confidence": 0.258,
-    "count": 3
    }
   }
  ]

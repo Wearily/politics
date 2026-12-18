@@ -18,7 +18,7 @@ from dataclasses import dataclass, field
 
 import psycopg
 
-from . import sources
+from . import elections, sources
 from .names import ParsedName, match_key, name_tokens, parse_fec_name
 
 # The FEC's own threshold for counting as a candidate is $5,000 raised or spent.
@@ -43,10 +43,15 @@ TERM_OFFICE = {"sen": "us_senate", "rep": "us_house"}
 class RosterEntry:
     """One person in one race, merged from one or more FEC filings."""
     state: str
+    district: str | None
     name: ParsedName
     filings: list[sources.FecCandidate]
     legislator: dict | None = None
     external_ids: dict[str, list[str]] = field(default_factory=dict)
+
+    @property
+    def seat(self) -> tuple[str, str | None]:
+        return (self.state, self.district)
 
     @property
     def lead(self) -> sources.FecCandidate:
@@ -60,8 +65,10 @@ class RosterEntry:
 
 
 def build_entries(fec: list[sources.FecCandidate], legislators: list[dict],
-                  states: set[str]) -> list[RosterEntry]:
-    """Group FEC filings into people. Pure function: no database."""
+                  seats: set) -> list[RosterEntry]:
+    """Group FEC filings into people. Pure function: no database. Seats are
+    (state, district) pairs; a bare state means the statewide seat."""
+    seats = {seat if isinstance(seat, tuple) else (seat, None) for seat in seats}
     by_fec = {}
     for person in legislators:
         for fec_id in person["id"].get("fec", []):
@@ -69,11 +76,11 @@ def build_entries(fec: list[sources.FecCandidate], legislators: list[dict],
 
     groups: dict[tuple, list[sources.FecCandidate]] = defaultdict(list)
     for filing in fec:
-        if filing.state not in states:
+        if (filing.state, filing.district) not in seats:
             continue
         person = by_fec.get(filing.fec_id)
-        key = (filing.state, "bioguide", person["id"]["bioguide"]) if person \
-            else (filing.state, "fec", filing.fec_id)
+        seat = (filing.state, filing.district)
+        key = (seat, "bioguide", person["id"]["bioguide"]) if person else (seat, "fec", filing.fec_id)
         groups[key].append(filing)
 
     # Two registrations in one race with the same name, the same party and the
@@ -85,7 +92,7 @@ def build_entries(fec: list[sources.FecCandidate], legislators: list[dict],
         if key[1] != "fec" or not filing.receipts:
             continue
         name = parse_fec_name(filing.name)
-        signature = (filing.state, match_key(name.first, name.last), filing.party,
+        signature = (key[0], match_key(name.first, name.last), filing.party,
                      filing.receipts, filing.disbursements)
         if signature in same_campaign:
             groups[same_campaign[signature]].extend(groups.pop(key))
@@ -93,7 +100,7 @@ def build_entries(fec: list[sources.FecCandidate], legislators: list[dict],
             same_campaign[signature] = key
 
     entries = []
-    for (state, _, _), filings in groups.items():
+    for ((state, district), _, _), filings in groups.items():
         person = by_fec.get(filings[0].fec_id)
         ids = {"fec": sorted({f.fec_id for f in filings})}
         if person:
@@ -106,7 +113,7 @@ def build_entries(fec: list[sources.FecCandidate], legislators: list[dict],
                     ids[scheme] = [str(person["id"][scheme])]
         else:
             name = parse_fec_name(max(filings, key=lambda f: f.receipts or 0).name)
-        entries.append(RosterEntry(state=state, name=name, filings=filings,
+        entries.append(RosterEntry(state=state, district=district, name=name, filings=filings,
                                    legislator=person, external_ids=ids))
     return entries
 
@@ -149,37 +156,44 @@ def possible_duplicates(entries: list[RosterEntry]) -> list[list[RosterEntry]]:
     """Entries in the same race whose names look like the same person."""
     buckets = defaultdict(list)
     for entry in entries:
-        buckets[(entry.state, match_key(entry.name.first, entry.name.last))].append(entry)
+        buckets[(entry.seat, match_key(entry.name.first, entry.name.last))].append(entry)
     return [group for group in buckets.values() if len(group) > 1]
 
 
 # ------------------------------------------------------------------ database
 
-def upsert_races(conn: psycopg.Connection, race_file: dict) -> dict[str, int]:
-    """Create or update each race and its known contests. Returns state -> race id."""
+def race_name(state: str, district: str | None, body: str, cycle: int, special: bool) -> str:
+    """'Michigan Senate 2026', 'Michigan House district 7 2026', 'Wyoming House 2026' (one seat)."""
+    seat = "" if district in (None, "00") else f" district {int(district)}"
+    return f"{STATE_NAMES[state]} {body}{seat} {cycle}" + (" (special)" if special else "")
+
+
+def upsert_races(conn: psycopg.Connection, race_file: dict, body: str = "Senate") -> dict[tuple, int]:
+    """Create or update each race and its known contests. Returns (state, district) -> race id."""
     defaults = race_file["defaults"]
     race_ids = {}
     for spec in race_file["races"]:
         rules = {**defaults, **spec}
         state = rules["state"]
-        name = f"{STATE_NAMES[state]} Senate {race_file['cycle']}" + (" (special)" if rules["special"] else "")
+        district = rules.get("district")
+        name = race_name(state, district, body, race_file["cycle"], rules["special"])
         race_id = conn.execute(
             """
-            insert into race (cycle, office, state, seat_class, is_special, name, primary_type,
-                              primary_method, primary_runoff_threshold, general_method)
-            values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+            insert into race (cycle, office, state, district, seat_class, is_special, name, primary_type,
+                              primary_method, primary_runoff_threshold, general_method, rules_verified)
+            values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
             on conflict (cycle, office, state, district, is_special) do update set
                 seat_class = excluded.seat_class, name = excluded.name,
                 primary_type = excluded.primary_type, primary_method = excluded.primary_method,
                 primary_runoff_threshold = excluded.primary_runoff_threshold,
-                general_method = excluded.general_method
+                general_method = excluded.general_method, rules_verified = excluded.rules_verified
             returning id
             """,
-            (race_file["cycle"], race_file["office"], state, rules["seat_class"], rules["special"],
+            (race_file["cycle"], race_file["office"], state, district, rules.get("seat_class"), rules["special"],
              name, rules["primary_type"], rules["primary_method"],
-             rules.get("primary_runoff_threshold"), rules["general_method"]),
+             rules.get("primary_runoff_threshold"), rules["general_method"], bool(rules.get("verified"))),
         ).fetchone()[0]
-        race_ids[state] = race_id
+        race_ids[(state, district)] = race_id
 
         primary_parties = ["DEM", "REP"] if rules["primary_type"] == "partisan" else [None]
         contests = [("primary", party, rules["primary_method"], None, None) for party in primary_parties]
@@ -241,15 +255,50 @@ def attach_legislator(conn: psycopg.Connection, person_id: int, legislator: dict
     add_terms(conn, person_id, legislator["terms"])
 
 
-def upsert_person(conn: psycopg.Connection, entry: RosterEntry) -> int:
+# A person's number appears in the site's addresses (/candidate/343), so it
+# has to be the same in every database ever built. This file remembers which
+# number each FEC id was given; a rebuild hands the same numbers out again and
+# only someone new gets a new one.
+PERSON_NUMBERS = sources.ROOT / "data" / "person_numbers.json"
+
+
+def load_numbers() -> dict[str, int]:
+    return json.loads(PERSON_NUMBERS.read_text()) if PERSON_NUMBERS.exists() else {}
+
+
+def save_numbers(conn: psycopg.Connection, numbers: dict[str, int]) -> None:
+    """Add everyone now on the roster. Nothing is ever taken out, so a
+    candidate who drops off the FEC's list and returns keeps their address."""
+    for fec_id, person_id in conn.execute(
+            "select fec_candidate_id, person_id from race_candidate where fec_candidate_id is not null "
+            "union select value, person_id from person_external_id where scheme = 'fec'"):
+        numbers.setdefault(fec_id, person_id)
+    PERSON_NUMBERS.write_text(json.dumps(dict(sorted(numbers.items())), indent=0) + "\n")
+
+
+def upsert_person(conn: psycopg.Connection, entry: RosterEntry, numbers: dict[str, int] | None = None) -> int:
     birth = (entry.legislator or {}).get("bio", {}).get("birthday")
     person_id = _find_person(conn, entry.external_ids)
     fields = (entry.name.full, entry.name.first, entry.name.last, entry.name.suffix, birth)
     if person_id is None:
-        person_id = conn.execute(
-            "insert into person (full_name, first_name, last_name, suffix, birth_date) "
-            "values (%s, %s, %s, %s, %s) returning id", fields,
-        ).fetchone()[0]
+        own = sorted({filing.fec_id for filing in entry.filings})
+        known = sorted({numbers[fec_id] for fec_id in own if fec_id in numbers}) if numbers else []
+        taken = known and conn.execute("select 1 from person where id = %s", (known[0],)).fetchone()
+        if known and not taken:
+            person_id = conn.execute(
+                "insert into person (id, full_name, first_name, last_name, suffix, birth_date) "
+                "overriding system value values (%s, %s, %s, %s, %s, %s) returning id", (known[0], *fields),
+            ).fetchone()[0]
+        else:
+            if numbers is not None:      # a new person: number them past everyone ever numbered
+                conn.execute("select setval(pg_get_serial_sequence('person', 'id'), greatest(%s, "
+                             "(select coalesce(max(id), 1) from person)))", (max(numbers.values(), default=1),))
+            person_id = conn.execute(
+                "insert into person (full_name, first_name, last_name, suffix, birth_date) "
+                "values (%s, %s, %s, %s, %s) returning id", fields,
+            ).fetchone()[0]
+            if numbers is not None:
+                numbers.update({fec_id: person_id for fec_id in own if fec_id not in numbers})
     else:
         conn.execute(
             "update person set full_name = %s, first_name = %s, last_name = %s, suffix = %s, "
@@ -265,19 +314,22 @@ def upsert_person(conn: psycopg.Connection, entry: RosterEntry) -> int:
     return person_id
 
 
-def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> dict:
-    race_file = sources.race_file(cycle)
-    states = {spec["state"] for spec in race_file["races"]}
+def run(conn: psycopg.Connection, election: elections.Election | None = None, refresh: bool = False) -> dict:
+    election = election or elections.load()
+    race_file = election.spec
     legislators = sources.legislators(refresh)
-    entries = build_entries(sources.fec_senate_candidates(cycle, refresh), legislators, states)
+    entries = build_entries(sources.fec_candidates(election.cycle, election.office.fec_office, refresh),
+                            legislators, election.seats)
 
     run_id = conn.execute(
         "insert into pipeline_run (stage) values ('roster') returning id").fetchone()[0]
-    race_ids = upsert_races(conn, race_file)
+    race_ids = upsert_races(conn, race_file, election.office.body)
 
     person_ids = {}
+    numbers = load_numbers()
+    numbered_before = len(set(numbers.values()))
     for entry in entries:
-        person_id = upsert_person(conn, entry)
+        person_id = upsert_person(conn, entry, numbers)
         person_ids[id(entry)] = person_id
         lead = entry.lead
         conn.execute(
@@ -291,7 +343,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
                 disbursements = excluded.disbursements, finance_as_of = excluded.finance_as_of,
                 is_active = excluded.is_active, committee_id = excluded.committee_id
             """,
-            (race_ids[entry.state], person_id, lead.party, lead.fec_id, lead.incumbency,
+            (race_ids[entry.seat], person_id, lead.party, lead.fec_id, lead.incumbency,
              lead.receipts, lead.disbursements, lead.finance_as_of, entry.is_active, lead.committee_id),
         )
 
@@ -321,7 +373,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
         conn.execute(
             "insert into review_item (kind, subject, reason) values ('possible_duplicate', %s, %s) "
             "on conflict do nothing",
-            (json.dumps({"person_ids": ids, "race_id": race_ids[group[0].state]}),
+            (json.dumps({"person_ids": ids, "race_id": race_ids[group[0].seat]}),
              "Same race, same last name and first name, different FEC ids"),
         )
 
@@ -337,7 +389,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
                 "insert into review_item (kind, subject, reason) values ('possible_duplicate', %s, %s) "
                 "on conflict do nothing",
                 (json.dumps({"person_ids": sorted([owner[0], person_ids[id(entry)]]),
-                             "race_id": race_ids[entry.state]}),
+                             "race_id": race_ids[entry.seat]}),
                  f"May be a second filing by {member_name}, who is already on the roster"))
             continue
         if owner:
@@ -349,10 +401,10 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
             "select 'identity_match', %s, %s where not exists "
             "(select 1 from review_item where kind = 'identity_match' and subject = %s)",
             (json.dumps({"person_id": person_ids[id(entry)], "bioguide": bioguide,
-                         "race_id": race_ids[entry.state]}),
+                         "race_id": race_ids[entry.seat]}),
              f"Name and state match {member_name}, who served in {' and '.join(served)} until {last_end}",
              json.dumps({"person_id": person_ids[id(entry)], "bioguide": bioguide,
-                         "race_id": race_ids[entry.state]})),
+                         "race_id": race_ids[entry.seat]})),
         )
 
     summary = {
@@ -366,4 +418,6 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
     conn.execute("update pipeline_run set finished_at = now(), summary = %s where id = %s",
                  (json.dumps(summary), run_id))
     conn.commit()
+    save_numbers(conn, numbers)
+    summary["people_newly_numbered"] = len(set(numbers.values())) - numbered_before
     return summary

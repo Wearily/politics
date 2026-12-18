@@ -18,6 +18,609 @@
  "held": true,
  "results": null,
  "polls": {
+  "primary:DEM": {
+   "held": "2026-09-08",
+   "candidates": [
+    {
+     "id": 430,
+     "name": "Chris Pappas"
+    },
+    {
+     "id": 434,
+     "name": "Karishma Manzur"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "GQR",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Pappas' campaign",
+     "sample": 422,
+     "population": "LV",
+     "moe": null,
+     "undecided": 14.0,
+     "url": null,
+     "values": {
+      "430": 71.0,
+      "434": 15.0
+     },
+     "start": "2026-08-19",
+     "end": "2026-08-25",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 893,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 18.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1987&context=survey_center_polls",
+     "values": {
+      "430": 47.0,
+      "434": 34.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Saint Anselm College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 733,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 13.0,
+     "url": "https://www.anselm.edu/about/anselmian-hub/news/new-saint-anselm-college-poll-finds-republicans-facing-midterm-headwinds-democratic-lead-widens",
+     "values": {
+      "430": 59.0,
+      "434": 28.0
+     },
+     "start": "2026-08-17",
+     "end": "2026-08-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Saint Anselm College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 810,
+     "population": "RV",
+     "moe": 3.4,
+     "undecided": 18.0,
+     "url": "https://www.anselm.edu/about/anselmian-hub/news/saint-anselm-college-survey-center-june-poll-finds-democrats-expand-generic-ballot-lead",
+     "values": {
+      "430": 62.0,
+      "434": 20.0
+     },
+     "start": "2026-06-24",
+     "end": "2026-06-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 997,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 16.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1973&context=survey_center_polls",
+     "values": {
+      "430": 53.0,
+      "434": 29.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 481,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 18.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1943&context=survey_center_polls",
+     "values": {
+      "430": 61.0,
+      "434": 18.0
+     },
+     "start": "2026-04-17",
+     "end": "2026-04-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Saint Anselm College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 691,
+     "population": "RV",
+     "moe": 3.7,
+     "undecided": 18.0,
+     "url": null,
+     "values": {
+      "430": 71.0,
+      "434": 9.0
+     },
+     "start": "2026-03-16",
+     "end": "2026-03-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 893,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 22.0,
+     "url": null,
+     "values": {
+      "430": 65.0,
+      "434": 11.0
+     },
+     "start": "2026-01-15",
+     "end": "2026-01-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Saint Anselm College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1015,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 26.0,
+     "url": "https://www.anselm.edu/about/anselmian-hub/news/new-poll-saint-anselm-college-survey-shows-declining-optimism-democracy-dominant-issue-and-early-partisan-divides-ahead-2026",
+     "values": {
+      "430": 64.0,
+      "434": 8.0
+     },
+     "start": "2025-11-18",
+     "end": "2025-11-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 521,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 30.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1909&context=survey_center_polls",
+     "values": {
+      "430": 57.0,
+      "434": 8.0
+     },
+     "start": "2025-11-13",
+     "end": "2025-11-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 508,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 20.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1887&context=survey_center_polls",
+     "values": {
+      "430": 65.0,
+      "434": 14.0
+     },
+     "start": "2025-09-17",
+     "end": "2025-09-23",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 16.0,
+     "url": null,
+     "values": {
+      "430": 53.0,
+      "434": 31.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 18.0,
+     "url": "https://www.realclearpolling.com/polls/senate/democratic-primary/2026/new-hampshire",
+     "values": {
+      "430": 57.5,
+      "434": 24.5
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-25",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 2,
+    "from": "2026-08-18",
+    "to": "2026-08-24",
+    "values": {
+     "434": 31.0,
+     "430": 53.0
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-08-18",
+    "to": "2026-08-24",
+    "values": {
+     "434": 31.0,
+     "430": 53.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "430": 65.0,
+    "434": 32.7
+   },
+   "miss": {
+    "winner": 430,
+    "runner_up": 434,
+    "polled_margin": 22.0,
+    "actual_margin": 32.3,
+    "difference": 10.3
+   }
+  },
+  "primary:REP": {
+   "held": "2026-09-08",
+   "candidates": [
+    {
+     "id": 436,
+     "name": "John E. Sununu"
+    },
+    {
+     "id": 432,
+     "name": "Scott Brown"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 856,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 17.0,
+     "url": null,
+     "values": {
+      "432": 20.0,
+      "436": 60.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Saint Anselm College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 678,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 23.0,
+     "url": null,
+     "values": {
+      "432": 24.0,
+      "436": 54.0
+     },
+     "start": "2026-08-17",
+     "end": "2026-08-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Saint Anselm College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 739,
+     "population": "RV",
+     "moe": 3.6,
+     "undecided": 20.0,
+     "url": null,
+     "values": {
+      "432": 21.0,
+      "436": 59.0
+     },
+     "start": "2026-06-24",
+     "end": "2026-06-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 978,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 20.0,
+     "url": null,
+     "values": {
+      "432": 20.0,
+      "436": 59.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 562,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 21.0,
+     "url": null,
+     "values": {
+      "432": 19.0,
+      "436": 56.0
+     },
+     "start": "2026-04-17",
+     "end": "2026-04-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 524,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 32.0,
+     "url": null,
+     "values": {
+      "432": 19.0,
+      "436": 48.0
+     },
+     "start": "2026-03-21",
+     "end": "2026-03-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Saint Anselm College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 673,
+     "population": "RV",
+     "moe": 3.8,
+     "undecided": 23.0,
+     "url": null,
+     "values": {
+      "432": 28.0,
+      "436": 49.0
+     },
+     "start": "2026-03-16",
+     "end": "2026-03-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 967,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 26.0,
+     "url": null,
+     "values": {
+      "432": 25.0,
+      "436": 48.0
+     },
+     "start": "2026-01-15",
+     "end": "2026-01-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Guidant Polling and Strategy",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 353,
+     "population": "LV",
+     "moe": null,
+     "undecided": 21.0,
+     "url": null,
+     "values": {
+      "432": 30.0,
+      "436": 49.0
+     },
+     "start": "2025-12-09",
+     "end": "2025-12-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Saint Anselm College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 31.0,
+     "url": null,
+     "values": {
+      "432": 30.0,
+      "436": 39.0
+     },
+     "start": "2025-11-18",
+     "end": "2025-11-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 593,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 31.0,
+     "url": null,
+     "values": {
+      "432": 27.0,
+      "436": 40.0
+     },
+     "start": "2025-11-13",
+     "end": "2025-11-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 555,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 28.0,
+     "url": null,
+     "values": {
+      "432": 19.0,
+      "436": 42.0
+     },
+     "start": "2025-09-17",
+     "end": "2025-09-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 346,
+     "population": "LV",
+     "moe": null,
+     "undecided": 24.0,
+     "url": null,
+     "values": {
+      "432": 23.0,
+      "436": 40.0
+     },
+     "start": "2025-09-10",
+     "end": "2025-09-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Saint Anselm College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 791,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 39.0,
+     "url": "https://www.anselm.edu/sites/default/files/2025-09/SACSC_NHRV_0825.pdf",
+     "values": {
+      "432": 48.0
+     },
+     "start": "2025-08-26",
+     "end": "2025-08-27",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 21.0,
+     "url": null,
+     "values": {
+      "432": 22.0,
+      "436": 57.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 21.4,
+     "url": "https://votes.decisiondeskhq.com/races/2026-09-08/new-hampshire-us-senate-republican-primary/polling",
+     "values": {
+      "432": 22.1,
+      "436": 56.5
+     },
+     "start": "2026-08-24",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 25.0,
+     "url": "https://www.realclearpolling.com/polls/senate/republican-primary/2026/new-hampshire",
+     "values": {
+      "432": 21.0,
+      "436": 54.0
+     },
+     "start": "2026-03-21",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 2,
+    "from": "2026-08-18",
+    "to": "2026-08-24",
+    "values": {
+     "432": 22.0,
+     "436": 57.0
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-08-18",
+    "to": "2026-08-24",
+    "values": {
+     "432": 22.0,
+     "436": 57.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "436": 68.4,
+    "432": 26.6
+   },
+   "miss": {
+    "winner": 436,
+    "runner_up": 432,
+    "polled_margin": 35.0,
+    "actual_margin": 41.8,
+    "difference": 6.8
+   }
+  },
   "general:": {
    "held": "2026-11-03",
    "candidates": [
@@ -857,609 +1460,6 @@
     "actual_margin": 13.8,
     "difference": 6.2
    }
-  },
-  "primary:DEM": {
-   "held": "2026-09-08",
-   "candidates": [
-    {
-     "id": 430,
-     "name": "Chris Pappas"
-    },
-    {
-     "id": 434,
-     "name": "Karishma Manzur"
-    }
-   ],
-   "polls": [
-    {
-     "pollster": "GQR",
-     "partisan": "D",
-     "sponsor": "Poll sponsored by Pappas' campaign",
-     "sample": 422,
-     "population": "LV",
-     "moe": null,
-     "undecided": 14.0,
-     "url": null,
-     "values": {
-      "430": 71.0,
-      "434": 15.0
-     },
-     "start": "2026-08-19",
-     "end": "2026-08-25",
-     "paid_by_a_side": true
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 893,
-     "population": "LV",
-     "moe": 3.3,
-     "undecided": 18.0,
-     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1987&context=survey_center_polls",
-     "values": {
-      "430": 47.0,
-      "434": 34.0
-     },
-     "start": "2026-08-20",
-     "end": "2026-08-24",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Saint Anselm College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 733,
-     "population": "LV",
-     "moe": 3.6,
-     "undecided": 13.0,
-     "url": "https://www.anselm.edu/about/anselmian-hub/news/new-saint-anselm-college-poll-finds-republicans-facing-midterm-headwinds-democratic-lead-widens",
-     "values": {
-      "430": 59.0,
-      "434": 28.0
-     },
-     "start": "2026-08-17",
-     "end": "2026-08-18",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Saint Anselm College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 810,
-     "population": "RV",
-     "moe": 3.4,
-     "undecided": 18.0,
-     "url": "https://www.anselm.edu/about/anselmian-hub/news/saint-anselm-college-survey-center-june-poll-finds-democrats-expand-generic-ballot-lead",
-     "values": {
-      "430": 62.0,
-      "434": 20.0
-     },
-     "start": "2026-06-24",
-     "end": "2026-06-25",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 997,
-     "population": "LV",
-     "moe": 3.1,
-     "undecided": 16.0,
-     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1973&context=survey_center_polls",
-     "values": {
-      "430": 53.0,
-      "434": 29.0
-     },
-     "start": "2026-06-18",
-     "end": "2026-06-23",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 481,
-     "population": "LV",
-     "moe": 4.5,
-     "undecided": 18.0,
-     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1943&context=survey_center_polls",
-     "values": {
-      "430": 61.0,
-      "434": 18.0
-     },
-     "start": "2026-04-17",
-     "end": "2026-04-21",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Saint Anselm College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 691,
-     "population": "RV",
-     "moe": 3.7,
-     "undecided": 18.0,
-     "url": null,
-     "values": {
-      "430": 71.0,
-      "434": 9.0
-     },
-     "start": "2026-03-16",
-     "end": "2026-03-18",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 893,
-     "population": "LV",
-     "moe": 3.3,
-     "undecided": 22.0,
-     "url": null,
-     "values": {
-      "430": 65.0,
-      "434": 11.0
-     },
-     "start": "2026-01-15",
-     "end": "2026-01-19",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Saint Anselm College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 1015,
-     "population": "RV",
-     "moe": 3.1,
-     "undecided": 26.0,
-     "url": "https://www.anselm.edu/about/anselmian-hub/news/new-poll-saint-anselm-college-survey-shows-declining-optimism-democracy-dominant-issue-and-early-partisan-divides-ahead-2026",
-     "values": {
-      "430": 64.0,
-      "434": 8.0
-     },
-     "start": "2025-11-18",
-     "end": "2025-11-19",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 521,
-     "population": "LV",
-     "moe": 4.3,
-     "undecided": 30.0,
-     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1909&context=survey_center_polls",
-     "values": {
-      "430": 57.0,
-      "434": 8.0
-     },
-     "start": "2025-11-13",
-     "end": "2025-11-17",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 508,
-     "population": "LV",
-     "moe": 4.3,
-     "undecided": 20.0,
-     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1887&context=survey_center_polls",
-     "values": {
-      "430": 65.0,
-      "434": 14.0
-     },
-     "start": "2025-09-17",
-     "end": "2025-09-23",
-     "paid_by_a_side": false
-    }
-   ],
-   "trackers": [
-    {
-     "pollster": "270toWin",
-     "partisan": null,
-     "sponsor": null,
-     "sample": null,
-     "population": null,
-     "moe": null,
-     "undecided": 16.0,
-     "url": null,
-     "values": {
-      "430": 53.0,
-      "434": 31.0
-     },
-     "start": "2026-08-20",
-     "end": "2026-08-26",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "RealClearPolitics",
-     "partisan": null,
-     "sponsor": null,
-     "sample": null,
-     "population": null,
-     "moe": null,
-     "undecided": 18.0,
-     "url": "https://www.realclearpolling.com/polls/senate/democratic-primary/2026/new-hampshire",
-     "values": {
-      "430": 57.5,
-      "434": 24.5
-     },
-     "start": "2026-06-18",
-     "end": "2026-06-25",
-     "paid_by_a_side": false
-    }
-   ],
-   "average": {
-    "polls": 2,
-    "from": "2026-08-18",
-    "to": "2026-08-24",
-    "values": {
-     "434": 31.0,
-     "430": 53.0
-    }
-   },
-   "average_independent": {
-    "polls": 2,
-    "from": "2026-08-18",
-    "to": "2026-08-24",
-    "values": {
-     "434": 31.0,
-     "430": 53.0
-    }
-   },
-   "trend": [],
-   "result": {
-    "430": 65.0,
-    "434": 32.7
-   },
-   "miss": {
-    "winner": 430,
-    "runner_up": 434,
-    "polled_margin": 22.0,
-    "actual_margin": 32.3,
-    "difference": 10.3
-   }
-  },
-  "primary:REP": {
-   "held": "2026-09-08",
-   "candidates": [
-    {
-     "id": 436,
-     "name": "John E. Sununu"
-    },
-    {
-     "id": 432,
-     "name": "Scott Brown"
-    }
-   ],
-   "polls": [
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 856,
-     "population": "LV",
-     "moe": 3.3,
-     "undecided": 17.0,
-     "url": null,
-     "values": {
-      "432": 20.0,
-      "436": 60.0
-     },
-     "start": "2026-08-20",
-     "end": "2026-08-24",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Saint Anselm College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 678,
-     "population": "LV",
-     "moe": 3.7,
-     "undecided": 23.0,
-     "url": null,
-     "values": {
-      "432": 24.0,
-      "436": 54.0
-     },
-     "start": "2026-08-17",
-     "end": "2026-08-18",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Saint Anselm College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 739,
-     "population": "RV",
-     "moe": 3.6,
-     "undecided": 20.0,
-     "url": null,
-     "values": {
-      "432": 21.0,
-      "436": 59.0
-     },
-     "start": "2026-06-24",
-     "end": "2026-06-25",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 978,
-     "population": "LV",
-     "moe": 3.1,
-     "undecided": 20.0,
-     "url": null,
-     "values": {
-      "432": 20.0,
-      "436": 59.0
-     },
-     "start": "2026-06-18",
-     "end": "2026-06-23",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 562,
-     "population": "LV",
-     "moe": 4.1,
-     "undecided": 21.0,
-     "url": null,
-     "values": {
-      "432": 19.0,
-      "436": 56.0
-     },
-     "start": "2026-04-17",
-     "end": "2026-04-21",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Emerson College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 524,
-     "population": "LV",
-     "moe": 4.2,
-     "undecided": 32.0,
-     "url": null,
-     "values": {
-      "432": 19.0,
-      "436": 48.0
-     },
-     "start": "2026-03-21",
-     "end": "2026-03-23",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Saint Anselm College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 673,
-     "population": "RV",
-     "moe": 3.8,
-     "undecided": 23.0,
-     "url": null,
-     "values": {
-      "432": 28.0,
-      "436": 49.0
-     },
-     "start": "2026-03-16",
-     "end": "2026-03-18",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 967,
-     "population": "LV",
-     "moe": 3.2,
-     "undecided": 26.0,
-     "url": null,
-     "values": {
-      "432": 25.0,
-      "436": 48.0
-     },
-     "start": "2026-01-15",
-     "end": "2026-01-19",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Guidant Polling and Strategy",
-     "partisan": "R",
-     "sponsor": null,
-     "sample": 353,
-     "population": "LV",
-     "moe": null,
-     "undecided": 21.0,
-     "url": null,
-     "values": {
-      "432": 30.0,
-      "436": 49.0
-     },
-     "start": "2025-12-09",
-     "end": "2025-12-11",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Saint Anselm College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 1000,
-     "population": "RV",
-     "moe": 3.1,
-     "undecided": 31.0,
-     "url": null,
-     "values": {
-      "432": 30.0,
-      "436": 39.0
-     },
-     "start": "2025-11-18",
-     "end": "2025-11-19",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 593,
-     "population": "LV",
-     "moe": 4.0,
-     "undecided": 31.0,
-     "url": null,
-     "values": {
-      "432": 27.0,
-      "436": 40.0
-     },
-     "start": "2025-11-13",
-     "end": "2025-11-17",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "University of New Hampshire",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 555,
-     "population": "LV",
-     "moe": 4.2,
-     "undecided": 28.0,
-     "url": null,
-     "values": {
-      "432": 19.0,
-      "436": 42.0
-     },
-     "start": "2025-09-17",
-     "end": "2025-09-23",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "co/efficient",
-     "partisan": "R",
-     "sponsor": null,
-     "sample": 346,
-     "population": "LV",
-     "moe": null,
-     "undecided": 24.0,
-     "url": null,
-     "values": {
-      "432": 23.0,
-      "436": 40.0
-     },
-     "start": "2025-09-10",
-     "end": "2025-09-12",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Saint Anselm College",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 791,
-     "population": "RV",
-     "moe": 3.5,
-     "undecided": 39.0,
-     "url": "https://www.anselm.edu/sites/default/files/2025-09/SACSC_NHRV_0825.pdf",
-     "values": {
-      "432": 48.0
-     },
-     "start": "2025-08-26",
-     "end": "2025-08-27",
-     "paid_by_a_side": false
-    }
-   ],
-   "trackers": [
-    {
-     "pollster": "270toWin",
-     "partisan": null,
-     "sponsor": null,
-     "sample": null,
-     "population": null,
-     "moe": null,
-     "undecided": 21.0,
-     "url": null,
-     "values": {
-      "432": 22.0,
-      "436": 57.0
-     },
-     "start": "2026-08-20",
-     "end": "2026-08-26",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Decision Desk HQ",
-     "partisan": null,
-     "sponsor": null,
-     "sample": null,
-     "population": null,
-     "moe": null,
-     "undecided": 21.4,
-     "url": "https://votes.decisiondeskhq.com/races/2026-09-08/new-hampshire-us-senate-republican-primary/polling",
-     "values": {
-      "432": 22.1,
-      "436": 56.5
-     },
-     "start": "2026-08-24",
-     "end": "2026-08-24",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "RealClearPolitics",
-     "partisan": null,
-     "sponsor": null,
-     "sample": null,
-     "population": null,
-     "moe": null,
-     "undecided": 25.0,
-     "url": "https://www.realclearpolling.com/polls/senate/republican-primary/2026/new-hampshire",
-     "values": {
-      "432": 21.0,
-      "436": 54.0
-     },
-     "start": "2026-03-21",
-     "end": "2026-08-24",
-     "paid_by_a_side": false
-    }
-   ],
-   "average": {
-    "polls": 2,
-    "from": "2026-08-18",
-    "to": "2026-08-24",
-    "values": {
-     "432": 22.0,
-     "436": 57.0
-    }
-   },
-   "average_independent": {
-    "polls": 2,
-    "from": "2026-08-18",
-    "to": "2026-08-24",
-    "values": {
-     "432": 22.0,
-     "436": 57.0
-    }
-   },
-   "trend": [],
-   "result": {
-    "436": 68.4,
-    "432": 26.6
-   },
-   "miss": {
-    "winner": 436,
-    "runner_up": 432,
-    "polled_margin": 35.0,
-    "actual_margin": 41.8,
-    "difference": 6.8
-   }
   }
  },
  "positions_trial": true,
@@ -1481,22 +1481,22 @@
    },
    "votes_on_record": 3898,
    "positions": {
-    "foreign_engagement": {
+    "econ_labor": {
      "record": [
-      0.01,
-      0.494
+      0.509,
+      0.914
      ]
     },
-    "gov_executive": {
+    "econ_regulation": {
      "record": [
-      0.415,
-      0.709
+      -0.03,
+      1.0
      ]
     },
-    "energy_fossil": {
+    "econ_spending": {
      "record": [
-      0.345,
-      0.824
+      0.512,
+      0.993
      ]
     },
     "econ_top_tax": {
@@ -1505,28 +1505,10 @@
       0.293
      ]
     },
-    "guns_purchase": {
-     "record": [
-      -0.447,
-      0.605
-     ]
-    },
-    "imm_asylum": {
-     "record": [
-      -0.101,
-      0.515
-     ]
-    },
-    "econ_labor": {
-     "record": [
-      0.509,
-      0.914
-     ]
-    },
-    "foreign_china": {
+    "econ_trade": {
      "record": [
       0.0,
-      0.351
+      0.709
      ]
     },
     "edu_college": {
@@ -1535,88 +1517,82 @@
       0.644
      ]
     },
-    "health_drug_prices": {
-     "record": [
-      -0.5,
-      0.368
-     ]
-    },
-    "econ_regulation": {
-     "record": [
-      -0.277,
-      1.0
-     ]
-    },
-    "econ_spending": {
-     "record": [
-      0.435,
-      0.965
-     ]
-    },
-    "energy_clean": {
-     "record": [
-      -0.382,
-      0.276
-     ]
-    },
-    "justice_policing": {
-     "record": [
-      -0.276,
-      0.927
-     ]
-    },
-    "gov_voting": {
-     "record": [
-      -0.771,
-      0.771
-     ]
-    },
-    "gov_money": {
-     "record": [
-      0.5,
-      0.514
-     ]
-    },
-    "gov_courts": {
-     "record": [
-      0.191,
-      0.329
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      0.014,
-      0.648
-     ]
-    },
-    "rights_dei": {
-     "record": [
-      0.743,
-      0.377
-     ]
-    },
     "edu_federal": {
      "record": [
       0.5,
       0.326
      ]
     },
-    "repro_legality": {
+    "energy_clean": {
+     "record": [
+      -0.333,
+      0.402
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.265,
+      0.955
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.187,
+      0.973
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.705
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.004,
+      0.609
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.809,
+      0.837
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.415,
+      0.709
+     ]
+    },
+    "gov_money": {
      "record": [
       0.5,
-      0.571
+      0.614
      ]
     },
-    "repro_federal": {
+    "gov_voting": {
      "record": [
-      -0.916,
-      0.464
+      -0.708,
+      0.854
      ]
     },
-    "repro_access": {
+    "guns_purchase": {
      "record": [
-      -1.0,
-      0.268
+      -0.412,
+      0.676
      ]
     },
     "guns_redflag": {
@@ -1625,34 +1601,22 @@
       0.242
      ]
     },
-    "foreign_ukraine": {
-     "record": [
-      -0.882,
-      0.769
-     ]
-    },
-    "rights_discrimination": {
-     "record": [
-      0.479,
-      0.621
-     ]
-    },
     "guns_weapons": {
      "record": [
       0.451,
       0.513
      ]
     },
-    "rights_trans": {
+    "health_drug_prices": {
      "record": [
-      -0.364,
-      0.62
+      -0.5,
+      0.367
      ]
     },
-    "econ_trade": {
+    "imm_asylum": {
      "record": [
-      0.0,
-      0.709
+      -0.101,
+      0.515
      ]
     },
     "imm_enforcement": {
@@ -1661,28 +1625,10 @@
       0.995
      ]
     },
-    "energy_emissions": {
+    "imm_status": {
      "record": [
-      0.25,
-      0.853
-     ]
-    },
-    "justice_sentencing": {
-     "record": [
-      0.378,
-      0.938
-     ]
-    },
-    "safety_family": {
-     "record": [
-      -0.5,
-      0.222
-     ]
-    },
-    "foreign_israel": {
-     "record": [
-      -0.375,
-      0.339
+      0.0,
+      0.277
      ]
     },
     "justice_drugs": {
@@ -1691,10 +1637,64 @@
       0.345
      ]
     },
-    "imm_status": {
+    "justice_policing": {
      "record": [
-      0.0,
-      0.277
+      -0.272,
+      0.959
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.378,
+      0.937
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.014,
+      0.648
      ]
     }
    },
@@ -1746,37 +1746,37 @@
     "econ_regulation": {
      "stated": [
       -0.5,
-      0.231
+      0.23
      ]
     },
     "energy_clean": {
      "stated": [
       -0.5,
-      0.231
+      0.23
      ]
     },
     "energy_emissions": {
      "stated": [
       0.0,
-      0.231
+      0.23
      ]
     },
     "guns_weapons": {
      "stated": [
       -0.5,
-      0.3
+      0.299
      ]
     },
     "imm_status": {
      "stated": [
       0.5,
-      0.231
+      0.23
      ]
     },
     "tech_privacy": {
      "stated": [
       0.0,
-      0.231
+      0.23
      ]
     }
    },
@@ -1867,25 +1867,25 @@
     "econ_top_tax": {
      "stated": [
       0.0,
-      0.231
+      0.23
      ]
     },
     "energy_fossil": {
      "stated": [
       -0.5,
-      0.231
+      0.23
      ]
     },
     "health_coverage": {
      "stated": [
       -0.5,
-      0.231
+      0.23
      ]
     },
     "repro_legality": {
      "stated": [
       0.5,
-      0.231
+      0.23
      ]
     }
    },
@@ -1933,70 +1933,22 @@
    },
    "votes_on_record": 5083,
    "positions": {
-    "imm_enforcement": {
-     "record": [
-      0.298,
-      0.652
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      0.008,
-      0.67
-     ]
-    },
-    "justice_sentencing": {
-     "record": [
-      0.464,
-      0.615
-     ]
-    },
-    "repro_legality": {
-     "record": [
-      0.354,
-      0.323
-     ]
-    },
-    "repro_federal": {
-     "record": [
-      -0.597,
-      0.298
-     ]
-    },
-    "health_coverage": {
-     "record": [
-      0.133,
-      0.638
-     ]
-    },
-    "imm_asylum": {
-     "record": [
-      -0.08,
-      0.465
-     ]
-    },
     "econ_regulation": {
      "record": [
-      -0.259,
-      0.998
+      -0.133,
+      1.0
      ]
     },
-    "foreign_engagement": {
+    "econ_spending": {
      "record": [
-      0.292,
-      0.87
+      0.483,
+      0.985
      ]
     },
-    "gov_executive": {
+    "econ_trade": {
      "record": [
-      0.5,
-      0.999
-     ]
-    },
-    "foreign_israel": {
-     "record": [
-      -0.127,
-      0.442
+      -0.432,
+      0.973
      ]
     },
     "edu_college": {
@@ -2005,28 +1957,40 @@
       0.391
      ]
     },
-    "econ_spending": {
+    "energy_clean": {
      "record": [
-      0.359,
+      -0.377,
+      0.253
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.293,
+      0.951
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.052,
+      0.972
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.165,
+      0.333
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.292,
       0.87
      ]
     },
-    "gov_voting": {
+    "foreign_israel": {
      "record": [
-      -0.744,
-      0.727
-     ]
-    },
-    "gov_money": {
-     "record": [
-      0.5,
-      0.671
-     ]
-    },
-    "repro_access": {
-     "record": [
-      -0.582,
-      0.609
+      -0.127,
+      0.441
      ]
     },
     "foreign_ukraine": {
@@ -2035,28 +1999,82 @@
       0.458
      ]
     },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.999
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.756
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.744,
+      0.727
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.105,
+      0.711
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.08,
+      0.465
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.298,
+      0.652
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.464,
+      0.615
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -0.582,
+      0.609
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.597,
+      0.298
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.354,
+      0.323
+     ]
+    },
     "rights_discrimination": {
      "record": [
       0.5,
       0.355
      ]
     },
-    "energy_emissions": {
+    "safety_family": {
      "record": [
-      0.25,
-      0.903
+      -0.427,
+      0.267
      ]
     },
-    "econ_trade": {
+    "tech_privacy": {
      "record": [
-      -0.428,
-      0.968
-     ]
-    },
-    "energy_fossil": {
-     "record": [
-      0.095,
-      0.875
+      0.008,
+      0.669
      ]
     }
    },

@@ -1,0 +1,168 @@
+# Running an election, and adding the next one
+
+The aim: covering a new election should be a matter of writing one file and
+running one command, and keeping it current should need no one at the
+keyboard. A model is paid to read each bill once, ever. Everything else is
+ordinary code that gives the same answer every time it is run.
+
+## The one command
+
+    python -m pipeline run                       # the 2026 Senate, from whatever is cached
+    python -m pipeline run --refresh             # download every source again first
+    python -m pipeline run --election us-house-2026-mi
+    python -m pipeline status                    # when each stage last worked; what waits on a person
+    python -m pipeline check                     # would this be published as it stands?
+
+`run` works on an empty database and on a full one. Run it twice and the
+second run changes nothing. From an empty database it rebuilds the whole 2026
+Senate (620 filers, 255,000 votes, 1,799 positions, results, money, polls) in
+about a minute and a half from cached downloads, and the files it publishes
+match the working database's. This is tested by doing it: see "How this was
+checked" below.
+
+The stages, in order:
+
+| Stage | What it does | Source |
+|---|---|---|
+| roster | races from the election file; candidates | FEC registrations |
+| identity | replays reviewers' "same person?" decisions | `data/judgments/identity.yaml` |
+| calendar | primary and runoff dates | FEC election calendar |
+| enrich | everyday names, photos, birth dates | Wikidata |
+| votes | every roll call, and how each member voted | Voteview |
+| bills | titles, official summaries, sponsors | govinfo |
+| readings | replays saved readings of bills | `data/judgments/bill_readings/` |
+| score-record | votes on read bills become record positions | arithmetic |
+| stated | replays saved quotes as stated positions | `data/judgments/stated/` |
+| wiki-results | results, withdrawals, campaign sites | each race's Wikipedia page |
+| enrich-linked | photos for people those pages linked | Wikidata |
+| money, donors | where the money came from | FEC bulk files |
+| polls | polls and trackers' averages | each race's Wikipedia page |
+| check | refuses to publish data that looks wrong | the database, and the live site's files |
+| publish | writes the files the site reads | |
+
+Useful switches: `--only a,b`, `--skip a,b`, `--from stage`, and
+`--max-age 12` (skip a download stage that worked in the last 12 hours).
+
+### When something goes wrong
+
+- A stage that reads a flaky source (calendar, enrich, wiki-results, money,
+  donors, polls) can fail without stopping the run. The failure is recorded,
+  what it loaded last time stays in place, and `status` shows
+  `LAST RUN FAILED` with the reason until it works again. If such a stage has
+  never worked for this election, there is no earlier data to fall back on and
+  nothing is published.
+- A failure anywhere else stops the run before anything is published.
+- The checks compare what is about to be published with what is on the site
+  now. If races, candidates, people with positions, photos or donor details
+  fall by more than a quarter, nothing is published. This is what catches a
+  download that came back half empty. (It caught a real one while this was
+  being built: a rate-limited Wikidata lookup that silently dropped 28
+  photos.)
+- The command exits with an error when a core stage failed or the checks
+  blocked publishing, so a scheduled job shows red.
+
+## What a model is used for, and why only once
+
+Two things in this project need judgment: reading what a bill does, and
+reading where a quote puts someone on a scale. Both are saved as files the
+moment they are made:
+
+    data/judgments/
+      bill_readings/us-118.jsonl     both readings of each bill, one line a bill
+      stated/*.json                  quotes placed on scales
+      pages/                         the pages those quotes are on, word for word
+      identity.yaml                  reviewers' decisions on who is who
+
+- A bill is keyed by its number (`us/118/hr2`) and by a fingerprint of the
+  exact title and summary that were read. A later run finds the saved reading
+  and makes no model call. If Congress revises the summary, the fingerprint no
+  longer matches and the bill waits to be read again. If the instructions to
+  the model change (`EXTRACTOR_VERSION`), every bill does.
+- A reading applies to **everyone who voted on that bill**. Adding Michigan's
+  13 House races placed 12 more members on 353 scales without a single new
+  model call, because the bills they voted on had already been read.
+- People are keyed by FEC id, never by a database row number.
+- `python -m pipeline run --label 50` has the model read up to 50 bills not
+  read before, saves them, and carries on. `status` says how many are waiting.
+  Nothing else in `run` costs money.
+
+Every reading on file today was made in a trial inside a working session and
+is marked `"trial": true`; a production run will read those bills again.
+
+A candidate's page address (`/candidate/343`) must never change, so
+`data/person_numbers.json` records the number each FEC id was given. A rebuild
+hands out the same numbers; only someone new gets a new one.
+
+## Adding an election
+
+1. **Write the file.** Copy one in `data/elections/`. It names the office, the
+   cycle, the general election date, and each seat with its state's rules
+   (primary type, how a primary and a general are decided, any runoff
+   threshold). Mark a race `verified: true` only after checking the rules
+   against the state's election office. A file with a mistake in it (an
+   unknown rule, a missing district, a seat listed twice) is refused before
+   anything runs, with the reason.
+2. **Run it.** `python -m pipeline run --election <name>`.
+3. **Answer what it asks.** `python -m pipeline review list` shows the
+   candidates who may be a former member of Congress under another FEC id.
+   Each answer is saved to `data/judgments/identity.yaml` and never asked
+   again.
+4. **Read the new bills**, if the new candidates voted on bills nobody has
+   read: `python -m pipeline run --election <name> --label N`.
+
+For another Senate cycle that is all of it: copy `us-senate-2026.yaml`, change
+the year and the seats.
+
+### What is tied to the Senate today
+
+`python -m pipeline elections` lists, for each file, the stages not yet built
+for its office. For the House those are:
+
+| Stage | Why | What it needs |
+|---|---|---|
+| wiki-results, polls | Wikipedia has one page per Senate race but one per state for House races | a reader for the per-state page |
+| calendar | the FEC calendar is requested for the Senate | pass the office through |
+| results | the election-night count is keyed by state | key it by seat |
+| publish, and the site | race addresses (`/race/mi`) and the map assume one seat per state | addresses by seat, and a page that lists a state's races |
+
+The roster, identity, enrich, votes, bills, readings, positions, money and
+donors stages already work for any office the FEC registers candidates for.
+
+A new **kind** of office (governor, state legislature) needs an entry in
+`OFFICES` in `pipeline/elections.py` and its own sources: the FEC does not
+register state candidates, and Voteview does not carry state legislatures'
+votes. The stages after the sources (readings, positions, checks, publishing)
+do not care where the votes came from.
+
+## Keeping it current without anyone running it
+
+`.github/workflows/refresh.yml` does a full run on GitHub's machines: it
+starts an empty database, downloads the sources, replays the saved judgments,
+runs the checks and the tests, and commits the published files if anything
+changed. The site then rebuilds itself as it does for any commit.
+
+It is started by hand for now (Actions, then "Refresh data", then "Run
+workflow"). It has not yet been run on GitHub, only its steps here. After one
+clean run, uncomment the `schedule` lines in the file to make it nightly.
+
+It needs no keys. The official election calendar uses the FEC's shared public
+key, which is often busy; a free key from api.data.gov, saved as a repository
+secret named `FEC_API_KEY`, makes that reliable. It does not read new bills:
+that stays a deliberate, costed step.
+
+## How this was checked
+
+- An empty database, then `python -m pipeline run`: every stage passed, and
+  the published files matched the working database's except three campaign
+  site addresses that differ by a trailing slash (the working database had
+  them from an FEC lookup that is not part of `run`).
+- Getting there found and fixed five things that made two runs differ: saved
+  judgments keyed by row number; candidates' page numbers changing on a
+  rebuild; evidence, positions and polls listed in whatever order the database
+  returned them; which of two equally central provisions spoke for a bill; and
+  a second pass needed to fetch photos for people linked late.
+- `python -m pipeline run --election us-house-2026-mi` on the same database:
+  13 races, 131 filers, 13 matched to members of Congress.
+- `tests/test_repeatable.py` covers election files, the saved-judgment rules,
+  the stage order and the publishing checks, and validates every saved reading
+  and quote in the repository.

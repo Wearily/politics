@@ -1517,38 +1517,14 @@
   ]
  },
  "positions": {
-  "health_coverage": {
-   "record": [
-    -0.562,
-    0.668
-   ]
-  },
-  "energy_fossil": {
-   "record": [
-    -0.579,
-    0.74
-   ]
-  },
   "econ_regulation": {
    "record": [
     0.517,
-    0.909
+    0.908
    ],
    "stated": [
     -0.231,
-    0.727
-   ]
-  },
-  "tech_privacy": {
-   "record": [
-    -0.185,
-    0.281
-   ]
-  },
-  "gov_executive": {
-   "record": [
-    0.5,
-    0.306
+    0.726
    ]
   },
   "econ_top_tax": {
@@ -1557,62 +1533,168 @@
     0.281
    ]
   },
+  "energy_fossil": {
+   "record": [
+    -0.579,
+    0.74
+   ]
+  },
+  "gov_executive": {
+   "record": [
+    0.5,
+    0.306
+   ]
+  },
+  "health_coverage": {
+   "record": [
+    -0.558,
+    0.694
+   ]
+  },
   "safety_housing": {
    "stated": [
     -0.5,
-    0.503
+    0.502
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    -0.185,
+    0.281
    ]
   }
  },
  "stands": [
   {
-   "axis": "health_coverage",
+   "axis": "econ_regulation",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.5,
-     "date": "2014-09-11",
-     "title": "Employee Health Care Protection Act of 2013",
-     "bill": "H.R. 3522",
-     "url": "https://clerk.house.gov/Votes/2014495",
+     "value": 0.5,
+     "date": "2014-11-20",
+     "title": "Promoting New Manufacturing Act",
+     "bill": "H.R. 4795",
+     "url": "https://clerk.house.gov/Votes/2014531",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.5,
-     "date": "2014-04-29",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014182",
+     "value": 0.5,
+     "date": "2014-11-19",
+     "title": "Secret Science Reform Act of 2014",
+     "bill": "H.R. 4012",
+     "url": "https://clerk.house.gov/Votes/2014528",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -0.5,
-     "date": "2014-04-09",
-     "title": "Expatriate Health Coverage Clarification Act of 2014",
-     "bill": "H.R. 4414",
-     "url": "https://clerk.house.gov/Votes/2014174",
+     "value": 0.5,
+     "date": "2014-09-16",
+     "title": "To clarify the application of certain leverage and risk-based requirements under the Dodd-Frank Wall Street Reform and Consumer Protection Act, to improve upon the definitions provided for points and fees in connection with a mortgage transaction, and for other purposes.",
+     "bill": "H.R. 5461",
+     "url": "https://clerk.house.gov/Votes/2014502",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
+     "value": 0.5,
+     "date": "2014-09-16",
+     "title": "Promoting Job Creation and Reducing Small Business Burdens Act",
+     "bill": "H.R. 5405",
+     "url": "https://clerk.house.gov/Votes/2014501",
+     "vote": "yea"
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
      "value": -0.5,
-     "date": "2014-04-03",
-     "title": "Save American Workers Act of 2014",
-     "bill": "H.R. 2575",
-     "url": "https://clerk.house.gov/Votes/2014156",
+     "date": "2026-12-15",
+     "quote": "Force insurance companies to publicly report denial rates, approval times, and appeal outcomes. Companies with excessive denials or delays should face penalties.",
+     "url": "https://rogersforsenate.com/healthplan",
+     "reported": false
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": -0.5,
+     "date": "2026-12-15",
+     "quote": "If hospitals and insurance companies don\u2019t publicly post real prices so patients know what they\u2019re paying before they receive care - the executives should be held accountable. Fines should be imposed.",
+     "url": "https://rogersforsenate.com/healthplan",
+     "reported": false
+    },
+    {
+     "kind": "stated",
+     "type": "passage",
+     "value": 0.5,
+     "date": "2026-12-15",
+     "quote": "Breaks down barriers to homeownership by rolling back overregulation that drove housing costs up with no real benefit",
+     "url": "https://rogersforsenate.com/housingplan",
+     "reported": false
+    }
+   ],
+   "record": {
+    "value": 0.517,
+    "confidence": 0.908,
+    "count": 31
+   },
+   "stated": {
+    "value": -0.231,
+    "confidence": 0.726,
+    "count": 3
+   }
+  },
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-07-11",
+     "title": "To amend the Internal Revenue Code of 1986 to modify and make permanent bonus depreciation.",
+     "bill": "H.R. 4718",
+     "url": "https://clerk.house.gov/Votes/2014404",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-06-12",
+     "title": "S Corporation Permanent Tax Relief Act of 2014",
+     "bill": "H.R. 4453",
+     "url": "https://clerk.house.gov/Votes/2014311",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-06-12",
+     "title": "America's Small Business Tax Relief Act of 2014",
+     "bill": "H.R. 4457",
+     "url": "https://clerk.house.gov/Votes/2014309",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-05-09",
+     "title": "American Research and Competitiveness Act of 2014",
+     "bill": "H.R. 4438",
+     "url": "https://clerk.house.gov/Votes/2014211",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": -0.562,
-    "confidence": 0.668,
-    "count": 12
+    "value": 0.5,
+    "confidence": 0.281,
+    "count": 4
    }
   },
   {
@@ -1666,138 +1748,6 @@
    }
   },
   {
-   "axis": "econ_regulation",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-11-20",
-     "title": "Promoting New Manufacturing Act",
-     "bill": "H.R. 4795",
-     "url": "https://clerk.house.gov/Votes/2014531",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-11-19",
-     "title": "Secret Science Reform Act of 2014",
-     "bill": "H.R. 4012",
-     "url": "https://clerk.house.gov/Votes/2014528",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-09-16",
-     "title": "To clarify the application of certain leverage and risk-based requirements under the Dodd-Frank Wall Street Reform and Consumer Protection Act, to improve upon the definitions provided for points and fees in connection with a mortgage transaction, and for other purposes.",
-     "bill": "H.R. 5461",
-     "url": "https://clerk.house.gov/Votes/2014502",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-09-16",
-     "title": "Promoting Job Creation and Reducing Small Business Burdens Act",
-     "bill": "H.R. 5405",
-     "url": "https://clerk.house.gov/Votes/2014501",
-     "vote": "yea"
-    },
-    {
-     "kind": "stated",
-     "type": "passage",
-     "value": 0.5,
-     "date": "2026-12-15",
-     "quote": "Breaks down barriers to homeownership by rolling back overregulation that drove housing costs up with no real benefit",
-     "url": "https://rogersforsenate.com/housingplan",
-     "reported": false
-    },
-    {
-     "kind": "stated",
-     "type": "passage",
-     "value": -0.5,
-     "date": "2026-12-15",
-     "quote": "If hospitals and insurance companies don\u2019t publicly post real prices so patients know what they\u2019re paying before they receive care - the executives should be held accountable. Fines should be imposed.",
-     "url": "https://rogersforsenate.com/healthplan",
-     "reported": false
-    },
-    {
-     "kind": "stated",
-     "type": "passage",
-     "value": -0.5,
-     "date": "2026-12-15",
-     "quote": "Force insurance companies to publicly report denial rates, approval times, and appeal outcomes. Companies with excessive denials or delays should face penalties.",
-     "url": "https://rogersforsenate.com/healthplan",
-     "reported": false
-    }
-   ],
-   "record": {
-    "value": 0.517,
-    "confidence": 0.909,
-    "count": 31
-   },
-   "stated": {
-    "value": -0.231,
-    "confidence": 0.727,
-    "count": 3
-   }
-  },
-  {
-   "axis": "tech_privacy",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2014-12-10",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014558",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2014-05-30",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014271",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-05-22",
-     "title": "USA FREEDOM Act",
-     "bill": "H.R. 3361",
-     "url": "https://clerk.house.gov/Votes/2014230",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "sponsorship",
-     "value": 0.0,
-     "date": "2014-05-20",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": -0.185,
-    "confidence": 0.281,
-    "count": 6
-   }
-  },
-  {
    "axis": "gov_executive",
    "evidence": [
     {
@@ -1848,53 +1798,53 @@
    }
   },
   {
-   "axis": "econ_top_tax",
+   "axis": "health_coverage",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2014-07-11",
-     "title": "To amend the Internal Revenue Code of 1986 to modify and make permanent bonus depreciation.",
-     "bill": "H.R. 4718",
-     "url": "https://clerk.house.gov/Votes/2014404",
+     "value": -0.5,
+     "date": "2014-09-11",
+     "title": "Employee Health Care Protection Act of 2013",
+     "bill": "H.R. 3522",
+     "url": "https://clerk.house.gov/Votes/2014495",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2014-06-12",
-     "title": "America's Small Business Tax Relief Act of 2014",
-     "bill": "H.R. 4457",
-     "url": "https://clerk.house.gov/Votes/2014309",
+     "value": -0.5,
+     "date": "2014-04-29",
+     "title": "Expatriate Health Coverage Clarification Act of 2014",
+     "bill": "H.R. 4414",
+     "url": "https://clerk.house.gov/Votes/2014182",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2014-06-12",
-     "title": "S Corporation Permanent Tax Relief Act of 2014",
-     "bill": "H.R. 4453",
-     "url": "https://clerk.house.gov/Votes/2014311",
+     "value": -0.5,
+     "date": "2014-04-09",
+     "title": "Expatriate Health Coverage Clarification Act of 2014",
+     "bill": "H.R. 4414",
+     "url": "https://clerk.house.gov/Votes/2014174",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2014-05-09",
-     "title": "American Research and Competitiveness Act of 2014",
-     "bill": "H.R. 4438",
-     "url": "https://clerk.house.gov/Votes/2014211",
+     "value": -0.5,
+     "date": "2014-04-03",
+     "title": "Save American Workers Act of 2014",
+     "bill": "H.R. 2575",
+     "url": "https://clerk.house.gov/Votes/2014156",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.5,
-    "confidence": 0.281,
-    "count": 4
+    "value": -0.558,
+    "confidence": 0.694,
+    "count": 13
    }
   },
   {
@@ -1921,8 +1871,58 @@
    ],
    "stated": {
     "value": -0.5,
-    "confidence": 0.503,
+    "confidence": 0.502,
     "count": 2
+   }
+  },
+  {
+   "axis": "tech_privacy",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-12-10",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014558",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-05-30",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014271",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-05-22",
+     "title": "USA FREEDOM Act",
+     "bill": "H.R. 3361",
+     "url": "https://clerk.house.gov/Votes/2014230",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "sponsorship",
+     "value": 0.0,
+     "date": "2014-05-20",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": -0.185,
+    "confidence": 0.281,
+    "count": 6
    }
   }
  ]

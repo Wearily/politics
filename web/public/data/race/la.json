@@ -13,7 +13,7 @@
   "primary_type": "partisan",
   "primary_method": "majority_runoff",
   "general_method": "plurality",
-  "verified": false
+  "verified": true
  },
  "held": true,
  "results": null,
@@ -872,76 +872,40 @@
    },
    "votes_on_record": 2849,
    "positions": {
+    "econ_labor": {
+     "record": [
+      -0.457,
+      0.894
+     ]
+    },
     "econ_regulation": {
      "record": [
-      0.472,
+      0.469,
       1.0
-     ]
-    },
-    "repro_legality": {
-     "record": [
-      -0.25,
-      0.279
-     ]
-    },
-    "gov_voting": {
-     "record": [
-      0.765,
-      0.506
-     ]
-    },
-    "gov_executive": {
-     "record": [
-      0.261,
-      0.29
      ]
     },
     "econ_spending": {
      "record": [
-      -0.345,
-      0.936
+      -0.377,
+      0.968
      ]
     },
-    "foreign_engagement": {
+    "econ_top_tax": {
      "record": [
-      0.093,
-      0.391
+      0.5,
+      0.222
      ]
     },
-    "guns_purchase": {
+    "econ_trade": {
      "record": [
-      0.393,
-      0.436
+      0.0,
+      0.563
      ]
     },
-    "foreign_ukraine": {
+    "edu_college": {
      "record": [
-      -0.121,
-      0.514
-     ]
-    },
-    "rights_discrimination": {
-     "record": [
-      -0.315,
-      0.404
-     ]
-    },
-    "rights_dei": {
-     "record": [
-      -0.5,
-      0.326
-     ]
-    },
-    "guns_weapons": {
-     "record": [
-      -0.437,
-      0.492
-     ]
-    },
-    "justice_policing": {
-     "record": [
-      -0.28,
-      0.792
+      0.5,
+      0.785
      ]
     },
     "edu_curriculum": {
@@ -950,22 +914,88 @@
       0.536
      ]
     },
-    "rights_trans": {
+    "energy_clean": {
      "record": [
-      0.728,
-      0.801
+      0.5,
+      0.437
      ]
     },
-    "econ_trade": {
+    "energy_emissions": {
      "record": [
-      0.0,
-      0.564
+      -0.494,
+      0.994
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.553,
+      0.995
      ]
     },
     "foreign_china": {
      "record": [
       0.0,
-      0.37
+      0.706
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.391
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.851
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.038,
+      0.606
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.261,
+      0.29
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.18,
+      0.236
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.912,
+      0.847
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.229
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.451,
+      0.712
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
      ]
     },
     "imm_asylum": {
@@ -977,73 +1007,7 @@
     "imm_enforcement": {
      "record": [
       0.493,
-      0.991
-     ]
-    },
-    "energy_emissions": {
-     "record": [
-      -0.5,
-      0.959
-     ]
-    },
-    "edu_college": {
-     "record": [
-      0.5,
-      0.785
-     ]
-    },
-    "justice_sentencing": {
-     "record": [
-      0.5,
-      0.909
-     ]
-    },
-    "energy_fossil": {
-     "record": [
-      -0.62,
-      0.905
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      -0.043,
-      0.682
-     ]
-    },
-    "econ_labor": {
-     "record": [
-      -0.457,
-      0.894
-     ]
-    },
-    "safety_family": {
-     "record": [
-      -0.5,
-      0.222
-     ]
-    },
-    "econ_top_tax": {
-     "record": [
-      0.5,
-      0.222
-     ]
-    },
-    "energy_clean": {
-     "record": [
-      0.5,
-      0.225
-     ]
-    },
-    "guns_carry": {
-     "record": [
-      0.5,
-      0.229
-     ]
-    },
-    "foreign_israel": {
-     "record": [
-      0.75,
-      0.672
+      0.99
      ]
     },
     "justice_drugs": {
@@ -1052,10 +1016,52 @@
       0.246
      ]
     },
-    "gov_courts": {
+    "justice_policing": {
      "record": [
-      -0.75,
-      0.287
+      -0.34,
+      0.884
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.279
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.326
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.819
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.043,
+      0.682
      ]
     }
    },
@@ -1146,40 +1152,28 @@
    },
    "votes_on_record": 2524,
    "positions": {
-    "health_coverage": {
+    "econ_regulation": {
      "record": [
-      -0.695,
-      0.779
+      0.473,
+      0.958
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.281
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.312
      ]
     },
     "energy_fossil": {
      "record": [
-      -0.589,
-      0.696
-     ]
-    },
-    "econ_regulation": {
-     "record": [
-      0.507,
-      0.935
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      0.125,
-      0.309
-     ]
-    },
-    "repro_legality": {
-     "record": [
-      0.0,
-      0.301
-     ]
-    },
-    "repro_federal": {
-     "record": [
-      -0.5,
-      0.301
+      -0.581,
+      0.73
      ]
     },
     "gov_executive": {
@@ -1188,10 +1182,28 @@
       0.245
      ]
     },
-    "econ_top_tax": {
+    "health_coverage": {
      "record": [
-      0.5,
-      0.281
+      -0.685,
+      0.795
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.5,
+      0.301
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.0,
+      0.301
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.125,
+      0.309
      ]
     }
    },
@@ -1280,118 +1292,34 @@
    },
    "votes_on_record": 5628,
    "positions": {
-    "econ_spending": {
-     "record": [
-      0.032,
-      0.878
-     ]
-    },
     "econ_labor": {
      "record": [
       -0.5,
       0.293
      ]
     },
-    "health_coverage": {
-     "record": [
-      -0.492,
-      0.83
-     ]
-    },
-    "energy_fossil": {
-     "record": [
-      -0.538,
-      0.982
-     ]
-    },
     "econ_regulation": {
      "record": [
-      0.452,
+      0.408,
       1.0
      ]
     },
-    "tech_privacy": {
+    "econ_spending": {
      "record": [
-      -0.024,
-      0.737
-     ]
-    },
-    "repro_legality": {
-     "record": [
-      -0.048,
-      0.576
-     ]
-    },
-    "repro_federal": {
-     "record": [
-      -0.327,
-      0.566
-     ]
-    },
-    "edu_federal": {
-     "record": [
-      -0.462,
-      0.299
-     ]
-    },
-    "gov_executive": {
-     "record": [
-      0.119,
-      0.984
-     ]
-    },
-    "foreign_israel": {
-     "record": [
-      0.5,
-      0.603
-     ]
-    },
-    "energy_emissions": {
-     "record": [
-      -0.395,
-      0.989
+      0.248,
+      0.987
      ]
     },
     "econ_top_tax": {
      "record": [
-      0.354,
-      0.336
+      0.503,
+      0.413
      ]
     },
-    "imm_asylum": {
+    "econ_trade": {
      "record": [
-      -0.21,
-      0.495
-     ]
-    },
-    "imm_enforcement": {
-     "record": [
-      0.5,
-      0.767
-     ]
-    },
-    "foreign_defense": {
-     "record": [
-      0.5,
-      0.26
-     ]
-    },
-    "justice_sentencing": {
-     "record": [
-      0.5,
-      0.657
-     ]
-    },
-    "guns_purchase": {
-     "record": [
-      -0.082,
-      0.236
-     ]
-    },
-    "foreign_engagement": {
-     "record": [
-      0.007,
-      0.853
+      0.148,
+      0.8
      ]
     },
     "edu_college": {
@@ -1400,34 +1328,46 @@
       0.638
      ]
     },
+    "edu_federal": {
+     "record": [
+      -0.462,
+      0.298
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.401,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.527,
+      0.997
+     ]
+    },
     "foreign_china": {
      "record": [
       0.0,
       0.33
      ]
     },
-    "justice_policing": {
+    "foreign_defense": {
      "record": [
-      0.0,
-      0.409
+      0.302,
+      0.399
      ]
     },
-    "gov_voting": {
+    "foreign_engagement": {
      "record": [
-      0.567,
-      0.663
+      0.007,
+      0.853
      ]
     },
-    "gov_money": {
+    "foreign_israel": {
      "record": [
-      -0.25,
-      0.238
-     ]
-    },
-    "repro_access": {
-     "record": [
-      0.324,
-      0.265
+      0.5,
+      0.603
      ]
     },
     "foreign_ukraine": {
@@ -1436,16 +1376,52 @@
       0.545
      ]
     },
-    "rights_discrimination": {
+    "gov_executive": {
      "record": [
-      -0.25,
-      0.231
+      0.119,
+      0.984
      ]
     },
-    "econ_trade": {
+    "gov_money": {
      "record": [
-      0.145,
-      0.789
+      -0.25,
+      0.298
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.567,
+      0.663
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.082,
+      0.236
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.493,
+      0.877
+     ]
+    },
+    "health_medicaid": {
+     "record": [
+      -0.5,
+      0.232
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.21,
+      0.494
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.767
      ]
     },
     "imm_legal_levels": {
@@ -1454,16 +1430,58 @@
       0.418
      ]
     },
+    "justice_policing": {
+     "record": [
+      -0.101,
+      0.482
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.657
+     ]
+    },
+    "repro_access": {
+     "record": [
+      0.324,
+      0.265
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.327,
+      0.566
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.048,
+      0.575
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.231
+     ]
+    },
     "rights_trans": {
      "record": [
       0.645,
       0.599
      ]
     },
-    "health_medicaid": {
+    "safety_family": {
      "record": [
-      -0.5,
-      0.232
+      0.384,
+      0.247
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.024,
+      0.737
      ]
     }
    },

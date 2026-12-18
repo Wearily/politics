@@ -1652,58 +1652,22 @@
   ]
  },
  "positions": {
-  "tech_privacy": {
-   "record": [
-    0.01,
-    0.623
-   ]
-  },
-  "repro_legality": {
-   "record": [
-    0.354,
-    0.323
-   ]
-  },
-  "repro_federal": {
-   "record": [
-    -0.597,
-    0.298
-   ]
-  },
-  "health_coverage": {
-   "record": [
-    0.036,
-    0.553
-   ]
-  },
-  "imm_asylum": {
-   "record": [
-    -0.08,
-    0.465
-   ]
-  },
   "econ_regulation": {
    "record": [
-    -0.072,
-    0.961
+    -0.098,
+    0.993
    ]
   },
-  "foreign_engagement": {
+  "econ_spending": {
    "record": [
-    0.329,
-    0.773
+    0.475,
+    0.971
    ]
   },
-  "gov_executive": {
+  "econ_trade": {
    "record": [
-    0.5,
-    0.896
-   ]
-  },
-  "foreign_israel": {
-   "record": [
-    -0.25,
-    0.385
+    -0.176,
+    0.413
    ]
   },
   "edu_college": {
@@ -1712,34 +1676,40 @@
     0.391
    ]
   },
+  "energy_emissions": {
+   "record": [
+    -0.115,
+    0.853
+   ]
+  },
+  "energy_fossil": {
+   "record": [
+    0.25,
+    0.301
+   ]
+  },
   "foreign_china": {
    "record": [
     0.0,
     0.46
    ]
   },
-  "econ_spending": {
+  "foreign_defense": {
    "record": [
-    0.367,
-    0.816
+    0.165,
+    0.333
    ]
   },
-  "gov_voting": {
+  "foreign_engagement": {
    "record": [
-    -0.841,
-    0.643
+    0.329,
+    0.773
    ]
   },
-  "gov_money": {
+  "foreign_israel": {
    "record": [
-    0.5,
-    0.671
-   ]
-  },
-  "repro_access": {
-   "record": [
-    -0.582,
-    0.609
+    -0.25,
+    0.385
    ]
   },
   "foreign_ukraine": {
@@ -1748,123 +1718,891 @@
     0.232
    ]
   },
+  "gov_executive": {
+   "record": [
+    0.5,
+    0.896
+   ]
+  },
+  "gov_money": {
+   "record": [
+    0.5,
+    0.756
+   ]
+  },
+  "gov_voting": {
+   "record": [
+    -0.841,
+    0.643
+   ]
+  },
+  "health_coverage": {
+   "record": [
+    0.024,
+    0.642
+   ]
+  },
+  "imm_asylum": {
+   "record": [
+    -0.08,
+    0.465
+   ]
+  },
+  "repro_access": {
+   "record": [
+    -0.582,
+    0.609
+   ]
+  },
+  "repro_federal": {
+   "record": [
+    -0.597,
+    0.298
+   ]
+  },
+  "repro_legality": {
+   "record": [
+    0.354,
+    0.323
+   ]
+  },
   "rights_discrimination": {
    "record": [
     0.5,
     0.355
    ]
   },
-  "energy_emissions": {
+  "safety_family": {
    "record": [
-    -0.301,
-    0.759
+    -0.427,
+    0.267
    ]
   },
-  "econ_trade": {
+  "tech_privacy": {
    "record": [
-    0.0,
-    0.292
+    0.01,
+    0.623
    ]
   }
  },
  "stands": [
   {
-   "axis": "tech_privacy",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2024-04-19",
-     "title": "Reforming Intelligence and Securing America Act",
-     "bill": "H.R. 7888",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00150.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2024-04-18",
-     "title": "Reforming Intelligence and Securing America Act",
-     "bill": "H.R. 7888",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00141.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2020-05-14",
-     "title": "USA FREEDOM Reauthorization Act of 2020",
-     "bill": "H.R. 6172",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00092.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2018-01-16",
-     "title": "FISA Amendments Reauthorization Act of 2017",
-     "bill": "S. 139",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00011.htm",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.01,
-    "confidence": 0.623,
-    "count": 9
-   }
-  },
-  {
-   "axis": "repro_legality",
+   "axis": "econ_regulation",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": 0.5,
+     "date": "2024-12-16",
+     "title": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
+     "bill": "H.R. 5009",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00324.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-05-21",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Consumer Furnaces\".",
+     "bill": "S.J.Res. 58",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00176.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2024-05-16",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Securities and Exchange Commission relating to \"Staff Accounting Bulletin No. 121\".",
+     "bill": "H.J.Res. 109",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00169.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-04-18",
+     "title": "A bill to prohibit the use of funds to implement, administer, or enforce certain rules of the Environmental Protection Agency.",
+     "bill": "S. 4072",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00142.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.098,
+    "confidence": 0.993,
+    "count": 38
+   }
+  },
+  {
+   "axis": "econ_spending",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2024-03-07",
+     "title": "Radiation Exposure Compensation Reauthorization Act",
+     "bill": "S. 3853",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00075.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2023-06-01",
+     "title": "Fiscal Responsibility Act of 2023",
+     "bill": "H.R. 3746",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00146.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-07-27",
+     "title": "Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022",
+     "bill": "S. 3373",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00272.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-07-26",
+     "title": "Chips and Science Act",
+     "bill": "H.R. 4346",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00268.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.475,
+    "confidence": 0.971,
+    "count": 33
+   }
+  },
+  {
+   "axis": "econ_trade",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2023-05-03",
+     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
+     "bill": "H.J.Res. 39",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00109.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-06-24",
+     "title": "Trade Preferences Extension Act of 2015",
+     "bill": "H.R. 1295",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1141/vote_114_1_00220.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-05-14",
+     "title": "Trade Preferences Extension Act of 2015",
+     "bill": "H.R. 1295",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1141/vote_114_1_00178.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.176,
+    "confidence": 0.413,
+    "count": 3
+   }
+  },
+  {
+   "axis": "edu_college",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-11-15",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
+     "bill": "S.J.Res. 43",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00310.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2023-06-01",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
+     "bill": "H.J.Res. 45",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00135.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2020-03-11",
+     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to Borrower Defense Institutional Accountability.",
+     "bill": "H.J.Res. 76",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00070.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.331,
+    "confidence": 0.391,
+    "count": 3
+   }
+  },
+  {
+   "axis": "energy_emissions",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2024-04-18",
+     "title": "A bill to prohibit the use of funds to implement, administer, or enforce certain rules of the Environmental Protection Agency.",
+     "bill": "S. 4072",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00142.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2024-04-10",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Highway Administration relating to \"National Performance Management Measures; Assessing Performance of the National Highway System, Greenhouse Gas Emissions Measure\".",
+     "bill": "S.J.Res. 61",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00121.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2023-06-21",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\".",
+     "bill": "S.J.Res. 11",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00167.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2023-04-26",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\".",
+     "bill": "S.J.Res. 11",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00098.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.115,
+    "confidence": 0.853,
+    "count": 8
+   }
+  },
+  {
+   "axis": "energy_fossil",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2017-12-02",
+     "title": "An Act to provide for reconciliation pursuant to titles II and V of the concurrent resolution on the budget for fiscal year 2018.",
+     "bill": "H.R. 1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00303.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2017-02-02",
+     "title": "Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+     "bill": "H.J.Res. 38",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1151/vote_115_1_00043.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2015-03-04",
+     "title": "Keystone XL Pipeline Approval Act",
+     "bill": "S. 1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1141/vote_114_1_00068.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2015-01-29",
+     "title": "Keystone XL Pipeline Approval Act",
+     "bill": "S. 1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1141/vote_114_1_00049.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.25,
+    "confidence": 0.301,
+    "count": 7
+   }
+  },
+  {
+   "axis": "foreign_china",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2023-05-03",
+     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
+     "bill": "H.J.Res. 39",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00109.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2020-10-21",
+     "title": "UIGHUR Act of 2019",
+     "bill": "S. 178",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00207.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2020-09-10",
+     "title": "UIGHUR Act of 2019",
+     "bill": "S. 178",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00168.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2019-01-17",
+     "title": "UIGHUR Act of 2019",
+     "bill": "S. 178",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": 0.0,
+    "confidence": 0.46,
+    "count": 4
+   }
+  },
+  {
+   "axis": "foreign_defense",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2019-08-01",
+     "title": "Bipartisan Budget Act of 2019",
+     "bill": "H.R. 3877",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00262.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2019-08-01",
+     "title": "Bipartisan Budget Act of 2019",
+     "bill": "H.R. 3877",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00261.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2016-09-06",
+     "title": "Department of Defense Appropriations Act, 2017",
+     "bill": "H.R. 5293",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1142/vote_114_2_00136.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2016-07-14",
+     "title": "Department of Defense Appropriations Act, 2017",
+     "bill": "H.R. 5293",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1142/vote_114_2_00133.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.165,
+    "confidence": 0.333,
+    "count": 8
+   }
+  },
+  {
+   "axis": "foreign_engagement",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-12-15",
+     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+     "bill": "H.R. 7776",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00394.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-07-28",
+     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+     "bill": "H.R. 7776",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00273.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2021-12-14",
+     "title": "National Defense Authorization Act for Fiscal Year 2022",
+     "bill": "S. 1605",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00496.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2020-02-13",
+     "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities against the Islamic Republic of Iran that have not been authorized by Congress.",
+     "bill": "S.J.Res. 68",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00052.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.329,
+    "confidence": 0.773,
+    "count": 16
+   }
+  },
+  {
+   "axis": "foreign_israel",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2019-02-05",
+     "title": "Strengthening America's Security in the Middle East Act of 2019",
+     "bill": "S. 1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00016.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2019-02-04",
+     "title": "Strengthening America's Security in the Middle East Act of 2019",
+     "bill": "S. 1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00015.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2019-01-28",
+     "title": "Strengthening America's Security in the Middle East Act of 2019",
+     "bill": "S. 1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00011.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2019-01-14",
+     "title": "Strengthening America's Security in the Middle East Act of 2019",
+     "bill": "S. 1",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00003.htm",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": -0.25,
+    "confidence": 0.385,
+    "count": 6
+   }
+  },
+  {
+   "axis": "foreign_ukraine",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-12-15",
+     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+     "bill": "H.R. 7776",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00394.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2022-07-28",
+     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
+     "bill": "H.R. 7776",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00273.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2022-05-16",
+     "title": "Additional Ukraine Supplemental Appropriations Act, 2022",
+     "bill": "H.R. 7691",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00177.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.695,
+    "confidence": 0.232,
+    "count": 3
+   }
+  },
+  {
+   "axis": "gov_executive",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2023-03-29",
+     "title": "A bill to repeal the authorizations for use of military force against Iraq.",
+     "bill": "S. 316",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00077.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2023-03-27",
+     "title": "A bill to repeal the authorizations for use of military force against Iraq.",
+     "bill": "S. 316",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00070.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2023-03-16",
+     "title": "A bill to repeal the authorizations for use of military force against Iraq.",
+     "bill": "S. 316",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00061.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.5,
+     "date": "2023-02-09",
+     "title": "A bill to repeal the authorizations for use of military force against Iraq.",
+     "bill": "S. 316",
+     "url": "https://www.congress.gov/bill/118th-congress/senate-bill/316",
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.896,
+    "count": 14
+   }
+  },
+  {
+   "axis": "gov_money",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-09-22",
+     "title": "DISCLOSE Act of 2022",
+     "bill": "S. 4822",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00346.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.5,
+     "date": "2022-09-12",
+     "title": "DISCLOSE Act of 2022",
+     "bill": "S. 4822",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-01-19",
+     "title": "Freedom to Vote: John R. Lewis Act",
+     "bill": "H.R. 5746",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00009.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2021-10-20",
+     "title": "Freedom to Vote Act",
+     "bill": "S. 2747",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00420.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.756,
+    "count": 8
+   }
+  },
+  {
+   "axis": "gov_voting",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2022-01-19",
+     "title": "Freedom to Vote: John R. Lewis Act",
+     "bill": "H.R. 5746",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00009.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2021-11-03",
+     "title": "John R. Lewis Voting Rights Advancement Act of 2021",
+     "bill": "S. 4",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00459.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
+     "date": "2021-10-20",
+     "title": "Freedom to Vote Act",
+     "bill": "S. 2747",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00420.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2021-10-05",
+     "title": "John R. Lewis Voting Rights Advancement Act of 2021",
+     "bill": "S. 4",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": -0.841,
+    "confidence": 0.643,
+    "count": 6
+   }
+  },
+  {
+   "axis": "health_coverage",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2020-10-01",
+     "title": "A bill to protect the healthcare of hundreds of millions of people of the United States and prevent efforts of the Department of Justice to advocate courts to strike down the Patient Protection and Affordable Care Act.",
+     "bill": "S. 4653",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00200.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2019-10-30",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Secretary of the Treasury and the Secretary of Health and Human Services relating to \"State Relief and Empowerment Waivers\".",
+     "bill": "S.J.Res. 52",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00337.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2019-07-31",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Secretary of the Treasury and the Secretary of Health and Human Services relating to \"State Relief and Empowerment Waivers\".",
+     "bill": "S.J.Res. 52",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2018-10-10",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Secretary of the Treasury, Secretary of Labor, and Secretary of Health and Human Services relating to \"Short-Term, Limited Duration Insurance\".",
+     "bill": "S.J.Res. 63",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00226.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.024,
+    "confidence": 0.642,
+    "count": 13
+   }
+  },
+  {
+   "axis": "imm_asylum",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2024-05-23",
+     "title": "Border Act of 2024",
+     "bill": "S. 4361",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.25,
+     "date": "2022-05-26",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+     "bill": "S.J.Res. 46",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00211.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2019-06-26",
+     "title": "Emergency Supplemental Appropriations for Humanitarian Assistance and Security at the Southern Border Act, 2019",
+     "bill": "H.R. 3401",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00185.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2019-06-26",
+     "title": "Emergency Supplemental Appropriations for Humanitarian Assistance and Security at the Southern Border Act, 2019",
+     "bill": "H.R. 3401",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00182.htm",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": -0.08,
+    "confidence": 0.465,
+    "count": 5
+   }
+  },
+  {
+   "axis": "repro_access",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2024-09-17",
+     "title": "Right to IVF Act",
+     "bill": "S. 4445",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00242.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2024-06-13",
+     "title": "Right to IVF Act",
+     "bill": "S. 4445",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00197.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2024-06-03",
+     "title": "Right to IVF Act",
+     "bill": "S. 4445",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -1.0,
      "date": "2022-05-11",
      "title": "Women\u2019s Health Protection Act of 2022",
      "bill": "S. 4132",
      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00170.htm",
      "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2022-02-28",
-     "title": "Women's Health Protection Act of 2021",
-     "bill": "H.R. 3755",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00065.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2020-02-25",
-     "title": "A bill to amend title 18, United States Code, to protect pain-capable unborn children, and for other purposes.",
-     "bill": "S. 3275",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00057.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2018-01-29",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "S. 2311",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00025.htm",
-     "vote": "nay"
     }
    ],
    "record": {
-    "value": 0.354,
-    "confidence": 0.323,
+    "value": -0.582,
+    "confidence": 0.609,
     "count": 5
    }
   },
@@ -1919,633 +2657,53 @@
    }
   },
   {
-   "axis": "health_coverage",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2020-10-01",
-     "title": "A bill to protect the healthcare of hundreds of millions of people of the United States and prevent efforts of the Department of Justice to advocate courts to strike down the Patient Protection and Affordable Care Act.",
-     "bill": "S. 4653",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00200.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2019-10-30",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Secretary of the Treasury and the Secretary of Health and Human Services relating to \"State Relief and Empowerment Waivers\".",
-     "bill": "S.J.Res. 52",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00337.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.0,
-     "date": "2019-07-31",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Secretary of the Treasury and the Secretary of Health and Human Services relating to \"State Relief and Empowerment Waivers\".",
-     "bill": "S.J.Res. 52",
-     "url": null,
-     "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2018-10-10",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Secretary of the Treasury, Secretary of Labor, and Secretary of Health and Human Services relating to \"Short-Term, Limited Duration Insurance\".",
-     "bill": "S.J.Res. 63",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00226.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.036,
-    "confidence": 0.553,
-    "count": 6
-   }
-  },
-  {
-   "axis": "imm_asylum",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2024-05-23",
-     "title": "Border Act of 2024",
-     "bill": "S. 4361",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2022-05-26",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
-     "bill": "S.J.Res. 46",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00211.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2019-06-26",
-     "title": "Emergency Supplemental Appropriations for Humanitarian Assistance and Security at the Southern Border Act, 2019",
-     "bill": "H.R. 3401",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00185.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2019-06-26",
-     "title": "Emergency Supplemental Appropriations for Humanitarian Assistance and Security at the Southern Border Act, 2019",
-     "bill": "H.R. 3401",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00182.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.08,
-    "confidence": 0.465,
-    "count": 5
-   }
-  },
-  {
-   "axis": "econ_regulation",
+   "axis": "repro_legality",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": 0.5,
-     "date": "2024-12-16",
-     "title": "Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025",
-     "bill": "H.R. 5009",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00324.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2024-05-21",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Consumer Furnaces\".",
-     "bill": "S.J.Res. 58",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00176.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2024-04-18",
-     "title": "A bill to prohibit the use of funds to implement, administer, or enforce certain rules of the Environmental Protection Agency.",
-     "bill": "S. 4072",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00142.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2024-04-10",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the National Labor Relations Board relating to \"Standard for Determining Joint Employer Status\".",
-     "bill": "H.J.Res. 98",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00122.htm",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": -0.072,
-    "confidence": 0.961,
-    "count": 20
-   }
-  },
-  {
-   "axis": "foreign_engagement",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2022-12-15",
-     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
-     "bill": "H.R. 7776",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00394.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2022-07-28",
-     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
-     "bill": "H.R. 7776",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00273.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2021-12-14",
-     "title": "National Defense Authorization Act for Fiscal Year 2022",
-     "bill": "S. 1605",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00496.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2020-02-13",
-     "title": "A joint resolution to direct the removal of United States Armed Forces from hostilities against the Islamic Republic of Iran that have not been authorized by Congress.",
-     "bill": "S.J.Res. 68",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00052.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.329,
-    "confidence": 0.773,
-    "count": 16
-   }
-  },
-  {
-   "axis": "gov_executive",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2023-03-29",
-     "title": "A bill to repeal the authorizations for use of military force against Iraq.",
-     "bill": "S. 316",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00077.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2023-03-27",
-     "title": "A bill to repeal the authorizations for use of military force against Iraq.",
-     "bill": "S. 316",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00070.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2023-03-16",
-     "title": "A bill to repeal the authorizations for use of military force against Iraq.",
-     "bill": "S. 316",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00061.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.5,
-     "date": "2023-02-09",
-     "title": "A bill to repeal the authorizations for use of military force against Iraq.",
-     "bill": "S. 316",
-     "url": "https://www.congress.gov/bill/118th-congress/senate-bill/316",
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": 0.5,
-    "confidence": 0.896,
-    "count": 14
-   }
-  },
-  {
-   "axis": "foreign_israel",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2019-02-05",
-     "title": "Strengthening America's Security in the Middle East Act of 2019",
-     "bill": "S. 1",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00016.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2019-02-04",
-     "title": "Strengthening America's Security in the Middle East Act of 2019",
-     "bill": "S. 1",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00015.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2019-01-28",
-     "title": "Strengthening America's Security in the Middle East Act of 2019",
-     "bill": "S. 1",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00011.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2019-01-14",
-     "title": "Strengthening America's Security in the Middle East Act of 2019",
-     "bill": "S. 1",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00003.htm",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": -0.25,
-    "confidence": 0.385,
-    "count": 6
-   }
-  },
-  {
-   "axis": "edu_college",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-11-15",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Improving Income Driven Repayment for the William D. Ford Federal Direct Loan Program and the Federal Family Education Loan (FFEL) Program\".",
-     "bill": "S.J.Res. 43",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00310.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2023-06-01",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Waivers and Modifications of Federal Student Loans\".",
-     "bill": "H.J.Res. 45",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00135.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2020-03-11",
-     "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to Borrower Defense Institutional Accountability.",
-     "bill": "H.J.Res. 76",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00070.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.331,
-    "confidence": 0.391,
-    "count": 3
-   }
-  },
-  {
-   "axis": "foreign_china",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2023-05-03",
-     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
-     "bill": "H.J.Res. 39",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00109.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2020-10-21",
-     "title": "UIGHUR Act of 2019",
-     "bill": "S. 178",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00207.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2020-09-10",
-     "title": "UIGHUR Act of 2019",
-     "bill": "S. 178",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00168.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.0,
-     "date": "2019-01-17",
-     "title": "UIGHUR Act of 2019",
-     "bill": "S. 178",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": 0.0,
-    "confidence": 0.46,
-    "count": 4
-   }
-  },
-  {
-   "axis": "econ_spending",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2024-03-07",
-     "title": "Radiation Exposure Compensation Reauthorization Act",
-     "bill": "S. 3853",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00075.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2023-06-01",
-     "title": "Fiscal Responsibility Act of 2023",
-     "bill": "H.R. 3746",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00146.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2022-07-27",
-     "title": "Sergeant First Class Heath Robinson Honoring our Promise to Address Comprehensive Toxics Act of 2022",
-     "bill": "S. 3373",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00272.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2022-07-26",
-     "title": "Chips and Science Act",
-     "bill": "H.R. 4346",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00268.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.367,
-    "confidence": 0.816,
-    "count": 11
-   }
-  },
-  {
-   "axis": "gov_voting",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -1.0,
-     "date": "2022-01-19",
-     "title": "Freedom to Vote: John R. Lewis Act",
-     "bill": "H.R. 5746",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00009.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2021-11-03",
-     "title": "John R. Lewis Voting Rights Advancement Act of 2021",
-     "bill": "S. 4",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00459.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -1.0,
-     "date": "2021-10-20",
-     "title": "Freedom to Vote Act",
-     "bill": "S. 2747",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00420.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2021-10-05",
-     "title": "John R. Lewis Voting Rights Advancement Act of 2021",
-     "bill": "S. 4",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": -0.841,
-    "confidence": 0.643,
-    "count": 6
-   }
-  },
-  {
-   "axis": "gov_money",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2022-09-22",
-     "title": "DISCLOSE Act of 2022",
-     "bill": "S. 4822",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00346.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.5,
-     "date": "2022-09-12",
-     "title": "DISCLOSE Act of 2022",
-     "bill": "S. 4822",
-     "url": null,
-     "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2022-01-19",
-     "title": "Freedom to Vote: John R. Lewis Act",
-     "bill": "H.R. 5746",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00009.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2021-10-20",
-     "title": "Freedom to Vote Act",
-     "bill": "S. 2747",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00420.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.5,
-    "confidence": 0.671,
-    "count": 6
-   }
-  },
-  {
-   "axis": "repro_access",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2024-09-17",
-     "title": "Right to IVF Act",
-     "bill": "S. 4445",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00242.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2024-06-13",
-     "title": "Right to IVF Act",
-     "bill": "S. 4445",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00197.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2024-06-03",
-     "title": "Right to IVF Act",
-     "bill": "S. 4445",
-     "url": null,
-     "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -1.0,
      "date": "2022-05-11",
      "title": "Women\u2019s Health Protection Act of 2022",
      "bill": "S. 4132",
      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00170.htm",
      "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2022-02-28",
+     "title": "Women's Health Protection Act of 2021",
+     "bill": "H.R. 3755",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00065.htm",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2020-02-25",
+     "title": "A bill to amend title 18, United States Code, to protect pain-capable unborn children, and for other purposes.",
+     "bill": "S. 3275",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00057.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2018-01-29",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "S. 2311",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00025.htm",
+     "vote": "nay"
     }
    ],
    "record": {
-    "value": -0.582,
-    "confidence": 0.609,
+    "value": 0.354,
+    "confidence": 0.323,
     "count": 5
-   }
-  },
-  {
-   "axis": "foreign_ukraine",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2022-12-15",
-     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
-     "bill": "H.R. 7776",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00394.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2022-07-28",
-     "title": "James M. Inhofe National Defense Authorization Act for Fiscal Year 2023",
-     "bill": "H.R. 7776",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00273.htm",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -1.0,
-     "date": "2022-05-16",
-     "title": "Additional Ukraine Supplemental Appropriations Act, 2022",
-     "bill": "H.R. 7691",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00177.htm",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": -0.695,
-    "confidence": 0.232,
-    "count": 3
    }
   },
   {
@@ -2589,73 +2747,93 @@
    }
   },
   {
-   "axis": "energy_emissions",
+   "axis": "safety_family",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2024-04-18",
-     "title": "A bill to prohibit the use of funds to implement, administer, or enforce certain rules of the Environmental Protection Agency.",
-     "bill": "S. 4072",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00142.htm",
+     "date": "2024-08-01",
+     "title": "Tax Relief for American Families and Workers Act of 2024",
+     "bill": "H.R. 7024",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00230.htm",
      "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2019-09-25",
+     "title": "A resolution instructing the managers on the part of the Senate on the bill S. 1790 (116th Congress) to insist upon the members of the conference to consider potential commonsense solutions regarding family and medical leave, including voluntary compensatory time programs and incentives through the tax code.",
+     "bill": "S.Res. 336",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00307.htm",
+     "vote": "nay"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2024-04-10",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Highway Administration relating to \"National Performance Management Measures; Assessing Performance of the National Highway System, Greenhouse Gas Emissions Measure\".",
-     "bill": "S.J.Res. 61",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00121.htm",
+     "date": "2019-09-25",
+     "title": "A resolution instructing the managers on the part of the Senate on the bill S. 1790 (116th Congress) to insist upon the provisions contained in subtitle B of title XI of the House amendment (relating to paid family leave for Federal personnel).",
+     "bill": "S.Res. 333",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00305.htm",
      "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2023-06-21",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\".",
-     "bill": "S.J.Res. 11",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00167.htm",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.25,
-     "date": "2023-04-26",
-     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards\".",
-     "bill": "S.J.Res. 11",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00098.htm",
-     "vote": "nay"
     }
    ],
    "record": {
-    "value": -0.301,
-    "confidence": 0.759,
-    "count": 4
+    "value": -0.427,
+    "confidence": 0.267,
+    "count": 3
    }
   },
   {
-   "axis": "econ_trade",
+   "axis": "tech_privacy",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
      "value": 0.0,
-     "date": "2023-05-03",
-     "title": "Disapproving the rule submitted by the Department of Commerce relating to \"Procedures Covering Suspension of Liquidation, Duties and Estimated Duties in Accord With Presidential Proclamation 10414\".",
-     "bill": "H.J.Res. 39",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00109.htm",
-     "vote": "yea"
+     "date": "2024-04-19",
+     "title": "Reforming Intelligence and Securing America Act",
+     "bill": "H.R. 7888",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00150.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2024-04-18",
+     "title": "Reforming Intelligence and Securing America Act",
+     "bill": "H.R. 7888",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00141.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2020-05-14",
+     "title": "USA FREEDOM Reauthorization Act of 2020",
+     "bill": "H.R. 6172",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00092.htm",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2018-01-16",
+     "title": "FISA Amendments Reauthorization Act of 2017",
+     "bill": "S. 139",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00011.htm",
+     "vote": "nay"
     }
    ],
    "record": {
-    "value": 0.0,
-    "confidence": 0.292,
-    "count": 1
+    "value": 0.01,
+    "confidence": 0.623,
+    "count": 9
    }
   }
  ]

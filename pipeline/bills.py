@@ -154,7 +154,9 @@ def run(conn: psycopg.Connection, since_congress: int = 113, refresh: bool = Fal
         voted = {row[0] for row in conn.execute(
             "select number from bill where jurisdiction = 'us' and session = %s", (str(congress),))}
         for bill_type in BILL_TYPES:
-            result = load_archive(conn, congress, bill_type, voted, people, refresh)
+            # A finished Congress's files no longer change; only recent ones are fetched again.
+            result = load_archive(conn, congress, bill_type, voted, people,
+                                  refresh and congress >= congresses[-1] - 1)
             totals["archives"] += 1
             totals["bills"] += result["bills"]
             totals["sponsorships"] += result["sponsorships"]

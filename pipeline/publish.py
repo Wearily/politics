@@ -48,7 +48,8 @@ def positions(conn: psycopg.Connection, person_id: int) -> dict:
     the matching code takes. Empty until the scoring stages have run."""
     found: dict[str, dict] = {}
     for axis_id, kind, value, confidence in conn.execute(
-            "select axis_id, kind, value, confidence from position where person_id = %s", (person_id,)):
+            "select axis_id, kind, value, confidence from position where person_id = %s order by axis_id, kind",
+            (person_id,)):
         found.setdefault(axis_id, {})[kind] = [round(float(value), 3), round(float(confidence), 3)]
     return found
 
@@ -61,8 +62,8 @@ def stands(conn: psycopg.Connection, person_id: int) -> list[dict]:
     with the newest few votes, bills and quotes each one rests on."""
     found: dict[str, dict] = {}
     for axis_id, kind, value, confidence, count in conn.execute(
-            "select axis_id, kind, value, confidence, evidence_count from position where person_id = %s",
-            (person_id,)):
+            "select axis_id, kind, value, confidence, evidence_count from position where person_id = %s "
+            "order by axis_id, kind", (person_id,)):
         found.setdefault(axis_id, {"axis": axis_id, "evidence": []})[kind] = {
             "value": round(float(value), 3), "confidence": round(float(confidence), 3), "count": count}
     rows = conn.execute(
@@ -74,7 +75,8 @@ def stands(conn: psycopg.Connection, person_id: int) -> list[dict]:
                  coalesce(rc.source_url, b.source_url) as url,
                  vc.vote, e.quote, d.url as page, d.kind as page_kind,
                  row_number() over (partition by e.axis_id, e.kind
-                                    order by e.dated desc nulls last, e.id desc) as place
+                                    order by e.dated desc nulls last, rc.chamber, rc.number desc nulls last,
+                                             coalesce(b.number, vb.number), e.value, e.quote) as place
           from evidence e
           left join roll_call rc on rc.id = e.roll_call_id
           left join bill vb on vb.id = rc.bill_id

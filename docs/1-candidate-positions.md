@@ -83,7 +83,7 @@ code that produced each row.
 
 Built (`python -m pipeline roster`):
 
-1. Create each race and its contests from `data/senate_2026.yaml`, which also
+1. Create each race and its contests from `data/elections/us-senate-2026.yaml`, which also
    holds each state's rules (runoff thresholds, top-four, ranked choice).
 2. Load every 2026 Senate filer in those states from the FEC's bulk candidate
    file, with money raised and spent from the FEC's summary file. A filer who

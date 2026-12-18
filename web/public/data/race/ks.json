@@ -146,23 +146,6 @@
      "pollster": "Survey 160",
      "partisan": null,
      "sponsor": null,
-     "sample": 1339,
-     "population": "RV",
-     "moe": 3.6,
-     "undecided": 2.0,
-     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
-     "values": {
-      "6": 43.0,
-      "262": 50.0
-     },
-     "start": "2026-10-27",
-     "end": "2026-11-01",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Survey 160",
-     "partisan": null,
-     "sponsor": null,
      "sample": 1267,
      "population": "LV",
      "moe": 3.6,
@@ -184,6 +167,23 @@
      "population": "LV",
      "moe": 3.6,
      "undecided": 4.0,
+     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
+     "values": {
+      "6": 43.0,
+      "262": 50.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Survey 160",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1339,
+     "population": "RV",
+     "moe": 3.6,
+     "undecided": 2.0,
      "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
      "values": {
       "6": 43.0,
@@ -793,13 +793,13 @@
     "econ_trade": {
      "stated": [
       -0.5,
-      0.231
+      0.23
      ]
     },
     "rights_trans": {
      "stated": [
       0.5,
-      0.231
+      0.23
      ]
     }
    },
@@ -848,52 +848,34 @@
    },
    "votes_on_record": 4764,
    "positions": {
-    "econ_regulation": {
-     "record": [
-      0.48,
-      1.0
-     ]
-    },
-    "guns_purchase": {
-     "record": [
-      0.358,
-      0.229
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      0.0,
-      0.557
-     ]
-    },
-    "foreign_engagement": {
-     "record": [
-      -0.064,
-      0.66
-     ]
-    },
-    "gov_executive": {
-     "record": [
-      -0.019,
-      0.954
-     ]
-    },
-    "energy_fossil": {
-     "record": [
-      -0.479,
-      0.875
-     ]
-    },
-    "imm_asylum": {
-     "record": [
-      -0.251,
-      0.548
-     ]
-    },
     "econ_labor": {
      "record": [
       -0.436,
       0.377
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.431,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.089,
+      0.966
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.713,
+      0.402
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.131,
+      0.749
      ]
     },
     "edu_college": {
@@ -908,28 +890,22 @@
       0.243
      ]
     },
-    "econ_spending": {
+    "energy_emissions": {
      "record": [
-      0.078,
-      0.852
+      -0.494,
+      0.992
      ]
     },
-    "gov_voting": {
+    "energy_fossil": {
      "record": [
-      0.567,
-      0.663
+      -0.488,
+      0.978
      ]
     },
-    "gov_money": {
+    "foreign_engagement": {
      "record": [
-      -0.25,
-      0.238
-     ]
-    },
-    "repro_access": {
-     "record": [
-      0.324,
-      0.265
+      -0.064,
+      0.66
      ]
     },
     "foreign_ukraine": {
@@ -938,34 +914,46 @@
       0.526
      ]
     },
-    "rights_discrimination": {
+    "gov_executive": {
+     "record": [
+      -0.019,
+      0.954
+     ]
+    },
+    "gov_money": {
      "record": [
       -0.25,
-      0.231
+      0.238
      ]
     },
-    "energy_emissions": {
+    "gov_voting": {
      "record": [
-      -0.5,
-      0.991
+      0.567,
+      0.663
      ]
     },
-    "econ_trade": {
+    "guns_purchase": {
      "record": [
-      0.131,
-      0.749
+      0.358,
+      0.229
      ]
     },
-    "imm_legal_levels": {
+    "imm_asylum": {
      "record": [
-      -0.484,
-      0.457
+      -0.251,
+      0.548
      ]
     },
     "imm_enforcement": {
      "record": [
       0.5,
-      0.707
+      0.706
+     ]
+    },
+    "imm_legal_levels": {
+     "record": [
+      -0.484,
+      0.456
      ]
     },
     "justice_sentencing": {
@@ -974,10 +962,28 @@
       0.597
      ]
     },
+    "repro_access": {
+     "record": [
+      0.324,
+      0.265
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.231
+     ]
+    },
     "rights_trans": {
      "record": [
       0.554,
       0.516
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.0,
+      0.557
      ]
     }
    },
@@ -1180,7 +1186,7 @@
     "repro_legality": {
      "stated": [
       0.5,
-      0.231
+      0.23
      ]
     }
    },

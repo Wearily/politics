@@ -358,13 +358,15 @@ def for_race(conn: psycopg.Connection, race_id: int) -> dict:
         "on rc.person_id = p.id where rc.race_id = %s", (race_id,)).fetchall())
     out = {}
     for contest_id, stage, party, held in conn.execute(
-            "select id, stage, party, held_on from contest where race_id = %s", (race_id,)).fetchall():
+            "select id, stage, party, held_on from contest where race_id = %s "
+            "order by array_position(array['primary', 'primary_runoff', 'general', 'general_runoff'], stage), "
+            "party nulls first", (race_id,)).fetchall():
         rows = conn.execute(
             """
             select pl.id, pl.kind, pl.pollster, pl.partisan, pl.sponsor, pl.start_date, pl.end_date, pl.sample_size,
                    pl.population, pl.margin_of_error, pl.undecided, pl.source_url,
                    (select json_object_agg(person_id, percent) from poll_value where poll_id = pl.id)
-            from poll pl where pl.contest_id = %s order by pl.end_date desc, pl.pollster
+            from poll pl where pl.contest_id = %s order by pl.end_date desc, pl.pollster, pl.id
             """, (contest_id,)).fetchall()
         if not rows:
             continue

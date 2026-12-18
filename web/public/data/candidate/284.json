@@ -1284,40 +1284,28 @@
   ]
  },
  "positions": {
-  "health_coverage": {
+  "econ_regulation": {
    "record": [
-    -0.695,
-    0.779
+    0.473,
+    0.958
+   ]
+  },
+  "econ_top_tax": {
+   "record": [
+    0.5,
+    0.281
+   ]
+  },
+  "energy_emissions": {
+   "record": [
+    -0.5,
+    0.312
    ]
   },
   "energy_fossil": {
    "record": [
-    -0.589,
-    0.696
-   ]
-  },
-  "econ_regulation": {
-   "record": [
-    0.507,
-    0.935
-   ]
-  },
-  "tech_privacy": {
-   "record": [
-    0.125,
-    0.309
-   ]
-  },
-  "repro_legality": {
-   "record": [
-    0.0,
-    0.301
-   ]
-  },
-  "repro_federal": {
-   "record": [
-    -0.5,
-    0.301
+    -0.581,
+    0.73
    ]
   },
   "gov_executive": {
@@ -1326,67 +1314,185 @@
     0.245
    ]
   },
-  "econ_top_tax": {
+  "health_coverage": {
    "record": [
-    0.5,
-    0.281
+    -0.685,
+    0.795
+   ]
+  },
+  "repro_federal": {
+   "record": [
+    -0.5,
+    0.301
+   ]
+  },
+  "repro_legality": {
+   "record": [
+    0.0,
+    0.301
+   ]
+  },
+  "tech_privacy": {
+   "record": [
+    0.125,
+    0.309
    ]
   }
  },
  "stands": [
   {
-   "axis": "health_coverage",
+   "axis": "econ_regulation",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": -1.0,
-     "date": "2016-02-02",
-     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
-     "bill": "H.R. 3762",
-     "url": "https://clerk.house.gov/Votes/201653",
+     "value": -0.5,
+     "date": "2016-07-14",
+     "title": "A bill to reauthorize and amend the National Sea Grant College Program Act, and for other purposes.",
+     "bill": "S. 764",
+     "url": "https://clerk.house.gov/Votes/2016466",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -1.0,
-     "date": "2016-01-06",
-     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
-     "bill": "H.R. 3762",
-     "url": "https://clerk.house.gov/Votes/20166",
+     "value": 0.5,
+     "date": "2016-06-22",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to the definition of the term \"Fiduciary\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2016338",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": -1.0,
-     "date": "2015-10-23",
-     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
-     "bill": "H.R. 3762",
-     "url": "https://clerk.house.gov/Votes/2015568",
+     "value": 0.5,
+     "date": "2016-04-28",
+     "title": "Disapproving the rule submitted by the Department of Labor relating to the definition of the term \"Fiduciary\".",
+     "bill": "H.J.Res. 88",
+     "url": "https://clerk.house.gov/Votes/2016176",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2016-01-13",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Corps of Engineers and the Environmental Protection Agency relating to the definition of \"waters of the United States\" under the Federal Water Pollution Control Act.",
+     "bill": "S.J.Res. 22",
+     "url": "https://clerk.house.gov/Votes/201645",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.473,
+    "confidence": 0.958,
+    "count": 37
+   }
+  },
+  {
+   "axis": "econ_top_tax",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-07-11",
+     "title": "To amend the Internal Revenue Code of 1986 to modify and make permanent bonus depreciation.",
+     "bill": "H.R. 4718",
+     "url": "https://clerk.house.gov/Votes/2014404",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-06-12",
+     "title": "S Corporation Permanent Tax Relief Act of 2014",
+     "bill": "H.R. 4453",
+     "url": "https://clerk.house.gov/Votes/2014311",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-06-12",
+     "title": "America's Small Business Tax Relief Act of 2014",
+     "bill": "H.R. 4457",
+     "url": "https://clerk.house.gov/Votes/2014309",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.5,
+     "date": "2014-05-09",
+     "title": "American Research and Competitiveness Act of 2014",
+     "bill": "H.R. 4438",
+     "url": "https://clerk.house.gov/Votes/2014211",
+     "vote": "yea"
+    }
+   ],
+   "record": {
+    "value": 0.5,
+    "confidence": 0.281,
+    "count": 4
+   }
+  },
+  {
+   "axis": "energy_emissions",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-12-01",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of a rule submitted by the Environmental Protection Agency relating to \"Standards of Performance for Greenhouse Gas Emissions from New, Modified, and Reconstructed Stationary Sources: Electric Utility Generating Units\".",
+     "bill": "S.J.Res. 23",
+     "url": "https://clerk.house.gov/Votes/2015651",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
      "value": -0.5,
-     "date": "2014-09-11",
-     "title": "Employee Health Care Protection Act of 2013",
-     "bill": "H.R. 3522",
-     "url": "https://clerk.house.gov/Votes/2014495",
+     "date": "2015-12-01",
+     "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of a rule submitted by the Environmental Protection Agency relating to \"Carbon Pollution Emission Guidelines for Existing Stationary Sources: Electric Utility Generating Units\".",
+     "bill": "S.J.Res. 24",
+     "url": "https://clerk.house.gov/Votes/2015650",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2014-03-06",
+     "title": "Electricity Security and Affordability Act",
+     "bill": "H.R. 3826",
+     "url": "https://clerk.house.gov/Votes/2014106",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": -0.695,
-    "confidence": 0.779,
-    "count": 16
+    "value": -0.5,
+    "confidence": 0.312,
+    "count": 3
    }
   },
   {
    "axis": "energy_fossil",
    "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-02-11",
+     "title": "Keystone XL Pipeline Approval Act",
+     "bill": "S. 1",
+     "url": "https://clerk.house.gov/Votes/201575",
+     "vote": "yea"
+    },
     {
      "kind": "record",
      "type": "vote",
@@ -1416,222 +1522,12 @@
      "bill": "H.R. 4899",
      "url": "https://clerk.house.gov/Votes/2014368",
      "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2014-06-25",
-     "title": "Domestic Prosperity and Global Freedom Act",
-     "bill": "H.R. 6",
-     "url": "https://clerk.house.gov/Votes/2014359",
-     "vote": "yea"
     }
    ],
    "record": {
-    "value": -0.589,
-    "confidence": 0.696,
-    "count": 12
-   }
-  },
-  {
-   "axis": "econ_regulation",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2016-06-22",
-     "title": "Disapproving the rule submitted by the Department of Labor relating to the definition of the term \"Fiduciary\".",
-     "bill": "H.J.Res. 88",
-     "url": "https://clerk.house.gov/Votes/2016338",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2016-04-28",
-     "title": "Disapproving the rule submitted by the Department of Labor relating to the definition of the term \"Fiduciary\".",
-     "bill": "H.J.Res. 88",
-     "url": "https://clerk.house.gov/Votes/2016176",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-11-20",
-     "title": "Promoting New Manufacturing Act",
-     "bill": "H.R. 4795",
-     "url": "https://clerk.house.gov/Votes/2014531",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.5,
-     "date": "2014-11-19",
-     "title": "Secret Science Reform Act of 2014",
-     "bill": "H.R. 4012",
-     "url": "https://clerk.house.gov/Votes/2014528",
-     "vote": "yea"
-    }
-   ],
-   "record": {
-    "value": 0.507,
-    "confidence": 0.935,
-    "count": 33
-   }
-  },
-  {
-   "axis": "tech_privacy",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2015-05-13",
-     "title": "USA FREEDOM Act of 2015",
-     "bill": "H.R. 2048",
-     "url": "https://clerk.house.gov/Votes/2015224",
-     "vote": "nay"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2014-12-10",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014558",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2014-05-30",
-     "title": "Intelligence Authorization Act for Fiscal Year 2015",
-     "bill": "H.R. 4681",
-     "url": "https://clerk.house.gov/Votes/2014271",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.25,
-     "date": "2014-05-22",
-     "title": "USA FREEDOM Act",
-     "bill": "H.R. 3361",
-     "url": "https://clerk.house.gov/Votes/2014230",
-     "vote": "nay"
-    }
-   ],
-   "record": {
-    "value": 0.125,
-    "confidence": 0.309,
-    "count": 6
-   }
-  },
-  {
-   "axis": "repro_legality",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2015-05-13",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 36",
-     "url": "https://clerk.house.gov/Votes/2015223",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.0,
-     "date": "2015-01-06",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 36",
-     "url": null,
-     "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": 0.0,
-     "date": "2013-06-18",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": "https://clerk.house.gov/Votes/2013251",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": 0.0,
-     "date": "2013-04-26",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": 0.0,
-    "confidence": 0.301,
-    "count": 4
-   }
-  },
-  {
-   "axis": "repro_federal",
-   "evidence": [
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2015-05-13",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 36",
-     "url": "https://clerk.house.gov/Votes/2015223",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2015-01-06",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 36",
-     "url": null,
-     "vote": null
-    },
-    {
-     "kind": "record",
-     "type": "vote",
-     "value": -0.5,
-     "date": "2013-06-18",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": "https://clerk.house.gov/Votes/2013251",
-     "vote": "yea"
-    },
-    {
-     "kind": "record",
-     "type": "cosponsorship",
-     "value": -0.5,
-     "date": "2013-04-26",
-     "title": "Pain-Capable Unborn Child Protection Act",
-     "bill": "H.R. 1797",
-     "url": null,
-     "vote": null
-    }
-   ],
-   "record": {
-    "value": -0.5,
-    "confidence": 0.301,
-    "count": 4
+    "value": -0.581,
+    "confidence": 0.73,
+    "count": 13
    }
   },
   {
@@ -1685,53 +1581,203 @@
    }
   },
   {
-   "axis": "econ_top_tax",
+   "axis": "health_coverage",
    "evidence": [
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2014-07-11",
-     "title": "To amend the Internal Revenue Code of 1986 to modify and make permanent bonus depreciation.",
-     "bill": "H.R. 4718",
-     "url": "https://clerk.house.gov/Votes/2014404",
+     "value": -1.0,
+     "date": "2016-02-02",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/201653",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2014-06-12",
-     "title": "America's Small Business Tax Relief Act of 2014",
-     "bill": "H.R. 4457",
-     "url": "https://clerk.house.gov/Votes/2014309",
+     "value": -1.0,
+     "date": "2016-01-06",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/20166",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2014-06-12",
-     "title": "S Corporation Permanent Tax Relief Act of 2014",
-     "bill": "H.R. 4453",
-     "url": "https://clerk.house.gov/Votes/2014311",
+     "value": -1.0,
+     "date": "2015-10-23",
+     "title": "To provide for reconciliation pursuant to section 2002 of the concurrent resolution on the budget for fiscal year 2016.",
+     "bill": "H.R. 3762",
+     "url": "https://clerk.house.gov/Votes/2015568",
      "vote": "yea"
     },
     {
      "kind": "record",
      "type": "vote",
-     "value": 0.5,
-     "date": "2014-05-09",
-     "title": "American Research and Competitiveness Act of 2014",
-     "bill": "H.R. 4438",
-     "url": "https://clerk.house.gov/Votes/2014211",
+     "value": -0.5,
+     "date": "2014-09-11",
+     "title": "Employee Health Care Protection Act of 2013",
+     "bill": "H.R. 3522",
+     "url": "https://clerk.house.gov/Votes/2014495",
      "vote": "yea"
     }
    ],
    "record": {
-    "value": 0.5,
-    "confidence": 0.281,
+    "value": -0.685,
+    "confidence": 0.795,
+    "count": 17
+   }
+  },
+  {
+   "axis": "repro_federal",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2015-05-13",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2015-01-06",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.5,
+     "date": "2013-06-18",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": "https://clerk.house.gov/Votes/2013251",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": -0.5,
+     "date": "2013-04-26",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": -0.5,
+    "confidence": 0.301,
     "count": 4
+   }
+  },
+  {
+   "axis": "repro_legality",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2015-05-13",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": "https://clerk.house.gov/Votes/2015223",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2015-01-06",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 36",
+     "url": null,
+     "vote": null
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2013-06-18",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": "https://clerk.house.gov/Votes/2013251",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "cosponsorship",
+     "value": 0.0,
+     "date": "2013-04-26",
+     "title": "Pain-Capable Unborn Child Protection Act",
+     "bill": "H.R. 1797",
+     "url": null,
+     "vote": null
+    }
+   ],
+   "record": {
+    "value": 0.0,
+    "confidence": 0.301,
+    "count": 4
+   }
+  },
+  {
+   "axis": "tech_privacy",
+   "evidence": [
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2015-05-13",
+     "title": "USA FREEDOM Act of 2015",
+     "bill": "H.R. 2048",
+     "url": "https://clerk.house.gov/Votes/2015224",
+     "vote": "nay"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-12-10",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014558",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": 0.0,
+     "date": "2014-05-30",
+     "title": "Intelligence Authorization Act for Fiscal Year 2015",
+     "bill": "H.R. 4681",
+     "url": "https://clerk.house.gov/Votes/2014271",
+     "vote": "yea"
+    },
+    {
+     "kind": "record",
+     "type": "vote",
+     "value": -0.25,
+     "date": "2014-05-22",
+     "title": "USA FREEDOM Act",
+     "bill": "H.R. 3361",
+     "url": "https://clerk.house.gov/Votes/2014230",
+     "vote": "nay"
+    }
+   ],
+   "record": {
+    "value": 0.125,
+    "confidence": 0.309,
+    "count": 6
    }
   }
  ]

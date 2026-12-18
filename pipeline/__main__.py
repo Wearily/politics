@@ -1,4 +1,14 @@
-"""Command line for the pipeline. Stages, in the order they are run:
+"""Command line for the pipeline.
+
+Everything for one election, in order, safely repeatable:
+
+    python -m pipeline run [--election us-senate-2026] [--refresh] [--max-age HOURS] [--label N]
+    python -m pipeline status            when each stage last worked, and what waits on a person
+    python -m pipeline check             would the data be published as it stands?
+    python -m pipeline judgments apply|status     replay or count the saved readings and decisions
+    python -m pipeline elections         the election files on hand
+
+The stages one at a time, in the order `run` runs them:
 
     python -m pipeline migrate           apply database migrations
     python -m pipeline load-taxonomy     load data/axes.yaml
@@ -26,7 +36,7 @@ import argparse
 import json
 from datetime import datetime, timedelta
 
-from . import polls, money, wikipedia, backtest, bills, db, label_bills, publish, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
+from . import checks, elections, judgments, run as runner, polls, money, wikipedia, backtest, bills, db, label_bills, publish, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
 
 
 def main() -> None:
@@ -34,10 +44,26 @@ def main() -> None:
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("migrate")
     commands.add_parser("load-taxonomy")
-    for name in ("roster", "calendar"):
-        cmd = commands.add_parser(name)
-        cmd.add_argument("--cycle", type=int, default=2026)
-        cmd.add_argument("--refresh", action="store_true", help="download source files again")
+    run_cmd = commands.add_parser("run")
+    run_cmd.add_argument("--refresh", action="store_true", help="download every source again")
+    run_cmd.add_argument("--max-age", type=float, default=0, metavar="HOURS",
+                         help="skip a download stage that last worked less than this long ago")
+    run_cmd.add_argument("--only", help="comma-separated stages to run")
+    run_cmd.add_argument("--skip", help="comma-separated stages to leave out")
+    run_cmd.add_argument("--from", dest="start", help="start at this stage")
+    run_cmd.add_argument("--label", type=int, default=0, metavar="N",
+                         help="have the model read up to N bills not read before (costs money)")
+    for name in ("run", "status", "check", "roster", "money"):
+        (run_cmd if name == "run" else commands.add_parser(name)).add_argument(
+            "--election", default=elections.DEFAULT, help="a file in data/elections, without .yaml")
+    commands.add_parser("elections")
+    judgments_cmd = commands.add_parser("judgments")
+    judgments_cmd.add_argument("action", choices=("apply", "status"))
+    judgments_cmd.add_argument("--force", action="store_true", help="apply readings even where already in place")
+    commands.choices["roster"].add_argument("--refresh", action="store_true", help="download source files again")
+    cmd = commands.add_parser("calendar")
+    cmd.add_argument("--cycle", type=int, default=2026)
+    cmd.add_argument("--refresh", action="store_true", help="download source files again")
     cmd = commands.add_parser("enrich")
     cmd.add_argument("--refresh", action="store_true", help="download source files again")
     for name in ("votes", "bills"):
@@ -64,7 +90,7 @@ def main() -> None:
     results_cmd.add_argument("--url")
     results_cmd.add_argument("--at")
     commands.add_parser("wiki-results").add_argument("--refresh", action="store_true")
-    commands.add_parser("money").add_argument("--donors", action="store_true")
+    commands.choices["money"].add_argument("--donors", action="store_true")
     commands.add_parser("polls")
     commands.add_parser("websites").add_argument("--limit", type=int, default=None)
     commands.add_parser("publish").add_argument("--cycle", type=int, default=2026)
@@ -80,8 +106,21 @@ def main() -> None:
             result = {"applied": db.migrate(conn)}
         elif args.command == "load-taxonomy":
             result = taxonomy.load_taxonomy(conn)
+        elif args.command == "run":
+            result = runner.run(conn, elections.load(args.election), runner.Options(refresh=args.refresh, label=args.label),
+                                only=args.only.split(",") if args.only else None, start=args.start,
+                                max_age_hours=args.max_age, skip=args.skip.split(",") if args.skip else None)
+        elif args.command == "status":
+            result = runner.status(conn, elections.load(args.election))
+        elif args.command == "check":
+            result = checks.run(conn, elections.load(args.election))
+        elif args.command == "elections":
+            result = {name: {"office": (e := elections.load(name)).office.title, "cycle": e.cycle, "races": len(e.seats),
+                             "stages_not_built_for_it": sorted(e.office.unsupported)} for name in elections.known()}
+        elif args.command == "judgments":
+            result = judgments.apply(conn, args.force) if args.action == "apply" else judgments.status(conn)
         elif args.command == "roster":
-            result = roster.run(conn, cycle=args.cycle, refresh=args.refresh)
+            result = roster.run(conn, elections.load(args.election), refresh=args.refresh)
         elif args.command == "calendar":
             result = election_calendar.run(conn, cycle=args.cycle, refresh=args.refresh)
         elif args.command == "enrich":
@@ -103,9 +142,9 @@ def main() -> None:
         elif args.command == "wiki-results":
             result = wikipedia.run(conn, refresh=args.refresh)
         elif args.command == "money":
-            result = money.run(conn)
+            result = money.run(conn, elections.load(args.election))
             if args.donors:
-                result["donors"] = money.load_donors(conn)
+                result["donors"] = money.load_donors(conn, elections.load(args.election))
         elif args.command == "polls":
             result = polls.run(conn)
         elif args.command == "websites":
@@ -125,7 +164,9 @@ def main() -> None:
             result = votes.run(conn, since_congress=args.since_congress, refresh=args.refresh)
         else:
             result = bills.run(conn, since_congress=args.since_congress, refresh=args.refresh)
-    print(json.dumps(result, indent=2))
+    print(json.dumps(result, indent=2, default=str))
+    if isinstance(result, dict) and result.get("ok") is False:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

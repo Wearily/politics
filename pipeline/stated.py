@@ -1,10 +1,10 @@
-"""Stated positions from a file of quotes.
+"""Stated positions from quotes.
 
 The full stage (fetch each campaign site, split it into passages, have a
-model find the passages that take a position) is not built. This loads a
-file of quotes that were already read and placed on axes, checks every quote
-really is on the saved page, and turns them into stated evidence and stated
-positions. Used for the Michigan pilot: see pilot/README.md.
+model find the passages that take a position) is not built. This loads
+quotes that were already read and placed on axes, checks every quote really
+is on the saved page, and turns them into stated evidence and stated
+positions. The quotes live in data/judgments/stated/: see pipeline/judgments.py.
 """
 
 import hashlib
@@ -12,7 +12,6 @@ import json
 import re
 from collections import defaultdict
 from datetime import date
-from pathlib import Path
 
 import psycopg
 
@@ -62,15 +61,14 @@ def agreeing(first: list[dict], second: list[dict]) -> list[dict]:
     return kept
 
 
-def run(conn: psycopg.Connection, path: Path, pages: dict[str, str],
-        today: date | None = None) -> dict:
+def load(conn: psycopg.Connection, items: list[dict], pages: dict[str, str],
+         today: date | None = None) -> dict:
+    """Items are {person_id, url, axis_id, position, confidence, quote,
+    fetched_on, reported?}. Replaces every stated position of the people named."""
     today = today or date.today()
-    data = json.loads(path.read_text())
-    items = data["items"]
     bad = missing_quotes(items, pages)
     if bad:
         raise ValueError(f"{len(bad)} quotes are not on their page: {[b['quote'][:40] for b in bad]}")
-    fetched = date.fromisoformat(data["fetched_on"])
     axis_version = conn.execute("select max(version) from axis").fetchone()[0]
     people = sorted({item["person_id"] for item in items})
     conn.execute("delete from evidence where kind = 'stated' and person_id = any(%s)", (people,))
@@ -96,6 +94,7 @@ def run(conn: psycopg.Connection, path: Path, pages: dict[str, str],
         passage_id = conn.execute(
             "insert into passage (document_id, position, body) values (%s, %s, %s) returning id",
             (document_id, position, item["quote"])).fetchone()[0]
+        fetched = date.fromisoformat(item["fetched_on"])
         value = ANCHOR_VALUES[item["position"] - 1]
         confidence = CONFIDENCE[item["confidence"]]
         weight = REPORTED_WEIGHT if item.get("reported") else 1.0

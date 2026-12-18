@@ -265,12 +265,21 @@ def run(conn: psycopg.Connection, limit: int | None = 10, model: Reader | None =
     usage = Usage()
     done = skipped = disagreed = 0
     kinds: dict[str, int] = {}
+    from . import judgments          # here, not at the top: judgments imports this module
+    saved = judgments.load_readings()
+    reused = 0
     for bill_id, session, number, title, summary in pending(conn, limit):
-        first = ask(model, bank, title, summary, flipped=False, usage=usage)
-        second = ask(model, bank, title, summary, flipped=True, usage=usage)
-        if first is None or second is None:
-            skipped += 1
-            continue
+        key = judgments.bill_key("us", session, number)
+        if judgments.usable(saved.get(key), title, summary):       # read before: no model call
+            first, second = (BillLabel.model_validate(saved[key][run]) for run in ("plain", "flipped"))
+            reused += 1
+        else:
+            first = ask(model, bank, title, summary, flipped=False, usage=usage)
+            second = ask(model, bank, title, summary, flipped=True, usage=usage)
+            if first is None or second is None:
+                skipped += 1
+                continue
+            judgments.save_readings([judgments.reading(key, title, summary, first, second, model.name)])
         result = reconcile(first, second, bank)
         store(conn, bill_id, result, labelled_with)
         conn.commit()
@@ -281,7 +290,7 @@ def run(conn: psycopg.Connection, limit: int | None = 10, model: Reader | None =
     cost = model.prices.dollars(usage.tokens) if model.prices else None
     return {
         "model": model.name,
-        "bills_labelled": done, "skipped": skipped, "with_disagreements": disagreed, "kinds": kinds,
+        "bills_labelled": done, "reused_saved_readings": reused, "skipped": skipped, "with_disagreements": disagreed, "kinds": kinds,
         "calls": usage.calls,
         "cost_dollars": round(cost, 2) if cost is not None else "unknown: no price set for this model",
         "cost_per_bill": round(cost / done, 3) if cost is not None and done else None,

@@ -211,8 +211,11 @@ def run(conn: psycopg.Connection, since_congress: int = 113, refresh: bool = Fal
         "insert into pipeline_run (stage) values ('votes') returning id").fetchone()[0]
 
     totals = {"chamber_congresses": 0, "roll_calls": 0, "votes": 0}
-    for (office, congress), _ in sorted(served(conn, since_congress).items()):
-        result = load_congress(conn, office, congress, people, refresh)
+    sittings = sorted(served(conn, since_congress).items())
+    latest = max((congress for (_, congress), _ in sittings), default=0)
+    for (office, congress), _ in sittings:
+        # A finished Congress's files no longer change; only recent ones are fetched again.
+        result = load_congress(conn, office, congress, people, refresh and congress >= latest - 1)
         conn.commit()
         totals["chamber_congresses"] += 1
         totals["roll_calls"] += result["roll_calls"]

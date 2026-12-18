@@ -23,7 +23,7 @@ from datetime import datetime
 
 import psycopg
 
-from . import sources
+from . import elections, sources
 
 # What kind of group is behind a committee, in words a reader knows. The FEC
 # records this as the committee's type, its designation and, for PACs tied to
@@ -155,29 +155,33 @@ def donor_lines(lines, committee_owner: dict[str, tuple[int, int, str]]) -> tupl
     return place, employers
 
 
-def load_donors(conn: psycopg.Connection, cycle: int = 2026) -> dict:
+def load_donors(conn: psycopg.Connection, election: elections.Election | None = None,
+                refresh: bool = False) -> dict:
     """Where larger donors live and work. Reads the file as it is unzipped, so
     the 10 GB of text is never held on disk or in memory."""
+    election = election or elections.load()
+    cycle, office = election.cycle, election.office
     yy = str(cycle)[2:]
     archive = sources.CACHE / f"indiv{yy}.zip"
-    if not archive.exists():
+    if refresh or not archive.exists():
         subprocess.run(["curl", "-sf", "-o", str(archive), f"{sources.FEC_BULK}/{cycle}/indiv{yy}.zip"], check=True)
     fec_owner = {fec_id: (race_id, person_id, state) for race_id, person_id, state, fec_id in conn.execute(
         """
         select rc.race_id, rc.person_id, r.state, x.value
         from race_candidate rc join race r on r.id = rc.race_id
         join person_external_id x on x.person_id = rc.person_id and x.scheme = 'fec'
-        where r.cycle = %s and r.office = 'us_senate'
-        """, (cycle,))}
+        where r.cycle = %s and r.office = %s
+        """, (cycle, office.code))}
     committee_owner = {}
     for row in sources._zip_lines(sources.fetch(f"{sources.FEC_BULK}/{cycle}/ccl{yy}.zip", f"ccl{yy}.zip")):
-        if row[0] in fec_owner and row[0].startswith("S") and row[5] in ("P", "A"):     # the campaign's own committees
+        if row[0] in fec_owner and row[0].startswith(office.fec_office) and row[5] in ("P", "A"):     # the campaign's own committees
             committee_owner[row[3]] = fec_owner[row[0]]
     stream = subprocess.Popen(["unzip", "-p", str(archive), "itcont.txt"], stdout=subprocess.PIPE)
     text = io.TextIOWrapper(stream.stdout, encoding="latin-1")
     place, employers = donor_lines((line.rstrip("\n").split("|") for line in text), committee_owner)
     stream.wait()
-    conn.execute("delete from donor_employer where race_id in (select id from race where cycle = %s)", (cycle,))
+    conn.execute("delete from donor_employer where race_id in (select id from race where cycle = %s and office = %s)",
+                 (cycle, office.code))
     for (race_id, person_id), (inside, outside) in place.items():
         conn.execute("update finance_summary set large_in_state = %s, large_out_state = %s "
                      "where race_id = %s and person_id = %s",
@@ -194,7 +198,9 @@ def load_donors(conn: psycopg.Connection, cycle: int = 2026) -> dict:
     return {"campaign_committees": len(committee_owner), "campaigns_with_itemized_donors": len(place)}
 
 
-def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> dict:
+def run(conn: psycopg.Connection, election: elections.Election | None = None, refresh: bool = False) -> dict:
+    election = election or elections.load()
+    cycle, office = election.cycle, election.office
     yy = str(cycle)[2:]
     base = f"{sources.FEC_BULK}/{cycle}"
     summary_path = sources.fetch(f"{base}/candidate_summary_{cycle}.csv", f"candidate_summary_{cycle}.csv", refresh)
@@ -208,15 +214,15 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
             select rc.race_id, rc.person_id, x.value
             from race_candidate rc join race r on r.id = rc.race_id
             join person_external_id x on x.person_id = rc.person_id and x.scheme = 'fec'
-            where r.cycle = %s and r.office = 'us_senate'
-            """, (cycle,)):
+            where r.cycle = %s and r.office = %s
+            """, (cycle, office.code)):
         people[fec_id] = (race_id, person_id)
 
     with open(summary_path, newline="", encoding="latin-1") as handle:
         best: dict[tuple[int, int], dict] = {}
         for row in csv.DictReader(handle):
             key = people.get(row["Cand_Id"])
-            if key is None or row["Cand_Office"] != "S":
+            if key is None or row["Cand_Office"] != office.fec_office:
                 continue
             totals = summary_row(row)
             # Two registrations of one campaign repeat the same totals; keep one.
@@ -224,7 +230,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
                 best[key] = totals
 
     for table in ("finance_summary", "committee_gift", "outside_spending"):
-        conn.execute(f"delete from {table} where race_id in (select id from race where cycle = %s)", (cycle,))
+        conn.execute(f"delete from {table} where race_id in (select id from race where cycle = %s and office = %s)",
+                     (cycle, office.code))
     for (race_id, person_id), t in best.items():
         if t["total_receipts"] <= 0:
             continue

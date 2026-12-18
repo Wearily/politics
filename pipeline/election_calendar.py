@@ -6,8 +6,10 @@ disagrees with the rules written in the race file.
 """
 
 import json
+import os
 
 import psycopg
+import requests
 
 from . import sources
 
@@ -16,13 +18,25 @@ SOURCE = "FEC election calendar"
 
 
 def fetch_events(cycle: int, refresh: bool = False) -> list[dict]:
-    # DEMO_KEY is the API's public no-signup key: 40 calls an hour, and this is one.
-    url = f"{API}?api_key=DEMO_KEY&election_year={cycle}&office_sought=S&per_page=100"
-    path = sources.fetch(url, f"fec_election_dates_{cycle}_S.json", refresh)
+    """The key goes in a header, not the address, so it never lands in a log.
+    Without FEC_API_KEY set this uses the API's public no-signup key, which
+    is shared and often busy; when a fresh copy cannot be had, the last good
+    one is used, since election dates rarely move."""
+    path = sources.CACHE / f"fec_election_dates_{cycle}_S.json"
+    if refresh or not path.exists():
+        try:
+            response = requests.get(
+                API, timeout=120, params={"election_year": cycle, "office_sought": "S", "per_page": 100},
+                headers={**sources.HEADERS, "X-Api-Key": os.environ.get("FEC_API_KEY", "DEMO_KEY")})
+            response.raise_for_status()
+            if "results" not in response.json():
+                raise RuntimeError(f"FEC calendar request failed: {response.json().get('error')}")
+            sources.CACHE.mkdir(exist_ok=True)
+            path.write_bytes(response.content)
+        except (requests.RequestException, RuntimeError, ValueError):
+            if not path.exists():
+                raise
     data = json.loads(path.read_text())
-    if "results" not in data:
-        path.unlink()
-        raise RuntimeError(f"FEC calendar request failed: {data.get('error', data)}")
     if data["pagination"]["pages"] > 1:
         raise RuntimeError("FEC calendar has more than one page; paging is not handled")
     return data["results"]

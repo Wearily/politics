@@ -40,24 +40,6 @@
      "partisan": null,
      "sponsor": null,
      "sample": 326,
-     "population": "RV",
-     "moe": null,
-     "undecided": 45.0,
-     "url": "https://tpsiofficial.substack.com/p/tpsi-new-tpsi-senate-poll-confirms",
-     "values": {
-      "586": 22.0,
-      "591": 16.0,
-      "623": 16.0
-     },
-     "start": "2026-06-12",
-     "end": "2026-06-16",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "The Public Sentiment Institute",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 326,
      "population": "LV",
      "moe": null,
      "undecided": 45.0,
@@ -72,21 +54,21 @@
      "paid_by_a_side": false
     },
     {
-     "pollster": "The Public Sentiment Institute/ Virginia Project",
-     "partisan": "R",
+     "pollster": "The Public Sentiment Institute",
+     "partisan": null,
      "sponsor": null,
-     "sample": 396,
+     "sample": 326,
      "population": "RV",
      "moe": null,
-     "undecided": 42.0,
-     "url": "https://tpsiofficial.substack.com/p/the-virginia-project-the-public-sentiment",
+     "undecided": 45.0,
+     "url": "https://tpsiofficial.substack.com/p/tpsi-new-tpsi-senate-poll-confirms",
      "values": {
-      "586": 20.0,
-      "591": 11.0,
-      "623": 21.0
+      "586": 22.0,
+      "591": 16.0,
+      "623": 16.0
      },
-     "start": "2026-05-01",
-     "end": "2026-05-05",
+     "start": "2026-06-12",
+     "end": "2026-06-16",
      "paid_by_a_side": false
     },
     {
@@ -102,6 +84,24 @@
       "586": 22.0,
       "591": 10.0,
       "623": 24.0
+     },
+     "start": "2026-05-01",
+     "end": "2026-05-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Public Sentiment Institute/ Virginia Project",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 396,
+     "population": "RV",
+     "moe": null,
+     "undecided": 42.0,
+     "url": "https://tpsiofficial.substack.com/p/the-virginia-project-the-public-sentiment",
+     "values": {
+      "586": 20.0,
+      "591": 11.0,
+      "623": 21.0
      },
      "start": "2026-05-01",
      "end": "2026-05-05",
@@ -197,76 +197,46 @@
    },
    "votes_on_record": 5083,
    "positions": {
-    "imm_enforcement": {
-     "record": [
-      0.298,
-      0.652
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      0.009,
-      0.654
-     ]
-    },
-    "justice_sentencing": {
-     "record": [
-      0.427,
-      0.378
-     ]
-    },
-    "health_coverage": {
-     "record": [
-      0.127,
-      0.654
-     ]
-    },
-    "imm_asylum": {
-     "record": [
-      -0.08,
-      0.465
-     ]
-    },
     "econ_regulation": {
      "record": [
-      -0.105,
-      0.999
+      -0.049,
+      1.0
      ]
     },
-    "repro_legality": {
+    "econ_spending": {
      "record": [
-      0.382,
-      0.303
+      0.484,
+      0.987
      ]
     },
-    "repro_federal": {
+    "econ_trade": {
      "record": [
-      -0.672,
-      0.278
-     ]
-    },
-    "foreign_engagement": {
-     "record": [
-      0.262,
-      0.895
-     ]
-    },
-    "gov_executive": {
-     "record": [
-      0.5,
-      0.998
-     ]
-    },
-    "foreign_israel": {
-     "record": [
-      0.303,
-      0.478
+      -0.424,
+      0.961
      ]
     },
     "edu_college": {
      "record": [
       -0.38,
-      0.265
+      0.264
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.377,
+      0.253
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.171,
+      0.954
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.153,
+      0.981
      ]
     },
     "foreign_china": {
@@ -275,28 +245,22 @@
       0.336
      ]
     },
-    "econ_spending": {
+    "foreign_defense": {
      "record": [
-      0.368,
-      0.885
+      0.197,
+      0.313
      ]
     },
-    "gov_voting": {
+    "foreign_engagement": {
      "record": [
-      -0.494,
-      0.807
+      0.262,
+      0.895
      ]
     },
-    "gov_money": {
+    "foreign_israel": {
      "record": [
-      0.5,
-      0.671
-     ]
-    },
-    "repro_access": {
-     "record": [
-      -0.582,
-      0.609
+      0.303,
+      0.477
      ]
     },
     "foreign_ukraine": {
@@ -305,28 +269,76 @@
       0.511
      ]
     },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.998
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.713
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.494,
+      0.807
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.101,
+      0.723
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.08,
+      0.465
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.298,
+      0.652
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.427,
+      0.378
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -0.582,
+      0.609
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.672,
+      0.278
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.382,
+      0.303
+     ]
+    },
     "rights_discrimination": {
      "record": [
       0.5,
       0.355
      ]
     },
-    "energy_emissions": {
+    "tech_privacy": {
      "record": [
-      0.124,
-      0.925
-     ]
-    },
-    "econ_trade": {
-     "record": [
-      -0.419,
-      0.953
-     ]
-    },
-    "energy_fossil": {
-     "record": [
-      0.186,
-      0.792
+      0.009,
+      0.654
      ]
     }
    },

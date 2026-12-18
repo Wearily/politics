@@ -1,0 +1,109 @@
+"""The parts that make a run repeatable: election files, saved judgments,
+the run plan and the checks before publishing."""
+
+import pytest
+
+from pipeline import checks, elections, judgments, label_bills, roster, run as runner
+from pipeline.sources import FecCandidate
+
+
+
+def bill(kind="focused", **provisions):
+    return label_bills.BillLabel(kind=kind, provisions=[
+        label_bills.Provision(summary=name, role=role, axes=[
+            label_bills.AxisLabel(axis_id=a, position=p, confidence=c) for a, (p, c) in axes.items()])
+        for name, (role, axes) in provisions.items()])
+
+
+def spec(**race):
+    return {"cycle": 2026, "office": race.pop("office", "us_senate"), "general_date": "2026-11-03",
+            "defaults": {"special": False, "primary_type": "partisan", "primary_method": "plurality",
+                         "general_method": "plurality"},
+            "races": [race]}
+
+
+def test_every_election_file_on_hand_is_well_formed():
+    assert elections.DEFAULT in elections.known()
+    for name in elections.known():
+        election = elections.load(name)
+        assert election.seats and election.office.code in elections.OFFICES
+
+
+def test_a_bad_election_file_is_refused_with_the_reason():
+    assert elections.check_spec(spec(state="MI")) == []
+    assert "needs a district" in " ".join(elections.check_spec(spec(state="MI", office="us_house")))
+    assert "has no districts" in " ".join(elections.check_spec(spec(state="MI", district="07")))
+    assert "primary_type" in " ".join(elections.check_spec(spec(state="MI", primary_type="jungle")))
+    assert "needs primary_runoff_threshold" in " ".join(
+        elections.check_spec(spec(state="GA", primary_method="majority_runoff")))
+    assert elections.check_spec({"cycle": 2026}) != []
+
+
+def test_house_filers_are_grouped_by_district_not_by_state():
+    filing = lambda fec_id, name, district: FecCandidate(fec_id, name, "DEM", "MI", "challenger", 5e5, 4e5,
+                                                         district=district)
+    entries = roster.build_entries(
+        [filing("H1", "SMITH, ANN", "07"), filing("H2", "SMITH, ANN", "08"), filing("H3", "JONES, BO", "09")],
+        [], {("MI", "07"), ("MI", "08")})
+    assert sorted(entry.seat for entry in entries) == [("MI", "07"), ("MI", "08")]    # same name, two people
+    assert roster.race_name("MI", "07", "House", 2026, False) == "Michigan House district 7 2026"
+    assert roster.race_name("MI", None, "Senate", 2026, True) == "Michigan Senate 2026 (special)"
+
+
+def test_a_saved_reading_stands_in_only_for_the_same_text_and_instructions():
+    label = bill(p=("main_purpose", {"econ_trade": (2, "high")}))
+    record = judgments.reading("us/118/hr1", "A bill", "Does a thing.", label, label, "some-model")
+    assert judgments.usable(record, "A bill", "Does a thing.")
+    assert not judgments.usable(record, "A bill", "Does another thing.")          # the summary was revised
+    assert not judgments.usable({**record, "version": "bill-label-0"}, "A bill", "Does a thing.")
+    assert not judgments.usable({**record, "trial": True}, "A bill", "Does a thing.")
+    assert not judgments.usable(None, "A bill", "Does a thing.")
+    assert judgments.stored_as(record) == f"{label_bills.EXTRACTOR_VERSION} some-model"
+    assert judgments.stored_as({**record, "trial": True}).startswith("pilot ")    # so a real run redoes it
+
+
+def test_saved_readings_round_trip_through_their_files(tmp_path, monkeypatch):
+    monkeypatch.setattr(judgments, "ROOT", tmp_path)
+    label = bill(p=("main_purpose", {"econ_trade": (2, "high")}))
+    first = judgments.reading("us/118/hr2", "T", "S", label, label, "m")
+    judgments.save_readings([first, judgments.reading("us/117/s9", "T", "S", label, label, "m")])
+    judgments.save_readings([judgments.reading("us/118/hr1", "T", "S", label, label, "m")])
+    assert sorted(judgments.load_readings()) == ["us/117/s9", "us/118/hr1", "us/118/hr2"]
+    lines = (tmp_path / "bill_readings" / "us-118.jsonl").read_text().splitlines()
+    assert [line[:30] for line in lines] == sorted(line[:30] for line in lines)   # sorted: clean diffs
+    assert label_bills.BillLabel.model_validate(judgments.load_readings()["us/118/hr2"]["plain"]) == label
+
+
+def test_every_saved_reading_and_quote_in_the_repository_is_valid():
+    for record in judgments.load_readings().values():
+        for run in ("plain", "flipped"):
+            label_bills.BillLabel.model_validate(record[run])
+    pages = judgments.load_pages()
+    import json
+    from pipeline.stated import missing_quotes
+    for path in (judgments.ROOT / "stated").glob("*.json"):
+        items = json.loads(path.read_text())["items"]
+        assert all(item["person"] and "person_id" not in item for item in items)   # keyed to outlive a database
+        assert missing_quotes(items, pages) == []
+
+
+def test_the_plan_runs_stages_in_order_and_rejects_unknown_names():
+    names = [stage.name for stage in runner.plan(None, None)]
+    assert names.index("roster") < names.index("identity") < names.index("votes") < names.index("readings") \
+        < names.index("score-record") < names.index("check") < names.index("publish")
+    assert [s.name for s in runner.plan(["publish", "check"], None)] == ["check", "publish"]
+    assert [s.name for s in runner.plan(None, "check")] == ["check", "publish"]
+    assert "donors" not in [s.name for s in runner.plan(None, None, ["donors"])]
+    with pytest.raises(SystemExit):
+        runner.plan(["no-such-stage"], None)
+
+
+def test_a_core_stage_is_never_optional():
+    optional = {stage.name for stage in runner.STAGES if stage.optional}
+    assert not optional & {"roster", "identity", "votes", "bills", "readings", "score-record", "check", "publish"}
+
+
+def test_a_sharp_fall_since_the_last_publish_is_not_believed():
+    assert checks.dropped("candidates", 339, 338) is None
+    assert checks.dropped("candidates", 339, 200) == "candidates fell from 339 to 200 since the last publish"
+    assert checks.dropped("candidates", 0, 0) is None

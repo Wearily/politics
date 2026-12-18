@@ -38,11 +38,11 @@
      "sample": 509,
      "population": "LV",
      "moe": 4.3,
-     "undecided": 8.0,
+     "undecided": 2.0,
      "url": "https://www.grayhouse.com/post/arkansas-senate-poll-october-2026-cotton",
      "values": {
-      "38": 51.0,
-      "114": 37.0
+      "38": 55.0,
+      "114": 39.0
      },
      "start": "2026-10-27",
      "end": "2026-10-28",
@@ -55,11 +55,11 @@
      "sample": 509,
      "population": "LV",
      "moe": 4.3,
-     "undecided": 2.0,
+     "undecided": 8.0,
      "url": "https://www.grayhouse.com/post/arkansas-senate-poll-october-2026-cotton",
      "values": {
-      "38": 55.0,
-      "114": 39.0
+      "38": 51.0,
+      "114": 37.0
      },
      "start": "2026-10-27",
      "end": "2026-10-28",
@@ -89,11 +89,11 @@
      "sample": 550,
      "population": "LV",
      "moe": 4.2,
-     "undecided": 7.0,
+     "undecided": 5.0,
      "url": null,
      "values": {
-      "38": 50.0,
-      "114": 39.0
+      "38": 51.0,
+      "114": 40.0
      },
      "start": "2026-09-30",
      "end": "2026-10-04",
@@ -106,11 +106,11 @@
      "sample": 550,
      "population": "LV",
      "moe": 4.2,
-     "undecided": 5.0,
+     "undecided": 7.0,
      "url": null,
      "values": {
-      "38": 51.0,
-      "114": 40.0
+      "38": 50.0,
+      "114": 39.0
      },
      "start": "2026-09-30",
      "end": "2026-10-04",
@@ -209,8 +209,8 @@
     "from": "2026-10-13",
     "to": "2026-10-28",
     "values": {
-     "114": 40.0,
-     "38": 52.5
+     "114": 39.0,
+     "38": 50.5
     }
    },
    "average_independent": {
@@ -230,9 +230,9 @@
    "miss": {
     "winner": 38,
     "runner_up": 114,
-    "polled_margin": 12.5,
+    "polled_margin": 11.5,
     "actual_margin": 11.8,
-    "difference": -0.8
+    "difference": 0.2
    }
   }
  },
@@ -255,112 +255,34 @@
    },
    "votes_on_record": 5628,
    "positions": {
-    "econ_spending": {
+    "econ_labor": {
      "record": [
-      0.022,
-      0.883
-     ]
-    },
-    "health_coverage": {
-     "record": [
-      -0.524,
-      0.83
-     ]
-    },
-    "energy_fossil": {
-     "record": [
-      -0.526,
-      0.96
+      -0.5,
+      0.257
      ]
     },
     "econ_regulation": {
      "record": [
-      0.488,
+      0.453,
       1.0
      ]
     },
-    "tech_privacy": {
+    "econ_spending": {
      "record": [
-      -0.025,
-      0.712
-     ]
-    },
-    "repro_legality": {
-     "record": [
-      -0.048,
-      0.576
-     ]
-    },
-    "repro_federal": {
-     "record": [
-      -0.327,
-      0.566
-     ]
-    },
-    "econ_labor": {
-     "record": [
-      -0.5,
-      0.258
-     ]
-    },
-    "edu_federal": {
-     "record": [
-      -0.462,
-      0.299
-     ]
-    },
-    "gov_executive": {
-     "record": [
-      -0.165,
-      0.96
-     ]
-    },
-    "foreign_israel": {
-     "record": [
-      0.5,
-      0.603
-     ]
-    },
-    "energy_emissions": {
-     "record": [
-      -0.5,
-      0.993
+      0.119,
+      0.983
      ]
     },
     "econ_top_tax": {
      "record": [
-      0.354,
-      0.336
+      0.503,
+      0.413
      ]
     },
-    "imm_asylum": {
+    "econ_trade": {
      "record": [
-      -0.287,
-      0.605
-     ]
-    },
-    "imm_enforcement": {
-     "record": [
-      0.5,
-      0.795
-     ]
-    },
-    "foreign_defense": {
-     "record": [
-      0.5,
-      0.26
-     ]
-    },
-    "justice_sentencing": {
-     "record": [
-      0.5,
-      0.477
-     ]
-    },
-    "foreign_engagement": {
-     "record": [
-      -0.17,
-      0.804
+      0.102,
+      0.824
      ]
     },
     "edu_college": {
@@ -369,34 +291,46 @@
       0.611
      ]
     },
+    "edu_federal": {
+     "record": [
+      -0.462,
+      0.298
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.491,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.516,
+      0.995
+     ]
+    },
     "foreign_china": {
      "record": [
       0.0,
       0.434
      ]
     },
-    "justice_policing": {
+    "foreign_defense": {
      "record": [
-      0.0,
-      0.245
+      0.199,
+      0.395
      ]
     },
-    "gov_voting": {
+    "foreign_engagement": {
      "record": [
-      0.567,
-      0.663
+      -0.17,
+      0.803
      ]
     },
-    "gov_money": {
+    "foreign_israel": {
      "record": [
-      -0.25,
-      0.238
-     ]
-    },
-    "repro_access": {
-     "record": [
-      0.324,
-      0.265
+      0.5,
+      0.603
      ]
     },
     "foreign_ukraine": {
@@ -405,16 +339,40 @@
       0.545
      ]
     },
-    "rights_discrimination": {
+    "gov_executive": {
      "record": [
-      -0.25,
-      0.231
+      -0.165,
+      0.96
      ]
     },
-    "econ_trade": {
+    "gov_money": {
      "record": [
-      0.145,
-      0.789
+      -0.25,
+      0.298
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.567,
+      0.663
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.505,
+      0.876
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.287,
+      0.604
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.795
      ]
     },
     "imm_legal_levels": {
@@ -423,10 +381,58 @@
       0.237
      ]
     },
+    "justice_policing": {
+     "record": [
+      -0.16,
+      0.338
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.476
+     ]
+    },
+    "repro_access": {
+     "record": [
+      0.324,
+      0.265
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.327,
+      0.566
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.048,
+      0.575
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.231
+     ]
+    },
     "rights_trans": {
      "record": [
       0.554,
       0.516
+     ]
+    },
+    "safety_family": {
+     "record": [
+      0.384,
+      0.247
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.025,
+      0.712
      ]
     }
    },
@@ -473,37 +479,37 @@
     "econ_labor": {
      "stated": [
       0.5,
-      0.231
+      0.23
      ]
     },
     "edu_college": {
      "stated": [
       -0.5,
-      0.3
+      0.299
      ]
     },
     "gov_money": {
      "stated": [
       0.5,
-      0.231
+      0.23
      ]
     },
     "health_coverage": {
      "stated": [
       0.5,
-      0.231
+      0.23
      ]
     },
     "health_medicaid": {
      "stated": [
       0.0,
-      0.231
+      0.23
      ]
     },
     "safety_retirement": {
      "stated": [
       0.0,
-      0.231
+      0.23
      ]
     }
    },

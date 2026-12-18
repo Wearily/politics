@@ -58,10 +58,12 @@ def run(conn: psycopg.Connection, today: date | None = None,
         join bill_provision bp on bp.id = l.provision_id
         join bill b on b.id = bp.bill_id
         where l.runs_agree and b.label_kind = 'focused'
+        order by b.id, bp.position, l.axis_id
         """).fetchall()
     # One label per bill and axis: when several provisions of a bill bear on
-    # the same axis, the most central one speaks for the bill, so a single
-    # vote is never counted two or three times.
+    # the same axis, the most central one speaks for the bill (the one listed
+    # first when they are equally central), so a single vote is never counted
+    # two or three times and the choice is the same on every run.
     strongest: dict[tuple[int, str], tuple] = {}
     for bill_id, role, axis_id, value, confidence in labels:
         current = strongest.get((bill_id, axis_id))

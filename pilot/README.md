@@ -10,7 +10,7 @@ produced is saved here so it can be checked line by line.
 
 ## What was done
 
-**From votes** (`labels/`). 96 bills that Mike Rogers or Haley Stevens voted
+**From votes** (`data/judgments/bill_readings/`). 96 bills that Mike Rogers or Haley Stevens voted
 on at final passage, chosen as the most closely divided votes in each
 Congress they sat in for which the pipeline has votes loaded (28 from
 2013-14, 18 from 2019-20, 22 from 2021-22, 28 from 2025-26). Each bill was
@@ -19,7 +19,7 @@ never who sponsored it or how anyone voted. The second reader saw every scale
 back to front. Only labels both agreed on are used. Summaries longer than
 8,000 characters were cut at that point.
 
-**From campaign sites** (`michigan_stated.json`, `pages/`). The policy pages
+**From campaign sites** (`data/judgments/stated/michigan_campaign_sites.json`, `data/judgments/pages/`). The policy pages
 of rogersforsenate.com and haleyformi.com, saved as text. Each scored item is
 an exact quote; the loader refuses any quote that is not word for word on the
 saved page.
@@ -66,13 +66,13 @@ saved page.
 
 ## To run it again
 
-    python -m pipeline migrate
-    # load labels/ with pipeline.label_bills.reconcile + store, then
-    # pipeline.score_record.run(conn, people=[50, 343])
-    # pipeline.stated.run(conn, Path("pilot/michigan_stated.json"), pages)
+Everything the trial readers produced now lives under `data/judgments/`, keyed
+by bill number and FEC id rather than by one database's row numbers, and is
+replayed by the ordinary run:
 
-The person ids (50 Rogers, 343 Stevens, 342 El-Sayed) are those of the local
-database the trial ran on.
+    python -m pipeline run
+
+See `docs/5-adding-an-election.md`.
 
 ## Second pass, same day
 
@@ -84,7 +84,7 @@ database the trial ran on.
   Michigan candidates: 58 candidates across the 2026 races now have trial
   positions. Every race they are in is marked as a trial run on the site.
 - **El-Sayed and McMorrow** have positions taken from the "Political
-  positions" section of their Wikipedia articles (`pages/*_wiki.txt`). These
+  positions" section of their Wikipedia articles (`data/judgments/pages/*_wiki.txt`). These
   are sentences about the candidate, not the candidate's own words, so they
   are marked `reported` and count for three quarters as much. Only the
   plainly stated ones are strong enough to give a position: 5 for El-Sayed,
@@ -139,5 +139,20 @@ and asked for sentences that report the person's own position.
   "Reported position", marked as not the candidate's own words, and count for
   less than a quote from the candidate.
 
-Items are in `reported_wikipedia.json`; the article text is in `pages/`.
+Items are in `data/judgments/stated/reported_wikipedia.json`; the article text is in `data/judgments/pages/`.
 `python -m tools.merge_reported` rebuilds the file from the two readings.
+
+## Fifth pass: money, energy and the environment
+
+The 180 contested bills most voted on by 2026 candidates and not yet read,
+mostly on the budget, energy, finance and environmental rules. Same method:
+two readers each, one with every scale reversed, neither told who voted how.
+
+- 143 focused, 33 packages, 4 not policy. More packages than any earlier pass,
+  as expected of budget bills; packages are never scored.
+- 138 labels agreed and 8 did not; none were opposite.
+- Record positions rose to 1,623 across 64 people; one scale of 51 still has
+  nobody placed on it.
+- 750 bills have now been read in trials. All of them are marked as trial
+  readings, so the production reader will read them again.
+

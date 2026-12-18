@@ -1,0 +1,82 @@
+# Rebuilds the data from public sources and the saved judgments, and commits
+# the result if the checks pass. Nothing here calls a model: bills that have
+# not been read stay unread until someone runs `pipeline run --label N` with a
+# key. See docs/5-adding-an-election.md.
+#
+# Started by hand for now (Actions tab -> Refresh data -> Run workflow). Once
+# one run has gone through cleanly, uncomment the schedule to make it nightly.
+name: Refresh data
+
+on:
+  workflow_dispatch:
+    inputs:
+      election:
+        description: A file in data/elections, without .yaml
+        default: us-senate-2026
+      skip:
+        description: Stages to leave out, comma-separated (donors is a 3 GB download)
+        default: ""
+  # schedule:
+  #   - cron: "17 9 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: politics
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/politics
+      FEC_API_KEY: ${{ secrets.FEC_API_KEY || 'DEMO_KEY' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      # Downloads are large and change slowly; keep them between runs.
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: downloads-${{ github.run_id }}
+          restore-keys: downloads-
+      - name: Rebuild and publish
+        shell: bash          # so a failed run is not hidden by the pipe to tee
+        run: >-
+          python -m pipeline run --refresh
+          --election "${{ inputs.election || 'us-senate-2026' }}"
+          ${{ inputs.skip && format('--skip {0}', inputs.skip) || '' }}
+          | tee run-report.json
+      - name: Tests
+        run: python -m pytest -q
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: run-report
+          path: run-report.json
+      - name: Commit what changed
+        run: |
+          git config user.name "data refresh"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/public/data data/person_numbers.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Refresh data ($(date -u +%F))"
+            git push
+          fi

@@ -190,24 +190,37 @@ def campaign_sites(wikitext: str) -> list[tuple[str, str]]:
             if not re.match(r"https?://[^/]*\.gov(/|$)", url)]          # an office's site is not a campaign's
 
 
-def wikidata_ids(articles: list[str]) -> dict[str, str]:
-    """Wikipedia article title -> Wikidata id, following redirects."""
+class LookupFailed(Exception):
+    """Wikidata would not answer. Raised rather than swallowed: carrying on
+    without the links quietly drops photos and ages for everyone they cover."""
+
+
+def wikidata_ids(articles: list[str], pause: float = 1, waits: tuple = (5, 20, 60)) -> dict[str, str]:
+    """Wikipedia article title -> Wikidata id, following redirects. Each
+    batch is tried again after a wait when the service is busy."""
     found: dict[str, str] = {}
     for start in range(0, len(articles), 50):
         batch = articles[start:start + 50]
-        try:
-            data = requests.get("https://www.wikidata.org/w/api.php", timeout=120,
-                                headers={"User-Agent": "candidate-data-pipeline/0.1"},
-                                params={"action": "wbgetentities", "sites": "enwiki", "titles": "|".join(batch),
-                                        "props": "sitelinks", "sitefilter": "enwiki",
-                                        "format": "json"}).json()
-        except ValueError:          # the service answered with something other than data; links can wait
-            continue
-        for qid, entity in data.get("entities", {}).items():
+        for wait in (*waits, None):
+            try:
+                response = requests.get("https://www.wikidata.org/w/api.php", timeout=120,
+                                        headers={"User-Agent": "candidate-data-pipeline/0.1"},
+                                        params={"action": "wbgetentities", "sites": "enwiki",
+                                                "titles": "|".join(batch), "props": "sitelinks",
+                                                "sitefilter": "enwiki", "format": "json"})
+                data = response.json() if response.status_code == 200 else None
+            except (ValueError, requests.RequestException):
+                data = None
+            if data is not None and "entities" in data:
+                break
+            if wait is None:
+                raise LookupFailed(f"Wikidata did not answer for {len(batch)} articles after {len(waits) + 1} tries")
+            time.sleep(wait)
+        for qid, entity in data["entities"].items():
             title = entity.get("sitelinks", {}).get("enwiki", {}).get("title")
             if qid.startswith("Q") and title:
                 found[title] = qid
-        time.sleep(1)
+        time.sleep(pause)
     return found
 
 
@@ -365,7 +378,11 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False) -> d
     # A table that links a person's article gives their Wikidata entry, and with it a photo and a birth date.
     linked = {row[0] for row in conn.execute("select person_id from person_external_id where scheme = 'wikidata'")}
     wanted = {person_id: title for person_id, title in articles.items() if person_id not in linked}
-    ids = wikidata_ids(sorted(set(wanted.values())))
+    try:
+        ids = wikidata_ids(sorted(set(wanted.values())))
+    except LookupFailed as problem:     # results still load; the checks notice if photos went missing
+        ids = {}
+        report["wikidata_lookup_failed"] = str(problem)
     for person_id, title in wanted.items():
         if title in ids:
             report["wikidata_links_added"] += conn.execute(

@@ -18,138 +18,6 @@
  "held": true,
  "results": null,
  "polls": {
-  "general:": {
-   "held": "2026-11-03",
-   "candidates": [
-    {
-     "id": 225,
-     "name": "Juliana Stratton"
-    },
-    {
-     "id": 239,
-     "name": "Don Tracy"
-    }
-   ],
-   "polls": [
-    {
-     "pollster": "Research Co.",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 450,
-     "population": "LV",
-     "moe": 4.6,
-     "undecided": 5.0,
-     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
-     "values": {
-      "225": 53.0,
-      "239": 41.0
-     },
-     "start": "2026-10-31",
-     "end": "2026-11-02",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "ActiVote",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 400,
-     "population": "LV",
-     "moe": 4.9,
-     "undecided": null,
-     "url": "https://www.activote.net/polls/2026/il-u-s-senate/2026-10-30/",
-     "values": {
-      "225": 56.0,
-      "239": 44.0
-     },
-     "start": "2026-10-21",
-     "end": "2026-10-30",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "ActiVote",
-     "partisan": null,
-     "sponsor": null,
-     "sample": 400,
-     "population": "LV",
-     "moe": 4.9,
-     "undecided": null,
-     "url": "https://www.activote.net/polls/2026/il-u-s-senate/2026-10-20/",
-     "values": {
-      "225": 59.0,
-      "239": 42.0
-     },
-     "start": "2026-09-26",
-     "end": "2026-10-20",
-     "paid_by_a_side": false
-    },
-    {
-     "pollster": "Public Policy Polling",
-     "partisan": "D",
-     "sponsor": "Poll conducted for Chicago News Weekly.",
-     "sample": 569,
-     "population": "LV",
-     "moe": null,
-     "undecided": 15.0,
-     "url": "https://www.cnwmedia.com/article/cnw-poll-pritzker-leads-bailey-by-20-points-democrats-ahead-in-four-other-statewide-races",
-     "values": {
-      "225": 49.0,
-      "239": 36.0
-     },
-     "start": "2026-09-30",
-     "end": "2026-10-01",
-     "paid_by_a_side": false
-    }
-   ],
-   "trackers": [
-    {
-     "pollster": "270toWin",
-     "partisan": null,
-     "sponsor": null,
-     "sample": null,
-     "population": null,
-     "moe": null,
-     "undecided": 5.3,
-     "url": "https://www.270towin.com/2026-senate-polls/illinois",
-     "values": {
-      "225": 53.7,
-      "239": 41.0
-     },
-     "start": "2026-09-30",
-     "end": "2026-11-02",
-     "paid_by_a_side": false
-    }
-   ],
-   "average": {
-    "polls": 2,
-    "from": "2026-10-30",
-    "to": "2026-11-02",
-    "values": {
-     "225": 54.5,
-     "239": 42.5
-    }
-   },
-   "average_independent": {
-    "polls": 2,
-    "from": "2026-10-30",
-    "to": "2026-11-02",
-    "values": {
-     "225": 54.5,
-     "239": 42.5
-    }
-   },
-   "trend": [],
-   "result": {
-    "225": 62.1,
-    "239": 36.3
-   },
-   "miss": {
-    "winner": 225,
-    "runner_up": 239,
-    "polled_margin": 12.0,
-    "actual_margin": 25.7,
-    "difference": 13.7
-   }
-  },
   "primary:DEM": {
    "held": "2026-03-17",
    "candidates": [
@@ -285,8 +153,9 @@
      "undecided": 31.0,
      "url": "https://demlgs.org/wp-content/uploads/2026/02/PPP-IL-Senate-Memo-Feb-25-2026.pdf",
      "values": {
-      "225": 37.0,
-      "228": 32.0
+      "225": 27.0,
+      "227": 13.0,
+      "228": 29.0
      },
      "start": "2026-02-23",
      "end": "2026-02-24",
@@ -302,9 +171,8 @@
      "undecided": 31.0,
      "url": "https://demlgs.org/wp-content/uploads/2026/02/PPP-IL-Senate-Memo-Feb-25-2026.pdf",
      "values": {
-      "225": 27.0,
-      "227": 13.0,
-      "228": 29.0
+      "225": 37.0,
+      "228": 32.0
      },
      "start": "2026-02-23",
      "end": "2026-02-24",
@@ -681,6 +549,138 @@
     "24": 5.6
    },
    "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 225,
+     "name": "Juliana Stratton"
+    },
+    {
+     "id": 239,
+     "name": "Don Tracy"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 5.0,
+     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
+     "values": {
+      "225": 53.0,
+      "239": 41.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/il-u-s-senate/2026-10-30/",
+     "values": {
+      "225": 56.0,
+      "239": 44.0
+     },
+     "start": "2026-10-21",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/il-u-s-senate/2026-10-20/",
+     "values": {
+      "225": 59.0,
+      "239": 42.0
+     },
+     "start": "2026-09-26",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll conducted for Chicago News Weekly.",
+     "sample": 569,
+     "population": "LV",
+     "moe": null,
+     "undecided": 15.0,
+     "url": "https://www.cnwmedia.com/article/cnw-poll-pritzker-leads-bailey-by-20-points-democrats-ahead-in-four-other-statewide-races",
+     "values": {
+      "225": 49.0,
+      "239": 36.0
+     },
+     "start": "2026-09-30",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.3,
+     "url": "https://www.270towin.com/2026-senate-polls/illinois",
+     "values": {
+      "225": 53.7,
+      "239": 41.0
+     },
+     "start": "2026-09-30",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 2,
+    "from": "2026-10-30",
+    "to": "2026-11-02",
+    "values": {
+     "225": 54.5,
+     "239": 42.5
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-10-30",
+    "to": "2026-11-02",
+    "values": {
+     "225": 54.5,
+     "239": 42.5
+    }
+   },
+   "trend": [],
+   "result": {
+    "225": 62.1,
+    "239": 36.3
+   },
+   "miss": {
+    "winner": 225,
+    "runner_up": 239,
+    "polled_margin": 12.0,
+    "actual_margin": 25.7,
+    "difference": 13.7
+   }
   }
  },
  "positions_trial": true,
@@ -700,37 +700,37 @@
     "econ_labor": {
      "stated": [
       1.0,
-      0.3
+      0.299
      ]
     },
     "gov_filibuster": {
      "stated": [
       -1.0,
-      0.3
+      0.299
      ]
     },
     "health_coverage": {
      "stated": [
       1.0,
-      0.3
+      0.299
      ]
     },
     "imm_enforcement": {
      "stated": [
       -1.0,
-      0.231
+      0.23
      ]
     },
     "imm_status": {
      "stated": [
       -1.0,
-      0.231
+      0.23
      ]
     },
     "tech_ai": {
      "stated": [
       -0.5,
-      0.231
+      0.23
      ]
     }
    },
@@ -858,64 +858,34 @@
    },
    "votes_on_record": 5105,
    "positions": {
-    "econ_regulation": {
-     "record": [
-      -0.28,
-      1.0
-     ]
-    },
-    "guns_purchase": {
-     "record": [
-      -0.434,
-      0.63
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      0.012,
-      0.708
-     ]
-    },
-    "foreign_engagement": {
-     "record": [
-      0.01,
-      0.494
-     ]
-    },
-    "gov_executive": {
-     "record": [
-      0.428,
-      0.765
-     ]
-    },
-    "energy_fossil": {
-     "record": [
-      0.355,
-      0.794
-     ]
-    },
-    "econ_top_tax": {
-     "record": [
-      0.019,
-      0.383
-     ]
-    },
-    "imm_asylum": {
-     "record": [
-      0.097,
-      0.383
-     ]
-    },
     "econ_labor": {
      "record": [
       0.495,
       0.941
      ]
     },
-    "foreign_china": {
+    "econ_regulation": {
+     "record": [
+      -0.254,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.515,
+      0.993
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.144,
+      0.506
+     ]
+    },
+    "econ_trade": {
      "record": [
       0.0,
-      0.351
+      0.577
      ]
     },
     "edu_college": {
@@ -930,64 +900,76 @@
       0.411
      ]
     },
-    "econ_spending": {
-     "record": [
-      0.444,
-      0.959
-     ]
-    },
     "energy_clean": {
      "record": [
-      -0.382,
-      0.276
+      -0.333,
+      0.402
      ]
     },
-    "justice_policing": {
+    "energy_emissions": {
      "record": [
-      0.193,
-      0.844
+      0.265,
+      0.955
      ]
     },
-    "gov_voting": {
+    "energy_fossil": {
      "record": [
-      -0.771,
-      0.771
+      0.299,
+      0.967
      ]
     },
-    "gov_money": {
+    "foreign_china": {
      "record": [
-      0.5,
-      0.514
+      0.0,
+      0.624
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.323,
+      0.509
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
      ]
     },
     "gov_courts": {
      "record": [
       0.191,
-      0.329
+      0.328
      ]
     },
-    "rights_dei": {
+    "gov_executive": {
      "record": [
-      0.743,
-      0.377
+      0.428,
+      0.765
      ]
     },
-    "repro_legality": {
+    "gov_money": {
      "record": [
-      0.5,
-      0.571
+      0.415,
+      0.557
      ]
     },
-    "repro_federal": {
+    "gov_voting": {
      "record": [
-      -0.916,
-      0.464
+      -0.708,
+      0.854
      ]
     },
-    "repro_access": {
+    "guns_purchase": {
      "record": [
-      -1.0,
-      0.268
+      -0.403,
+      0.697
      ]
     },
     "guns_redflag": {
@@ -996,34 +978,16 @@
       0.242
      ]
     },
-    "foreign_ukraine": {
-     "record": [
-      -0.827,
-      0.631
-     ]
-    },
-    "rights_discrimination": {
-     "record": [
-      0.479,
-      0.621
-     ]
-    },
     "guns_weapons": {
      "record": [
       0.451,
       0.513
      ]
     },
-    "rights_trans": {
+    "imm_asylum": {
      "record": [
-      -0.364,
-      0.62
-     ]
-    },
-    "econ_trade": {
-     "record": [
-      0.0,
-      0.577
+      0.097,
+      0.383
      ]
     },
     "imm_enforcement": {
@@ -1032,10 +996,16 @@
       0.934
      ]
     },
-    "energy_emissions": {
+    "imm_status": {
      "record": [
-      0.25,
-      0.853
+      0.0,
+      0.277
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.202,
+      0.89
      ]
     },
     "justice_sentencing": {
@@ -1044,22 +1014,52 @@
       0.783
      ]
     },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.464
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
     "safety_family": {
      "record": [
       -0.5,
       0.222
      ]
     },
-    "foreign_israel": {
+    "tech_privacy": {
      "record": [
-      -0.375,
-      0.339
-     ]
-    },
-    "imm_status": {
-     "record": [
-      0.0,
-      0.277
+      0.012,
+      0.708
      ]
     }
    },
@@ -1107,124 +1107,34 @@
    },
    "votes_on_record": 7533,
    "positions": {
-    "health_coverage": {
-     "record": [
-      0.311,
-      0.563
-     ]
-    },
-    "energy_fossil": {
-     "record": [
-      0.32,
-      0.892
-     ]
-    },
-    "econ_regulation": {
-     "record": [
-      -0.273,
-      1.0
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      -0.004,
-      0.758
-     ]
-    },
-    "repro_legality": {
-     "record": [
-      0.448,
-      0.611
-     ]
-    },
-    "repro_federal": {
-     "record": [
-      -0.756,
-      0.514
-     ]
-    },
     "econ_labor": {
      "record": [
       0.507,
       0.904
      ]
     },
-    "edu_federal": {
+    "econ_regulation": {
      "record": [
-      0.422,
-      0.437
-     ]
-    },
-    "gov_executive": {
-     "record": [
-      0.357,
-      0.802
+      -0.24,
+      1.0
      ]
     },
     "econ_spending": {
      "record": [
-      0.445,
-      0.969
-     ]
-    },
-    "foreign_israel": {
-     "record": [
-      -0.23,
-      0.42
-     ]
-    },
-    "econ_trade": {
-     "record": [
-      0.0,
-      0.507
-     ]
-    },
-    "energy_emissions": {
-     "record": [
-      0.25,
-      0.862
+      0.512,
+      0.994
      ]
     },
     "econ_top_tax": {
      "record": [
-      0.042,
-      0.426
+      -0.113,
+      0.54
      ]
     },
-    "imm_asylum": {
+    "econ_trade": {
      "record": [
-      0.125,
-      0.447
-     ]
-    },
-    "imm_status": {
-     "record": [
-      -0.06,
-      0.347
-     ]
-    },
-    "energy_clean": {
-     "record": [
-      -0.396,
-      0.307
-     ]
-    },
-    "imm_enforcement": {
-     "record": [
-      -0.27,
-      0.937
-     ]
-    },
-    "guns_purchase": {
-     "record": [
-      -0.446,
-      0.702
-     ]
-    },
-    "foreign_engagement": {
-     "record": [
-      0.01,
-      0.494
+      -0.076,
+      0.566
      ]
     },
     "edu_college": {
@@ -1233,40 +1143,88 @@
       0.644
      ]
     },
-    "justice_policing": {
+    "edu_federal": {
      "record": [
-      0.116,
-      0.876
+      0.422,
+      0.436
      ]
     },
-    "gov_voting": {
+    "energy_clean": {
      "record": [
-      -0.771,
-      0.771
+      -0.346,
+      0.428
      ]
     },
-    "gov_money": {
+    "energy_emissions": {
      "record": [
-      0.5,
-      0.514
+      0.264,
+      0.964
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.289,
+      0.981
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.551
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.01,
+      0.494
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.237,
+      0.569
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
      ]
     },
     "gov_courts": {
      "record": [
       0.191,
-      0.329
+      0.328
      ]
     },
-    "rights_dei": {
+    "gov_executive": {
      "record": [
-      0.743,
-      0.377
+      0.357,
+      0.801
      ]
     },
-    "repro_access": {
+    "gov_money": {
      "record": [
-      -1.0,
-      0.268
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.418,
+      0.756
      ]
     },
     "guns_redflag": {
@@ -1275,34 +1233,40 @@
       0.242
      ]
     },
-    "foreign_ukraine": {
-     "record": [
-      -0.827,
-      0.631
-     ]
-    },
-    "rights_discrimination": {
-     "record": [
-      0.479,
-      0.621
-     ]
-    },
     "guns_weapons": {
      "record": [
       0.451,
       0.513
      ]
     },
-    "rights_trans": {
+    "health_coverage": {
      "record": [
-      -0.364,
-      0.62
+      0.239,
+      0.597
      ]
     },
-    "foreign_china": {
+    "imm_asylum": {
      "record": [
-      0.0,
-      0.242
+      0.125,
+      0.447
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.27,
+      0.937
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.06,
+      0.347
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.135,
+      0.913
      ]
     },
     "justice_sentencing": {
@@ -1311,10 +1275,52 @@
       0.783
      ]
     },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.268
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.756,
+      0.514
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.448,
+      0.611
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.734,
+      0.388
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.674
+     ]
+    },
     "safety_family": {
      "record": [
       -0.5,
       0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.004,
+      0.757
      ]
     }
    },
@@ -1780,7 +1786,7 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": true,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dick%20Durbin%20October%202017%20%28cropped%29.jpg",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dick%20Durbin%202022%20official%20portrait%20%28cropped%29.jpg",
    "website": "https://www.durbin.senate.gov/",
    "raised": 84084,
    "office": {
@@ -1791,70 +1797,22 @@
    },
    "votes_on_record": 5083,
    "positions": {
-    "imm_enforcement": {
-     "record": [
-      -0.095,
-      0.492
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      0.008,
-      0.676
-     ]
-    },
-    "justice_sentencing": {
-     "record": [
-      0.444,
-      0.46
-     ]
-    },
-    "repro_legality": {
-     "record": [
-      0.354,
-      0.323
-     ]
-    },
-    "repro_federal": {
-     "record": [
-      -0.597,
-      0.298
-     ]
-    },
-    "health_coverage": {
-     "record": [
-      0.133,
-      0.638
-     ]
-    },
-    "imm_asylum": {
-     "record": [
-      -0.08,
-      0.465
-     ]
-    },
     "econ_regulation": {
      "record": [
-      -0.26,
-      0.997
+      -0.24,
+      1.0
      ]
     },
-    "foreign_engagement": {
+    "econ_spending": {
      "record": [
-      0.384,
-      0.908
+      0.454,
+      0.976
      ]
     },
-    "gov_executive": {
+    "econ_trade": {
      "record": [
-      0.5,
-      0.996
-     ]
-    },
-    "foreign_israel": {
-     "record": [
-      -0.25,
-      0.349
+      -0.413,
+      0.87
      ]
     },
     "edu_college": {
@@ -1863,34 +1821,40 @@
       0.391
      ]
     },
+    "energy_emissions": {
+     "record": [
+      0.299,
+      0.941
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.214,
+      0.937
+     ]
+    },
     "foreign_china": {
      "record": [
       0.0,
       0.237
      ]
     },
-    "justice_policing": {
+    "foreign_defense": {
      "record": [
-      0.0,
-      0.255
+      0.165,
+      0.333
      ]
     },
-    "econ_spending": {
+    "foreign_engagement": {
      "record": [
-      0.359,
-      0.87
+      0.384,
+      0.908
      ]
     },
-    "gov_voting": {
+    "foreign_israel": {
      "record": [
-      -0.744,
-      0.727
-     ]
-    },
-    "gov_money": {
-     "record": [
-      0.5,
-      0.671
+      -0.25,
+      0.349
      ]
     },
     "foreign_ukraine": {
@@ -1899,10 +1863,70 @@
       0.456
      ]
     },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.996
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.756
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.744,
+      0.727
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.105,
+      0.711
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.08,
+      0.465
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.095,
+      0.492
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.053,
+      0.311
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.444,
+      0.46
+     ]
+    },
     "repro_access": {
      "record": [
       -0.582,
       0.609
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.597,
+      0.298
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.354,
+      0.323
      ]
     },
     "rights_discrimination": {
@@ -1911,22 +1935,16 @@
       0.355
      ]
     },
-    "energy_emissions": {
+    "safety_family": {
      "record": [
-      0.25,
-      0.881
+      -0.445,
+      0.34
      ]
     },
-    "energy_fossil": {
+    "tech_privacy": {
      "record": [
-      0.186,
-      0.792
-     ]
-    },
-    "econ_trade": {
-     "record": [
-      -0.404,
-      0.844
+      0.008,
+      0.676
      ]
     }
    },
