@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -85,7 +86,7 @@
     "energy_clean": {
      "record": [
       0.5,
-      0.437
+      0.436
      ]
     },
     "energy_emissions": {
@@ -103,13 +104,13 @@
     "foreign_china": {
      "record": [
       0.0,
-      0.706
+      0.705
      ]
     },
     "foreign_engagement": {
      "record": [
       0.5,
-      0.476
+      0.475
      ]
     },
     "foreign_israel": {
@@ -145,7 +146,7 @@
     "guns_carry": {
      "record": [
       0.5,
-      0.229
+      0.228
      ]
     },
     "guns_purchase": {
@@ -157,7 +158,7 @@
     "guns_weapons": {
      "record": [
       -0.5,
-      0.397
+      0.396
      ]
     },
     "imm_asylum": {
@@ -226,6 +227,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 59,
    "money": {
     "as_of": "2026-11-23",
@@ -266,6 +269,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -305,6 +310,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -344,6 +351,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-07-29",
@@ -383,6 +392,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-07-29",
@@ -414,6 +425,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -445,6 +458,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-04-21",

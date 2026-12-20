@@ -396,7 +396,8 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
                 party_code = excluded.party_code, fec_candidate_id = excluded.fec_candidate_id,
                 incumbency = excluded.incumbency, receipts = excluded.receipts,
                 disbursements = excluded.disbursements, finance_as_of = excluded.finance_as_of,
-                is_active = excluded.is_active, committee_id = excluded.committee_id
+                is_active = excluded.is_active or race_candidate.status is not null,
+                committee_id = excluded.committee_id
             """,
             (race_ids[entry.seat], person_id, lead.party, lead.fec_id, lead.incumbency,
              lead.receipts, lead.disbursements, lead.finance_as_of, entry.is_active, lead.committee_id),
@@ -404,7 +405,8 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
 
     # A person merged into another this run no longer stands in the race.
     stale = conn.execute(
-        "delete from race_candidate where race_id = any(%s) and not person_id = any(%s) returning person_id",
+        "delete from race_candidate where race_id = any(%s) and not person_id = any(%s) "
+        "and status is null returning person_id",
         (list(race_ids.values()), list(person_ids.values()))).fetchall()
     conn.execute(
         "delete from person p where p.id = any(%s) "

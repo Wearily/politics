@@ -4,8 +4,8 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { match } from "../lib/match";
 import type { Match, Positions } from "../lib/match";
-import { IMPORTANT, coreQuestions, replay } from "../lib/quiz";
-import type { Bank } from "../lib/quiz";
+import { IMPORTANT, coreQuestions, replay, withRaceIssues } from "../lib/quiz";
+import type { Bank, RaceIssue } from "../lib/quiz";
 import { load } from "../lib/store";
 import { at } from "../lib/base";
 
@@ -26,7 +26,8 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
     Promise.all([
       fetch(at("/data/bank.json")).then((r) => r.json()),
       fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json()),
-    ]).then(([bank, race]: [Bank, { candidates: Person[]; positions_trial?: boolean }]) => {
+    ]).then(([base, race]: [Bank, { candidates: Person[]; positions_trial?: boolean; issues?: RaceIssue[] }]) => {
+      const bank = withRaceIssues(base, race.issues);
       const scored = race.candidates.filter((person) => Object.keys(person.positions ?? {}).length > 0);
       if (scored.length === 0) return setState({ kind: "no_positions" });
       const blank = race.candidates.filter((person) => !scored.includes(person));

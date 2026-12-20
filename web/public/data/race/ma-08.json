@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -61,7 +62,7 @@
     "econ_top_tax": {
      "record": [
       -0.003,
-      0.551
+      0.55
      ]
     },
     "econ_trade": {
@@ -109,7 +110,7 @@
     "foreign_defense": {
      "record": [
       0.385,
-      0.303
+      0.302
      ]
     },
     "foreign_engagement": {
@@ -157,13 +158,13 @@
     "guns_carry": {
      "record": [
       0.466,
-      0.342
+      0.341
      ]
     },
     "guns_purchase": {
      "record": [
       -0.426,
-      0.739
+      0.738
      ]
     },
     "guns_redflag": {
@@ -175,13 +176,13 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_coverage": {
      "record": [
       0.255,
-      0.594
+      0.593
      ]
     },
     "health_drug_prices": {
@@ -229,7 +230,7 @@
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
@@ -287,6 +288,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 71,
    "money": {
     "as_of": "2026-11-23",
@@ -327,6 +330,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-12-31",
@@ -366,6 +371,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -397,6 +404,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-06-30",
@@ -428,6 +437,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-03-31",

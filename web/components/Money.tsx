@@ -15,7 +15,16 @@ const SOURCES: { key: keyof NonNullable<MoneyDetail["summary"]>["sources"]; labe
 ];
 const share = (part: number, whole: number) => (whole > 0 ? `${Math.round((part / whole) * 100)}%` : "–");
 
-export function Money({ data }: { data: MoneyDetail | null }) {
+// The FEC reports in two-year periods; the one a report date falls in, as "2025–26".
+function period(asOf: string | null | undefined): string {
+  if (!asOf) return "";
+  const year = Number(asOf.slice(0, 4)), end = year + (year % 2);
+  return ` in ${end - 1}–${String(end).slice(2)}`;
+}
+
+// `campaign` names the race the money was raised for ("Texas Senate 2026"):
+// each race has its own figures, and none of it is a career total.
+export function Money({ data, campaign }: { data: MoneyDetail | null; campaign?: string }) {
   if (!data) {
     return (
       <>
@@ -34,7 +43,7 @@ export function Money({ data }: { data: MoneyDetail | null }) {
       {summary && (
         <>
           <p className="soft small" style={{ marginTop: "0.6rem" }}>
-            {money(summary.total)} raised{summary.as_of && `, reported through ${longDate(summary.as_of)}`}.
+            {money(summary.total)} raised{campaign && ` for the ${campaign} campaign`}{period(summary.as_of)}{summary.as_of && `, reported through ${longDate(summary.as_of)}`}.
           </p>
           <div className="split" role="img" aria-label={rows.map((row) => `${row.label} ${share(summary.sources[row.key], summary.total)}`).join(", ")}>
             {rows.map((row) => <i key={row.key} className={`m-${row.key}`} style={{ flexGrow: summary.sources[row.key] }} />)}

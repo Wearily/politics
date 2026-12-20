@@ -77,3 +77,30 @@ test("the belief map keeps people the right distance apart", async () => {
   assert.ok(Math.abs(flat(0, 2) - 2) < 0.05 && Math.abs(flat(0, 1) - 1) < 0.1);    // the far pair stays far, the near pair near
   assert.ok(flat(3, 1) > 0.3);                                                    // the fourth is off that line
 });
+
+import { withRaceIssues } from "./quiz.ts";
+
+test("a race's own issue joins the bank for that race only", () => {
+  const axis = { id: "race_2026_wa_dam", topic: "race", name: "Dams", a: "Remove", b: "Keep", anchors: ["1", "2", "3", "4", "5"] };
+  const question = { id: "q_race_2026_wa_dam", topic: "race", core: false, a: "Out", b: "Stay", axes: { [axis.id]: 1 } };
+  const local = withRaceIssues(bank, [{ axis, question, why: "", sources: [] }]);
+  assert.equal(local.axes.length, bank.axes.length + 1);
+  assert.equal(withRaceIssues(bank, []), bank);
+  const profile = replay(local, [[question.id, "strong_a"]]);
+  assert.ok(axisEstimate(profile, axis.id).mean < -0.5);
+  // The same answers against the national bank: the race's question is simply not there.
+  assert.equal(replay(bank, [[question.id, "strong_a"]]).asked.length, 0);
+});
+
+test("Neither sits between the statements, more loosely than In between", () => {
+  const question = bank.questions.find((q) => !q.core && !q.span && Object.keys(q.axes).length === 1)!;
+  const axisId = Object.keys(question.axes)[0];
+  const after = (answer: Answer) => {
+    const profile = start(bank);
+    profile.mean[profile.index.get(axisId)!] = 0.8;
+    recordAnswer(profile, question, answer);
+    return axisEstimate(profile, axisId);
+  };
+  assert.ok(after("between").mean < after("neither").mean && after("neither").mean < after("not_sure").mean);
+  assert.ok(after("between").variance < after("neither").variance);
+});

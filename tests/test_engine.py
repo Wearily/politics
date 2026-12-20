@@ -191,3 +191,20 @@ def test_published_bank_is_up_to_date():
     import export_bank
     assert json.loads(export_bank.BANK_FILE.read_text()) == export_bank.bank_json()
     assert json.loads(export_bank.EXAMPLE_FILE.read_text()) == json.loads(json.dumps(export_bank.example()))
+
+
+def test_neither_sits_between_the_statements_but_loosely():
+    """Turning down both statements pulls toward the middle of the pair, by
+    less than "in between" does, and leaves more doubt than it."""
+    from engine import bank as bank_module, quiz
+    bank = bank_module.load()
+    question = next(q for q in bank.questions.values() if not q.core and not q.narrows and len(q.axes) == 1)
+    axis = next(iter(question.axes))
+    results = {}
+    for answer in ("between", "neither", "not_sure"):
+        profile = quiz.Profile.start(bank)
+        profile.mean[profile.order.index(axis)] = 0.8
+        quiz.record_answer(profile, question, answer)
+        results[answer] = profile.axis(axis)
+    assert results["between"].mean < results["neither"].mean < results["not_sure"].mean
+    assert results["between"].variance < results["neither"].variance < results["not_sure"].variance

@@ -20,8 +20,11 @@ const anchor = (axis: Axis, value: number) => axis.anchors[Math.round((value + 1
 const left = (value: number) => `${((value + 1) / 2) * 100}%`;
 const lower = (text: string) => text.charAt(0).toLowerCase() + text.slice(1);
 
-export function Stands({ stands, trial }: { stands: Stand[]; trial: boolean }) {
-  const { topics, axes } = bank();
+export function Stands({ stands, trial, local = [] }: { stands: Stand[]; trial: boolean; local?: Axis[] }) {
+  const national = bank();
+  // Issues that belong to one of this person's races sit in their own group, first.
+  const topics = local.length ? [{ id: "race", name: "In their race" }, ...national.topics] : national.topics;
+  const axes = [...local, ...national.axes];
   const byAxis = new Map(stands.map((stand) => [stand.axis, stand]));
   const groups = topics
     .map(({ id, name }) => ({ id, name, axes: axes.filter((axis) => axis.topic === id && byAxis.has(axis.id)) }))

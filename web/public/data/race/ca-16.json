@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -103,7 +104,7 @@
     "imm_status": {
      "record": [
       0.0,
-      0.277
+      0.276
      ]
     },
     "justice_policing": {
@@ -143,6 +144,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 56,
    "money": {
     "as_of": "2026-11-23",
@@ -182,6 +185,8 @@
     "primary:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-24",
@@ -213,6 +218,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

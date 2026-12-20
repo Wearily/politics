@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -43,7 +44,7 @@
     "econ_labor": {
      "record": [
       -0.43,
-      0.836
+      0.835
      ]
     },
     "econ_regulation": {
@@ -61,13 +62,13 @@
     "econ_top_tax": {
      "record": [
       0.747,
-      0.496
+      0.495
      ]
     },
     "econ_trade": {
      "record": [
       -0.093,
-      0.639
+      0.638
      ]
     },
     "edu_college": {
@@ -115,7 +116,7 @@
     "foreign_defense": {
      "record": [
       0.266,
-      0.249
+      0.248
      ]
     },
     "foreign_engagement": {
@@ -163,7 +164,7 @@
     "guns_carry": {
      "record": [
       0.5,
-      0.229
+      0.228
      ]
     },
     "guns_purchase": {
@@ -181,7 +182,7 @@
     "health_coverage": {
      "record": [
       -0.752,
-      0.444
+      0.443
      ]
     },
     "imm_asylum": {
@@ -217,7 +218,7 @@
     "repro_federal": {
      "record": [
       0.014,
-      0.355
+      0.354
      ]
     },
     "repro_legality": {
@@ -229,7 +230,7 @@
     "rights_dei": {
      "record": [
       -0.44,
-      0.385
+      0.384
      ]
     },
     "rights_discrimination": {
@@ -241,7 +242,7 @@
     "rights_trans": {
      "record": [
       0.715,
-      0.819
+      0.818
      ]
     },
     "safety_family": {
@@ -269,6 +270,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 65,
    "money": {
     "as_of": "2026-11-23",
@@ -309,6 +312,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -348,6 +353,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -379,6 +386,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-03-31",
@@ -410,6 +419,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

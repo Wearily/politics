@@ -33,6 +33,11 @@ ASSUMED_LINK = 0.3
 # The five answers, as a reading on the statement-A-to-statement-B line.
 ANSWERS = {"strong_a": -1.0, "a": -0.5, "between": 0.0, "b": 0.5, "strong_b": 1.0}
 NOT_SURE, DONT_CARE = "not_sure", "dont_care"
+# "Neither": the person turns down both statements. That places them between
+# the two, but loosely: they may hold a view the pair does not offer. So it is
+# read as the midpoint with extra doubt, and moves the estimate only a little.
+NEITHER = "neither"
+NOISE_NEITHER = 0.75
 
 IMPORTANT = 3.0               # weight of a topic the person picked as mattering
 NORMAL = 1.0
@@ -117,8 +122,10 @@ def record_answer(profile: Profile, question: Question, answer: str) -> None:
         return
     h = _reading_weights(profile, question)
     cov_h, reading_variance = _gain(profile, question)
+    if answer == NEITHER:
+        reading_variance += NOISE_NEITHER
     low, high = question.span
-    reading = (low + high) / 2 + ANSWERS[answer] * (high - low) / 2
+    reading = (low + high) / 2 + ANSWERS.get(answer, 0.0) * (high - low) / 2
     surprise = reading - sum(h[i] * profile.mean[i] for i in range(len(h)) if h[i])
     n = len(profile.order)
     for i in range(n):

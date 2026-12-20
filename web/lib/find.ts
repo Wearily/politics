@@ -4,7 +4,7 @@ import { STATE_NAMES, districtName } from "./places.ts";
 
 export type Hit = { href: string; title: string; note?: string };
 export type Places = { zips: Record<string, string>; cities: [string, string, string, number][] };
-export type Known = { house: Set<string>; senate: Set<string> };
+export type Known = { house: Set<string>; senate: Set<string>; president?: string | null };
 
 const clean = (text: string) => text.toLowerCase().replace(/[.'’]/g, "").replace(/\s+/g, " ").trim();
 const CODES = Object.keys(STATE_NAMES);
@@ -13,6 +13,7 @@ const BY_NAME = new Map(CODES.map((code) => [clean(STATE_NAMES[code]), code]));
 // "mi-07" -> "Michigan 7th District"; "mi" -> "Michigan Senate".
 export function raceTitle(id: string): string {
   const [state, seat] = id.split("-");
+  if (state === "president") return `President ${seat}`;
   const name = STATE_NAMES[state.toUpperCase()] ?? state.toUpperCase();
   if (!seat || seat === "special") return `${name} Senate${id.endsWith("-special") ? " (special)" : ""}`;
   return `${name} ${districtName(seat === "al" ? "00" : seat)}`;
@@ -65,6 +66,7 @@ export function find(text: string, known: Known, places: Places | null, people: 
     const race = places.zips[zip];
     if (race) hits.push({ href: `/race/${race}`, title: raceTitle(race), note: `at the centre of ZIP ${zip}` });
   }
+  if (known.president && /^(pres|white house|potus)/i.test(q)) hits.push({ href: `/race/${known.president}`, title: raceTitle(known.president) });
   if (!/\d/.test(q)) {
     for (const state of statesMatching(q).slice(0, 4)) {
       const code = state.toLowerCase();

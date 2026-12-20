@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -67,7 +68,7 @@
     "econ_trade": {
      "record": [
       -0.053,
-      0.693
+      0.692
      ]
     },
     "edu_college": {
@@ -139,7 +140,7 @@
     "gov_executive": {
      "record": [
       0.375,
-      0.792
+      0.791
      ]
     },
     "gov_money": {
@@ -157,7 +158,7 @@
     "guns_purchase": {
      "record": [
       -0.418,
-      0.756
+      0.755
      ]
     },
     "guns_redflag": {
@@ -169,7 +170,7 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_coverage": {
@@ -211,13 +212,13 @@
     "justice_sentencing": {
      "record": [
       -0.25,
-      0.691
+      0.69
      ]
     },
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
@@ -235,7 +236,7 @@
     "rights_dei": {
      "record": [
       0.738,
-      0.383
+      0.382
      ]
     },
     "rights_discrimination": {
@@ -275,6 +276,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 51,
    "money": {
     "as_of": "2026-11-23",
@@ -314,6 +317,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-02",

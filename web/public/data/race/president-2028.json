@@ -1,0 +1,2958 @@
+{
+ "id": "president-2028",
+ "state": "US",
+ "name": "President 2028",
+ "special": false,
+ "office": "president",
+ "district": null,
+ "cycle": 2028,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2028-11-07",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "electoral_college",
+  "verified": true
+ },
+ "held": false,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4610,
+   "name": "Dan Greaney",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 78023,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "declared",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4705,
+   "name": "Royce White",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 0,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "declared",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4826,
+   "name": "Gregory Bovino",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Greg%20Bovino%202026.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "exploring",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 2965,
+   "name": "Don Bacon",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacon%20Don%20119th%20Congress.jpg",
+   "website": "http://www.donbacon2016.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NE",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 5128,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.008,
+      0.968
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.474,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.092,
+      0.995
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.747,
+      0.495
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.77
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.657
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.372,
+      0.369
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.192,
+      0.563
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.494,
+      0.993
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.524,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.86
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.626,
+      0.889
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.788,
+      0.903
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.447
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.442,
+      0.849
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.5,
+      0.253
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.995
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.385
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.369,
+      0.946
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.278
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.208,
+      0.766
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 63,
+   "money": null
+  },
+  {
+   "id": 4815,
+   "name": "Andy Beshear",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy%20Beshear%20in%20April%202026%20%28cropped%202%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4816,
+   "name": "Pete Buttigieg",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pete%20Buttigieg%20in%202024%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4827,
+   "name": "Chris Christie",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Christie%20and%20Steve%20Hayes%20at%20the%202025%20Principles%20First%20Summit%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4828,
+   "name": "Ted Cruz",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Cruz%20senatorial%20portrait.jpg",
+   "website": "https://www.cruz.senate.gov/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "TX",
+    "from": 2013,
+    "to": null
+   },
+   "votes_on_record": 5091,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.5,
+      0.226
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.435,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.058,
+      0.976
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.102,
+      0.824
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.429
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.452,
+      0.244
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.491,
+      0.996
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.522,
+      0.96
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.33
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.199,
+      0.395
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.173,
+      0.806
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.427,
+      0.587
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.93,
+      0.529
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      -0.25,
+      0.919
+     ]
+    },
+    "gov_money": {
+     "record": [
+      -0.25,
+      0.298
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.567,
+      0.663
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.341,
+      0.537
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.19,
+      0.471
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.8
+     ]
+    },
+    "imm_legal_levels": {
+     "record": [
+      -0.482,
+      0.418
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.101,
+      0.481
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.695
+     ]
+    },
+    "repro_access": {
+     "record": [
+      0.324,
+      0.265
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.286,
+      0.49
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.059,
+      0.501
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.231
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.554,
+      0.516
+     ]
+    },
+    "safety_family": {
+     "record": [
+      0.384,
+      0.247
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.011,
+      0.71
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 55,
+   "money": null
+  },
+  {
+   "id": 4829,
+   "name": "Ron DeSantis",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ron%20DeSantis%20113th%20Congress.jpg",
+   "website": "https://rondesantis.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2013,
+    "to": 2018
+   },
+   "votes_on_record": 3624,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.504,
+      0.989
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.385
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.764,
+      0.503
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.5,
+      0.258
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.312
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.561,
+      0.825
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.351
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.679,
+      0.807
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.5,
+      0.301
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.0,
+      0.301
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.142,
+      0.343
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 48,
+   "money": null
+  },
+  {
+   "id": 4817,
+   "name": "Rahm Emanuel",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador-emanuel-portrait.jpg",
+   "website": null,
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IL",
+    "from": 2003,
+    "to": 2009
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": 67,
+   "money": null
+  },
+  {
+   "id": 4818,
+   "name": "Ruben Gallego",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sen.%20Ruben%20Gallego%20official%20Senate%20photo%2C%20119th%20Congress%20%28crop%29.jpg",
+   "website": "https://gallegoforarizona.com",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "AZ",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 6685,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.584,
+      0.656
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.096,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.524,
+      0.993
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.066,
+      0.439
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.338,
+      0.858
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.349,
+      0.583
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.436,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.382,
+      0.276
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.266,
+      0.942
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.016,
+      0.986
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.653
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.169,
+      0.234
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.255,
+      0.746
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.099,
+      0.52
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.462,
+      0.647
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.475,
+      0.986
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.593
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.519,
+      0.871
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.479,
+      0.549
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.512
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.422,
+      0.43
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.117,
+      0.409
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.312,
+      0.983
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.178,
+      0.77
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.843
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.267
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.821,
+      0.492
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.469,
+      0.593
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.596,
+      0.424
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.283,
+      0.295
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.088,
+      0.447
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": 47,
+   "money": null
+  },
+  {
+   "id": 4819,
+   "name": "Kamala Harris",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamala%20Harris%20Vice%20Presidential%20Portrait.jpg",
+   "website": "https://kamalaharris.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "CA",
+    "from": 2017,
+    "to": 2021
+   },
+   "votes_on_record": 1321,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.323,
+      0.728
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.48,
+      0.557
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.469,
+      0.762
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.25,
+      0.385
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.753
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.0,
+      0.378
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.0,
+      0.228
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": 62,
+   "money": null
+  },
+  {
+   "id": 4830,
+   "name": "Josh Hawley",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Hawley%2C%20official%20portrait%2C%20116th%20congress%20%28cropped%29.jpg",
+   "website": "https://joshhawley.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "MO",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3333,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.38,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.114,
+      0.978
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.145,
+      0.789
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.2,
+      0.551
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.49,
+      0.992
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.323,
+      0.937
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.434
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.166,
+      0.786
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.5,
+      0.534
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.128,
+      0.526
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      -0.089,
+      0.958
+     ]
+    },
+    "gov_money": {
+     "record": [
+      -0.25,
+      0.237
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.567,
+      0.663
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.331,
+      0.38
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.251,
+      0.548
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.706
+     ]
+    },
+    "imm_legal_levels": {
+     "record": [
+      -0.482,
+      0.418
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.597
+     ]
+    },
+    "repro_access": {
+     "record": [
+      0.324,
+      0.265
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.152,
+      0.339
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.095,
+      0.353
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.231
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.554,
+      0.516
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.027,
+      0.332
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.0,
+      0.5
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 46,
+   "money": null
+  },
+  {
+   "id": 4820,
+   "name": "Mark Kelly",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Kelly%20Official%20Portrait%20119th.jpg",
+   "website": "https://markkelly.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "AZ",
+    "from": 2020,
+    "to": null
+   },
+   "votes_on_record": 2658,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.187,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.491,
+      0.95
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.376,
+      0.863
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.25,
+      0.285
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.272,
+      0.877
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.202,
+      0.88
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.181,
+      0.659
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.59,
+      0.51
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.971
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.67
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.744,
+      0.726
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.191,
+      0.259
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.347,
+      0.62
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.061,
+      0.276
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.535
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -0.582,
+      0.609
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.241
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.5,
+      0.354
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.0,
+      0.407
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": 62,
+   "money": null
+  },
+  {
+   "id": 4831,
+   "name": "John N. Kennedy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20N.%20Kennedy%20official%20portrait.jpg",
+   "website": "https://johnkennedy.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "LA",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 3932,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.5,
+      0.226
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.419,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.069,
+      0.958
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.132,
+      0.741
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.463,
+      0.481
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.452,
+      0.244
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.49,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.494,
+      0.976
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.33
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.154,
+      0.803
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.414,
+      0.529
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.458,
+      0.534
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      -0.25,
+      0.931
+     ]
+    },
+    "gov_money": {
+     "record": [
+      -0.25,
+      0.298
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.567,
+      0.663
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.086,
+      0.309
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.251,
+      0.548
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.706
+     ]
+    },
+    "imm_legal_levels": {
+     "record": [
+      -0.464,
+      0.237
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.16,
+      0.338
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.597
+     ]
+    },
+    "repro_access": {
+     "record": [
+      0.305,
+      0.243
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.352,
+      0.432
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.037,
+      0.432
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.231
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.554,
+      0.516
+     ]
+    },
+    "safety_family": {
+     "record": [
+      0.384,
+      0.247
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.0,
+      0.603
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 75,
+   "money": null
+  },
+  {
+   "id": 1185,
+   "name": "Ro Khanna",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ro%20Khanna%2C%20official%20portrait%2C%20115th%20Congress.jpg",
+   "website": "https://khanna.house.gov",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CA",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 5128,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.493,
+      0.882
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.237,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.551,
+      0.995
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.066,
+      0.439
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.752
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.436,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.096,
+      0.392
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.265,
+      0.955
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.297,
+      0.971
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.81
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.116,
+      0.489
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.301,
+      0.393
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.742,
+      0.74
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.191,
+      0.328
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.428,
+      0.765
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.415,
+      0.557
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.708,
+      0.854
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.427,
+      0.794
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.451,
+      0.512
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.126,
+      0.431
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.211,
+      0.961
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.0,
+      0.276
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.202,
+      0.89
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.25,
+      0.783
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.267
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.463
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.57
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.743,
+      0.376
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.472,
+      0.512
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.358,
+      0.641
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.239,
+      0.747
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": 50,
+   "money": null
+  },
+  {
+   "id": 4821,
+   "name": "Mitch Landrieu",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/2023%20United%20for%20Infrastructure%20Summit%20Speaking%20%2852903788477%29%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4822,
+   "name": "Don Lemon",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/2026%20Status%20Summit%20206%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1004,
+   "name": "Thomas Massie",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Massie%20Thomas%20119th%20Congress%20%28cropped%202%29.jpg",
+   "website": "https://massie.house.gov",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "KY",
+    "from": 2012,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.432,
+      0.842
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.462,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.206,
+      0.992
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.628
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.022,
+      0.569
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.657
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.293,
+      0.41
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.996
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.52,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.732
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.002,
+      0.241
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.466,
+      0.733
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.267,
+      0.704
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.376,
+      0.593
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.472,
+      0.946
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.808,
+      0.711
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.392,
+      0.638
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.513,
+      0.81
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.047,
+      0.566
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.478,
+      0.993
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      0.5,
+      0.224
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.047,
+      0.878
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.495
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.477,
+      0.377
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.758,
+      0.76
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.375,
+      0.226
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.242,
+      0.88
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 55,
+   "money": null
+  },
+  {
+   "id": 4823,
+   "name": "Gavin Newsom",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/COP31%20-%20Gavin%20Newsom%2011%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4832,
+   "name": "Rand Paul",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rand%20Paul%20Portrait.jpg",
+   "website": "https://paul.senate.gov/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "KY",
+    "from": 2011,
+    "to": null
+   },
+   "votes_on_record": 5091,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.5,
+      0.226
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.467,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.236,
+      0.962
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.43,
+      0.992
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.463,
+      0.481
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.452,
+      0.244
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.496,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.495,
+      0.984
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.247
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.199,
+      0.395
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.416,
+      0.951
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.143,
+      0.419
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.343,
+      0.514
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.47,
+      1.0
+     ]
+    },
+    "gov_money": {
+     "record": [
+      -0.25,
+      0.298
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.628,
+      0.522
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.251,
+      0.464
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.271,
+      0.563
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.746
+     ]
+    },
+    "imm_legal_levels": {
+     "record": [
+      -0.464,
+      0.237
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.476
+     ]
+    },
+    "repro_access": {
+     "record": [
+      0.305,
+      0.243
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.364,
+      0.459
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.034,
+      0.459
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.231
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.403,
+      0.512
+     ]
+    },
+    "safety_family": {
+     "record": [
+      0.384,
+      0.247
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.015,
+      0.613
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 63,
+   "money": null
+  },
+  {
+   "id": 4833,
+   "name": "Mike Pence",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Pence%20official%20Vice%20Presidential%20portrait.jpg",
+   "website": "https://trumpwhitehouse.archives.gov/people/mike-pence/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IN",
+    "from": 2001,
+    "to": 2013
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 67,
+   "money": null
+  },
+  {
+   "id": 4834,
+   "name": "Mike Pompeo",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Pompeo%20official%20photo.jpg",
+   "website": "https://www.whitehouse.gov/people/mike-pompeo/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "KS",
+    "from": 2011,
+    "to": 2017
+   },
+   "votes_on_record": 2584,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.48,
+      0.959
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.394
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.562,
+      0.82
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.306
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.675,
+      0.813
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.257
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.5,
+      0.301
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.0,
+      0.301
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.14,
+      0.294
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 62,
+   "money": null
+  },
+  {
+   "id": 4824,
+   "name": "Elissa Slotkin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Elissa%20Slotkin%202026%20Official%20Portrait.jpg",
+   "website": "https://elissaslotkin.org",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "MI",
+    "from": 2025,
+    "to": null
+   },
+   "votes_on_record": 4156,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.584,
+      0.656
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.128,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.534,
+      0.99
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.203,
+      0.3
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.294,
+      0.921
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.372,
+      0.644
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.5,
+      0.326
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.382,
+      0.276
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.119,
+      0.952
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.036,
+      0.988
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.805
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.255,
+      0.746
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      -0.302,
+      0.398
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.462,
+      0.647
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.476,
+      0.987
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.614
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.519,
+      0.871
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.5,
+      0.611
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.242
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.418,
+      0.347
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.4,
+      0.296
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.367
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.097,
+      0.383
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.387,
+      0.976
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.12,
+      0.617
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.452,
+      0.749
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -1.0,
+      0.267
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.916,
+      0.463
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.57
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.599,
+      0.414
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.479,
+      0.621
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.068,
+      0.539
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": 50,
+   "money": null
+  },
+  {
+   "id": 4825,
+   "name": "Nina Turner",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nina%20Turner%20crop.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Democratic_Party_presidential_primaries",
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4835,
+   "name": "JD Vance",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/March%202026%20Official%20Vice%20Presidential%20Portrait%20of%20JD%20Vance.jpg",
+   "website": "https://www.whitehouse.gov/administration/jd-vance/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "OH",
+    "from": 2023,
+    "to": 2025
+   },
+   "votes_on_record": 692,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.5,
+      0.226
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.5,
+      0.989
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.417,
+      0.434
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.429
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.919
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.613
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.378
+     ]
+    },
+    "imm_legal_levels": {
+     "record": [
+      -0.464,
+      0.237
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": "interested",
+   "status_source": "https://en.wikipedia.org/wiki/2028_Republican_Party_presidential_primaries",
+   "age": 42,
+   "money": null
+  },
+  {
+   "id": 4601,
+   "name": "Phyllis Jager",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 314000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4513,
+   "name": "Diane Sare",
+   "party": "UN",
+   "party_name": "UN",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 148561,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4264,
+   "name": "Wayne Anthony Pope Sr.",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 52499,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4307,
+   "name": "John Allen Prince",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 31150,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4296,
+   "name": "Shiva Ayyadurai",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 22487,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4265,
+   "name": "Jo Jorgensen",
+   "party": "LIB",
+   "party_name": "Libertarian",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jo%20Jorgensen%20by%20Gage%20Skidmore%203%20%2850448627641%29.jpg",
+   "website": "https://joj2020.com/",
+   "raised": 11766,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": 69,
+   "money": null
+  },
+  {
+   "id": 4495,
+   "name": "Lance A Williams",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 11570,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4262,
+   "name": "Timothy Villari",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 8228,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4340,
+   "name": "Willie Felix Carter",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7951,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4517,
+   "name": "James Trainor",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 7646,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4676,
+   "name": "Todd Neal Clifton",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5746,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4655,
+   "name": "Jacqueline Renee Arechiga",
+   "party": "IND",
+   "party_name": "Independent",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5261,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4320,
+   "name": "Rachel Lydia Rand",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5208,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4566,
+   "name": "James Robert Antonik",
+   "party": "W",
+   "party_name": "W",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4394,
+   "name": "Vincent Dean Cordova Jr.",
+   "party": "NON",
+   "party_name": "NON",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5000,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

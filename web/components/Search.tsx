@@ -31,7 +31,7 @@ function locate(address: string): Promise<Address | null> {
   });
 }
 
-export function Search({ races, senate, within }: { races: string[]; senate: string[]; within?: string }) {
+export function Search({ races, senate, within, president = null }: { races: string[]; senate: string[]; within?: string; president?: string | null }) {
   const router = useRouter();
   const [text, setText] = useState("");
   const [places, setPlaces] = useState<Places | null>(null);
@@ -39,7 +39,7 @@ export function Search({ races, senate, within }: { races: string[]; senate: str
   const [found, setFound] = useState<Hit | null>(null);
   const [state, setState] = useState<"idle" | "looking" | "none">("idle");
   const asked = useRef(false);
-  const known = useMemo(() => ({ house: new Set(races), senate: new Set(senate) }), [races, senate]);
+  const known = useMemo(() => ({ house: new Set(races), senate: new Set(senate), president }), [races, senate, president]);
 
   const load = () => {
     if (asked.current) return;

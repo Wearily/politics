@@ -385,3 +385,4 @@ details.more[open] > summary { display: none; }
 .hits { list-style: none; margin: 0.25rem 0 0; padding: 0; }
 .hits a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.25rem 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); text-decoration: none; }
 .hits a:hover .racename { text-decoration: underline; text-underline-offset: 3px; }
+.tag.local { margin-left: 0.5em; font-weight: 400; vertical-align: 0.1em; }

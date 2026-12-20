@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -47,6 +48,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -86,6 +89,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -230,7 +235,7 @@
     "guns_purchase": {
      "record": [
       -0.426,
-      0.739
+      0.738
      ]
     },
     "guns_redflag": {
@@ -242,7 +247,7 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "imm_asylum": {
@@ -260,7 +265,7 @@
     "imm_status": {
      "record": [
       0.0,
-      0.277
+      0.276
      ]
     },
     "justice_policing": {
@@ -278,25 +283,25 @@
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
      "record": [
       -0.916,
-      0.464
+      0.463
      ]
     },
     "repro_legality": {
      "record": [
       0.5,
-      0.571
+      0.57
      ]
     },
     "rights_dei": {
      "record": [
       0.824,
-      0.499
+      0.498
      ]
     },
     "rights_discrimination": {
@@ -320,13 +325,15 @@
     "tech_privacy": {
      "record": [
       0.253,
-      0.728
+      0.727
      ]
     }
    },
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 70,
    "money": null
   },
@@ -345,6 +352,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -376,6 +385,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -407,6 +418,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -438,6 +451,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-06-30",

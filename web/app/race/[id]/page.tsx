@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { STATE_NAMES, longDate, race, races, seatName } from "../../../lib/data";
 import type { Race } from "../../../lib/data";
+import { Chambers } from "../../../components/Chambers";
 import { RaceField } from "../../../components/RaceField";
 import { TopBar } from "../../../components/TopBar";
 
@@ -9,12 +10,14 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
-  return { title: `${seatName(race((await params).id))} 2026 · Politics` };
+  const data = race((await params).id);
+  return { title: `${seatName(data)} ${data.cycle ?? 2026} · Politics` };
 }
 
 // One line on how the winner is decided, from the race's rules.
 function method(data: Race): string {
   const { primary_type, primary_method, general_method } = data.rules;
+  if (general_method === "electoral_college") return "Each party picks a nominee through state primaries and caucuses; the Electoral College decides the general election.";
   if (primary_type === "top_four") return "All candidates run in one primary; the top four advance to a ranked-choice general.";
   if (primary_type === "top_two") return "All candidates run in one primary; the top two advance to the general.";
   if (general_method === "ranked_choice") return "Voters rank candidates; the lowest is dropped until one has a majority.";
@@ -25,15 +28,17 @@ function method(data: Race): string {
 
 export default async function RacePage({ params }: { params: Promise<{ id: string }> }) {
   const data = race((await params).id);
+  const national = data.office === "president";
   return (
     <main className="page wide">
       <TopBar />
+      {national && <Chambers current="president" />}
       <p className="crumb">
-        {data.office === "house"
+        {national ? null : data.office === "house"
           ? <Link href={`/house/${data.state.toLowerCase()}`}>{STATE_NAMES[data.state]} House races</Link>
           : <Link href="/races">All Senate races</Link>}
       </p>
-      <h1 className="h">{seatName(data)}{data.special && " (special election)"}</h1>
+      <h1 className="h">{seatName(data)}{national && ` ${data.cycle}`}{data.special && " (special election)"}</h1>
       <dl className="facts">
         <div><dt>General election</dt><dd>{longDate(data.dates.general)}</dd></div>
         {data.dates.primary && <div><dt>Primary</dt><dd>{longDate(data.dates.primary)}</dd></div>}
@@ -43,11 +48,18 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
       <p className="soft small">{method(data)}{!data.rules.verified && " (Rule not yet checked against the state’s election office.)"}</p>
 
       <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} polls={data.polls} />
-      <p className="soft small" style={{ marginTop: "1.5rem" }}>
+      {national ? (
+        <p className="soft small" style={{ marginTop: "1.5rem" }}>
+          Listed: people who have declared, formed an exploratory committee, or said in public that they are interested in running,
+          as kept on Wikipedia’s pages for each party’s primaries, plus everyone registered with the Federal Election Commission for
+          this race who has raised or spent at least $5,000. People the press has only guessed about are not listed.
+          Someone barred from being elected again is left out.
+        </p>
+      ) : <p className="soft small" style={{ marginTop: "1.5rem" }}>
         Listed: everyone who registered with the Federal Election Commission for this seat and raised or spent at least $5,000.
         Those who reached a ballot come first, by votes; the rest by money raised. Results are the finished counts as given on
         Wikipedia, which cites each state’s election office.
-      </p>
+      </p>}
     </main>
   );
 }

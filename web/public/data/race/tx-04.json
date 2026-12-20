@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -85,13 +86,13 @@
     "energy_clean": {
      "record": [
       0.5,
-      0.437
+      0.436
      ]
     },
     "energy_emissions": {
      "record": [
       -0.495,
-      0.996
+      0.995
      ]
     },
     "energy_fossil": {
@@ -115,7 +116,7 @@
     "foreign_israel": {
      "record": [
       0.646,
-      0.695
+      0.694
      ]
     },
     "foreign_ukraine": {
@@ -157,7 +158,7 @@
     "guns_purchase": {
      "record": [
       0.435,
-      0.742
+      0.741
      ]
     },
     "guns_weapons": {
@@ -199,7 +200,7 @@
     "repro_legality": {
      "record": [
       -0.25,
-      0.279
+      0.278
      ]
     },
     "rights_dei": {
@@ -245,7 +246,9 @@
     "general:"
    ],
    "withdrew": false,
-   "age": 58,
+   "status": null,
+   "status_source": null,
+   "age": 59,
    "money": {
     "as_of": "2026-11-23",
     "total": 1094849,
@@ -285,6 +288,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",

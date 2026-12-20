@@ -4,8 +4,8 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { effectivePosition } from "../lib/match";
 import type { Positions } from "../lib/match";
-import { axisEstimate, replay } from "../lib/quiz";
-import type { Axis, Bank, Profile } from "../lib/quiz";
+import { axisEstimate, replay, withRaceIssues } from "../lib/quiz";
+import type { Axis, Bank, Profile, RaceIssue } from "../lib/quiz";
 import { load } from "../lib/store";
 import { at } from "../lib/base";
 import { IssueIcon } from "./IssueIcon";
@@ -34,7 +34,8 @@ export function RaceIssues({ raceId, only = null }: { raceId: string; only?: num
     Promise.all([
       fetch(at("/data/bank.json")).then((r) => r.json()),
       fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json()),
-    ]).then(([bank, race]: [Bank, { candidates: Person[]; positions_trial?: boolean }]) => {
+    ]).then(([base, race]: [Bank, { candidates: Person[]; positions_trial?: boolean; issues?: RaceIssue[] }]) => {
+      const bank = withRaceIssues(base, race.issues);
       const saved = load(bank.version);
       const done = saved.answers.length > 0;
       setState({ bank, people: race.candidates, profile: done ? replay(bank, saved.answers) : null, trial: Boolean(race.positions_trial) });
@@ -51,7 +52,7 @@ export function RaceIssues({ raceId, only = null }: { raceId: string; only?: num
     const values = placed.map((item) => item.value);
     return { axis, placed, range: values.length ? Math.max(...values) - Math.min(...values) : 0 };
   }).filter((issue) => issue.placed.length > 0)
-    .sort((x, y) => Number(y.placed.length > 1) - Number(x.placed.length > 1) || y.range - x.range || y.placed.length - x.placed.length);
+    .sort((x, y) => Number(y.axis.topic === "race") - Number(x.axis.topic === "race") || Number(y.placed.length > 1) - Number(x.placed.length > 1) || y.range - x.range || y.placed.length - x.placed.length);
 
   if (issues.length === 0) {
     return <div className="notice"><h3>Issue by issue</h3><p className="soft small">Nothing on file yet for these candidates.</p></div>;
@@ -125,7 +126,7 @@ function IssueBlock({ issue, profile }: { issue: Issue; profile: Profile | null 
   const chosen = placed.find((item) => item.person.id === open) ?? null;
   return (
     <div className="issue">
-      <h3><IssueIcon axis={axis.id} />{axis.name}</h3>
+      <h3><IssueIcon axis={axis.id} />{axis.name}{axis.topic === "race" && <span className="tag local">Only in this race</span>}</h3>
       <div className="poles"><span>{axis.a}</span><span>{axis.b}</span></div>
       <ul>
         {you !== null && (

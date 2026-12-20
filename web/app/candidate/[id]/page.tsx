@@ -57,7 +57,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         {person.offices.length === 0 && <div><dt>Congress</dt><dd>Has not served</dd></div>}
         {person.reached && (
           <div>
-            <dt>2026 result</dt>
+            <dt>{person.race.cycle ?? 2026} result</dt>
             <dd>
               {person.reached.outcome === "won" ? "Won" : person.reached.outcome === "advanced" ? "Won the" : "Lost the"}
               {person.reached.outcome !== "won" && ` ${person.reached.stage.replace("_", " ").replace("general", "general election").replace("election runoff", "runoff")}`}
@@ -75,9 +75,10 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
 
       <div className="part" id="match"><YouAndThem name={person.name} raceId={person.race.id} positions={person.positions as Positions} /></div>
 
-      <div className="part" id="positions"><Stands stands={person.stands} trial={race(person.race.id).positions_trial ?? false} /></div>
+      <div className="part" id="positions"><Stands stands={person.stands} trial={race(person.race.id).positions_trial ?? false}
+        local={(person.races ?? [person.race]).flatMap((seat) => (race(seat.id).issues ?? []).map((issue) => issue.axis))} /></div>
 
-      <div className="part" id="money"><Money data={person.money} /></div>
+      <div className="part" id="money"><Money data={person.money} campaign={`${seatName(person.race)}${person.race.cycle ? ` ${person.race.cycle}` : ""}`} /></div>
 
       <h2 className="sub part" id="votes">Voting record</h2>
       {!record && <p className="soft" style={{ marginTop: "0.75rem" }}>{person.offices.length ? "No votes loaded. Votes are loaded from 2013 on." : "No voting record in Congress."}</p>}

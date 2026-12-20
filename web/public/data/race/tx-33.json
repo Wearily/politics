@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -43,7 +44,7 @@
     "econ_labor": {
      "record": [
       0.504,
-      0.486
+      0.485
      ]
     },
     "econ_regulation": {
@@ -55,13 +56,13 @@
     "econ_spending": {
      "record": [
       0.556,
-      0.986
+      0.985
      ]
     },
     "econ_top_tax": {
      "record": [
       0.431,
-      0.293
+      0.292
      ]
     },
     "econ_trade": {
@@ -73,7 +74,7 @@
     "edu_college": {
      "record": [
       -0.345,
-      0.573
+      0.572
      ]
     },
     "edu_federal": {
@@ -115,7 +116,7 @@
     "foreign_israel": {
      "record": [
       -0.302,
-      0.399
+      0.398
      ]
     },
     "foreign_ukraine": {
@@ -139,7 +140,7 @@
     "gov_voting": {
      "record": [
       -0.779,
-      0.761
+      0.76
      ]
     },
     "guns_carry": {
@@ -163,7 +164,7 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_drug_prices": {
@@ -193,25 +194,25 @@
     "justice_sentencing": {
      "record": [
       0.217,
-      0.454
+      0.453
      ]
     },
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
      "record": [
       -0.916,
-      0.464
+      0.463
      ]
     },
     "repro_legality": {
      "record": [
       0.5,
-      0.571
+      0.57
      ]
     },
     "rights_dei": {
@@ -252,6 +253,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 43,
    "money": {
     "as_of": "2026-11-23",
@@ -300,7 +303,7 @@
     "econ_spending": {
      "record": [
       0.25,
-      0.412
+      0.411
      ]
     },
     "econ_trade": {
@@ -348,7 +351,7 @@
     "imm_status": {
      "record": [
       0.0,
-      0.277
+      0.276
      ]
     },
     "justice_drugs": {
@@ -372,7 +375,7 @@
     "rights_trans": {
      "record": [
       -0.296,
-      0.561
+      0.56
      ]
     },
     "tech_privacy": {
@@ -394,6 +397,8 @@
     "primary_runoff:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 60,
    "money": null
   },
@@ -420,6 +425,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-02-11",
@@ -459,6 +466,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-02-11",
@@ -525,7 +534,7 @@
     "edu_college": {
      "record": [
       -0.345,
-      0.573
+      0.572
      ]
     },
     "edu_federal": {
@@ -621,7 +630,7 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_coverage": {
@@ -639,7 +648,7 @@
     "imm_asylum": {
      "record": [
       0.014,
-      0.533
+      0.532
      ]
     },
     "imm_enforcement": {
@@ -675,7 +684,7 @@
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
@@ -699,7 +708,7 @@
     "rights_discrimination": {
      "record": [
       0.472,
-      0.513
+      0.512
      ]
     },
     "rights_trans": {
@@ -724,6 +733,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 55,
    "money": null
   }

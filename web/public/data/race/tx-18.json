@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -61,7 +62,7 @@
     "energy_emissions": {
      "record": [
       0.25,
-      0.574
+      0.573
      ]
     },
     "foreign_ukraine": {
@@ -85,13 +86,13 @@
     "imm_enforcement": {
      "record": [
       -0.25,
-      0.442
+      0.441
      ]
     },
     "imm_status": {
      "record": [
       0.0,
-      0.277
+      0.276
      ]
     },
     "tech_privacy": {
@@ -114,6 +115,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 38,
    "money": {
     "as_of": "2026-11-23",
@@ -174,7 +177,7 @@
     "econ_trade": {
      "record": [
       -0.076,
-      0.566
+      0.565
      ]
     },
     "edu_college": {
@@ -264,7 +267,7 @@
     "guns_purchase": {
      "record": [
       -0.418,
-      0.756
+      0.755
      ]
     },
     "guns_redflag": {
@@ -276,7 +279,7 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_coverage": {
@@ -318,7 +321,7 @@
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
@@ -376,6 +379,8 @@
     "primary_runoff:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 79,
    "money": {
     "as_of": "2026-09-30",
@@ -415,6 +420,8 @@
     "primary:DEM"
    ],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-02-28",
@@ -454,6 +461,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   },
@@ -480,6 +489,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -511,6 +522,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2025-12-31",
@@ -542,6 +555,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2025-09-30",
@@ -596,13 +611,15 @@
     "justice_sentencing": {
      "record": [
       -0.25,
-      0.288
+      0.287
      ]
     }
    },
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 72,
    "money": null
   },
@@ -621,6 +638,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-07-15",

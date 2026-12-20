@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -43,7 +44,7 @@
     "econ_labor": {
      "record": [
       -0.277,
-      0.914
+      0.913
      ]
     },
     "econ_regulation": {
@@ -61,13 +62,13 @@
     "econ_top_tax": {
      "record": [
       0.747,
-      0.496
+      0.495
      ]
     },
     "econ_trade": {
      "record": [
       -0.093,
-      0.639
+      0.638
      ]
     },
     "edu_college": {
@@ -127,7 +128,7 @@
     "foreign_israel": {
      "record": [
       0.646,
-      0.851
+      0.85
      ]
     },
     "foreign_ukraine": {
@@ -181,7 +182,7 @@
     "health_coverage": {
      "record": [
       -0.752,
-      0.444
+      0.443
      ]
     },
     "imm_asylum": {
@@ -199,7 +200,7 @@
     "justice_drugs": {
      "record": [
       -1.0,
-      0.461
+      0.46
      ]
     },
     "justice_policing": {
@@ -217,7 +218,7 @@
     "repro_federal": {
      "record": [
       0.014,
-      0.355
+      0.354
      ]
     },
     "repro_legality": {
@@ -269,6 +270,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 65,
    "money": {
     "as_of": "2026-11-23",
@@ -309,6 +312,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -340,6 +345,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2025-12-31",

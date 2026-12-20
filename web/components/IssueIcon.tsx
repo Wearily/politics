@@ -2,8 +2,7 @@ import {
   Apple, Baby, Banknote, Bird, BookOpen, Bot, Building2, CalendarDays, ClipboardList, Coins, Container, Crosshair,
   Factory, Fence, FileText, Flag, FlaskConical, Footprints, Fuel, Gavel, Globe, GraduationCap, Handshake, Home,
   Hospital, IdCard, Landmark, Leaf, Lock, Map, MapPinned, MessageSquare, Mic, PenLine, PiggyBank, Pill, PlaneLanding,
-  Receipt, Scale, School, Shield, Ship, ShoppingCart, Siren, Stethoscope, Sun, Timer, User, Users, Vote, Wrench,
-} from "lucide-react";
+  Receipt, Scale, School, Shield, Ship, ShoppingCart, Siren, Stethoscope, Sun, Timer, User, Users, Vote, Wrench, MapPin } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 // A small line drawing for each issue, in the page's ink, to make a page of
@@ -25,7 +24,7 @@ const ICONS: Record<string, LucideIcon> = {
 };
 
 export function IssueIcon({ axis }: { axis: string }) {
-  const Icon = ICONS[axis];
+  const Icon = axis.startsWith("race_") ? MapPin : ICONS[axis];     // an issue of one race only
   return Icon ? <Icon className="icon" aria-hidden="true" size={18} strokeWidth={1.75} /> : null;
 }
 export const ICON_IDS = Object.keys(ICONS);

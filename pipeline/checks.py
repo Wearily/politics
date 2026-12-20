@@ -38,7 +38,9 @@ def published_counts(office: str = "senate") -> dict | None:
             detail = json.loads((PUBLISHED / "candidate" / f"{person_id}.json").read_text())
         except FileNotFoundError:
             continue
-        donors += bool((detail.get("money") or {}).get("employers"))
+        # A person's page leads with one race; its money is that race's, so it counts for that office only.
+        if (detail.get("race") or {}).get("office", office) == office:
+            donors += bool((detail.get("money") or {}).get("employers"))
     return {"races": len(races), "candidates": sum(race["candidates"] for race in races),
             "people_on_map": sum(len(person["positions"]) >= 4 for person in people.values()),
             "candidates_with_a_photo": sum(bool(c.get("photo")) for file in files for c in file["candidates"]),
@@ -93,6 +95,14 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None) ->
     bad = one("select count(*) from position p where not exists (select 1 from axis a where a.id = p.axis_id)")
     if bad:
         errors.append(f"{bad} positions are on scales that no longer exist")
+    # An issue for one race places only that race's candidates, and waits for two of them.
+    bad = one("select count(*) from position p join axis a on a.id = p.axis_id where a.race_id is not null "
+              "and not exists (select 1 from race_candidate rc where rc.race_id = a.race_id and rc.person_id = p.person_id)")
+    if bad:
+        errors.append(f"{bad} positions on a race's own issue belong to people not in that race")
+    from . import race_issues
+    for key in race_issues.waiting(conn):
+        warnings.append(f"race issue {key} is not shown yet: fewer than two candidates are placed on it")
     bad = one("select count(*) from position p where not exists (select 1 from evidence e "
               "where e.person_id = p.person_id and e.axis_id = p.axis_id and e.kind = p.kind)")
     if bad:

@@ -9,7 +9,7 @@ export type RaceSummary = {
   held: boolean; has_results: boolean; candidates: number;
   winner?: { name: string; party: string | null; party_name: string } | null;
 };
-export type Chamber = "senate" | "house";
+export type Chamber = "senate" | "house" | "president";
 // A seat as a person's page refers to it.
 export type RaceRef = {
   id: string; state: string; special: boolean; office?: Chamber; district?: string | null; cycle?: number;
@@ -21,6 +21,8 @@ export type Candidate = {
   photo: string | null; website: string | null; raised: number | null;
   ballots?: string[];
   withdrew?: boolean;
+  status?: "declared" | "exploring" | "interested" | null;
+  status_source?: string | null;
   age?: number | null;
   money?: MoneySummary | null;
   reached?: { stage: string; party: string | null; votes: number | null; share: number | null; outcome: string | null } | null;
@@ -35,6 +37,7 @@ export type Race = {
   dates: { primary: string | null; primary_runoff: string | null; general: string | null; general_runoff: string | null };
   rules: { primary_type: string; primary_method: string; general_method: string; verified: boolean };
   held: boolean; results: null; candidates: Candidate[];
+  issues?: import("./quiz").RaceIssue[];
 };
 
 export type Vote = {
@@ -76,6 +79,8 @@ export const mapFile = (name: string): FeatureCollection =>
 
 export const senateRaces = () => races().filter((item) => (item.office ?? "senate") === "senate");
 export const houseRaces = () => races().filter((item) => item.office === "house");
+// The next presidential race, if one is published.
+export const presidentRace = () => races().filter((item) => item.office === "president").sort((x, y) => x.id.localeCompare(y.id))[0] ?? null;
 
 
 // Each state as one square, placed roughly where it sits: [column, row].

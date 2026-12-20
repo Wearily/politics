@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -67,19 +68,19 @@
     "econ_trade": {
      "record": [
       -0.076,
-      0.566
+      0.565
      ]
     },
     "edu_college": {
      "record": [
       -0.345,
-      0.573
+      0.572
      ]
     },
     "edu_federal": {
      "record": [
       0.436,
-      0.411
+      0.41
      ]
     },
     "energy_clean": {
@@ -121,7 +122,7 @@
     "foreign_israel": {
      "record": [
       -0.004,
-      0.609
+      0.608
      ]
     },
     "foreign_ukraine": {
@@ -169,13 +170,13 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_coverage": {
      "record": [
       0.376,
-      0.297
+      0.296
      ]
     },
     "health_drug_prices": {
@@ -187,7 +188,7 @@
     "imm_asylum": {
      "record": [
       0.138,
-      0.464
+      0.463
      ]
     },
     "imm_enforcement": {
@@ -199,7 +200,7 @@
     "imm_status": {
      "record": [
       0.0,
-      0.277
+      0.276
      ]
     },
     "justice_drugs": {
@@ -223,7 +224,7 @@
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
@@ -235,7 +236,7 @@
     "repro_legality": {
      "record": [
       0.469,
-      0.594
+      0.593
      ]
     },
     "rights_dei": {
@@ -265,7 +266,7 @@
     "tech_privacy": {
      "record": [
       0.011,
-      0.728
+      0.727
      ]
     }
    },
@@ -281,6 +282,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 61,
    "money": {
     "as_of": "2026-11-23",
@@ -321,6 +324,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",

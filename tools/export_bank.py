@@ -42,7 +42,7 @@ def example() -> dict:
     by the engine. The browser code must pick the same questions and reach the
     same numbers."""
     bank = bank_module.load()
-    cycle = ["strong_a", "b", "between", "a", "strong_b", "not_sure", "b", "a", "dont_care"]
+    cycle = ["strong_a", "b", "between", "a", "strong_b", "not_sure", "b", "a", "dont_care", "neither"]
     importance = {"econ": quiz.IMPORTANT, "health": quiz.IMPORTANT}
     profile = quiz.Profile.start(bank)
     answers = []

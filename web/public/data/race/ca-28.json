@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -61,13 +62,13 @@
     "econ_top_tax": {
      "record": [
       -0.167,
-      0.595
+      0.594
      ]
     },
     "econ_trade": {
      "record": [
       -0.076,
-      0.566
+      0.565
      ]
     },
     "edu_college": {
@@ -169,7 +170,7 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_coverage": {
@@ -259,7 +260,7 @@
     "tech_privacy": {
      "record": [
       0.231,
-      0.844
+      0.843
      ]
     }
    },
@@ -275,6 +276,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 73,
    "money": {
     "as_of": "2026-11-23",
@@ -315,6 +318,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -346,6 +351,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

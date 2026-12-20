@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -73,7 +74,7 @@
     "edu_college": {
      "record": [
       -0.25,
-      0.41
+      0.409
      ]
     },
     "energy_clean": {
@@ -85,7 +86,7 @@
     "energy_emissions": {
      "record": [
       0.006,
-      0.974
+      0.973
      ]
     },
     "energy_fossil": {
@@ -139,7 +140,7 @@
     "imm_status": {
      "record": [
       0.0,
-      0.277
+      0.276
      ]
     },
     "justice_drugs": {
@@ -191,6 +192,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 44,
    "money": {
     "as_of": "2026-11-23",
@@ -231,6 +234,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -270,6 +275,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-08-14",
@@ -301,6 +308,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

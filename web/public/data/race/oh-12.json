@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -151,7 +152,7 @@
     "guns_carry": {
      "record": [
       0.5,
-      0.229
+      0.228
      ]
     },
     "guns_purchase": {
@@ -169,7 +170,7 @@
     "imm_asylum": {
      "record": [
       -0.285,
-      0.423
+      0.422
      ]
     },
     "imm_enforcement": {
@@ -181,7 +182,7 @@
     "justice_drugs": {
      "record": [
       -1.0,
-      0.461
+      0.46
      ]
     },
     "justice_policing": {
@@ -199,7 +200,7 @@
     "repro_legality": {
      "record": [
       -0.25,
-      0.279
+      0.278
      ]
     },
     "rights_dei": {
@@ -245,6 +246,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 64,
    "money": {
     "as_of": "2026-11-23",
@@ -285,6 +288,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",

@@ -481,6 +481,7 @@
    "miss": null
   }
  },
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -527,7 +528,7 @@
     "econ_trade": {
      "record": [
       -0.093,
-      0.639
+      0.638
      ]
     },
     "edu_college": {
@@ -575,7 +576,7 @@
     "foreign_defense": {
      "record": [
       0.266,
-      0.249
+      0.248
      ]
     },
     "foreign_engagement": {
@@ -647,7 +648,7 @@
     "health_coverage": {
      "record": [
       -0.649,
-      0.861
+      0.86
      ]
     },
     "imm_asylum": {
@@ -671,7 +672,7 @@
     "justice_drugs": {
      "record": [
       -1.0,
-      0.461
+      0.46
      ]
     },
     "justice_policing": {
@@ -695,13 +696,13 @@
     "repro_legality": {
      "record": [
       -0.119,
-      0.496
+      0.495
      ]
     },
     "rights_dei": {
      "record": [
       -0.44,
-      0.385
+      0.384
      ]
     },
     "rights_discrimination": {
@@ -747,6 +748,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 53,
    "money": {
     "as_of": "2026-11-23",
@@ -830,6 +833,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 42,
    "money": {
     "as_of": "2026-11-23",
@@ -876,6 +881,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 41,
    "money": {
     "as_of": "2026-11-23",
@@ -919,19 +926,19 @@
     "health_coverage": {
      "stated": [
       0.5,
-      0.509
+      0.508
      ]
     },
     "justice_policing": {
      "stated": [
       0.5,
-      0.408
+      0.407
      ]
     },
     "repro_legality": {
      "stated": [
       0.5,
-      0.408
+      0.407
      ]
     }
    },
@@ -946,6 +953,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 51,
    "money": {
     "as_of": "2026-09-30",
@@ -992,6 +1001,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 67,
    "money": {
     "as_of": "2026-03-31",
@@ -1031,6 +1042,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1070,6 +1083,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-03-31",
@@ -1109,6 +1124,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2025-12-31",
@@ -1140,6 +1157,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -1171,6 +1190,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2025-12-31",
@@ -1303,19 +1324,19 @@
     "guns_purchase": {
      "record": [
       -0.082,
-      0.236
+      0.235
      ]
     },
     "health_coverage": {
      "record": [
       -0.341,
-      0.538
+      0.537
      ]
     },
     "imm_asylum": {
      "record": [
       0.083,
-      0.439
+      0.438
      ]
     },
     "imm_enforcement": {
@@ -1351,7 +1372,7 @@
     "repro_federal": {
      "record": [
       -0.286,
-      0.491
+      0.49
      ]
     },
     "repro_legality": {
@@ -1388,6 +1409,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 84,
    "money": null
   }

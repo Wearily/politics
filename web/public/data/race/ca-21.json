@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -43,7 +44,7 @@
     "econ_labor": {
      "record": [
       -0.129,
-      0.98
+      0.979
      ]
     },
     "econ_regulation": {
@@ -73,7 +74,7 @@
     "edu_college": {
      "record": [
       -0.345,
-      0.573
+      0.572
      ]
     },
     "edu_federal": {
@@ -169,13 +170,13 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_coverage": {
      "record": [
       -0.059,
-      0.727
+      0.726
      ]
     },
     "imm_asylum": {
@@ -205,7 +206,7 @@
     "justice_policing": {
      "record": [
       0.156,
-      0.853
+      0.852
      ]
     },
     "justice_sentencing": {
@@ -217,7 +218,7 @@
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
@@ -235,7 +236,7 @@
     "rights_dei": {
      "record": [
       0.738,
-      0.383
+      0.382
      ]
     },
     "rights_discrimination": {
@@ -274,6 +275,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 74,
    "money": {
     "as_of": "2026-11-23",
@@ -313,6 +316,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -344,6 +349,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",

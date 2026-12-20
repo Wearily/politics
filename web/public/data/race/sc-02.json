@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -91,7 +92,7 @@
     "energy_clean": {
      "record": [
       0.429,
-      0.461
+      0.46
      ]
     },
     "energy_emissions": {
@@ -181,7 +182,7 @@
     "health_coverage": {
      "record": [
       -0.649,
-      0.861
+      0.86
      ]
     },
     "imm_asylum": {
@@ -193,7 +194,7 @@
     "imm_enforcement": {
      "record": [
       0.494,
-      0.995
+      0.994
      ]
     },
     "imm_status": {
@@ -229,7 +230,7 @@
     "repro_legality": {
      "record": [
       -0.119,
-      0.496
+      0.495
      ]
     },
     "rights_dei": {
@@ -281,6 +282,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 79,
    "money": {
     "as_of": "2026-11-23",
@@ -322,6 +325,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-10-14",
@@ -362,6 +367,8 @@
     "primary_runoff:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -401,6 +408,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-05-20",
@@ -440,6 +449,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -479,6 +490,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",

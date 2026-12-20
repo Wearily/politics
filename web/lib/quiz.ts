@@ -11,6 +11,21 @@ export type Question = {
 };
 export type Bank = { version: number; topics: Topic[]; axes: Axis[]; questions: Question[] };
 
+// An issue that matters in one race only: a scale and the question that asks about it.
+export type RaceIssue = { axis: Axis; question: Question; why: string; sources: string[] };
+
+// The bank as one race sees it: the national scales plus that race's own.
+// The general quiz and a person's national profile never use this.
+export function withRaceIssues(bank: Bank, issues: RaceIssue[] | undefined): Bank {
+  if (!issues?.length) return bank;
+  return {
+    ...bank,
+    topics: [...bank.topics, { id: "race", name: "In this race" }],
+    axes: [...bank.axes, ...issues.map((issue) => issue.axis)],
+    questions: [...bank.questions, ...issues.map((issue) => issue.question)],
+  };
+}
+
 export const PRIOR_VARIANCE = 2.0;
 const NOISE_SHARP = 0.25;
 const NOISE_BROAD = 0.35;
@@ -22,7 +37,10 @@ export const IMPORTANT = 3.0;
 export const NORMAL = 1.0;
 
 export const ANSWERS = { strong_a: -1.0, a: -0.5, between: 0.0, b: 0.5, strong_b: 1.0 } as const;
-export type Answer = keyof typeof ANSWERS | "not_sure" | "dont_care";
+export type Answer = keyof typeof ANSWERS | "not_sure" | "dont_care" | "neither";
+// "Neither": both statements turned down. Read as the midpoint with extra
+// doubt, since the person may hold a view the pair does not offer.
+const NOISE_NEITHER = 0.75;
 
 export type Profile = {
   order: string[];
@@ -99,11 +117,12 @@ export function recordAnswer(profile: Profile, question: Question, answer: Answe
     return;
   }
   const h = readingWeights(profile, question);
-  const [covH, readingVariance] = gain(profile, question, h);
+  const [covH, sure] = gain(profile, question, h);
+  const readingVariance = answer === "neither" ? sure + NOISE_NEITHER : sure;
   let expected = 0;
   for (let i = 0; i < h.length; i++) if (h[i]) expected += h[i] * profile.mean[i];
   const [low, high] = question.span ?? [-1, 1];
-  const surprise = (low + high) / 2 + (ANSWERS[answer] * (high - low)) / 2 - expected;
+  const surprise = (low + high) / 2 + ((answer === "neither" ? 0 : ANSWERS[answer]) * (high - low)) / 2 - expected;
   const n = profile.order.length;
   for (let i = 0; i < n; i++) {
     const k = covH[i] / readingVariance;

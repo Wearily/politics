@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -67,13 +68,13 @@
     "econ_trade": {
      "record": [
       -0.093,
-      0.639
+      0.638
      ]
     },
     "edu_college": {
      "record": [
       0.455,
-      0.658
+      0.657
      ]
     },
     "edu_curriculum": {
@@ -115,7 +116,7 @@
     "foreign_defense": {
      "record": [
       0.266,
-      0.249
+      0.248
      ]
     },
     "foreign_engagement": {
@@ -127,7 +128,7 @@
     "foreign_israel": {
      "record": [
       0.628,
-      0.74
+      0.739
      ]
     },
     "foreign_ukraine": {
@@ -145,7 +146,7 @@
     "gov_executive": {
      "record": [
       0.327,
-      0.8
+      0.799
      ]
     },
     "gov_money": {
@@ -163,7 +164,7 @@
     "guns_carry": {
      "record": [
       0.422,
-      0.265
+      0.264
      ]
     },
     "guns_purchase": {
@@ -187,7 +188,7 @@
     "imm_asylum": {
      "record": [
       -0.368,
-      0.59
+      0.589
      ]
     },
     "imm_enforcement": {
@@ -229,7 +230,7 @@
     "repro_legality": {
      "record": [
       -0.119,
-      0.496
+      0.495
      ]
     },
     "rights_discrimination": {
@@ -274,6 +275,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 68,
    "money": {
     "as_of": "2026-11-23",
@@ -314,6 +317,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -353,6 +358,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -392,6 +399,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -423,6 +432,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   },
@@ -441,6 +452,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

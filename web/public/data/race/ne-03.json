@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -61,19 +62,19 @@
     "econ_top_tax": {
      "record": [
       0.693,
-      0.716
+      0.715
      ]
     },
     "econ_trade": {
      "record": [
       -0.093,
-      0.639
+      0.638
      ]
     },
     "edu_college": {
      "record": [
       0.455,
-      0.658
+      0.657
      ]
     },
     "edu_curriculum": {
@@ -115,7 +116,7 @@
     "foreign_defense": {
      "record": [
       0.266,
-      0.249
+      0.248
      ]
     },
     "foreign_engagement": {
@@ -127,7 +128,7 @@
     "foreign_israel": {
      "record": [
       0.635,
-      0.873
+      0.872
      ]
     },
     "foreign_ukraine": {
@@ -229,7 +230,7 @@
     "repro_legality": {
      "record": [
       -0.119,
-      0.496
+      0.495
      ]
     },
     "rights_discrimination": {
@@ -241,7 +242,7 @@
     "rights_trans": {
      "record": [
       0.715,
-      0.819
+      0.818
      ]
     },
     "safety_family": {
@@ -275,7 +276,9 @@
     "general:"
    ],
    "withdrew": false,
-   "age": 55,
+   "status": null,
+   "status_source": null,
+   "age": 56,
    "money": {
     "as_of": "2026-11-23",
     "total": 2369485,
@@ -315,6 +318,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-10-14",
@@ -354,6 +359,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-12-02",
@@ -393,6 +400,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -432,6 +441,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",

@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -55,7 +56,7 @@
     "econ_spending": {
      "record": [
       -0.5,
-      0.7
+      0.699
      ]
     },
     "econ_trade": {
@@ -85,7 +86,7 @@
     "foreign_engagement": {
      "record": [
       0.5,
-      0.255
+      0.254
      ]
     },
     "foreign_israel": {
@@ -133,7 +134,7 @@
     "justice_drugs": {
      "record": [
       -1.0,
-      0.461
+      0.46
      ]
     },
     "justice_policing": {
@@ -145,7 +146,7 @@
     "justice_sentencing": {
      "record": [
       0.5,
-      0.913
+      0.912
      ]
     },
     "rights_trans": {
@@ -157,7 +158,7 @@
     "tech_privacy": {
      "record": [
       -0.5,
-      0.361
+      0.36
      ]
     }
    },
@@ -172,6 +173,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 56,
    "money": {
     "as_of": "2026-11-23",
@@ -211,6 +214,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -242,6 +247,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-05-11",
@@ -273,6 +280,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

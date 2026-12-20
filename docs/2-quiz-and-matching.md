@@ -44,8 +44,10 @@ Each question is tied to one or two axes. Three kinds:
 | Scale | A statement with five answers from strongly disagree to strongly agree | Where a tradeoff reads awkwardly |
 | Importance | Tap topics that matter most | Once, after the core questions |
 
-Every question also offers **Not sure** (no effect on the vector) and **Don't
-care** (sets that axis's weight to zero for this person).
+Every question also offers **Neither** (both statements turned down: read as
+the midpoint between them with extra doubt, so it nudges the estimate toward
+the middle without settling it), **Not sure** (no effect on the vector) and
+**Don't care** (sets that axis's weight to zero for this person).
 
 Writing rules:
 

@@ -137,6 +137,24 @@ because they change only when lines are redrawn:
 
 For another Congress, change `LINES` and `DISTRICT_FIELD` at the top of that file.
 
+### A field before the FEC's list
+
+Most presidential candidates are known long before they register. An election
+file may name pages to read a field from (`field:` in
+`us-president-2028.yaml`): Wikipedia's lists of who has declared, formed an
+exploratory committee, or said in public they are interested. Each becomes a
+status on the race page with a link to the page. "Speculated by the media" is
+never read. Each name is tied to the person already on file where there is
+one (a member of Congress by the article named in the legislators file), so a
+senator who runs keeps one page with their votes on it. The `field` stage does
+this; `leave_out` in the file drops someone, with the reason written beside it.
+
+### An issue for one race
+
+A race can have up to three issues of its own, added by a reviewer or the AI
+reader. The format, the rules for adding one and what the checks enforce are
+in `data/race_issues/README.md`; `python -m pipeline race-issues` loads them.
+
 ### One person, one page
 
 A person's page lists every race they are in (`races` in their file). Two

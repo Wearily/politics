@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -133,7 +134,7 @@
     "gov_executive": {
      "record": [
       0.415,
-      0.709
+      0.708
      ]
     },
     "gov_money": {
@@ -169,13 +170,13 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "imm_asylum": {
      "record": [
       0.123,
-      0.44
+      0.439
      ]
     },
     "imm_enforcement": {
@@ -187,7 +188,7 @@
     "imm_status": {
      "record": [
       0.0,
-      0.277
+      0.276
      ]
     },
     "justice_drugs": {
@@ -211,19 +212,19 @@
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
      "record": [
       -0.916,
-      0.464
+      0.463
      ]
     },
     "repro_legality": {
      "record": [
       0.5,
-      0.571
+      0.57
      ]
     },
     "rights_dei": {
@@ -235,7 +236,7 @@
     "rights_discrimination": {
      "record": [
       0.472,
-      0.513
+      0.512
      ]
     },
     "rights_trans": {
@@ -269,6 +270,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 40,
    "money": {
     "as_of": "2026-11-23",
@@ -309,6 +312,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -340,6 +345,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-07-08",

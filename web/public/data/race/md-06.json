@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -97,13 +98,13 @@
     "imm_enforcement": {
      "record": [
       0.123,
-      0.926
+      0.925
      ]
     },
     "imm_status": {
      "record": [
       0.0,
-      0.277
+      0.276
      ]
     },
     "justice_drugs": {
@@ -149,6 +150,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 62,
    "money": {
     "as_of": "2026-11-23",
@@ -189,6 +192,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -237,7 +242,7 @@
     "econ_spending": {
      "record": [
       0.556,
-      0.986
+      0.985
      ]
     },
     "econ_top_tax": {
@@ -315,13 +320,13 @@
     "gov_voting": {
      "record": [
       -0.779,
-      0.761
+      0.76
      ]
     },
     "guns_purchase": {
      "record": [
       -0.5,
-      0.612
+      0.611
      ]
     },
     "guns_redflag": {
@@ -333,7 +338,7 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_drug_prices": {
@@ -351,13 +356,13 @@
     "imm_enforcement": {
      "record": [
       -0.307,
-      0.616
+      0.615
      ]
     },
     "justice_policing": {
      "record": [
       0.085,
-      0.818
+      0.817
      ]
     },
     "justice_sentencing": {
@@ -369,19 +374,19 @@
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
      "record": [
       -0.916,
-      0.464
+      0.463
      ]
     },
     "repro_legality": {
      "record": [
       0.5,
-      0.571
+      0.57
      ]
     },
     "rights_dei": {
@@ -420,6 +425,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 71,
    "money": {
     "as_of": "2026-09-30",
@@ -459,6 +466,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -498,6 +507,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -537,6 +548,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -576,6 +589,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-06-30",
@@ -615,6 +630,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-06-10",
@@ -646,6 +663,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -677,6 +696,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

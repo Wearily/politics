@@ -1717,6 +1717,7 @@
    }
   }
  },
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -1734,13 +1735,13 @@
     "edu_choice": {
      "stated": [
       -0.5,
-      0.408
+      0.407
      ]
     },
     "health_medicaid": {
      "stated": [
       0.5,
-      0.509
+      0.508
      ]
     },
     "imm_enforcement": {
@@ -1768,6 +1769,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 69,
    "money": {
     "as_of": "2026-11-23",
@@ -1815,6 +1818,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 58,
    "money": {
     "as_of": "2026-11-23",
@@ -1854,6 +1859,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -1893,6 +1900,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 66,
    "money": {
     "as_of": "2026-04-13",
@@ -1932,6 +1941,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-04-13",
@@ -1971,6 +1982,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -2010,6 +2023,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-03-17",
@@ -2049,6 +2064,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   },
@@ -2120,7 +2137,7 @@
     "foreign_china": {
      "record": [
       0.0,
-      0.288
+      0.287
      ]
     },
     "foreign_defense": {
@@ -2144,7 +2161,7 @@
     "foreign_ukraine": {
      "record": [
       -0.93,
-      0.53
+      0.529
      ]
     },
     "gov_executive": {
@@ -2156,7 +2173,7 @@
     "gov_money": {
      "record": [
       -0.25,
-      0.238
+      0.237
      ]
     },
     "gov_voting": {
@@ -2168,7 +2185,7 @@
     "guns_purchase": {
      "record": [
       -0.082,
-      0.236
+      0.235
      ]
     },
     "health_coverage": {
@@ -2198,19 +2215,19 @@
     "justice_policing": {
      "record": [
       -0.101,
-      0.482
+      0.481
      ]
     },
     "justice_sentencing": {
      "record": [
       0.5,
-      0.627
+      0.626
      ]
     },
     "repro_federal": {
      "record": [
       -0.286,
-      0.491
+      0.49
      ]
     },
     "repro_legality": {
@@ -2247,6 +2264,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": 66,
    "money": null
   },
@@ -2300,25 +2319,25 @@
     "edu_college": {
      "record": [
       -0.25,
-      0.41
+      0.409
      ]
     },
     "energy_emissions": {
      "record": [
       0.25,
-      0.618
+      0.617
      ]
     },
     "energy_fossil": {
      "record": [
       0.25,
-      0.567
+      0.566
      ]
     },
     "foreign_china": {
      "record": [
       0.0,
-      0.561
+      0.56
      ]
     },
     "foreign_israel": {
@@ -2336,7 +2355,7 @@
     "imm_enforcement": {
      "record": [
       0.36,
-      0.873
+      0.872
      ]
     },
     "justice_policing": {
@@ -2360,13 +2379,15 @@
     "tech_privacy": {
      "record": [
       -0.094,
-      0.428
+      0.427
      ]
     }
    },
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": 51,
    "money": {
     "as_of": "2026-03-20",
@@ -2398,6 +2419,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -2429,6 +2452,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

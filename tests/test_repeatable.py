@@ -192,3 +192,82 @@ def test_one_person_filing_for_two_seats_becomes_one_record(conn):
     assert numbers == {"S0XX1": first, "H0XX1": first, "H0XX2": other}      # a different surname is left alone
     assert conn.execute("select count(*) from race_candidate where person_id = %s", (first,)).fetchone()[0] == 2
     assert conn.execute("select count(*) from person where id = %s", (second,)).fetchone()[0] == 0
+
+
+# ---- the field before the FEC's list, and issues for one race ----
+
+def test_field_lists_read_declared_and_interested_but_not_speculation():
+    from pipeline import field
+    page = """== Candidates ==
+=== Declared ===
+*[[Ann Example]], former mayor<ref>x</ref>
+=== Expressed interest ===
+{{Gallery
+|File:Bo Sample 2025.jpg|{{center|Senator<br/>'''[[Bo Sample (politician)|Bo Sample]]'''<br/>from [[Ohio]]}}
+<!--|File:Hidden.jpg|{{center|'''[[Hidden Person]]'''}}-->
+}}
+==== Bo Sample ====
+Sample told reporters that '''[[Someone Else]]''' would be a fine pick.
+=== Speculated by the media ===
+*[[Cy Guess]], governor
+== Timeline ==
+"""
+    parts = field.sections(page)
+    assert field.listed_names(parts["Declared"]) == [("Ann Example", "Ann Example", None)]
+    assert field.listed_names(parts["Expressed interest"]) == [("Bo Sample (politician)", "Bo Sample", "Bo Sample 2025.jpg")]
+    assert "Cy Guess" in parts["Speculated by the media"]      # there, and never asked for
+
+
+def _issue(**changes):
+    issue = {"id": "dam", "name": "Removing the river dams", "a": "Remove the dams", "b": "Keep the dams",
+             "anchors": ["Remove all four now", "Remove them once power is replaced", "Study it further",
+                         "Keep them, with fish passage", "Keep them as they are"],
+             "question": {"a": "The dams should come out so the salmon can return.",
+                          "b": "The dams should stay; the region needs the power and the barges."},
+             "why": "Every candidate has been asked.", "sources": ["https://a.example/1", "https://b.example/2"],
+             "added_by": "ai"}
+    return {**issue, **changes}
+
+
+def test_a_race_issue_must_be_complete_sourced_and_evenly_worded():
+    from pipeline import race_issues
+    assert race_issues.problems(_issue()) == []
+    assert race_issues.problems(_issue(sources=["https://a.example/1"]))
+    assert race_issues.problems(_issue(anchors=["one", "two"]))
+    assert race_issues.problems(_issue(question={"a": "Only one side."}))
+    assert race_issues.problems(_issue(b="Keep the dams, as conservatives want"))
+    assert race_issues.axis_id(2026, "tx-07", "dam") == "race_2026_tx_07_dam"
+
+
+def test_too_many_issues_for_one_race_are_refused(tmp_path):
+    import yaml
+    from pipeline import race_issues
+    (tmp_path / "2026-wa.yaml").write_text(yaml.safe_dump(
+        {"issues": [_issue(id=f"dam{n}") for n in range(race_issues.MOST_PER_RACE + 1)]}))
+    with pytest.raises(race_issues.Invalid):
+        race_issues.read_files(tmp_path)
+
+
+def test_a_race_issue_shows_once_two_candidates_are_placed_on_it(conn, tmp_path):
+    import yaml
+    from pipeline import race_issues
+    race_id = conn.execute(
+        "insert into race (cycle, office, state, name, primary_type, primary_method, general_method) "
+        "values (2090, 'us_senate', 'WA', 'test', 'partisan', 'plurality', 'plurality') returning id").fetchone()[0]
+    people = [conn.execute("insert into person (full_name, last_name) values (%s, %s) returning id",
+                           (name, name)).fetchone()[0] for name in ("One", "Two")]
+    for person_id in people:
+        conn.execute("insert into race_candidate (race_id, person_id) values (%s, %s)", (race_id, person_id))
+    (tmp_path / "2090-wa.yaml").write_text(yaml.safe_dump({"issues": [_issue()]}))
+    (tmp_path / "2090-zz.yaml").write_text(yaml.safe_dump({"issues": [_issue()]}))
+
+    result = race_issues.run(conn, tmp_path, commit=False)
+    assert result["files_for_races_not_loaded"] == ["2090-zz"]
+    assert "race_2090_wa_dam" in result["waiting"] and race_issues.for_race(conn, race_id) == []
+
+    for person_id, value in zip(people, (-1, 0.5)):
+        conn.execute("insert into position (person_id, axis_id, axis_version, kind, value, confidence, spread, evidence_count) "
+                     "values (%s, 'race_2090_wa_dam', 1, 'stated', %s, 0.6, 0, 1)", (person_id, value))
+    shown = race_issues.for_race(conn, race_id)
+    assert [issue["axis"]["id"] for issue in shown] == ["race_2090_wa_dam"]
+    assert shown[0]["question"]["axes"] == {"race_2090_wa_dam": 1} and shown[0]["axis"]["topic"] == "race"

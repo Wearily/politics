@@ -21,3 +21,19 @@ defaults:
 
 races:
   - {state: US, verified: true}
+
+# Most of the field has not registered with the FEC yet. These pages list who
+# has declared, formed an exploratory committee, or said in public that they
+# are interested; each heading is read as the status beside it. "Speculated by
+# the media" is left unread on purpose: it is not the person's own word.
+field:
+  pages:
+    - {party: DEM, page: 2028 Democratic Party presidential primaries}
+    - {party: REP, page: 2028 Republican Party presidential primaries}
+  headings:
+    Declared: declared
+    Formed exploratory committee: exploring
+    Expressed interest: interested
+  leave_out:
+    - article: Donald Trump
+      why: Elected twice already, so the Twenty-second Amendment bars a third election.

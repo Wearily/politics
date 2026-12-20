@@ -35,11 +35,13 @@ function groupsFor(candidates: Candidate[], byParty: boolean): Group[] {
     })].sort((x, y) => Number(x.id === "dropped") - Number(y.id === "dropped"));
   }
   if (!byParty) return [];
+  // Before any ballot exists, a presidential field is narrowed by party, not by a primary that has no date.
+  const early = candidates.some((person) => person.status);
   const of = (parties: string[]) => (person: Candidate) => parties.includes(person.party ?? "");
   return [
     EVERYONE,
-    { id: "dem", label: "Democratic primary", has: of(["DEM", "DFL"]) },
-    { id: "rep", label: "Republican primary", has: of(["REP"]) },
+    { id: "dem", label: early ? "Democratic" : "Democratic primary", has: of(["DEM", "DFL"]) },
+    { id: "rep", label: early ? "Republican" : "Republican primary", has: of(["REP"]) },
     { id: "other", label: "Other parties and independents", has: (person: Candidate) => !MAJOR.includes(person.party ?? "") },
   ].filter((group) => candidates.some(group.has));
 }
@@ -50,6 +52,7 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
   const groups = groupsFor(props.candidates, props.byParty);
   const group = groups.find((item) => item.id === chosen) ?? EVERYONE;
   const people = props.candidates.filter(group.has);
+  const early = props.candidates.some((person) => person.status);
   const first = people.slice(0, FIRST), rest = people.slice(FIRST);
   return (
     <>
@@ -82,11 +85,11 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
         </div>
         <div className="panel p-people">
           <h2 className="sub">{people.length} {people.length === 1 ? "candidate" : "candidates"}</h2>
-          <ul className="cards">{first.map((person) => <Card key={person.id} person={person} />)}</ul>
+          <ul className="cards">{first.map((person) => <Card key={person.id} person={person} early={early} />)}</ul>
           {rest.length > 0 && (
             <details className="more" key={group.id}>
               <summary>Show {rest.length} more</summary>
-              <ul className="cards">{rest.map((person) => <Card key={person.id} person={person} />)}</ul>
+              <ul className="cards">{rest.map((person) => <Card key={person.id} person={person} early={early} />)}</ul>
             </details>
           )}
         </div>
@@ -98,8 +101,12 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
 const STAGE: Record<string, string> = { primary: "primary", primary_runoff: "primary runoff", general: "general election", general_runoff: "general runoff" };
 
 // How the race ended for this person, from the last contest they were in.
-function fate(person: Candidate): string | null {
+const STATUS: Record<string, string> = { declared: "Declared", exploring: "Exploring a run", interested: "Says they may run" };
+
+function fate(person: Candidate, early = false): string | null {
   const reached = person.reached;
+  if (early && !person.status && !reached && !person.withdrew) return "Registered with the FEC";
+  if (person.status && !reached && !person.withdrew) return STATUS[person.status];
   if (person.withdrew) return reached ? `Dropped out, stayed on the ${STAGE[reached.stage]} ballot` : "Dropped out";
   if (!reached) return null;
   const share = reached.share === null ? "" : `, ${(reached.share * 100).toFixed(1)}%`;
@@ -114,7 +121,7 @@ function smallShare(person: Candidate): number | null {
   return money && money.total > 0 ? Math.round((money.sources.small / money.total) * 100) : null;
 }
 
-function Card({ person }: { person: Candidate }) {
+function Card({ person, early }: { person: Candidate; early: boolean }) {
   const initials = person.name.split(/\s+/).map((part) => part[0]).filter((c) => /[A-Z]/.test(c ?? "")).slice(0, 2).join("");
   const office = person.office;
   return (
@@ -127,7 +134,9 @@ function Card({ person }: { person: Candidate }) {
         <p className="partyline">
           <span className={`party p-${(person.party ?? "").toLowerCase()}`}>{person.party_name}</span>
           {person.incumbent && <span className="tag">Incumbent</span>}
-          {fate(person) && <span className="tag">{fate(person)}</span>}
+          {fate(person, early) && (person.status && person.status_source
+            ? <a className="tag" href={person.status_source}>{fate(person, early)}</a>
+            : <span className="tag">{fate(person, early)}</span>)}
         </p>
         <p className="soft small">
           {person.age != null && `Age ${person.age} · `}
@@ -135,7 +144,7 @@ function Card({ person }: { person: Candidate }) {
         </p>
         <p className="soft small">
           {person.votes_on_record > 0 ? `${person.votes_on_record.toLocaleString("en-US")} votes on record` : office ? "No votes loaded (served before 2013)" : "No voting record"}
-          {" · "}Raised {money(person.raised)}
+          {" · "}{person.status && person.raised == null ? "Not registered with the FEC yet" : `Raised ${money(person.raised)}`}
           {smallShare(person) !== null && ` · ${smallShare(person)}% from small donors`}
         </p>
         {person.photo && <p className="credit"><a href={person.photo}>Photo: Wikimedia Commons</a></p>}

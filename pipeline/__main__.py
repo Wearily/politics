@@ -25,6 +25,7 @@ The stages one at a time, in the order `run` runs them:
     python -m pipeline websites          campaign websites from FEC committee registrations (slow without a key)
     python -m pipeline results ...       publish the count as of a time, replay a night, record a projection
     python -m pipeline backtest          compare record positions with Voteview's scores
+    python -m pipeline race-issues       check and load data/race_issues (issues for one race only)
     python -m pipeline publish           write the files the website reads
 
     python -m pipeline review list [--kind identity_match]
@@ -36,7 +37,7 @@ import argparse
 import json
 from datetime import datetime, timedelta
 
-from . import checks, elections, judgments, run as runner, polls, money, wikipedia, backtest, bills, db, label_bills, publish, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
+from . import checks, elections, judgments, run as runner, polls, money, wikipedia, backtest, bills, db, label_bills, publish, race_issues, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
 
 
 def main() -> None:
@@ -57,6 +58,7 @@ def main() -> None:
         (run_cmd if name == "run" else commands.add_parser(name)).add_argument(
             "--election", default=elections.DEFAULT, help="a file in data/elections, without .yaml")
     commands.add_parser("elections")
+    commands.add_parser("race-issues")
     judgments_cmd = commands.add_parser("judgments")
     judgments_cmd.add_argument("action", choices=("apply", "status"))
     judgments_cmd.add_argument("--force", action="store_true", help="apply readings even where already in place")
@@ -114,6 +116,8 @@ def main() -> None:
             result = runner.status(conn, elections.load(args.election))
         elif args.command == "check":
             result = checks.run(conn, elections.load(args.election))
+        elif args.command == "race-issues":
+            result = race_issues.run(conn)
         elif args.command == "elections":
             result = {name: {"office": (e := elections.load(name)).office.title, "cycle": e.cycle, "races": len(e.seats),
                              "stages_not_built_for_it": sorted(e.office.unsupported)} for name in elections.known()}

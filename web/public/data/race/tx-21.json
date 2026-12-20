@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -47,6 +48,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -87,6 +90,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -126,6 +131,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-03-31",
@@ -165,6 +172,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-06-30",
@@ -204,6 +213,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-10-19",
@@ -243,6 +254,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-04-03",
@@ -282,6 +295,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -321,6 +336,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-04-12",
@@ -360,6 +377,8 @@
     "primary:REP"
    ],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   },
@@ -386,6 +405,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -425,6 +446,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-02-11",
@@ -464,6 +487,8 @@
     "primary:REP"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-08-25",
@@ -566,7 +591,7 @@
     "foreign_engagement": {
      "record": [
       0.351,
-      0.545
+      0.544
      ]
     },
     "foreign_israel": {
@@ -578,7 +603,7 @@
     "foreign_ukraine": {
      "record": [
       0.376,
-      0.594
+      0.593
      ]
     },
     "gov_courts": {
@@ -590,7 +615,7 @@
     "gov_executive": {
      "record": [
       0.204,
-      0.694
+      0.693
      ]
     },
     "gov_money": {
@@ -602,13 +627,13 @@
     "gov_voting": {
      "record": [
       0.911,
-      0.933
+      0.932
      ]
     },
     "guns_carry": {
      "record": [
       0.5,
-      0.229
+      0.228
      ]
     },
     "guns_purchase": {
@@ -656,7 +681,7 @@
     "repro_legality": {
      "record": [
       -0.25,
-      0.279
+      0.278
      ]
     },
     "rights_dei": {
@@ -680,13 +705,15 @@
     "tech_privacy": {
      "record": [
       0.218,
-      0.717
+      0.716
      ]
     }
    },
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 54,
    "money": null
   }

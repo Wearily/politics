@@ -113,7 +113,8 @@ def stands(conn: psycopg.Connection, person_id: int) -> list[dict]:
 def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     (race_id, state, special, name, primary_type, primary_method, general_method,
      primary_runoff, general_runoff, verified, office, district, cycle) = race
-    from .polls import for_race          # here, not at the top: that module reads this one
+    from .polls import for_race          # here, not at the top: these modules read this one
+    from . import race_issues
     contests = conn.execute(
         "select stage, party, held_on from contest where race_id = %s order by held_on nulls last, party",
         (race_id,)).fetchall()
@@ -135,9 +136,9 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
         reached[person_id] = {"stage": stage, "party": party, "votes": ballot_votes,
                               "share": float(share) if share is not None else None, "outcome": outcome}
     candidates = []
-    for person_id, full_name, display_name, photo, website, party, incumbency, receipts, born, withdrew in conn.execute(
+    for person_id, full_name, display_name, photo, website, party, incumbency, receipts, born, withdrew, status, status_source in conn.execute(
             """
-            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency, rc.receipts, p.birth_date, rc.withdrew
+            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency, rc.receipts, p.birth_date, rc.withdrew, rc.status, rc.status_source
             from race_candidate rc join person p on p.id = rc.person_id
             where rc.race_id = %s and (rc.is_active or rc.withdrew)
             order by rc.receipts desc nulls last, p.last_name
@@ -157,13 +158,17 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
             "reached": reached.get(person_id),
             "ballots": ballots.get(person_id, []),
             "withdrew": withdrew,
+            # declared / exploring / interested, for someone listed before they registered
+            "status": status,
+            "status_source": status_source,
             # age on the day this file was made
             "age": born and today.year - born.year - ((today.month, today.day) < (born.month, born.day)),
             "money": money_summary(conn, race_id, person_id),
         })
     # Whoever went furthest comes first; people who never reached a ballot keep the money order.
     stage_rank = {"general_runoff": 0, "general": 1, "primary_runoff": 2, "primary": 3}
-    candidates.sort(key=lambda c: (stage_rank[c["reached"]["stage"]], -(c["reached"]["votes"] or 0)) if c["reached"] else (9, 0))
+    candidates.sort(key=lambda c: (stage_rank[c["reached"]["stage"]], -(c["reached"]["votes"] or 0)) if c["reached"]
+                    else (9, ("declared", "exploring", "interested", None).index(c["status"])))
     return {
         "id": slug(state, special, district, office, cycle), "state": state, "name": name, "special": special,
         "office": OFFICE_SHORT[office], "district": district, "cycle": cycle,
@@ -177,6 +182,8 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
         "held": bool(general and (general_runoff or general) < today),
         "results": None,
         "polls": for_race(conn, race_id),
+        # issues that matter in this race only, once two candidates are placed on them
+        "issues": race_issues.for_race(conn, race_id),
         # True while this race's positions come from a trial run rather than the full pipeline.
         "positions_trial": conn.execute(
             """
@@ -320,7 +327,7 @@ def race_ref(race: dict, person: dict) -> dict:
     return {"id": race["id"], "state": race["state"], "special": race["special"], "office": race["office"],
             "district": race["district"], "cycle": race["cycle"], "party": person["party"],
             "party_name": person["party_name"], "raised": person["raised"], "reached": person["reached"],
-            "withdrew": person["withdrew"]}
+            "withdrew": person["withdrew"], "status": person.get("status")}
 
 
 def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today, race_id: int,

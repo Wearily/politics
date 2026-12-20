@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -73,7 +74,7 @@
     "edu_college": {
      "record": [
       0.466,
-      0.764
+      0.763
      ]
     },
     "edu_curriculum": {
@@ -127,7 +128,7 @@
     "foreign_ukraine": {
      "record": [
       0.376,
-      0.594
+      0.593
      ]
     },
     "gov_courts": {
@@ -139,7 +140,7 @@
     "gov_executive": {
      "record": [
       0.204,
-      0.694
+      0.693
      ]
     },
     "gov_money": {
@@ -157,13 +158,13 @@
     "guns_carry": {
      "record": [
       0.5,
-      0.229
+      0.228
      ]
     },
     "guns_purchase": {
      "record": [
       0.424,
-      0.763
+      0.762
      ]
     },
     "guns_weapons": {
@@ -211,7 +212,7 @@
     "repro_legality": {
      "record": [
       -0.25,
-      0.279
+      0.278
      ]
     },
     "rights_dei": {
@@ -251,6 +252,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 56,
    "money": {
     "as_of": "2026-11-23",
@@ -291,6 +294,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-10-14",
@@ -330,6 +335,8 @@
     "primary:DEM"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-08-03",

@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -67,7 +68,7 @@
     "econ_trade": {
      "record": [
       -0.074,
-      0.572
+      0.571
      ]
     },
     "edu_college": {
@@ -103,7 +104,7 @@
     "foreign_china": {
      "record": [
       0.0,
-      0.403
+      0.402
      ]
     },
     "foreign_defense": {
@@ -115,7 +116,7 @@
     "foreign_engagement": {
      "record": [
       0.189,
-      0.658
+      0.657
      ]
     },
     "foreign_israel": {
@@ -139,7 +140,7 @@
     "gov_executive": {
      "record": [
       0.385,
-      0.866
+      0.865
      ]
     },
     "gov_money": {
@@ -157,7 +158,7 @@
     "guns_purchase": {
      "record": [
       -0.418,
-      0.756
+      0.755
      ]
     },
     "guns_redflag": {
@@ -169,7 +170,7 @@
     "guns_weapons": {
      "record": [
       0.451,
-      0.513
+      0.512
      ]
     },
     "health_coverage": {
@@ -205,7 +206,7 @@
     "justice_policing": {
      "record": [
       0.156,
-      0.853
+      0.852
      ]
     },
     "justice_sentencing": {
@@ -217,7 +218,7 @@
     "repro_access": {
      "record": [
       -1.0,
-      0.268
+      0.267
      ]
     },
     "repro_federal": {
@@ -275,6 +276,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 68,
    "money": {
     "as_of": "2026-11-23",
@@ -306,6 +309,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

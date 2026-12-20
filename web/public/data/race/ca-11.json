@@ -21,6 +21,7 @@
  "held": true,
  "results": null,
  "polls": {},
+ "issues": [],
  "positions_trial": true,
  "candidates": [
   {
@@ -47,6 +48,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -87,6 +90,8 @@
     "general:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-11-23",
@@ -126,6 +131,8 @@
     "primary:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   },
@@ -152,6 +159,8 @@
     "primary:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -191,6 +200,8 @@
     "primary:"
    ],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-09-30",
@@ -245,7 +256,7 @@
     "econ_top_tax": {
      "record": [
       -0.052,
-      0.489
+      0.488
      ]
     },
     "econ_trade": {
@@ -257,7 +268,7 @@
     "edu_college": {
      "record": [
       -0.25,
-      0.41
+      0.409
      ]
     },
     "edu_federal": {
@@ -323,7 +334,7 @@
     "gov_executive": {
      "record": [
       0.273,
-      0.577
+      0.576
      ]
     },
     "gov_money": {
@@ -365,7 +376,7 @@
     "imm_enforcement": {
      "record": [
       -0.25,
-      0.91
+      0.909
      ]
     },
     "imm_status": {
@@ -389,19 +400,19 @@
     "repro_federal": {
      "record": [
       -0.647,
-      0.394
+      0.393
      ]
     },
     "repro_legality": {
      "record": [
       0.423,
-      0.475
+      0.474
      ]
     },
     "rights_dei": {
      "record": [
       0.538,
-      0.247
+      0.246
      ]
     },
     "rights_discrimination": {
@@ -413,7 +424,7 @@
     "rights_trans": {
      "record": [
       -0.292,
-      0.591
+      0.59
      ]
     },
     "safety_family": {
@@ -432,6 +443,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": 86,
    "money": null
   },
@@ -450,6 +463,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": false,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": {
     "as_of": "2026-03-31",
@@ -481,6 +496,8 @@
    "reached": null,
    "ballots": [],
    "withdrew": true,
+   "status": null,
+   "status_source": null,
    "age": null,
    "money": null
   }

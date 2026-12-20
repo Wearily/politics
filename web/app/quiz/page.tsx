@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { IMPORTANT, axisEstimate, coreQuestions, nextQuestion, replay } from "../../lib/quiz";
-import type { Answer, Bank, Question } from "../../lib/quiz";
+import { IMPORTANT, axisEstimate, coreQuestions, nextQuestion, replay, withRaceIssues } from "../../lib/quiz";
+import type { Answer, Bank, Question, RaceIssue } from "../../lib/quiz";
 import { candidateSpread } from "../../lib/match";
 import type { Positions } from "../../lib/match";
 import { fresh, load, save } from "../../lib/store";
@@ -35,11 +35,13 @@ export default function QuizPage() {
 
   useEffect(() => {
     const raceId = new URLSearchParams(window.location.search).get("race");
-    fetch(at("/data/bank.json")).then((r) => r.json()).then(async (loaded: Bank) => {
+    fetch(at("/data/bank.json")).then((r) => r.json()).then(async (base: Bank) => {
+      let loaded = base;
       const state = load(loaded.version);
       if (raceId && /^[a-z-]+$/.test(raceId)) {
         try {
-          const file: { candidates: { positions: Positions }[] } = await fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json());
+          const file: { candidates: { positions: Positions }[]; issues?: RaceIssue[] } = await fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json());
+          loaded = withRaceIssues(loaded, file.issues);
           setRace({ id: raceId, spread: candidateSpread(file.candidates.map((c) => c.positions ?? {}), loaded), start: state.answers.length });
           state.view = "quiz";
         } catch { /* unknown race: carry on with the base quiz */ }
@@ -208,6 +210,7 @@ function QuestionScreen(props: {
       <div className="quizfoot">
         <button className="textlink" onClick={props.onBack} disabled={!props.onBack}>Back</button>
         <span>
+          <button className="textlink" onClick={() => onAnswer("neither")}>Neither</button>
           <button className="textlink" onClick={() => onAnswer("not_sure")}>Not sure</button>
           <button className="textlink" onClick={() => onAnswer("dont_care")}>Doesn’t matter to me</button>
         </span>
