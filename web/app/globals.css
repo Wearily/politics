@@ -436,3 +436,10 @@ nav.chips a:hover { border-color: var(--ink); }
 .maphint { margin: 0.4rem 0 0; text-align: center; }
 .shapemap .off path { fill: color-mix(in srgb, var(--ink) 14%, var(--paper)); }
 .shapemap .off text { fill: var(--soft); }
+
+/* A small "i" inside a chip; the note shows on hover, focus or tap. */
+.info { position: relative; display: inline-flex; vertical-align: -1px; margin-left: 0.25rem; cursor: help; outline: none; }
+.info:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 50%; }
+.infotip { display: none; position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); width: max-content; max-width: 15rem;
+  background: var(--ink); color: var(--paper, #f5f3ee); font-weight: 400; font-size: 0.75rem; line-height: 1.35; padding: 0.4rem 0.6rem; border-radius: 0.4rem; z-index: 5; white-space: normal; text-align: left; }
+.info:hover .infotip, .info:focus .infotip { display: block; }

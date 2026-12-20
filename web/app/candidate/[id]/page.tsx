@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { candidate, initials, legislature, legislatures, longDate, money, races, race, seatName, years, STATE_NAMES } from "../../../lib/data";
-import type { Vote } from "../../../lib/data";
+import { VoteList } from "../../../components/Votes";
 import { SectionNav } from "../../../components/SectionNav";
 import { Money } from "../../../components/Money";
 import { Stands } from "../../../components/Stands";
@@ -18,9 +18,6 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   return { title: `${candidate((await params).id).name} · Politics` };
 }
 
-const PARTY_PLURAL: Record<string, string> = { DEM: "Democrats", REP: "Republicans", IND: "Independents" };
-const VOTE_KIND: Record<string, string> = { passage: "Vote to pass", cloture: "Vote to end debate", amendment: "Vote on an amendment" };
-const SHOWN = 5;
 const percent = (share: number) => `${Math.round(share * 100)}%`;
 
 export default async function CandidatePage({ params }: { params: Promise<{ id: string }> }) {
@@ -104,8 +101,8 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
             {record.with_party !== null && <div><b>{percent(record.with_party)}</b><span>with most of their party</span></div>}
             <div><b>{percent(record.missed)}</b><span>missed</span></div>
           </div>
-          <VoteList title="Latest breaks from party" votes={record.breaks} empty="None on record." />
-          <VoteList title="Latest votes on bills" votes={record.recent} empty="None on record." />
+          <VoteList title="Latest breaks from party" votes={record.breaks.slice(0, 5)} total={record.breaks.length} person={person.id} list="breaks" empty="None on record." />
+          <VoteList title="Latest votes on bills" votes={record.recent.slice(0, 5)} total={record.recent.length} person={person.id} list="recent" empty="None on record." />
           <p className="soft small" style={{ marginTop: "1.5rem" }}>
             {stateVotes && "State votes come from the legislature’s journals by way of Open States; state bills have no official summary, so the bill is linked. "}
             {(!stateVotes || lead) && <>Votes in Congress come from Voteview and the House and Senate clerks; “AI summary” is an AI reader’s part-by-part account of a bill, written from the Congressional Research Service’s official summary and listing what else is packed in; it can miss detail, so the bill is linked. Bills it has not read yet show the opening of the official summary instead.
@@ -147,84 +144,5 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         </nav>
       )}
     </main>
-  );
-}
-
-function VoteList({ title, votes, empty }: { title: string; votes: Vote[]; empty: string }) {
-  return (
-    <section>
-      <h3 className="listhead">{title}</h3>
-      {votes.length === 0 && <p className="soft small">{empty}</p>}
-      <ul className="votes">{votes.slice(0, SHOWN).map((vote, index) => <VoteRow key={index} vote={vote} />)}</ul>
-      {votes.length > SHOWN && (
-        <details className="more">
-          <summary>Show {votes.length - SHOWN} more</summary>
-          <ul className="votes">{votes.slice(SHOWN).map((vote, index) => <VoteRow key={index} vote={vote} />)}</ul>
-        </details>
-      )}
-    </section>
-  );
-}
-
-function VoteRow({ vote }: { vote: Vote }) {
-  const yes = vote.vote === "yea";
-  return (
-    <li>
-      <details>
-        <summary>
-          <span className={`mark2 ${yes ? "yes" : "no"}`} aria-hidden="true">{yes ? "✓" : "✕"}</span>
-          <span>
-            <span className="votetitle">{vote.amendment?.purpose ?? vote.title ?? vote.question}</span>
-            <span className="soft small votemeta">
-              Voted {yes ? "yes" : "no"} · {longDate(vote.date)}
-              {vote.broke_with_party && <span className="tag">Broke with party</span>}
-              {vote.amendment?.own && <span className="tag">Their amendment</span>}
-            </span>
-          </span>
-        </summary>
-        <div className="context">
-          <p className="small"><b>{VOTE_KIND[vote.type] ?? "Vote"}</b>{vote.question && vote.chamber !== "Senate" && vote.chamber !== "House" && ` · ${vote.question}`}{vote.bill && ` · ${vote.bill}`}{vote.area && ` · ${vote.area}`}</p>
-          {vote.amendment && (
-            <p className="small">
-              <span className="soft">Amendment{vote.amendment.label && ` (${vote.amendment.label})`}: </span>
-              {vote.amendment.purpose ?? "No statement of purpose on file."}
-              {vote.amendment.sponsor && <span className="soft"> Offered by {vote.amendment.sponsor}.</span>}
-            </p>
-          )}
-          {vote.amendment && vote.title && <p className="small"><span className="soft">To the bill: </span>{vote.title}</p>}
-          {vote.type === "amendment" && !vote.amendment && <p className="small soft">What this amendment did is not on file.</p>}
-          {vote.plain ? (
-            <div className="billsum small">
-              <p><span className="soft">What {vote.type === "amendment" ? "the whole bill" : "it"} does </span><span className="tag ai">AI summary</span></p>
-              {vote.plain.kind === "package" && <p className="soft">A package of unrelated measures in one vote, so a yes or no says little about any single part.</p>}
-              {vote.plain.kind === "not_policy" && <p className="soft">Takes no side on a policy question (a naming, a commemoration or a procedure).</p>}
-              {vote.plain.partial && <p className="soft">A very long bill: these are its largest parts as far as the reader got, not all of it.</p>}
-              <ul>{vote.plain.does.map((line) => <li key={line}>{line}</li>)}</ul>
-              {vote.plain.also.length > 0 && (
-                <>
-                  <p className="soft">Also in the bill, apart from its main purpose:</p>
-                  <ul>{vote.plain.also.map((line) => <li key={line}>{line}</li>)}</ul>
-                </>
-              )}
-            </div>
-          ) : vote.summary
-            ? <p className="small"><span className="soft">Official summary{vote.type === "amendment" && " of the whole bill"}: </span>{vote.summary}</p>
-            : <p className="small soft">{vote.chamber === "Senate" || vote.chamber === "House" ? "No official summary for this measure." : "State bills have no official summary. The title above is the legislature’s own description; the bill is linked below."}</p>}
-          <p className="small">
-            <span className="soft">{vote.chamber} result: </span>{vote.result ?? "not recorded"}
-            {vote.yeas !== null && vote.nays !== null && `, ${vote.yeas} yes to ${vote.nays} no`}
-          </p>
-          {vote.split && (
-            <p className="small soft">
-              {Object.entries(vote.split).map(([party, count]) => `${PARTY_PLURAL[party] ?? party} ${count.yea}–${count.nay}`).join(" · ")}
-            </p>
-          )}
-          <p className="small links">
-            {vote.source && <a href={vote.source}>Roll call</a>}
-            {vote.bill_source && <a href={vote.bill_source}>Bill</a>}
-          </p>
-        </div>
-      </details>
-    </li>
   );
 }

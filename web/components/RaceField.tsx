@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { Info } from "lucide-react";
 import { money, years } from "../lib/format";
 import type { Candidate, ContestPolls } from "../lib/data";
 import { Polls } from "./Polls";
@@ -103,11 +104,16 @@ const STAGE: Record<string, string> = { primary: "primary", primary_runoff: "pri
 // How the race ended for this person, from the last contest they were in.
 const STATUS: Record<string, string> = { declared: "Declared", exploring: "Exploring a run", interested: "Says they may run" };
 
+// Someone who quit after ballots were printed still shows up in the count.
+function stayed(person: Candidate): string | null {
+  return person.withdrew && person.reached ? `Quit the race but was still on the ${STAGE[person.reached.stage]} ballot, so votes for them were counted.` : null;
+}
+
 function fate(person: Candidate, early = false): string | null {
   const reached = person.reached;
   if (early && !person.status && !reached && !person.withdrew) return "Registered with the FEC";
   if (person.status && !reached && !person.withdrew) return STATUS[person.status];
-  if (person.withdrew) return reached ? `Dropped out, stayed on the ${STAGE[reached.stage]} ballot` : "Dropped out";
+  if (person.withdrew) return "Dropped out";
   if (!reached) return null;
   const share = reached.share === null ? "" : `, ${(reached.share * 100).toFixed(1)}%`;
   if (reached.outcome === "won") return `Won${share}`;
@@ -138,7 +144,12 @@ function Card({ person, early }: { person: Candidate; early: boolean }) {
           {person.incumbent && <span className="tag">Incumbent</span>}
           {fate(person, early) && (person.status && person.status_source
             ? <a className="tag" href={person.status_source}>{fate(person, early)}</a>
-            : <span className="tag">{fate(person, early)}</span>)}
+            : <span className="tag">{fate(person, early)}{stayed(person) && (
+                <span className="info" tabIndex={0} role="note" aria-label={stayed(person)!}>
+                  <Info size={12} strokeWidth={2.5} aria-hidden="true" />
+                  <span className="infotip" aria-hidden="true">{stayed(person)}</span>
+                </span>
+              )}</span>)}
         </p>
         <p className="soft small">
           {person.age != null && `Age ${person.age} · `}
