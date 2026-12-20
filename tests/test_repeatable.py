@@ -213,8 +213,8 @@ Sample told reporters that '''[[Someone Else]]''' would be a fine pick.
 == Timeline ==
 """
     parts = field.sections(page)
-    assert field.listed_names(parts["Declared"]) == [("Ann Example", "Ann Example", None)]
-    assert field.listed_names(parts["Expressed interest"]) == [("Bo Sample (politician)", "Bo Sample", "Bo Sample 2025.jpg")]
+    assert field.listed_names(parts["Declared"]) == [("Ann Example", "Ann Example", None, "Former mayor")]
+    assert field.listed_names(parts["Expressed interest"]) == [("Bo Sample (politician)", "Bo Sample", "Bo Sample 2025.jpg", "Senator from Ohio")]
     assert "Cy Guess" in parts["Speculated by the media"]      # there, and never asked for
 
 

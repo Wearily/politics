@@ -142,7 +142,7 @@ function Card({ person, early }: { person: Candidate; early: boolean }) {
         </p>
         <p className="soft small">
           {person.age != null && `Age ${person.age} · `}
-          {office ? `${office.title}, ${office.state}, ${years(office)}` : "Has not served in Congress"}
+          {office ? `${office.title}, ${office.state}, ${years(office)}` : person.role ?? "Has not served in Congress"}
         </p>
         <p className="soft small">
           {person.votes_on_record > 0 ? `${person.votes_on_record.toLocaleString("en-US")} votes on record` : office ? "No votes loaded (served before 2013)" : "No voting record"}

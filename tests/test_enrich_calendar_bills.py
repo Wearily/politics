@@ -130,3 +130,12 @@ def test_parse_bill_reads_a_summary_in_the_newer_layout():
         <cdata><text>&lt;p&gt;This bill addresses border security.&lt;/p&gt;</text></cdata>
       </summary></summaries></bill></billStatus>"""
     assert parse_bill(xml)["summary"] == "This bill addresses border security."
+
+
+def test_occupations_keep_work_and_drop_offices_and_labels():
+    from pipeline import enrich
+    rows = [{"item": "http://www.wikidata.org/entity/Q1", "itemLabel": "Pat Example", "fec": "S1", "occupationLabel": job}
+            for job in ("politician", "lawyer", "ideologue", "governor", "anti-vaccine activist", "rancher", "Q999",
+                        "presidential candidate", "political adviser")]
+    records, _ = enrich.summarise(rows, {"S1": 7})
+    assert records[7]["occupations"] == ["lawyer", "rancher", "political adviser"]

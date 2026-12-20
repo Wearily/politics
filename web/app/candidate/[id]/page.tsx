@@ -55,6 +55,8 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           <div key={office.title + office.state}><dt>{office.title}, {office.state}</dt><dd>{years(office)}</dd></div>
         ))}
         {person.offices.length === 0 && <div><dt>Congress</dt><dd>Has not served</dd></div>}
+        {person.role && person.offices.length === 0 && <div><dt>Known as</dt><dd>{person.role}</dd></div>}
+        {(person.work?.length ?? 0) > 0 && <div><dt>Work</dt><dd>{person.work!.map((job, i) => (i ? job : job.charAt(0).toUpperCase() + job.slice(1))).join(", ")}</dd></div>}
         {person.reached && (
           <div>
             <dt>{person.race.cycle ?? 2026} result</dt>

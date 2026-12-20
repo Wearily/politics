@@ -43,6 +43,7 @@ class Listed:
     party: str | None
     photo: str | None         # file name on Wikimedia Commons
     source: str               # the page it was read from
+    role: str | None = None   # how the list describes them: "Governor of Kentucky (2019–present)"
 
 
 def sections(wikitext: str, level: int = 3) -> dict[str, str]:
@@ -56,8 +57,26 @@ def sections(wikitext: str, level: int = 3) -> dict[str, str]:
     return found
 
 
-def listed_names(text: str) -> list[tuple[str, str, str | None]]:
-    """(article, printed name, photo file) for each person a list names: a
+def role_of(line: str, match: re.Match) -> str | None:
+    """What the list says the person is or was, from the words around their
+    name: a bullet's "television writer", a caption's "Governor of Kentucky (2019-present)"."""
+    # A gallery caption (title, name, place, years); a line can hold more than one.
+    centred = next((c for c in re.findall(r"\{\{center\|(.*?)\}\}(?=\s*(?:\||$))", line) if match.group(0) in c), None)
+    if centred:
+        words = centred.replace(match.group(0), " ")
+    elif line.lstrip().startswith("*"):            # a bullet: the name, a comma, then the description
+        words = line[match.end():]
+    else:
+        return None
+    words = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<ref.*$", "", words, flags=re.S)
+    words = re.sub(r"<br\s*/?>", " ", words)
+    words = re.sub(r"\s+", " ", wikipedia.plain(words)).strip(" ,")
+    words = re.sub(r"^(Former )?(\w+) (from|of) ", r"\1\2 \3 ", words)
+    return (words[0].upper() + words[1:])[:140] if len(words) > 3 else None
+
+
+def listed_names(text: str) -> list[tuple[str, str, str | None, str | None]]:
+    """(article, printed name, photo file, role) for each person a list names: a
     bullet that opens with a link, or a bold link in a table or gallery."""
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     people, seen = [], set()
@@ -72,7 +91,7 @@ def listed_names(text: str) -> list[tuple[str, str, str | None]]:
         images = _IMAGE.findall(line[:match.start()])
         photo = re.sub(r"^File:\s*", "", images[-1].strip()).replace("_", " ") if images else None
         name = re.sub(r"\s*\(.*?\)$", "", (match.group(2) or article).strip())
-        people.append((article, name, photo))
+        people.append((article, name, photo, role_of(line, match)))
     return people
 
 
@@ -86,10 +105,10 @@ def read(spec: dict, refresh: bool = False) -> list[Listed]:
         by_heading = sections(wikitext)
         # The firmest status first, so someone in two lists keeps the firmer one.
         for heading, status in sorted(spec["headings"].items(), key=lambda item: STATUSES.index(item[1])):
-            for article, name, photo in listed_names(by_heading.get(heading, "")):
+            for article, name, photo, role in listed_names(by_heading.get(heading, "")):
                 if article not in left_out:
                     people.setdefault(article, Listed(article, name, status, page.get("party"), photo,
-                                                      wikipedia.page_url(page["page"])))
+                                                      wikipedia.page_url(page["page"]), role))
     return list(people.values())
 
 
@@ -167,8 +186,8 @@ def run(conn: psycopg.Connection, election: elections.Election, refresh: bool = 
         found.setdefault(how, []).append(listed.name)
         kept.append(person_id)
         photo = ("https://commons.wikimedia.org/wiki/Special:FilePath/" + quote(listed.photo)) if listed.photo else None
-        conn.execute("update person set display_name = coalesce(display_name, %s), "
-                     "photo_url = coalesce(photo_url, %s) where id = %s", (listed.name, photo, person_id))
+        conn.execute("update person set display_name = coalesce(display_name, %s), photo_url = coalesce(photo_url, %s), "
+                     "role_note = coalesce(%s, role_note) where id = %s", (listed.name, photo, listed.role, person_id))
         conn.execute(
             """
             insert into race_candidate (race_id, person_id, party_code, is_active, status, status_source)
@@ -177,6 +196,14 @@ def run(conn: psycopg.Connection, election: elections.Election, refresh: bool = 
                 party_code = coalesce(race_candidate.party_code, excluded.party_code), is_active = true,
                 status = excluded.status, status_source = excluded.status_source
             """, (race_id, person_id, listed.party, listed.status, listed.source))
+    # Their Wikidata entry, so the enrich stage can fill in birth dates and occupations.
+    try:
+        for article, qid in wikipedia.wikidata_ids([p.article for p in people], waits=(5,)).items():
+            conn.execute("insert into person_external_id (person_id, scheme, value) select person_id, 'wikidata', %s "
+                         "from person_external_id where scheme = 'wikipedia' and value = %s "
+                         "on conflict (scheme, value) do nothing", (qid, article))
+    except wikipedia.LookupFailed:
+        pass                                       # busy today; the next run asks again
     # Off the lists now: gone from the race, unless they have registered with the FEC.
     conn.execute("delete from race_candidate where race_id = %s and status is not null "
                  "and fec_candidate_id is null and not person_id = any(%s)", (race_id, kept))

@@ -136,14 +136,14 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
         reached[person_id] = {"stage": stage, "party": party, "votes": ballot_votes,
                               "share": float(share) if share is not None else None, "outcome": outcome}
     candidates = []
-    for person_id, full_name, display_name, photo, website, party, incumbency, receipts, born, withdrew, status, status_source in conn.execute(
+    for role, person_id, full_name, display_name, photo, website, party, incumbency, receipts, born, withdrew, status, status_source in conn.execute(
             """
-            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency,
+            select p.role_note, p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency,
                    coalesce((select f.total_receipts from finance_summary f where f.race_id = rc.race_id and f.person_id = rc.person_id), rc.receipts),
                    p.birth_date, rc.withdrew, rc.status, rc.status_source
             from race_candidate rc join person p on p.id = rc.person_id
             where rc.race_id = %s and (rc.is_active or rc.withdrew)
-            order by 8 desc nulls last, p.last_name
+            order by 9 desc nulls last, p.last_name
             """, (race_id,)):
         candidates.append({
             "id": person_id,
@@ -163,6 +163,7 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
             # declared / exploring / interested, for someone listed before they registered
             "status": status,
             "status_source": status_source,
+            "role": role,
             # age on the day this file was made
             "age": born and today.year - born.year - ((today.month, today.day) < (born.month, born.day)),
             "money": money_summary(conn, race_id, person_id),
@@ -384,6 +385,9 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict, today, ra
                      "office": race["office"], "district": race["district"], "cycle": race["cycle"]},
             "races": races or [race_ref(race, person)],
             "offices": offices, "record": record,
+            # what they do or did for a living, and how a field list describes them
+            **dict(zip(("work", "role"), conn.execute(
+                "select coalesce(occupations, '[]'::jsonb), role_note from person where id = %s", (person_id,)).fetchone())),
             "positions": person["positions"], "stands": stands(conn, person_id)}
 
 

@@ -23,12 +23,13 @@ from .names import name_tokens
 SPARQL = "https://query.wikidata.org/sparql"
 BATCH = 150
 QUERY = """
-SELECT ?item ?itemLabel ?fec ?image ?website ?bioguide ?birth WHERE {
+SELECT ?item ?itemLabel ?fec ?image ?website ?bioguide ?birth ?occupationLabel WHERE {
   %s
   OPTIONAL { ?item wdt:P18 ?image }
   OPTIONAL { ?item wdt:P856 ?website }
   OPTIONAL { ?item wdt:P1157 ?bioguide }
   OPTIONAL { ?item wdt:P569 ?birth }
+  OPTIONAL { ?item wdt:P106 ?occupation }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
 """
@@ -81,11 +82,25 @@ def summarise(rows: list[dict], fec_to_person: dict[str, int],
             record.setdefault("bioguide", row["bioguide"])
         if re.match(r"\d{4}-\d{2}-\d{2}T", row.get("birth", "")) and not row["birth"].endswith("-01-01T00:00:00Z"):
             record.setdefault("birth_date", row["birth"][:10])       # 1 January usually means only the year is known
+        # What they do for a living. "Politician" is true of everyone here, so it says nothing.
+        job = row.get("occupationLabel", "")
+        if job and not re.fullmatch(r"Q\d+", job) and not NOT_A_JOB.search(job) \
+                and job not in record.setdefault("occupations", []):
+            record["occupations"].append(job)
     conflicts = {person_id: qids for person_id, qids in items.items() if len(qids) > 1}
     for person_id in conflicts:
         del records[person_id]
     return records, conflicts
 
+
+# Wikidata's "occupation" also holds offices, stances and editors' opinions of a
+# person. Only work is kept: nothing that is an elected or appointed post (those
+# come from the terms on file), and nothing that labels what someone believes.
+NOT_A_JOB = re.compile(
+    r"^(politician|statesperson|expert|official|employee|volunteer|member|representative|legislator|advocate|"
+    r"philanthropist|environmentalist|conservationist|jurisprudence|pipeline transport|pundit|political pundit|"
+    r"instagrammer|trustee)$|candidate|ideolog|activist|governor|minister|mayor|member of|president|theorist", re.I)
+OCCUPATIONS_KEPT = 4
 
 ELECTION_CANDIDATES = """
 SELECT ?election ?electionLabel ?cand ?candLabel WHERE {
@@ -178,9 +193,10 @@ def run(conn: psycopg.Connection, refresh: bool = False) -> dict:
         conn.execute(
             "update person set display_name = coalesce(%s, display_name), "
             "photo_url = coalesce(%s, photo_url), website = coalesce(%s, website), "
-            "birth_date = coalesce(birth_date, %s) where id = %s",
-            (record.get("display_name"), record.get("photo_url"), record.get("website"),
-             record.get("birth_date"), person_id))
+            "birth_date = coalesce(birth_date, %s), occupations = %s where id = %s",
+            (record.get("display_name"), record.get("photo_url"), record.get("website"), record.get("birth_date"),
+             json.dumps(sorted(record["occupations"])[:OCCUPATIONS_KEPT]) if record.get("occupations") else None,
+             person_id))
 
         bioguide = record.get("bioguide")
         if bioguide and person_id not in has_bioguide and bioguide in by_bioguide:
@@ -211,6 +227,7 @@ def run(conn: psycopg.Connection, refresh: bool = False) -> dict:
         "active_found": active_found, "of_active": active,
         "with_photo": sum("photo_url" in r for r in records.values()),
         "with_website": sum("website" in r for r in records.values()),
+        "with_occupation": sum(bool(r.get("occupations")) for r in records.values()),
         "members_confirmed_by_wikidata": confirmed,
         "conflicts_to_review": len(conflicts),
     }

@@ -23,6 +23,7 @@ export type Candidate = {
   withdrew?: boolean;
   status?: "declared" | "exploring" | "interested" | null;
   status_source?: string | null;
+  role?: string | null;
   age?: number | null;
   money?: MoneySummary | null;
   reached?: { stage: string; party: string | null; votes: number | null; share: number | null; outcome: string | null } | null;
@@ -54,6 +55,7 @@ export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_n
   race: RaceRef;
   races?: RaceRef[];
   offices: Office[];
+  work?: string[]; role?: string | null;
   record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; breaks: Vote[]; recent: Vote[] };
   positions: unknown;
   stands: Stand[];
