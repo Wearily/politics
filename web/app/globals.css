@@ -331,7 +331,7 @@ a.wordmark { display: inline-block; padding: 0.35rem 0; color: inherit; }
 .racelist .closest { flex-basis: 100%; }
 
 /* The small picture before an issue's title */
-h3 .icon { display: inline-block; width: 1.5em; font-style: normal; }
+h3 .icon { display: inline-block; vertical-align: -0.2em; margin-right: 0.45em; color: var(--ink); flex: none; }
 
 /* Outside spending: helping or opposing. Green and rust, never the party colours. */
 .tag.for { background: #dcefe2; border-color: #1f6b45; color: #17512f; }

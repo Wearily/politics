@@ -8,7 +8,7 @@ import { axisEstimate, replay } from "../lib/quiz";
 import type { Axis, Bank, Profile } from "../lib/quiz";
 import { load } from "../lib/store";
 import { at } from "../lib/base";
-import { icon } from "../lib/icons";
+import { IssueIcon } from "./IssueIcon";
 import type { Stand } from "../lib/data";
 import { StandItem } from "./StandItem";
 
@@ -125,7 +125,7 @@ function IssueBlock({ issue, profile }: { issue: Issue; profile: Profile | null 
   const chosen = placed.find((item) => item.person.id === open) ?? null;
   return (
     <div className="issue">
-      <h3><span className="icon" aria-hidden="true">{icon(axis.id)}</span>{axis.name}</h3>
+      <h3><IssueIcon axis={axis.id} />{axis.name}</h3>
       <div className="poles"><span>{axis.a}</span><span>{axis.b}</span></div>
       <ul>
         {you !== null && (

@@ -32,6 +32,9 @@ OFFICES = {
     # district. Polls and the official calendar are still read for the Senate only.
     "us_house": Office("us_house", "U.S. Representative", "House", "H", True,
                        frozenset({"calendar", "polls"})),
+    # One national race. State-by-state primaries, the calendar and results are not built.
+    "us_president": Office("us_president", "President", "President", "P", False,
+                           frozenset({"calendar", "wiki-results", "polls"})),
 }
 
 
@@ -41,6 +44,12 @@ class Election:
     cycle: int
     office: Office
     spec: dict                # the file as written: defaults, races, general_date
+
+    @property
+    def fec_period(self) -> int:
+        """The FEC two-year period whose files hold this election's filers:
+        the cycle itself, unless the file says the FEC has not opened it yet."""
+        return self.spec.get("fec_period", self.cycle)
 
     @property
     def seats(self) -> set[tuple[str, str | None]]:
@@ -64,7 +73,7 @@ def known() -> list[str]:
 
 
 PRIMARY_TYPES = {"partisan", "top_two", "top_four"}
-METHODS = {"plurality", "majority_runoff", "ranked_choice"}
+METHODS = {"plurality", "majority_runoff", "ranked_choice", "electoral_college"}
 
 
 def check_spec(spec: dict) -> list[str]:

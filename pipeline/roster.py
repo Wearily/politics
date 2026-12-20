@@ -166,6 +166,8 @@ def possible_duplicates(entries: list[RosterEntry]) -> list[list[RosterEntry]]:
 
 def race_name(state: str, district: str | None, body: str, cycle: int, special: bool) -> str:
     """'Michigan Senate 2026', 'Michigan House district 7 2026', 'Wyoming House 2026' (one seat)."""
+    if body == "President":
+        return f"President {cycle}"
     seat = "" if district in (None, "00") else f" district {int(district)}"
     return f"{STATE_NAMES[state]} {body}{seat} {cycle}" + (" (special)" if special else "")
 
@@ -371,7 +373,7 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
     election = election or elections.load()
     race_file = election.spec
     legislators = sources.legislators(refresh)
-    entries = build_entries(sources.fec_candidates(election.cycle, election.office.fec_office, refresh),
+    entries = build_entries(sources.fec_candidates(election.cycle, election.office.fec_office, refresh, election.fec_period),
                             legislators, election.seats)
 
     run_id = conn.execute(

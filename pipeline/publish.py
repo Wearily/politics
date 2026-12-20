@@ -22,12 +22,16 @@ PARTY_NAMES = {
 OFFICE_NAMES = {"us_senate": "U.S. Senator", "us_house": "U.S. Representative"}
 
 
-OFFICE_SHORT = {"us_senate": "senate", "us_house": "house"}
+OFFICE_SHORT = {"us_senate": "senate", "us_house": "house", "us_president": "president"}
 PUBLISHED_OFFICES = tuple(OFFICE_SHORT)
 
 
-def slug(state: str, special: bool, district: str | None = None) -> str:
-    """'tx' for a Senate seat, 'tx-07' for a House district, 'wy-al' where the state is one district."""
+def slug(state: str, special: bool, district: str | None = None, office: str | None = None,
+         cycle: int | None = None) -> str:
+    """'tx' for a Senate seat, 'tx-07' for a House district, 'wy-al' where the
+    state is one district, 'president-2028' for the presidency."""
+    if office == "us_president":
+        return f"president-{cycle}"
     seat = "" if district is None else "-al" if district == "00" else f"-{district}"
     return state.lower() + seat + ("-special" if special else "")
 
@@ -161,7 +165,7 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     stage_rank = {"general_runoff": 0, "general": 1, "primary_runoff": 2, "primary": 3}
     candidates.sort(key=lambda c: (stage_rank[c["reached"]["stage"]], -(c["reached"]["votes"] or 0)) if c["reached"] else (9, 0))
     return {
-        "id": slug(state, special, district), "state": state, "name": name, "special": special,
+        "id": slug(state, special, district, office, cycle), "state": state, "name": name, "special": special,
         "office": OFFICE_SHORT[office], "district": district, "cycle": cycle,
         "dates": {"primary": primary and primary.isoformat(),
                   "primary_runoff": primary_runoff and primary_runoff.isoformat(),
@@ -356,16 +360,16 @@ MAP_MIN_POSITIONS = 4
 
 
 def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
-    """Every race of the cycle in an office the site draws, whichever election
-    file brought it in. A person in more than one race gets one page."""
+    """Every race in an office the site draws, whichever election file and
+    year brought it in. A person in more than one race gets one page."""
     today = conn.execute("select current_date").fetchone()[0]
     races = conn.execute(
         "select id, state, is_special, name, primary_type, primary_method, general_method, "
         "primary_runoff_date, general_runoff_date, rules_verified, office, district, cycle from race r "
-        "where cycle = %s and office = any(%s) "
+        "where office = any(%s) "
         "and exists (select 1 from race_candidate rc where rc.race_id = r.id) "
         "order by array_position(%s, office), state, district nulls first, is_special",
-        (cycle, list(PUBLISHED_OFFICES), list(PUBLISHED_OFFICES))).fetchall()
+        (list(PUBLISHED_OFFICES), list(PUBLISHED_OFFICES))).fetchall()
     for folder in ("race", "candidate"):          # start clean so nobody dropped from the roster lingers
         shutil.rmtree(OUT / folder, ignore_errors=True)
         (OUT / folder).mkdir(parents=True)

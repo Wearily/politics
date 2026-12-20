@@ -1,0 +1,23 @@
+# The 2028 presidential election: one national race.
+#
+# The field is everyone registered with the FEC for president in 2028 who has
+# raised or spent at least $5,000. The FEC keeps its files by two-year period
+# and has not opened the 2027-28 one yet, so candidates and money are read
+# from the 2025-26 files (fec_period). Change fec_period to 2028 once
+# https://www.fec.gov/data/browse-data/?tab=bulk-data lists 2028 files.
+#
+# Each state's primary or caucus is not modelled yet: the page shows the
+# field by party. Dates of primaries are not typed in here.
+cycle: 2028
+office: us_president
+general_date: 2028-11-07
+fec_period: 2026
+
+defaults:
+  special: false
+  primary_type: partisan
+  primary_method: plurality
+  general_method: electoral_college
+
+races:
+  - {state: US, verified: true}

@@ -3,7 +3,7 @@ import path from "node:path";
 import type { Axis } from "../lib/quiz";
 import type { Stand, StandEvidence } from "../lib/data";
 import { StandItem as Item } from "./StandItem";
-import { icon } from "../lib/icons";
+import { IssueIcon } from "./IssueIcon";
 
 // Where a candidate stands, issue by issue: what their votes and bills show,
 // what they say, and the items each rests on. Wording comes from the same
@@ -61,7 +61,7 @@ function Row({ axis, stand }: { axis: Axis; stand: Stand }) {
   const says = reported ? "Reported position" : "Says";
   return (
     <div className="axis">
-      <h3><span className="icon" aria-hidden="true">{icon(axis.id)}</span>{axis.name}{gap && <span className="tag">Record and words differ</span>}</h3>
+      <h3><IssueIcon axis={axis.id} />{axis.name}{gap && <span className="tag">Record and words differ</span>}</h3>
       {record && <p className="where">{record.confidence >= FIRM ? anchor(axis, record.value) : `Leans: ${lower(anchor(axis, record.value))}`}</p>}
       {stated && (!record || anchor(axis, stated.value) !== anchor(axis, record.value)) && (
         <p className={record ? "how" : "where"}>{says}: {lower(anchor(axis, stated.value))}</p>

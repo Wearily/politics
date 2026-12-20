@@ -81,10 +81,12 @@ def converted_committee_money(links: list[list[str]], committees: list[list[str]
     return money
 
 
-def fec_candidates(cycle: int, office: str = "S", refresh: bool = False) -> list[FecCandidate]:
+def fec_candidates(cycle: int, office: str = "S", refresh: bool = False, period: int | None = None) -> list[FecCandidate]:
     """Everyone registered with the FEC for this office ("S" Senate, "H"
-    House) in this cycle, with their campaign's money totals where the FEC
-    has a summary."""
+    House, "P" president) for an election in `cycle`, with their campaign's
+    money totals where the FEC has a summary. `period` is the two-year FEC
+    period whose files to read, when that is not the cycle itself."""
+    election_year, cycle = cycle, period or cycle
     yy = str(cycle)[-2:]
     master = _zip_lines(fetch(f"{FEC_BULK}/{cycle}/cn{yy}.zip", f"cn{yy}.zip", refresh))
     summary = _zip_lines(fetch(f"{FEC_BULK}/{cycle}/weball{yy}.zip", f"weball{yy}.zip", refresh))
@@ -98,17 +100,17 @@ def fec_candidates(cycle: int, office: str = "S", refresh: bool = False) -> list
     committees = _zip_lines(fetch(f"{FEC_BULK}/{cycle}/cm{yy}.zip", f"cm{yy}.zip", refresh))
     converted = converted_committee_money(
         links, committees,
-        _zip_lines(fetch(f"{FEC_BULK}/{cycle}/webk{yy}.zip", f"webk{yy}.zip", refresh)), cycle)
+        _zip_lines(fetch(f"{FEC_BULK}/{cycle}/webk{yy}.zip", f"webk{yy}.zip", refresh)), election_year)
     names_candidate = {row[0]: row[14] for row in committees}
     own_committee = {row[0]: row[3] for row in links
-                     if row[2] == str(cycle) and names_candidate.get(row[3]) == row[0]}
+                     if row[2] == str(election_year) and names_candidate.get(row[3]) == row[0]}
     for fec_id, totals in converted.items():
         money.setdefault(fec_id, totals)
 
     candidates = []
     for row in master:
         fec_id, name, party, year, state = row[0], row[1], row[2], row[3], row[4]
-        if row[5] != office or year != str(cycle):
+        if row[5] != office or year != str(election_year):
             continue
         receipts, disbursements, as_of = money.get(fec_id, (None, None, None))
         candidates.append(FecCandidate(

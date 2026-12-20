@@ -160,11 +160,11 @@ def load_donors(conn: psycopg.Connection, election: elections.Election | None = 
     """Where larger donors live and work. Reads the file as it is unzipped, so
     the 10 GB of text is never held on disk or in memory."""
     election = election or elections.load()
-    cycle, office = election.cycle, election.office
-    yy = str(cycle)[2:]
+    cycle, office, period = election.cycle, election.office, election.fec_period
+    yy = str(period)[2:]
     archive = sources.CACHE / f"indiv{yy}.zip"
     if refresh or not archive.exists():
-        subprocess.run(["curl", "-sf", "-o", str(archive), f"{sources.FEC_BULK}/{cycle}/indiv{yy}.zip"], check=True)
+        subprocess.run(["curl", "-sf", "-o", str(archive), f"{sources.FEC_BULK}/{period}/indiv{yy}.zip"], check=True)
     fec_owner = {fec_id: (race_id, person_id, state) for race_id, person_id, state, fec_id in conn.execute(
         """
         select rc.race_id, rc.person_id, r.state, x.value
@@ -173,7 +173,7 @@ def load_donors(conn: psycopg.Connection, election: elections.Election | None = 
         where r.cycle = %s and r.office = %s
         """, (cycle, office.code))}
     committee_owner = {}
-    for row in sources._zip_lines(sources.fetch(f"{sources.FEC_BULK}/{cycle}/ccl{yy}.zip", f"ccl{yy}.zip")):
+    for row in sources._zip_lines(sources.fetch(f"{sources.FEC_BULK}/{period}/ccl{yy}.zip", f"ccl{yy}.zip")):
         if row[0] in fec_owner and row[0].startswith(office.fec_office) and row[5] in ("P", "A"):     # the campaign's own committees
             committee_owner[row[3]] = fec_owner[row[0]]
     stream = subprocess.Popen(["unzip", "-p", str(archive), "itcont.txt"], stdout=subprocess.PIPE)
@@ -200,10 +200,10 @@ def load_donors(conn: psycopg.Connection, election: elections.Election | None = 
 
 def run(conn: psycopg.Connection, election: elections.Election | None = None, refresh: bool = False) -> dict:
     election = election or elections.load()
-    cycle, office = election.cycle, election.office
-    yy = str(cycle)[2:]
-    base = f"{sources.FEC_BULK}/{cycle}"
-    summary_path = sources.fetch(f"{base}/candidate_summary_{cycle}.csv", f"candidate_summary_{cycle}.csv", refresh)
+    cycle, office, period = election.cycle, election.office, election.fec_period
+    yy = str(period)[2:]
+    base = f"{sources.FEC_BULK}/{period}"
+    summary_path = sources.fetch(f"{base}/candidate_summary_{period}.csv", f"candidate_summary_{period}.csv", refresh)
     flows = sources._zip_lines(sources.fetch(f"{base}/pas2{yy}.zip", f"pas2{yy}.zip", refresh))
     committees = committee_index(sources._zip_lines(sources.fetch(f"{base}/cm{yy}.zip", f"cm{yy}.zip", refresh)))
 
