@@ -227,7 +227,7 @@ def summary_excerpt(summary: str | None, title: str | None, limit: int = 260) ->
 ROLE_ORDER = {"main_purpose": 0, "major_part": 1, "rider": 2}
 
 
-def plain_summary(kind: str | None, parts: list | None) -> dict | None:
+def plain_summary(kind: str | None, parts: list | None, partial: bool = False) -> dict | None:
     """What a bill does, split into its main purpose, its other large parts and
     what rides along with it, so a reader sees more than the title's claim.
     `kind` says when it is a package of unrelated measures, or not policy at all."""
@@ -235,6 +235,8 @@ def plain_summary(kind: str | None, parts: list | None) -> dict | None:
         return None
     parts = sorted(parts, key=lambda part: ROLE_ORDER[part[0]])       # stable: the reader's order within a role
     return {"kind": kind,
+            # the official summary was too long to read whole: this covers its first part
+            "partial": partial,
             "does": [text for role, text in parts if role != "rider"],
             "also": [text for role, text in parts if role == "rider"]}
 
@@ -244,9 +246,13 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> li
         f"""
         select rc.held_on, rc.chamber, rc.question, rc.vote_type, rc.description, rc.result, rc.yeas, rc.nays,
                rc.party_split, rc.source_url, vc.vote, vc.broke_with_party,
-               b.number, b.title, b.summary, b.source_url, b.policy_area, b.label_kind,
-               (select json_agg(json_build_array(p.role, p.summary) order by p.position)
-                from bill_provision p where p.bill_id = b.id),
+               b.number, b.title, b.summary, b.source_url, b.policy_area,
+               coalesce(b.label_kind, b.plain_reading->>'kind'),
+               coalesce((select json_agg(json_build_array(p.role, p.summary) order by p.position)
+                         from bill_provision p where p.bill_id = b.id),
+                        (select json_agg(json_build_array(part->>'role', part->>'summary'))
+                         from jsonb_array_elements(b.plain_reading->'provisions') part)),
+               coalesce((b.plain_reading->>'cut_short')::boolean, false),
                a.kind, a.number, a.purpose, a.sponsor_name, a.sponsor_person = vc.person_id
         from vote_cast vc join roll_call rc on rc.id = vc.roll_call_id
         left join bill b on b.id = rc.bill_id
@@ -264,7 +270,7 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> li
         "title": title or description,
         "summary": summary_excerpt(summary, title),
         # The AI reader's account of what the bill does, part by part, where it has been read.
-        "plain": plain_summary(kind, parts),
+        "plain": plain_summary(kind, parts, partial),
         "bill_source": bill_source, "area": area,
         # For an amendment vote: what the amendment itself was for.
         "amendment": {"label": f"{'S.Amdt.' if a_kind == 'SAMDT' else 'H.Amdt.'} {a_number}",
@@ -272,7 +278,7 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> li
                      else ({"label": None, "purpose": description, "sponsor": None, "own": False}
                            if vote_type == "amendment" and description and title else None),
     } for (held, chamber, question, vote_type, description, result, yeas, nays, split, source, vote, broke,
-           number, title, summary, bill_source, area, kind, parts, a_kind, a_number, a_purpose, a_sponsor, a_own) in rows]
+           number, title, summary, bill_source, area, kind, parts, partial, a_kind, a_number, a_purpose, a_sponsor, a_own) in rows]
 
 
 KEEP_CAPITALS = {"AIPAC", "ACLU", "AFSCME", "NARAL", "IBEW", "USAA", "AFLAC"}

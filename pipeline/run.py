@@ -90,6 +90,7 @@ NAMES = [stage.name for stage in STAGES]
 
 def _readings(conn: psycopg.Connection, options: Options) -> dict:
     result = judgments.apply_readings(conn)
+    result["plain_summaries"] = judgments.apply_summaries(conn)
     if options.label:
         result["read_now"] = label_bills.run(conn, limit=options.label)
     return result

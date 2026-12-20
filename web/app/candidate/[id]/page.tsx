@@ -167,6 +167,7 @@ function VoteRow({ vote }: { vote: Vote }) {
               <p><span className="soft">What {vote.type === "amendment" ? "the whole bill" : "it"} does </span><span className="tag ai">AI summary</span></p>
               {vote.plain.kind === "package" && <p className="soft">A package of unrelated measures in one vote, so a yes or no says little about any single part.</p>}
               {vote.plain.kind === "not_policy" && <p className="soft">Takes no side on a policy question (a naming, a commemoration or a procedure).</p>}
+              {vote.plain.partial && <p className="soft">A very long bill: these are its largest parts as far as the reader got, not all of it.</p>}
               <ul>{vote.plain.does.map((line) => <li key={line}>{line}</li>)}</ul>
               {vote.plain.also.length > 0 && (
                 <>

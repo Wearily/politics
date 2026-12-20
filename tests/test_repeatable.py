@@ -278,4 +278,13 @@ def test_a_plain_summary_puts_the_main_purpose_first_and_riders_apart():
     assert publish.plain_summary(None, [["rider", "x"]]) is None and publish.plain_summary("focused", None) is None
     plain = publish.plain_summary("focused", [["rider", "Adds a tax break."], ["major_part", "Extends a law."],
                                               ["main_purpose", "Imposes sanctions."]])
-    assert plain == {"kind": "focused", "does": ["Imposes sanctions.", "Extends a law."], "also": ["Adds a tax break."]}
+    assert plain == {"kind": "focused", "partial": False, "does": ["Imposes sanctions.", "Extends a law."], "also": ["Adds a tax break."]}
+
+
+def test_a_plain_bill_summary_is_checked_before_it_is_saved():
+    from pipeline import judgments
+    good = {"kind": "focused", "provisions": [{"role": "main_purpose", "summary": "Requires agencies to publish their rules online."}]}
+    assert judgments.summary_problems(good) == []
+    assert judgments.summary_problems({**good, "kind": "important"})
+    assert judgments.summary_problems({**good, "provisions": []})
+    assert judgments.summary_problems({**good, "provisions": [{"role": "headline", "summary": "Requires agencies to publish rules."}]})

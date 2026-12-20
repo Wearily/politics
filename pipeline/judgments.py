@@ -145,6 +145,77 @@ def apply_readings(conn: psycopg.Connection, force: bool = False) -> dict:
     return counts
 
 
+# ---- plain summaries of bills, for the votes list ----
+#
+# A summary says what a bill does, part by part. It is not a scoring reading:
+# it names no scale and places nobody. It is shown on a vote only until the
+# scoring reader has read the same bill, whose own account then takes over.
+
+SUMMARY_ROLES = ("main_purpose", "major_part", "rider")
+SUMMARY_KINDS = ("focused", "package", "not_policy")
+
+
+def summary_problems(record: dict) -> list[str]:
+    found = []
+    if record.get("kind") not in SUMMARY_KINDS:
+        found.append("kind must be focused, package or not_policy")
+    parts = record.get("provisions") or []
+    if not 1 <= len(parts) <= 10:
+        found.append("between one and ten provisions")
+    for part in parts:
+        text = str(part.get("summary") or "").strip()
+        if part.get("role") not in SUMMARY_ROLES or not 15 <= len(text) <= 600:
+            found.append("each provision needs a role and one plain sentence")
+            break
+    return found
+
+
+def load_summaries() -> dict[str, dict]:
+    found = {}
+    for path in sorted((ROOT / "bill_summaries").glob("*.jsonl")):
+        for line in path.read_text().splitlines():
+            if line.strip():
+                record = json.loads(line)
+                found[record["bill"]] = record
+    return found
+
+
+def save_summaries(records: list[dict]) -> None:
+    by_file: dict[Path, dict[str, dict]] = defaultdict(dict)
+    for record in records:
+        jurisdiction, session, _ = record["bill"].split("/")
+        by_file[ROOT / "bill_summaries" / f"{jurisdiction}-{session}.jsonl"][record["bill"]] = record
+    for path, new in by_file.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        existing = {}
+        if path.exists():
+            existing = {json.loads(line)["bill"]: json.loads(line)
+                        for line in path.read_text().splitlines() if line.strip()}
+        existing.update(new)
+        path.write_text("".join(json.dumps(existing[key], sort_keys=True) + "\n" for key in sorted(existing)))
+
+
+def apply_summaries(conn: psycopg.Connection) -> dict:
+    """Put each saved summary on its bill, if the bill's text is still the text that was read."""
+    summaries = load_summaries()
+    bills = {bill_key(j, s, n): (bill_id, text_hash(title, summary)) for bill_id, j, s, n, title, summary in
+             conn.execute("select id, jurisdiction, session, number, title, summary from bill")}
+    counts = {"saved": len(summaries), "applied": 0, "bill_not_loaded": 0, "text_changed": 0}
+    conn.execute("update bill set plain_reading = null where plain_reading is not null")
+    for key, record in summaries.items():
+        if key not in bills:
+            counts["bill_not_loaded"] += 1
+        elif bills[key][1] != record["text"]:
+            counts["text_changed"] += 1
+        else:
+            conn.execute("update bill set plain_reading = %s where id = %s",
+                         (json.dumps({"kind": record["kind"], "provisions": record["provisions"],
+                                      "cut_short": bool(record.get("cut_short"))}), bills[key][0]))
+            counts["applied"] += 1
+    conn.commit()
+    return counts
+
+
 # ---- stated positions ----
 
 def load_pages() -> dict[str, str]:
@@ -247,4 +318,5 @@ def status(conn: psycopg.Connection) -> dict:
 
 def apply(conn: psycopg.Connection, force: bool = False) -> dict:
     return {"identity": apply_identity(conn), "bill_readings": apply_readings(conn, force),
+            "bill_summaries": apply_summaries(conn),
             "stated": apply_stated(conn)}

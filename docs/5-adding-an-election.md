@@ -149,6 +149,16 @@ one (a member of Congress by the article named in the legislators file), so a
 senator who runs keeps one page with their votes on it. The `field` stage does
 this; `leave_out` in the file drops someone, with the reason written beside it.
 
+### Plain summaries of bills
+
+A vote shows what its bill does part by part: main purpose, other large
+parts, and riders. Where the scoring reader has read the bill, its own
+account is shown. For other bills, `data/judgments/bill_summaries/` holds a
+summary-only reading (kind and provisions, no scales), replayed on every run
+and dropped if the bill's official summary changes. A summary made from only
+the first part of a very long official summary is marked `cut_short` and the
+page says so.
+
 ### An issue for one race
 
 A race can have up to three issues of its own, added by a reviewer or the AI
