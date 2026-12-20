@@ -1,0 +1,676 @@
+{
+ "id": "ct-gov",
+ "state": "CT",
+ "name": "Connecticut Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 4875,
+     "name": "Ned Lamont"
+    },
+    {
+     "id": 4876,
+     "name": "Josh Elliott"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Impact CT",
+     "sample": 859,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 24.0,
+     "url": "https://ctmirror.org/2026/07/29/governor-ct-poll-lamont-elliott/",
+     "values": {
+      "4875": 48.0,
+      "4876": 27.0
+     },
+     "start": "2026-07-23",
+     "end": "2026-07-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Sacred Heart University/WFSB/CT Insider",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 374,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 20.0,
+     "url": "https://www.wfsb.com/2026/08/03/exclusive-poll-how-voters-feel-about-candidates-connecticuts-race-governor/",
+     "values": {
+      "4875": 57.0,
+      "4876": 22.0
+     },
+     "start": "2026-07-21",
+     "end": "2026-07-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 286,
+     "population": "LV",
+     "moe": 5.8,
+     "undecided": 24.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1971&context=survey_center_polls",
+     "values": {
+      "4875": 53.0,
+      "4876": 23.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Impact CT",
+     "sample": 887,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 22.0,
+     "url": "https://www.ctinsider.com/news/article/lamont-elliott-poll-impact-ct-22288838.php",
+     "values": {
+      "4875": 58.0,
+      "4876": 20.0
+     },
+     "start": "2026-05-28",
+     "end": "2026-05-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 177,
+     "population": "LV",
+     "moe": 7.3,
+     "undecided": 30.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1946&context=survey_center_polls",
+     "values": {
+      "4875": 52.0,
+      "4876": 18.0
+     },
+     "start": "2026-04-16",
+     "end": "2026-04-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 174,
+     "population": "LV",
+     "moe": 7.4,
+     "undecided": 29.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1932&context=survey_center_polls",
+     "values": {
+      "4875": 57.0,
+      "4876": 13.0
+     },
+     "start": "2026-02-12",
+     "end": "2026-02-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 235,
+     "population": "LV",
+     "moe": 6.4,
+     "undecided": 37.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1912&context=survey_center_polls",
+     "values": {
+      "4875": 55.0,
+      "4876": 7.0
+     },
+     "start": "2025-11-13",
+     "end": "2025-11-17",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 2,
+    "from": "2026-07-26",
+    "to": "2026-07-26",
+    "values": {
+     "4875": 52.5,
+     "4876": 24.5
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-07-26",
+    "to": "2026-07-26",
+    "values": {
+     "4875": 57.0,
+     "4876": 22.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "4875": 67.9,
+    "4876": 32.1
+   },
+   "miss": {
+    "winner": 4875,
+    "runner_up": 4876,
+    "polled_margin": 28.0,
+    "actual_margin": 35.8,
+    "difference": 7.8
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4875,
+     "name": "Ned Lamont"
+    },
+    {
+     "id": 5088,
+     "name": "Ryan Fazio"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1025,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 4.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/1016/",
+     "values": {
+      "4875": 54.0,
+      "5088": 41.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Nexstar Media.",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 11.0,
+     "url": "https://emersoncollegepolling.com/connecticut-2026-poll-ned-lamont-holds-13-point-lead-over-ryan-fazio/",
+     "values": {
+      "4875": 51.0,
+      "5088": 38.0
+     },
+     "start": "2026-10-10",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GreatBlue Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 15.0,
+     "url": "https://s3.documentcloud.org/documents/28821730/shu-ct-gubernatorial-race-poll-3-of-3.pdf",
+     "values": {
+      "4875": 53.0,
+      "5088": 31.0
+     },
+     "start": "2026-10-06",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GreatBlue Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 11.0,
+     "url": "https://s3.documentcloud.org/documents/28821730/shu-ct-gubernatorial-race-poll-3-of-3.pdf",
+     "values": {
+      "4875": 56.0,
+      "5088": 33.0
+     },
+     "start": "2026-10-06",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quinnipiac University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1225,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 1.0,
+     "url": "https://poll.qu.edu/poll-release?releaseid=3971",
+     "values": {
+      "4875": 58.0,
+      "5088": 38.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Wesleyan University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "RV",
+     "moe": 4.54,
+     "undecided": 11.0,
+     "url": "https://surveylab.wescreates.wesleyan.edu/wp-content/uploads/2026/10/ToplinesforWeb.pdf",
+     "values": {
+      "4875": 53.0,
+      "5088": 32.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Wesleyan University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 8.0,
+     "url": "https://surveylab.wescreates.wesleyan.edu/wp-content/uploads/2026/10/ToplinesforWeb.pdf",
+     "values": {
+      "4875": 57.0,
+      "5088": 34.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 540,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 6.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=2009&context=survey_center_polls",
+     "values": {
+      "4875": 55.0,
+      "5088": 38.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 979,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 11.0,
+     "url": "https://coefficient.org/our-work/connecticut-governor-general-election-sep-2026/",
+     "values": {
+      "4875": 48.0,
+      "5088": 41.0
+     },
+     "start": "2026-09-16",
+     "end": "2026-09-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quinnipiac University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1288,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 5.0,
+     "url": "https://poll.qu.edu/poll-release?releaseid=3966",
+     "values": {
+      "4875": 55.0,
+      "5088": 38.0
+     },
+     "start": "2026-09-08",
+     "end": "2026-09-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GreatBlue Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by CT Insider, Sacred Heart University and WFSB",
+     "sample": 1000,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 18.0,
+     "url": "https://s3.documentcloud.org/documents/28617367/shu-ct-gubernatorial-race-poll-91426.pdf",
+     "values": {
+      "4875": 48.0,
+      "5088": 34.0
+     },
+     "start": "2026-09-01",
+     "end": "2026-09-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GreatBlue Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by CT Insider, Sacred Heart University and WFSB",
+     "sample": 1000,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 11.0,
+     "url": "https://s3.documentcloud.org/documents/28617367/shu-ct-gubernatorial-race-poll-91426.pdf",
+     "values": {
+      "4875": 52.0,
+      "5088": 37.0
+     },
+     "start": "2026-09-01",
+     "end": "2026-09-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 809,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 9.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1993&context=survey_center_polls",
+     "values": {
+      "4875": 52.0,
+      "5088": 37.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Sacred Heart University/WFSB/CT Insider",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 20.0,
+     "url": "https://www.wfsb.com/2026/08/03/exclusive-poll-how-voters-feel-about-candidates-connecticuts-race-governor/",
+     "values": {
+      "4875": 50.0,
+      "5088": 30.0
+     },
+     "start": "2026-07-21",
+     "end": "2026-07-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 828,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "4875": 49.0,
+      "5088": 36.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.6,
+     "url": "https://www.270towin.com/2026-governor-polls/connecticut",
+     "values": {
+      "4875": 56.4,
+      "5088": 37.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.7,
+     "url": "https://www.realclearpolling.com/polls/governor/general/2026/connecticut/fazio-vs-lamont",
+     "values": {
+      "4875": 54.8,
+      "5088": 37.5
+     },
+     "start": "2026-10-06",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.1,
+     "url": null,
+     "values": {
+      "4875": 55.4,
+      "5088": 38.5
+     },
+     "start": "2026-06-18",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 1,
+    "from": "2026-10-31",
+    "to": "2026-10-31",
+    "values": {
+     "5088": 41.0,
+     "4875": 54.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-10-31",
+    "to": "2026-10-31",
+    "values": {
+     "5088": 41.0,
+     "4875": 54.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-09-22",
+     "values": {
+      "5088": 38.5,
+      "4875": 52.5
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-09-29",
+     "values": {
+      "5088": 38.5,
+      "4875": 52.5
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "5088": 35.2,
+      "4875": 54.5
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "5088": 35.2,
+      "4875": 54.5
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "5088": 35.2,
+      "4875": 54.5
+     },
+     "polls": 4
+    }
+   ],
+   "result": {
+    "4875": 29.8,
+    "5088": 20.2
+   },
+   "miss": {
+    "winner": 4875,
+    "runner_up": 5088,
+    "polled_margin": 13.0,
+    "actual_margin": 9.6,
+    "difference": -3.4
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 4875,
+   "name": "Ned Lamont",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gold%20Star%20Bridge%20Visit%20with%20U.S.%20Secretary%20of%20Transportation%20Pete%20Buttigieg%20%28cropped%29.jpg",
+   "website": "https://nedlamont.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 772250,
+    "share": 0.2978,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5088,
+   "name": "Ryan Fazio",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryan%20Fazio%2C%202026%20%28cropped%29.jpg",
+   "website": "https://ryanfazio.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 524233,
+    "share": 0.2022,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4876,
+   "name": "Josh Elliott",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Elliott%20%28politician%29%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 59849,
+    "share": 0.3212,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

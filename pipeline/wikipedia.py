@@ -15,6 +15,7 @@ import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import quote
 
 import psycopg
 import requests
@@ -28,7 +29,9 @@ CACHE = Path(".cache/wikipedia")
 MAJOR = {"republican": "REP", "democratic": "DEM"}
 
 
-def page_title(state: str, special: bool, cycle: int = 2026) -> str:
+def page_title(state: str, special: bool, cycle: int = 2026, office: str = "us_senate") -> str:
+    if office == "governor":
+        return f"{cycle} {roster.STATE_NAMES[state]} gubernatorial election"
     return f"{cycle} United States Senate {'special ' if special else ''}election in {roster.STATE_NAMES[state]}"
 
 
@@ -121,7 +124,7 @@ def plain(text: str) -> str:
     text = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", text)
     text = re.sub(r"\{\{[^{}]*\}\}", "", text)
     text = re.sub(r"\([^)]*\)", "", text)              # (incumbent), (withdrew), (write-in)
-    return re.sub(r"\s+", " ", text.replace("'''", "").replace("''", "")).strip(" '")
+    return re.sub(r"\s+", " ", text.replace("'''", "").replace("''", "")).strip(" '†‡*")
 
 
 def _fields(template: str) -> dict[str, str]:
@@ -188,6 +191,13 @@ def parse_boxes(wikitext: str) -> list[Box]:
             votes = _number(values.get("votes", ""))
             if votes is None:
                 continue
+            # A ticket lists the running mate after the candidate: keep the first name.
+            ticket = re.match(r"\{\{\s*(?:ubl|unbulleted list|plainlist|plain list)\s*\|(.*)\}\}\s*$",
+                              values.get("candidate", ""), re.I | re.S)
+            if ticket:
+                first = re.match(r"\s*\*?\s*((?:\[\[[^\]]*\]\]|[^|\[\n])*)", ticket.group(1))
+                values["candidate"] = first.group(1) if first else ""
+            values["candidate"] = re.split(r"<br\s*/?>|\s/\s", values.get("candidate", ""))[0]
             person = plain(values.get("candidate", ""))
             if "write-in" in name or not person or person.lower() in ("write-in", "write-ins", "other", "others", "scattering"):
                 box.other_votes += votes
@@ -232,6 +242,82 @@ def campaign_sites(wikitext: str) -> list[tuple[str, str]]:
 class LookupFailed(Exception):
     """Wikidata would not answer. Raised rather than swallowed: carrying on
     without the links quietly drops photos and ages for everyone they cover."""
+
+
+NOT_A_PORTRAIT = re.compile(r"^(3x4|no[ _]image|placeholder|silhouette|replace this image|blank)|\.svg$|flag of|seal of|logo", re.I)
+
+
+def infobox_photos(wikitext: str) -> list[tuple[str, str, str | None]]:
+    """(name, picture file, article) for each person pictured in a page's
+    election summary boxes. Empty frames and drawings are left out."""
+    found = []
+    for match in re.finditer(r"\{\{\s*[Ii]nfobox election", wikitext):
+        depth, i = 0, match.start()
+        while i < len(wikitext):
+            if wikitext.startswith("{{", i):
+                depth, i = depth + 1, i + 2
+            elif wikitext.startswith("}}", i):
+                depth, i = depth - 1, i + 2
+                if depth == 0:
+                    break
+            else:
+                i += 1
+        fields = _fields(wikitext[match.start() + 2:i - 2])
+        for key, value in fields.items():
+            number = re.fullmatch(r"image(\d+)", key)
+            who = number and (fields.get(f"nominee{number.group(1)}") or fields.get(f"candidate{number.group(1)}"))
+            if not who or not value:
+                continue
+            file = re.search(r"(?:\[\[)?(?:File:|Image:)?\s*([^|\]{}\n]+\.(?:jpe?g|png|webp|tiff?))", value, re.I)
+            if not file or NOT_A_PORTRAIT.search(file.group(1).strip()):
+                continue
+            link = re.search(r"\[\[([^\]|#]+)(?:\|([^\]]+))?\]\]", who)
+            name = plain(link.group(2) or link.group(1)) if link else plain(re.sub(r"<[^>]+>|\{\{[^}]*\}\}", " ", who))
+            if name:
+                found.append((re.sub(r"\s*\([^)]*\)$", "", name), file.group(1).strip().replace("_", " "),
+                              link.group(1).strip().replace("_", " ") if link else None))
+    return found
+
+
+def lead_images(articles: list[str], pause: float = 1) -> dict[str, str]:
+    """article -> the picture at the top of it, for articles that have one."""
+    found = {}
+    for start in range(0, len(articles), 50):
+        for wait in (10, 40, 90, None):        # the service turns bursts away; a wait usually clears it
+            response = requests.get(API, timeout=120, headers={"User-Agent": "candidate-data-pipeline/0.1"}, params={
+                "action": "query", "format": "json", "prop": "pageimages", "piprop": "name", "pilicense": "free",
+                "redirects": 1, "titles": "|".join(articles[start:start + 50])})
+            if response.status_code != 429 or wait is None:
+                break
+            time.sleep(wait)
+        response.raise_for_status()
+        data = response.json().get("query", {})
+        back = {item["to"]: item["from"] for item in data.get("redirects", []) + data.get("normalized", [])}
+        for page in data.get("pages", {}).values():
+            if page.get("pageimage") and not NOT_A_PORTRAIT.search(page["pageimage"]):
+                title = page["title"]
+                while title in back and title not in articles:
+                    title = back[title]
+                found[title] = page["pageimage"].replace("_", " ")
+        time.sleep(pause)
+    return found
+
+
+def commons_url(file: str) -> str:
+    return "https://commons.wikimedia.org/wiki/Special:FilePath/" + quote(file)
+
+
+def backup_photos(conn: psycopg.Connection) -> int:
+    """For people with a Wikipedia article and still no photo: the picture at
+    the top of the article."""
+    wanted = dict(conn.execute(
+        "select x.value, x.person_id from person_external_id x join person p on p.id = x.person_id "
+        "where x.scheme = 'wikipedia' and p.photo_url is null").fetchall())
+    added = 0
+    for article, file in lead_images(sorted(wanted)).items():
+        added += conn.execute("update person set photo_url = %s where id = %s and photo_url is null",
+                              (commons_url(file), wanted[article])).rowcount
+    return added
 
 
 def wikidata_ids(articles: list[str], pause: float = 1, waits: tuple = (5, 20, 60)) -> dict[str, str]:
@@ -316,7 +402,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
     now = datetime.now(timezone.utc)
     report = {"races_with_results": 0, "contests_loaded": 0, "pages_missing": [], "tables_not_placed": [],
               "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0, "wikidata_links_added": 0,
-              "withdrawn": 0, "withdrawn_not_matched": 0}
+              "withdrawn": 0, "withdrawn_not_matched": 0, "photos_from_race_page": 0}
     articles: dict[int, str] = {}
     rows = conn.execute(
         "select id, state, is_special, district from race where cycle = %s and office = %s order by state, district",
@@ -327,7 +413,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
     pages: dict[str, dict[str, str]] = {}          # a state's House page, cut up once
     for race_id, state, special, district in rows:
         if district is None:
-            title = page_title(state, special, cycle)
+            title = page_title(state, special, cycle, office)
             text = fetch(title, refresh)
         else:
             title = house_page_title(state, seats[state], cycle)
@@ -351,7 +437,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
             text = pages[title].get(district if seats[state] > 1 else "00")
             if pages[title] and not text:
                 report["tables_not_placed"].append(f"{slug(state, special, district)}: no section on the state's page")
-        race_slug = slug(state, special, district)
+        race_slug = slug(state, special, district, office, cycle)
         if not text:
             if district is None:
                 report["pages_missing"].append(title)
@@ -367,6 +453,18 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
                 report["campaign_sites"] += conn.execute(
                     "update person set campaign_website = %s where id = %s and campaign_website is null",
                     (url, site_of[name])).rowcount
+        # People pictured in the page's summary box: a photo for anyone who has none, and their article.
+        pictured = infobox_photos(text)
+        shown = match_people([Line(name, "", 0, False) for name, _, _ in pictured], people)
+        for name, file, article in pictured:
+            if name in shown:
+                report["photos_from_race_page"] += conn.execute(
+                    "update person set photo_url = %s where id = %s and photo_url is null",
+                    (commons_url(file), shown[name])).rowcount
+                if article:
+                    articles.setdefault(shown[name], article)
+                    conn.execute("insert into person_external_id (person_id, scheme, value) values (%s, 'wikipedia', %s) "
+                                 "on conflict (scheme, value) do nothing", (shown[name], article))
         dropped = withdrawn(text)
         dropped_ids = match_people([Line(name, "", 0, False) for name in dropped], people)
         conn.execute("update race_candidate set withdrew = false, withdrew_source = null where race_id = %s", (race_id,))
@@ -458,6 +556,10 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
             report["wikidata_links_added"] += conn.execute(
                 "insert into person_external_id (person_id, scheme, value) values (%s, 'wikidata', %s) "
                 "on conflict (scheme, value) do nothing", (person_id, ids[title])).rowcount
+    try:
+        report["photos_from_articles"] = backup_photos(conn)
+    except requests.RequestException as problem:
+        report["photos_from_articles_failed"] = str(problem)
     if refresh:
         report["pages_not_refreshed"] = sorted(set(NOT_REFRESHED))
     # The name on the ballot is the name people know a candidate by.

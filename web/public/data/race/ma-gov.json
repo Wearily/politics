@@ -1,0 +1,803 @@
+{
+ "id": "ma-gov",
+ "state": "MA",
+ "name": "Massachusetts Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-09-01",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-09-01",
+   "candidates": [
+    {
+     "id": 4945,
+     "name": "Michael Minogue"
+    },
+    {
+     "id": 4946,
+     "name": "Brian Shortsleeve"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 209,
+     "population": "RV",
+     "moe": 8.7,
+     "undecided": 18.0,
+     "url": "https://htv-prod-media.s3.amazonaws.com/files/new-gopprimarystateofthestatetoplinesaug2026masspoll-6a8426d09c35d.pdf",
+     "values": {
+      "4945": 53.0,
+      "4946": 26.0
+     },
+     "start": "2026-08-05",
+     "end": "2026-08-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 209,
+     "population": "RV",
+     "moe": 8.7,
+     "undecided": 24.0,
+     "url": "https://htv-prod-media.s3.amazonaws.com/files/new-gopprimarystateofthestatetoplinesaug2026masspoll-6a8426d09c35d.pdf",
+     "values": {
+      "4945": 49.0,
+      "4946": 24.0
+     },
+     "start": "2026-08-05",
+     "end": "2026-08-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 465,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 40.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/massachusetts2/2026/6_2_2026_mass_gop_marginals.pdf",
+     "values": {
+      "4945": 45.0,
+      "4946": 13.0
+     },
+     "start": "2026-05-26",
+     "end": "2026-05-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Minogue's campaign",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 48.0,
+     "url": "https://www.wbur.org/news/2026/03/03/massachusetts-governor-republican-primary-polling",
+     "values": {
+      "4945": 29.0,
+      "4946": 16.0
+     },
+     "start": "2026-02-23",
+     "end": "2026-02-24",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": "Poll sponsored by The Boston Globe|name=Globe",
+     "sample": 93,
+     "population": "LV",
+     "moe": 10.2,
+     "undecided": 59.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/massachusetts2/2025/2_4_2026_massachusetts_complete_marginals.pdf",
+     "values": {
+      "4945": 6.0,
+      "4946": 22.0
+     },
+     "start": "2025-11-19",
+     "end": "2025-11-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 183,
+     "population": "A",
+     "moe": null,
+     "undecided": 27.0,
+     "url": null,
+     "values": {
+      "4945": 13.0,
+      "4946": 13.0
+     },
+     "start": "2025-10-21",
+     "end": "2025-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 183,
+     "population": "A",
+     "moe": null,
+     "undecided": 43.0,
+     "url": null,
+     "values": {
+      "4945": 15.0,
+      "4946": 15.0
+     },
+     "start": "2025-10-21",
+     "end": "2025-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 148,
+     "population": "LV",
+     "moe": 8.0,
+     "undecided": 47.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1888&context=survey_center_polls",
+     "values": {
+      "4946": 31.0
+     },
+     "start": "2025-09-17",
+     "end": "2025-09-23",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-08-12",
+    "to": "2026-08-12",
+    "values": {
+     "4945": 49.0,
+     "4946": 24.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-08-12",
+    "to": "2026-08-12",
+    "values": {
+     "4945": 49.0,
+     "4946": 24.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "4945": 75.6,
+    "4946": 24.1
+   },
+   "miss": {
+    "winner": 4945,
+    "runner_up": 4946,
+    "polled_margin": 25.0,
+    "actual_margin": 51.5,
+    "difference": 26.5
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4943,
+     "name": "Maura Healey"
+    },
+    {
+     "id": 4945,
+     "name": "Michael Minogue"
+    },
+    {
+     "id": 5095,
+     "name": "Andrea C. James"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 905,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 4.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/1014/",
+     "values": {
+      "4943": 55.0,
+      "4945": 36.0,
+      "5095": 5.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 3.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/massachusetts2/2026/10_20_2026_massachusetts_statewide_marginals.pdf?la=en&hash=12AC3ACF484DC216ED83A879BAF0781ACEA5FC89",
+     "values": {
+      "4943": 59.0,
+      "4945": 36.0,
+      "5095": 2.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Lowell",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 850,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 8.0,
+     "url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx",
+     "values": {
+      "4943": 57.0,
+      "4945": 29.0,
+      "5095": 4.0
+     },
+     "start": "2026-10-07",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": 7.0,
+     "url": "https://www.umass.edu/poll/about/reports/2026-10-massachusetts-public-opinion-poll",
+     "values": {
+      "4943": 56.0,
+      "4945": 31.0,
+      "5095": 5.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": 3.0,
+     "url": "https://www.umass.edu/poll/about/reports/2026-10-massachusetts-public-opinion-poll",
+     "values": {
+      "4943": 57.0,
+      "4945": 32.0,
+      "5095": 6.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "MassINC Polling Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 12.0,
+     "url": "https://commonwealthbeacon.org/politics/poll-healey-cruising-in-reelection-bid-with-trump-high-on-voters-mind/",
+     "values": {
+      "4943": 51.0,
+      "4945": 30.0,
+      "5095": 3.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "MassINC Polling Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 6.0,
+     "url": "https://commonwealthbeacon.org/politics/poll-healey-cruising-in-reelection-bid-with-trump-high-on-voters-mind/",
+     "values": {
+      "4943": 54.0,
+      "4945": 32.0,
+      "5095": 4.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 564,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 7.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=2007&context=survey_center_polls",
+     "values": {
+      "4943": 54.0,
+      "4945": 38.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 881,
+     "population": "LV",
+     "moe": 2.2,
+     "undecided": 14.0,
+     "url": null,
+     "values": {
+      "4943": 54.0,
+      "4945": 30.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "4943": 53.0,
+      "4945": 33.0
+     },
+     "start": "2026-08-05",
+     "end": "2026-08-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 623,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 16.0,
+     "url": null,
+     "values": {
+      "4943": 51.0,
+      "4945": 32.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 11.0,
+     "url": "https://www.bostonglobe.com/2026/06/16/metro/full-results-poll-of-massachusetts-voters/",
+     "values": {
+      "4943": 56.0,
+      "4945": 31.0
+     },
+     "start": "2026-06-08",
+     "end": "2026-06-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Polity Research Consulting",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the Retailers Association of Massachusetts",
+     "sample": 608,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 11.0,
+     "url": "https://www.wwlp.com/news/massachusetts/poll-voters-support-healey-but-unsure-of-states-future/",
+     "values": {
+      "4943": 58.0,
+      "4945": 31.0
+     },
+     "start": "2026-04-19",
+     "end": "2026-05-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 599,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 15.0,
+     "url": null,
+     "values": {
+      "4943": 52.0,
+      "4945": 32.0
+     },
+     "start": "2026-04-16",
+     "end": "2026-04-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 620,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 15.0,
+     "url": null,
+     "values": {
+      "4943": 56.0,
+      "4945": 27.0
+     },
+     "start": "2026-02-12",
+     "end": "2026-02-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "UMass Amherst/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "A",
+     "moe": 4.1,
+     "undecided": 16.0,
+     "url": null,
+     "values": {
+      "4943": 51.0,
+      "4945": 26.0
+     },
+     "start": "2025-10-21",
+     "end": "2025-10-29",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 9.5,
+     "url": "https://www.270towin.com/2026-governor-polls/massachusetts",
+     "values": {
+      "4943": 56.0,
+      "4945": 34.5
+     },
+     "start": "2026-09-17",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 9.5,
+     "url": "https://www.realclearpolling.com/polls/governor/general/2026/massachusetts/minogue-vs-healey",
+     "values": {
+      "4943": 56.0,
+      "4945": 34.5
+     },
+     "start": "2026-09-14",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 9.0,
+     "url": null,
+     "values": {
+      "4943": 57.2,
+      "4945": 33.8
+     },
+     "start": "2026-10-12",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 3,
+    "from": "2026-10-18",
+    "to": "2026-10-31",
+    "values": {
+     "4945": 33.7,
+     "4943": 57.0,
+     "5095": 3.7
+    }
+   },
+   "average_independent": {
+    "polls": 3,
+    "from": "2026-10-18",
+    "to": "2026-10-31",
+    "values": {
+     "4945": 33.7,
+     "4943": 57.0,
+     "5095": 3.7
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-10-20",
+     "values": {
+      "4945": 32.3,
+      "4943": 57.7,
+      "5095": 4.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "4945": 32.3,
+      "4943": 57.7,
+      "5095": 4.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "4945": 33.7,
+      "4943": 57.0,
+      "5095": 3.7
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "4943": 62.3,
+    "4945": 34.3,
+    "5095": 3.3
+   },
+   "miss": {
+    "winner": 4943,
+    "runner_up": 4945,
+    "polled_margin": 23.3,
+    "actual_margin": 28.0,
+    "difference": 4.7
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 4943,
+   "name": "Maura Healey",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Maura%20Healey%2C%20official%20portrait%2C%20governor%20%28cropped%29.jpg",
+   "website": "https://maurahealey.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1691156,
+    "share": 0.6231,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4945,
+   "name": "Michael Minogue",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://minogueforma.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 930508,
+    "share": 0.3428,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5095,
+   "name": "Andrea C. James",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.ajforma.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 89951,
+    "share": 0.0331,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4946,
+   "name": "Brian Shortsleeve",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 62161,
+    "share": 0.2414,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4944,
+   "name": "Kim Driscoll",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kim%20Driscoll%2C%20official%20portrait%2C%20lieutenant%20governor.jpg",
+   "website": "https://www.kimdriscoll.org/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4948,
+   "name": "Anne Manning Martin",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4947,
+   "name": "Shawn Oliver",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://oliverforlg.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

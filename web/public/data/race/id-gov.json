@@ -1,0 +1,575 @@
+{
+ "id": "id-gov",
+ "state": "ID",
+ "name": "Idaho Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4918,
+     "name": "Brad Little"
+    },
+    {
+     "id": 4926,
+     "name": "Terri Pickens"
+    },
+    {
+     "id": 4930,
+     "name": "John Stegner"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "VoteNexus Research",
+     "partisan": null,
+     "sponsor": "Poll commissioned by Knock Every Door PAC and the campaign of John Achilles, independent candidate for U.S. Senate",
+     "sample": 700,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 7.0,
+     "url": "https://drive.google.com/file/d/1ZWt7_rFQzMxjeueMCX4GoFyqIe9jRk8X/view",
+     "values": {
+      "4918": 49.0,
+      "4926": 30.0,
+      "4930": 10.0
+     },
+     "start": "2026-10-21",
+     "end": "2026-10-22",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Advanced Targeting Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 700,
+     "population": "RV",
+     "moe": 3.7,
+     "undecided": 20.0,
+     "url": "https://www.advancedtargetingresearch.com/_files/ugd/03a624_0fca9a6dd7f846f7bc96f97429561064.pdf",
+     "values": {
+      "4918": 37.0,
+      "4926": 27.0,
+      "4930": 13.0
+     },
+     "start": "2026-09-13",
+     "end": "2026-09-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Stegner's campaign",
+     "sample": 1213,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 13.0,
+     "url": "https://docs.google.com/document/d/1u6Y5rUbSLEoS0nBgXqKarEzHEQCOzxPjj_Wm27eHKE8/edit?tab=t.0",
+     "values": {
+      "4918": 48.0,
+      "4926": 27.0,
+      "4930": 11.0
+     },
+     "start": "2026-07-28",
+     "end": "2026-07-30",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Stegner's campaign",
+     "sample": 1213,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 10.0,
+     "url": "https://docs.google.com/document/d/1u6Y5rUbSLEoS0nBgXqKarEzHEQCOzxPjj_Wm27eHKE8/edit?tab=t.0",
+     "values": {
+      "4918": 54.0,
+      "4926": 33.0
+     },
+     "start": "2026-07-28",
+     "end": "2026-07-30",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Stegner's campaign",
+     "sample": 1213,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 16.0,
+     "url": "https://docs.google.com/document/d/1u6Y5rUbSLEoS0nBgXqKarEzHEQCOzxPjj_Wm27eHKE8/edit?tab=t.0",
+     "values": {
+      "4918": 47.0,
+      "4930": 34.0
+     },
+     "start": "2026-07-28",
+     "end": "2026-07-30",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "4918": 56.9,
+    "4926": 32.2,
+    "4930": 7.6
+   },
+   "miss": null
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 4918,
+   "name": "Brad Little",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Little%20official%20photo%20%28cropped%29.jpg",
+   "website": "https://www.bradlittleforidaho.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 408547,
+    "share": 0.5692,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4926,
+   "name": "Terri Pickens",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://terriforidaho.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 231485,
+    "share": 0.3225,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4930,
+   "name": "John Stegner",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.stegnerforidaho.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 54860,
+    "share": 0.0764,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4931,
+   "name": "Paul Sand",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://paulsand.org/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 11568,
+    "share": 0.0161,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4919,
+   "name": "Mark Fitzpatrick",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 68546,
+    "share": 0.2871,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4927,
+   "name": "Jill Kirkham",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 8377,
+    "share": 0.1696,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4920,
+   "name": "Lisa Marie",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 7215,
+    "share": 0.0302,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4928,
+   "name": "Maxine Durand",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7178,
+    "share": 0.1453,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": true,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4921,
+   "name": "Justin Plante",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 5286,
+    "share": 0.0221,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4922,
+   "name": "Sean Crystal",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4558,
+    "share": 0.0191,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4923,
+   "name": "Ron James",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4510,
+    "share": 0.0189,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4924,
+   "name": "Daniel Fowler",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4197,
+    "share": 0.0176,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4925,
+   "name": "Ethan Giles",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 3672,
+    "share": 0.0154,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4929,
+   "name": "Chanelle Torrez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 3500,
+    "share": 0.0709,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4932,
+   "name": "Pro-Life",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

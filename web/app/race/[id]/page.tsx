@@ -34,7 +34,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
       <TopBar />
       {national && <Chambers current="president" />}
       <p className="crumb">
-        {national ? null : data.office === "house"
+        {national ? null : data.office === "governor" ? <Link href="/governors">All governor races</Link> : data.office === "house"
           ? <Link href={`/house/${data.state.toLowerCase()}`}>{STATE_NAMES[data.state]} House races</Link>
           : <Link href="/races">All Senate races</Link>}
       </p>
@@ -54,6 +54,12 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
           as kept on Wikipedia’s pages for each party’s primaries, plus everyone registered with the Federal Election Commission for
           this race who has raised or spent at least $5,000. People the press has only guessed about are not listed.
           Someone barred from being elected again is left out.
+        </p>
+      ) : data.office === "governor" ? (
+        <p className="soft small" style={{ marginTop: "1.5rem" }}>
+          Listed: everyone who took at least 1% of the vote in a primary or the general election, as given on Wikipedia, which
+          cites the state’s election office. Campaign money for a state office is filed with the state, not the Federal Election
+          Commission, and is not shown yet. Positions come from votes in Congress, so most candidates here have none on file.
         </p>
       ) : <p className="soft small" style={{ marginTop: "1.5rem" }}>
         Listed: everyone who registered with the Federal Election Commission for this seat and raised or spent at least $5,000.

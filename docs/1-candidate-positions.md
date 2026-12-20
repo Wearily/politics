@@ -69,7 +69,7 @@ Derived:
 | `position` | Person, axis, kind → value, confidence, spread, evidence count, axis version |
 | `review_item` | Anything a human needs to look at, with the reason |
 
-`evidence` is the centre of the design. Every number on the site is a function
+`evidence` is the center of the design. Every number on the site is a function
 of evidence rows, and every evidence row points at a source. Positions can be
 thrown away and rebuilt from evidence at any time.
 
@@ -185,7 +185,7 @@ vote against bills they mostly like. So a vote is read in three layers: what
 was in the bill, what kind of vote it was, and why the person says they voted
 that way.
 
-**Layer 1: what was in the bill.** Bills are labelled by provision, not as a
+**Layer 1: what was in the bill.** Bills are labeled by provision, not as a
 whole.
 
 1. Split the bill into its main provisions, using the sections of the official
@@ -251,17 +251,17 @@ if there is one. Votes that were shown but not scored say so and say why.
   agree are kept, and disagreements go to the review queue. The command prints
   what the run cost.
 - Layer 2 weights: passage 1.0, cloture 0.5, and 1.5 times for a break from
-  party. Only bills labelled as focused are scored.
+  party. Only bills labeled as focused are scored.
 - Evidence rows for sponsorships, cosponsorships, and yes and no votes, then
   record positions through the aggregation in stage F.
 
 Amendments: what each voted amendment was for and who offered it are loaded
 from the bill files and linked to the roll call (3,146 of 3,229 amendment
-votes). They are shown as vote context but not yet labelled or scored.
+votes). They are shown as vote context but not yet labeled or scored.
 
-Not built yet: layer 3 (the person's stated reason), labelling amendment
+Not built yet: layer 3 (the person's stated reason), labeling amendment
 votes, and the flag for a no vote that
-contradicts the person's own sponsorships. No labelling run has happened yet,
+contradicts the person's own sponsorships. No labeling run has happened yet,
 because it needs an AI model key. The model call sits behind one small layer
 (`pipeline/model.py`) that works with an OpenAI or an Anthropic key; each label
 records which model produced it.
@@ -304,7 +304,7 @@ keeps the site consistent and free of generated filler.
 
 ### I. Quality control
 
-- Quote check (stage D) and double labelling (stage E) run on everything.
+- Quote check (stage D) and double labeling (stage E) run on everything.
 - A random sample of evidence goes to `review_item` after every run, weighted
   toward votes.
 - Per-party error rates from review are tracked over time.

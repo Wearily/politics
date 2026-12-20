@@ -226,3 +226,38 @@ that stays a deliberate, costed step.
 - `tests/test_repeatable.py` covers election files, the saved-judgment rules,
   the stage order and the publishing checks, and validates every saved reading
   and quote in the repository.
+
+## Offices with no FEC filings (governors)
+
+A governor's race has no federal registration to build a roster from. Its
+election file (`data/elections/us-governor-2026.yaml`) lists the states, and
+the `ballot-roster` stage takes the candidates from the ballots themselves:
+everyone with at least 1% in a primary or general on the race's Wikipedia
+page, with the governor's name taken from a ticket. A person who is already on
+file (a senator running for governor) keeps their one page. State campaign
+money is not loaded: each state publishes it differently.
+
+## State legislatures
+
+    python -m pipeline statehouse --state mi [--refresh] [--members-only]
+    python -m pipeline publish
+
+`data/legislatures.yaml` lists the states covered, the session to read and
+what each chamber is called. Members come from the Open States people file,
+bills, sponsors and roll calls from the Open States API (cached page by page;
+`--refresh` asks again only for the newest page onward). The API key is set
+as a network secret on the environment, not in this code. The free key allows
+about 250 requests a day at 20 bills each, so the first load of a large state
+takes two or three daily runs; each run keeps what arrived and carries on, and
+the page says the session is still loading until the whole of it is held.
+
+A member's page shows the seat, their votes and the bills they introduced.
+State votes are not read into positions: state bills come with no official
+summary, so there is nothing yet for a reader to work from.
+
+## Photos
+
+In order: Wikidata's picture of the person; the picture beside their name in
+the race page's summary box; the picture at the top of their Wikipedia
+article; for state legislators, the legislature's own portrait. Someone with
+none of these gets their initials.

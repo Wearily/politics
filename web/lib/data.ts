@@ -9,7 +9,7 @@ export type RaceSummary = {
   held: boolean; has_results: boolean; candidates: number;
   winner?: { name: string; party: string | null; party_name: string } | null;
 };
-export type Chamber = "senate" | "house" | "president";
+export type Chamber = "senate" | "house" | "president" | "governor";
 // A seat as a person's page refers to it.
 export type RaceRef = {
   id: string; state: string; special: boolean; office?: Chamber; district?: string | null; cycle?: number;
@@ -27,7 +27,7 @@ export type Candidate = {
   age?: number | null;
   money?: MoneySummary | null;
   reached?: { stage: string; party: string | null; votes: number | null; share: number | null; outcome: string | null } | null;
-  office: { title: string; state: string; from: number; to: number | null } | null;
+  office: Office | null;
   votes_on_record: number;
 };
 export type Race = {
@@ -49,11 +49,24 @@ export type Vote = {
   bill: string | null; title: string | null; summary: string | null; bill_source: string | null; area: string | null;
   amendment: { label: string | null; purpose: string | null; sponsor: string | null; own: boolean } | null;
 };
-export type Office = { title: string; state: string; from: number; to: number | null };
+export type Office = { title: string; state: string; from: number | null; to: number | null };
+// A seat in a state legislature.
+export type Seat = { state: string; chamber: "upper" | "lower"; chamber_name: string; district: string; party: string | null };
+export type Member = {
+  id: number; name: string; party: string | null; party_name: string; district: string; photo: string | null;
+  votes: number; with_party: number | null;
+};
+export type Legislature = {
+  state: string; name: string; session: string; roll_calls: number; bills: number; complete?: boolean; from: string | null; to: string | null;
+  chambers: { key: "upper" | "lower"; name: string; members: Member[] }[];
+};
+export type LegislatureSummary = { state: string; name: string; members: number; roll_calls: number };
 export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_name" | "incumbent" | "photo" | "website" | "raised" | "reached" | "age"> & {
   money: MoneyDetail | null;
-  race: RaceRef;
+  race: RaceRef | null;
   races?: RaceRef[];
+  seat?: Seat | null;
+  sponsored?: { count: number; bills: { bill: string; title: string | null; date: string | null; url: string | null }[] } | null;
   offices: Office[];
   work?: string[]; role?: string | null;
   record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; breaks: Vote[]; recent: Vote[] };
@@ -71,8 +84,10 @@ const read = (file: string) => JSON.parse(readFileSync(path.join(process.cwd(), 
 export const races = (): RaceSummary[] => read("races.json").races;
 export const race = (id: string): Race => read(`race/${id}.json`);
 export const candidate = (id: string): CandidateDetail => read(`candidate/${id}.json`);
+export const legislatures = (): LegislatureSummary[] => { try { return read("legislatures.json"); } catch { return []; } };
+export const legislature = (state: string): Legislature => read(`legislature/${state.toLowerCase()}.json`);
 
-export { longDate, money, years } from "./format";
+export { initials, longDate, money, years } from "./format";
 export { STATE_NAMES, districtName, seatName } from "./places";
 import type { FeatureCollection } from "geojson";
 
@@ -82,21 +97,11 @@ export const mapFile = (name: string): FeatureCollection =>
 
 export const senateRaces = () => races().filter((item) => (item.office ?? "senate") === "senate");
 export const houseRaces = () => races().filter((item) => item.office === "house");
+export const governorRaces = () => races().filter((item) => item.office === "governor");
 // The next presidential race, if one is published.
 export const presidentRace = () => races().filter((item) => item.office === "president").sort((x, y) => x.id.localeCompare(y.id))[0] ?? null;
 
 
-// Each state as one square, placed roughly where it sits: [column, row].
-export const TILES: Record<string, [number, number]> = {
-  AK: [0, 0], ME: [10, 0],
-  VT: [9, 1], NH: [10, 1],
-  WA: [0, 2], ID: [1, 2], MT: [2, 2], ND: [3, 2], MN: [4, 2], IL: [5, 2], WI: [6, 2], MI: [7, 2], NY: [8, 2], RI: [9, 2], MA: [10, 2],
-  OR: [0, 3], NV: [1, 3], WY: [2, 3], SD: [3, 3], IA: [4, 3], IN: [5, 3], OH: [6, 3], PA: [7, 3], NJ: [8, 3], CT: [9, 3],
-  CA: [0, 4], UT: [1, 4], CO: [2, 4], NE: [3, 4], MO: [4, 4], KY: [5, 4], WV: [6, 4], VA: [7, 4], MD: [8, 4], DE: [9, 4],
-  AZ: [1, 5], NM: [2, 5], KS: [3, 5], AR: [4, 5], TN: [5, 5], NC: [6, 5], SC: [7, 5],
-  OK: [3, 6], LA: [4, 6], MS: [5, 6], AL: [6, 6], GA: [7, 6],
-  HI: [0, 7], TX: [3, 7], FL: [8, 7],
-};
 
 
 export type MoneySummary = {

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { STATE_NAMES, houseRaces, mapFile } from "../../lib/data";
+import { STATE_NAMES, districtName, houseRaces, mapFile } from "../../lib/data";
 import { Chambers } from "../../components/Chambers";
 import { Search } from "../../components/Search";
 import { ShapeMap } from "../../components/ShapeMap";
@@ -21,9 +21,11 @@ export default function House() {
       <Chambers current="house" />
       <h1 className="h" style={{ marginTop: "1.25rem" }}>2026 House races</h1>
       <Search races={all.map((item) => item.id)} senate={[]} />
-      <p className="summary">{all.length} districts. Pick a state.</p>
+      <p className="summary">{all.length} districts. Tap a state, or zoom in.</p>
 
-      <ShapeMap nation name="Map of the states" shapes={mapFile("states")} describe={(feature) => {
+      <ShapeMap nation name="Map of the states" shapes={mapFile("states")}
+        districts={Object.fromEntries(all.map((item) => [item.id, `${STATE_NAMES[item.state]} ${districtName(item.district ?? "00")}${item.winner ? `: won by ${item.winner.name}` : ""}`]))}
+        describe={(feature) => {
         const state = feature.properties?.state as string;
         return byState.has(state) ? { href: href(state), label: `${STATE_NAMES[state]}: ${count(state)}`, short: state } : null;
       }} />

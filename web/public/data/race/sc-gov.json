@@ -1,0 +1,2270 @@
+{
+ "id": "sc-gov",
+ "state": "SC",
+ "name": "South Carolina Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-06-09",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-06-09",
+   "candidates": [
+    {
+     "id": 5036,
+     "name": "Jermaine Johnson"
+    },
+    {
+     "id": 5037,
+     "name": "Billy Webster"
+    },
+    {
+     "id": 5038,
+     "name": "William Mullins McLeod Jr."
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "The Citadel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 427,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 43.0,
+     "url": null,
+     "values": {
+      "5036": 33.0,
+      "5037": 18.0,
+      "5038": 6.0
+     },
+     "start": "2026-05-21",
+     "end": "2026-05-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Conquest Communications Group/ South Carolina Policy Council",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 49.0,
+     "url": null,
+     "values": {
+      "5036": 27.0,
+      "5037": 14.0,
+      "5038": 6.0
+     },
+     "start": "2026-05-18",
+     "end": "2026-05-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research/ South Carolina Policy Council",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 348,
+     "population": "LV",
+     "moe": null,
+     "undecided": 67.0,
+     "url": null,
+     "values": {
+      "5036": 25.0,
+      "5038": 8.0
+     },
+     "start": "2026-01-24",
+     "end": "2026-02-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 2,
+    "from": "2026-05-21",
+    "to": "2026-05-31",
+    "values": {
+     "5036": 30.0,
+     "5037": 16.0,
+     "5038": 6.0
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-05-21",
+    "to": "2026-05-31",
+    "values": {
+     "5036": 30.0,
+     "5037": 16.0,
+     "5038": 6.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "5036": 59.7,
+    "5037": 29.6,
+    "5038": 10.7
+   },
+   "miss": {
+    "winner": 5036,
+    "runner_up": 5037,
+    "polled_margin": 14.0,
+    "actual_margin": 30.0,
+    "difference": 16.0
+   }
+  },
+  "primary:REP": {
+   "held": "2026-06-09",
+   "candidates": [
+    {
+     "id": 5033,
+     "name": "Pamela Evette"
+    },
+    {
+     "id": 5034,
+     "name": "Alan Wilson"
+    },
+    {
+     "id": 534,
+     "name": "Ralph Norman"
+    },
+    {
+     "id": 5035,
+     "name": "Rom Reddy"
+    },
+    {
+     "id": 853,
+     "name": "Nancy Mace"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 7.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/06/SC-GOP-Statewide-0608.pdf",
+     "values": {
+      "534": 16.0,
+      "853": 14.0,
+      "5033": 22.0,
+      "5034": 21.0,
+      "5035": 18.0
+     },
+     "start": "2026-06-05",
+     "end": "2026-06-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 22.0,
+     "url": "https://insideradvantage.com/south-carolina-gop-primary-graham-above-50-evette-and-wilson-top-race-for-governor-ag-race-is-up-for-grabs-with-goldfinch-leading/",
+     "values": {
+      "534": 12.0,
+      "853": 13.0,
+      "5033": 19.0,
+      "5034": 16.0,
+      "5035": 13.0
+     },
+     "start": "2026-06-05",
+     "end": "2026-06-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Starboard Communications",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 22.0,
+     "url": "https://www.fitsnews.com/2026/06/05/poll-position-alan-wilson-leads-2026-s-c-governors-race-entering-homestretch/",
+     "values": {
+      "534": 13.0,
+      "853": 12.0,
+      "5033": 19.0,
+      "5034": 19.0,
+      "5035": 14.0
+     },
+     "start": "2026-06-03",
+     "end": "2026-06-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Public Sentiment Institute",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 388,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": 5.0,
+     "url": "https://tpsiofficial.substack.com/p/tpsi-south-carolina-republican-primary",
+     "values": {
+      "534": 15.0,
+      "853": 30.0,
+      "5033": 25.0,
+      "5034": 12.0,
+      "5035": 13.0
+     },
+     "start": "2026-06-03",
+     "end": "2026-06-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 982,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 11.0,
+     "url": null,
+     "values": {
+      "534": 15.0,
+      "853": 13.0,
+      "5033": 24.0,
+      "5034": 19.0,
+      "5035": 18.0
+     },
+     "start": "2026-06-02",
+     "end": "2026-06-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 879,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 17.0,
+     "url": "https://coefficient.org/our-work/sc-gop-primary-jun-2026/",
+     "values": {
+      "534": 15.0,
+      "853": 11.0,
+      "5033": 23.0,
+      "5034": 16.0,
+      "5035": 17.0
+     },
+     "start": "2026-06-02",
+     "end": "2026-06-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tyson Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 25.0,
+     "url": null,
+     "values": {
+      "534": 15.0,
+      "853": 11.0,
+      "5033": 18.0,
+      "5034": 19.0,
+      "5035": 11.0
+     },
+     "start": "2026-06-01",
+     "end": "2026-06-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 675,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 20.0,
+     "url": null,
+     "values": {
+      "534": 12.0,
+      "853": 12.0,
+      "5033": 17.0,
+      "5034": 22.0,
+      "5035": 16.0
+     },
+     "start": "2026-06-01",
+     "end": "2026-06-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Citadel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 23.0,
+     "url": "https://poll.citadel.edu/wp-content/uploads/2026/06/The-Citadel-SC-Voter-Survey-May-2026.pdf",
+     "values": {
+      "534": 13.0,
+      "853": 16.0,
+      "5033": 17.0,
+      "5034": 16.0,
+      "5035": 14.0
+     },
+     "start": "2026-05-21",
+     "end": "2026-05-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 4.0,
+     "url": null,
+     "values": {
+      "534": 16.0,
+      "853": 15.0,
+      "5033": 26.0,
+      "5034": 17.0,
+      "5035": 17.0
+     },
+     "start": "2026-05-29",
+     "end": "2026-05-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "McLaughlin & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 13.0,
+     "url": "https://www.fitsnews.com/2026/05/31/crossroads-2026-s-c-republican-gubernatorial-status-check/",
+     "values": {
+      "534": 17.0,
+      "853": 14.0,
+      "5033": 13.0,
+      "5034": 21.0,
+      "5035": 20.0
+     },
+     "start": "2026-05-26",
+     "end": "2026-05-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1125,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 6.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/05/SC-GOP-Primary-Full-Report-0526.pdf",
+     "values": {
+      "534": 16.0,
+      "853": 15.0,
+      "5033": 20.0,
+      "5034": 19.0,
+      "5035": 19.0
+     },
+     "start": "2026-05-21",
+     "end": "2026-05-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Conquest Communications Group/South Carolina Policy Council",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 27.0,
+     "url": "https://www.scpolicycouncil.org/scpc_primary_poll_may_2026",
+     "values": {
+      "534": 15.0,
+      "853": 13.0,
+      "5033": 16.0,
+      "5034": 14.0,
+      "5035": 10.0
+     },
+     "start": "2026-05-18",
+     "end": "2026-05-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": null,
+     "undecided": 24.0,
+     "url": null,
+     "values": {
+      "534": 13.0,
+      "853": 14.0,
+      "5033": 12.0,
+      "5034": 19.0,
+      "5035": 16.0
+     },
+     "start": "2026-05-20",
+     "end": "2026-05-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": null,
+     "undecided": 29.0,
+     "url": null,
+     "values": {
+      "534": 12.0,
+      "853": 14.0,
+      "5033": 19.0,
+      "5034": 15.0,
+      "5035": 9.0
+     },
+     "start": "2026-05-07",
+     "end": "2026-05-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1089,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": null,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/05/SC-GOP-Governor-Full-Report-0507.pdf",
+     "values": {
+      "534": 20.0,
+      "853": 15.0,
+      "5033": 25.0,
+      "5034": 23.0,
+      "5035": 10.0
+     },
+     "start": "2026-05-02",
+     "end": "2026-05-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 813,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 22.0,
+     "url": "https://coefficient.org/our-work/south-carolina-gop-primary-apr-30-2026/",
+     "values": {
+      "534": 13.0,
+      "853": 12.0,
+      "5033": 21.0,
+      "5034": 18.0,
+      "5035": 11.0
+     },
+     "start": "2026-04-29",
+     "end": "2026-04-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": null,
+     "undecided": 34.0,
+     "url": null,
+     "values": {
+      "534": 10.0,
+      "853": 17.0,
+      "5033": 15.0,
+      "5034": 17.0,
+      "5035": 6.0
+     },
+     "start": "2026-04-13",
+     "end": "2026-04-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Starboard Communications",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 604,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 28.0,
+     "url": "https://www.fitsnews.com/2026/04/23/south-carolina-governors-race-polling-drought-ends/",
+     "values": {
+      "534": 14.0,
+      "853": 13.0,
+      "5033": 12.0,
+      "5034": 20.0
+     },
+     "start": "2026-04-08",
+     "end": "2026-04-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 805,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 30.0,
+     "url": "https://coefficient.org/our-work/south-carolina-gop-primary-mar-27-2026/",
+     "values": {
+      "534": 13.0,
+      "853": 18.0,
+      "5033": 19.0,
+      "5034": 15.0,
+      "5035": 5.0
+     },
+     "start": "2026-03-26",
+     "end": "2026-03-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 810,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 29.0,
+     "url": "https://coefficient.org/our-work/south-carolina-gop-primary-mar-2026/",
+     "values": {
+      "534": 8.0,
+      "853": 22.0,
+      "5033": 21.0,
+      "5034": 19.0
+     },
+     "start": "2026-03-12",
+     "end": "2026-03-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 806,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 26.0,
+     "url": "https://quantusinsights.org/f/south-carolina-gop-governor-primary-still-wide-open",
+     "values": {
+      "534": 11.0,
+      "853": 22.0,
+      "5033": 16.0,
+      "5034": 22.0
+     },
+     "start": "2026-03-10",
+     "end": "2026-03-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 806,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 39.0,
+     "url": "https://quantusinsights.org/f/south-carolina-gop-governor-primary-still-wide-open",
+     "values": {
+      "534": 9.0,
+      "853": 19.0,
+      "5033": 13.0,
+      "5034": 18.0
+     },
+     "start": "2026-03-10",
+     "end": "2026-03-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stratus Intelligence",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 29.0,
+     "url": "https://nancymace.org/wp-content/uploads/2026/03/MACE-public-memo-MARCH.pdf",
+     "values": {
+      "534": 14.0,
+      "853": 24.0,
+      "5033": 15.0,
+      "5034": 18.0
+     },
+     "start": "2026-03-09",
+     "end": "2026-03-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Wilson's campaign",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 30.0,
+     "url": "https://www.fitsnews.com/2026/02/09/new-poll-shows-alan-wilson-leading-fragmented-s-c-governors-race/",
+     "values": {
+      "534": 12.0,
+      "853": 17.0,
+      "5033": 16.0,
+      "5034": 23.0
+     },
+     "start": "2026-02-02",
+     "end": "2026-02-05",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Targoz Market Research/ South Carolina Policy Council",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 540,
+     "population": "LV",
+     "moe": null,
+     "undecided": 43.0,
+     "url": "https://www.scpolicycouncil.org/the_south_carolina_policy_council_s_2026_winter_poll",
+     "values": {
+      "534": 11.0,
+      "853": 18.0,
+      "5033": 12.0,
+      "5034": 12.0
+     },
+     "start": "2026-01-24",
+     "end": "2026-02-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1076,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 29.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/01/SC-GOP-Governor-Report-0121.pdf",
+     "values": {
+      "534": 10.0,
+      "853": 17.0,
+      "5033": 22.0,
+      "5034": 20.0
+     },
+     "start": "2026-01-15",
+     "end": "2026-01-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stratus Intelligence",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Mace's campaign and conducted by a former Mace campaign advisor",
+     "sample": 700,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 32.0,
+     "url": "https://x.com/IAmNickReynolds/status/2011187314324570416",
+     "values": {
+      "534": 11.0,
+      "853": 23.0,
+      "5033": 14.0,
+      "5034": 19.0
+     },
+     "start": "2026-01-07",
+     "end": "2026-01-09",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Reddy's campaign",
+     "sample": 402,
+     "population": "LV",
+     "moe": null,
+     "undecided": 45.0,
+     "url": "https://drive.google.com/file/d/1y73nVnRE8f0xhi86fIAmtNKb_94XlNjP/view",
+     "values": {
+      "534": 8.0,
+      "853": 15.0,
+      "5033": 12.0,
+      "5034": 19.0
+     },
+     "start": "2026-01-05",
+     "end": "2026-01-06",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Wick",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the Palmetto Promise Institute",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 33.0,
+     "url": "https://www.thestate.com/news/politics-government/article314455391.html",
+     "values": {
+      "534": 13.0,
+      "853": 13.0,
+      "5033": 17.0,
+      "5034": 23.0
+     },
+     "start": "2025-12-16",
+     "end": "2025-12-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Wick",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 38.0,
+     "url": "https://www.wick.io/post/new-south-carolina-gop-primary-poll",
+     "values": {
+      "534": 12.0,
+      "853": 11.0,
+      "5033": 16.0,
+      "5034": 22.0
+     },
+     "start": "2025-11-24",
+     "end": "2025-11-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Winthrop University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1331,
+     "population": "RV",
+     "moe": 3.9,
+     "undecided": 47.0,
+     "url": "https://www.winthrop.edu/winthroppoll/2025-october-winthroppoll-results.aspx",
+     "values": {
+      "534": 8.0,
+      "853": 17.0,
+      "5033": 16.0,
+      "5034": 8.0
+     },
+     "start": "2025-10-02",
+     "end": "2025-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Trending Politics, a conservative news website",
+     "sample": 600,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": 35.0,
+     "url": "https://drive.google.com/file/d/1tCibFinGXezZsQigFPTDtiHP0IwzoB5-/view?pli=1",
+     "values": {
+      "534": 11.0,
+      "853": 16.0,
+      "5033": 17.0,
+      "5034": 16.0
+     },
+     "start": "2025-10-01",
+     "end": "2025-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Trending Politics, a conservative news website",
+     "sample": 600,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": 16.0,
+     "url": "https://drive.google.com/file/d/1tCibFinGXezZsQigFPTDtiHP0IwzoB5-/view?pli=1",
+     "values": {
+      "534": 13.0,
+      "853": 20.0,
+      "5033": 22.0,
+      "5034": 23.0
+     },
+     "start": "2025-10-01",
+     "end": "2025-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1094,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 41.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2025/10/SC-GOP-Governor-Full-Report-1006.pdf",
+     "values": {
+      "534": 9.0,
+      "853": 16.0,
+      "5033": 20.0,
+      "5034": 12.0
+     },
+     "start": "2025-09-30",
+     "end": "2025-10-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1094,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 35.0,
+     "url": "https://coefficient.org/wp-content/uploads/2025/09/SC-Governor-GOP-Primary-2026.pdf",
+     "values": {
+      "534": 10.0,
+      "853": 19.0,
+      "5033": 18.0,
+      "5034": 16.0
+     },
+     "start": "2025-09-18",
+     "end": "2025-09-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Meeting Street Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Mace's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 38.0,
+     "url": "https://drive.google.com/file/d/148u1gEMRcHuaghlOUgNrYUPZ9yyE9SUF/view",
+     "values": {
+      "534": 10.0,
+      "853": 25.0,
+      "5033": 6.0,
+      "5034": 17.0
+     },
+     "start": "2025-08-11",
+     "end": "2025-08-12",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Meeting Street Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Mace's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 26.0,
+     "url": "https://drive.google.com/file/d/148u1gEMRcHuaghlOUgNrYUPZ9yyE9SUF/view",
+     "values": {
+      "534": 12.0,
+      "853": 30.0,
+      "5033": 7.0,
+      "5034": 21.0
+     },
+     "start": "2025-08-11",
+     "end": "2025-08-12",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Targoz Market Research/ South Carolina Policy Council",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1200,
+     "population": "RV",
+     "moe": 2.8,
+     "undecided": 52.0,
+     "url": "https://thehill.com/homenews/campaign/5425772-nancy-mace-2026-gop-governor/amp/",
+     "values": {
+      "534": 6.0,
+      "853": 16.0,
+      "5033": 8.0,
+      "5034": 15.0
+     },
+     "start": "2025-07-21",
+     "end": "2025-07-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "yes. every kid.",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 406,
+     "population": "LV",
+     "moe": 4.86,
+     "undecided": 37.0,
+     "url": "https://yeseverykidfoundation.org/wp-content/uploads/YESF_South-Carolina-GOP-Primary-Voters-Survey_Topline_09.08.25.pdf",
+     "values": {
+      "534": 8.0,
+      "853": 19.0,
+      "5033": 9.0,
+      "5034": 20.0
+     },
+     "start": "2025-07-18",
+     "end": "2025-07-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "First Tuesday Strategies",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 47.0,
+     "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2025/03/SCGOP_Primary_March_2025-Public_Report-Smart_Charts.pdf",
+     "values": {
+      "534": 6.0,
+      "853": 16.0,
+      "5033": 7.0,
+      "5034": 21.0
+     },
+     "start": "2025-03-19",
+     "end": "2025-03-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1127,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 2.0,
+     "url": "https://www.live5news.com/2025/03/12/early-poll-gives-sc-lieutenant-governor-edge-2026-race/",
+     "values": {
+      "534": 11.0,
+      "853": 29.0,
+      "5033": 31.0,
+      "5034": 27.0
+     },
+     "start": "2025-03-08",
+     "end": "2025-03-10",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 21.9,
+     "url": "https://www.270towin.com/2026-governor-polls/south-carolina",
+     "values": {
+      "534": 13.5,
+      "853": 12.8,
+      "5033": 18.7,
+      "5034": 18.8,
+      "5035": 14.3
+     },
+     "start": "2026-06-02",
+     "end": "2026-06-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 18.0,
+     "url": "https://votes.decisiondeskhq.com/races/2026-06-09/south-carolina-governor-republican-primary?tab=polling",
+     "values": {
+      "534": 14.4,
+      "853": 13.5,
+      "5033": 19.6,
+      "5034": 18.5,
+      "5035": 16.0
+     },
+     "start": "2026-06-07",
+     "end": "2026-06-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 21.1,
+     "url": "https://fiftyplusone.news/polls/governor/republican-primary/south-carolina",
+     "values": {
+      "534": 13.8,
+      "853": 13.1,
+      "5033": 20.1,
+      "5034": 17.4,
+      "5035": 14.5
+     },
+     "start": "2026-06-07",
+     "end": "2026-06-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 20.6,
+     "url": "https://www.realclearpolling.com/polls/governor/republican-primary/2026/south-carolina",
+     "values": {
+      "534": 14.2,
+      "853": 12.2,
+      "5033": 20.2,
+      "5034": 18.2,
+      "5035": 14.6
+     },
+     "start": "2026-06-01",
+     "end": "2026-06-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Race to the WH",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 21.1,
+     "url": "https://www.racetothewh.com/governor/26polls",
+     "values": {
+      "534": 13.8,
+      "853": 13.7,
+      "5033": 19.3,
+      "5034": 17.6,
+      "5035": 14.5
+     },
+     "start": "2026-06-06",
+     "end": "2026-06-06",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 11,
+    "from": "2026-05-21",
+    "to": "2026-06-07",
+    "values": {
+     "5033": 18.3,
+     "5034": 17.7,
+     "5035": 14.7,
+     "853": 14.5,
+     "534": 14.2
+    }
+   },
+   "average_independent": {
+    "polls": 5,
+    "from": "2026-05-21",
+    "to": "2026-06-04",
+    "values": {
+     "5033": 19.0,
+     "5034": 16.0,
+     "5035": 12.4,
+     "853": 16.4,
+     "534": 14.2
+    }
+   },
+   "trend": [
+    {
+     "date": "2025-10-07",
+     "values": {
+      "5033": 20.0,
+      "5034": 17.0,
+      "853": 18.3,
+      "534": 10.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2025-10-21",
+     "values": {
+      "5033": 19.3,
+      "5034": 14.3,
+      "853": 17.7,
+      "534": 10.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-03-17",
+     "values": {
+      "5033": 16.3,
+      "5034": 18.3,
+      "853": 21.7,
+      "534": 10.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-03-24",
+     "values": {
+      "5033": 16.3,
+      "5034": 18.3,
+      "853": 21.7,
+      "534": 10.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-03-31",
+     "values": {
+      "5033": 15.7,
+      "5034": 17.0,
+      "853": 20.3,
+      "534": 12.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-04-14",
+     "values": {
+      "5033": 15.3,
+      "5034": 17.3,
+      "853": 16.0,
+      "534": 12.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-05-05",
+     "values": {
+      "5033": 18.2,
+      "5034": 19.5,
+      "853": 14.2,
+      "534": 14.2
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-05-12",
+     "values": {
+      "5033": 21.7,
+      "5034": 18.7,
+      "5035": 10.0,
+      "853": 13.7,
+      "534": 15.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-05-19",
+     "values": {
+      "5033": 21.7,
+      "5034": 18.7,
+      "5035": 10.0,
+      "853": 13.7,
+      "534": 15.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-05-26",
+     "values": {
+      "5033": 16.0,
+      "5034": 17.3,
+      "5035": 15.0,
+      "853": 14.0,
+      "534": 14.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-06-02",
+     "values": {
+      "5033": 16.8,
+      "5034": 18.2,
+      "5035": 15.5,
+      "853": 14.0,
+      "534": 14.3
+     },
+     "polls": 6
+    },
+    {
+     "date": "2026-06-09",
+     "values": {
+      "5033": 18.3,
+      "5034": 17.7,
+      "5035": 14.7,
+      "853": 14.5,
+      "534": 14.2
+     },
+     "polls": 11
+    }
+   ],
+   "result": {
+    "5033": 28.9,
+    "5034": 26.1,
+    "534": 17.1,
+    "5035": 14.2,
+    "853": 12.1
+   },
+   "miss": {
+    "winner": 5033,
+    "runner_up": 5034,
+    "polled_margin": 0.6,
+    "actual_margin": 2.7,
+    "difference": 2.1
+   }
+  },
+  "primary_runoff:REP": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 5034,
+     "name": "Alan Wilson"
+    },
+    {
+     "id": 5033,
+     "name": "Pamela Evette"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 875,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "5033": 23.0,
+      "5034": 65.0
+     },
+     "start": "2026-06-21",
+     "end": "2026-06-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "JMC Analytics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 9.0,
+     "url": "https://winwithjmc.com/wp-content/uploads/2026/06/Toplines-JMC-Statewide-South-Caroline-GOP-Runoff-Survey-June-13-15-2026.pdf",
+     "values": {
+      "5033": 28.0,
+      "5034": 63.0
+     },
+     "start": "2026-06-13",
+     "end": "2026-06-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 13.0,
+     "url": "https://www.fitsnews.com/2026/06/15/another-s-c-gop-runoff-poll-shows-alan-wilson-in-the-lead/",
+     "values": {
+      "5033": 36.0,
+      "5034": 52.0
+     },
+     "start": "2026-06-10",
+     "end": "2026-06-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 625,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 15.0,
+     "url": "https://www.fitsnews.com/2026/06/13/runoff-poll-alan-wilson-enjoys-sizable-lead-over-pamela-evette/",
+     "values": {
+      "5033": 39.0,
+      "5034": 46.0
+     },
+     "start": "2026-06-10",
+     "end": "2026-06-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 675,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 22.0,
+     "url": "https://www.fitsnews.com/2026/06/10/south-carolina-republican-runoff-election-early-incoming-fire/",
+     "values": {
+      "5033": 29.0,
+      "5034": 48.0
+     },
+     "start": "2026-06-01",
+     "end": "2026-06-02",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 3,
+    "from": "2026-06-11",
+    "to": "2026-06-22",
+    "values": {
+     "5033": 29.0,
+     "5034": 60.0
+    }
+   },
+   "average_independent": null,
+   "trend": [
+    {
+     "date": "2026-06-15",
+     "values": {
+      "5033": 34.3,
+      "5034": 53.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-06-22",
+     "values": {
+      "5033": 29.0,
+      "5034": 60.0
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "5034": 68.6,
+    "5033": 31.4
+   },
+   "miss": {
+    "winner": 5034,
+    "runner_up": 5033,
+    "polled_margin": 31.0,
+    "actual_margin": 37.1,
+    "difference": 6.1
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5034,
+     "name": "Alan Wilson"
+    },
+    {
+     "id": 5036,
+     "name": "Jermaine Johnson"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1091,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 5.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/11/SC-Midterms-Survey-Report-1101.pdf",
+     "values": {
+      "5034": 54.0,
+      "5036": 39.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Resonance Media Services",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 6.0,
+     "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/11/Resonance-final-SC-Poll-Memo-11-02-2026.pdf",
+     "values": {
+      "5034": 51.0,
+      "5036": 42.0
+     },
+     "start": "2026-10-30",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 707,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 5.0,
+     "url": "https://www.nytimes.com/interactive/2026/10/28/polls/times-siena-sc-poll-toplines.html",
+     "values": {
+      "5034": 51.0,
+      "5036": 44.0
+     },
+     "start": "2026-10-19",
+     "end": "2026-10-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Media Research",
+     "partisan": null,
+     "sponsor": "Poll conducted for the South Carolina Policy Council",
+     "sample": 895,
+     "population": "LV",
+     "moe": 2.77,
+     "undecided": 5.0,
+     "url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/",
+     "values": {
+      "5034": 51.0,
+      "5036": 41.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Citadel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 890,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 26.0,
+     "url": "https://poll.citadel.edu/wp-content/uploads/2026/10/The-Citadel-Poll-Oct2026.pdf",
+     "values": {
+      "5034": 42.0,
+      "5036": 31.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Citadel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1009,
+     "population": "RV",
+     "moe": 3.2,
+     "undecided": 28.0,
+     "url": "https://poll.citadel.edu/wp-content/uploads/2026/10/The-Citadel-Poll-Oct2026.pdf",
+     "values": {
+      "5034": 36.0,
+      "5036": 32.0
+     },
+     "start": "2026-10-14",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Trafalgar Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1095,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 5.0,
+     "url": "https://www.thetrafalgargroup.org/wp-content/uploads/2026/10/SC-Midterms-Survey-Report-1020.pdf",
+     "values": {
+      "5034": 53.0,
+      "5036": 37.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 604,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/10/SC_Governor_Memo_102026.pdf",
+     "values": {
+      "5034": 51.0,
+      "5036": 41.0
+     },
+     "start": "2026-10-13",
+     "end": "2026-10-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Resonance Media",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 638,
+     "population": "RV",
+     "moe": 3.7,
+     "undecided": 16.0,
+     "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/10/Resonance-Governor-Poll-Summary-Oct-5-2026.pdf",
+     "values": {
+      "5034": 45.0,
+      "5036": 35.0
+     },
+     "start": "2026-09-29",
+     "end": "2026-10-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Hart Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Johnson's campaign",
+     "sample": 600,
+     "population": "V",
+     "moe": null,
+     "undecided": 8.0,
+     "url": "https://www.washingtonexaminer.com/news/campaigns/state/4702087/poll-south-carolina-governor-race-democrat-jermaine-johnson/",
+     "values": {
+      "5034": 50.0,
+      "5036": 42.0
+     },
+     "start": "2026-08-12",
+     "end": "2026-08-15",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by the campaign of Annie Andrews, Democratic nominee for U.S. Senate",
+     "sample": 577,
+     "population": "V",
+     "moe": null,
+     "undecided": 17.0,
+     "url": "https://data.ddhq.io/polls/2026/07/30/Public-Policy-Polling/Annie-Andrews-South-Carolina-2026-07-16-2026-07-17",
+     "values": {
+      "5034": 45.0,
+      "5036": 37.0
+     },
+     "start": "2026-07-16",
+     "end": "2026-07-17",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 6,
+    "from": "2026-10-16",
+    "to": "2026-11-01",
+    "values": {
+     "5034": 50.0,
+     "5036": 39.7
+    }
+   },
+   "average_independent": {
+    "polls": 4,
+    "from": "2026-10-16",
+    "to": "2026-10-26",
+    "values": {
+     "5034": 48.8,
+     "5036": 39.2
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-10-20",
+     "values": {
+      "5034": 49.7,
+      "5036": 37.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "5034": 49.6,
+      "5036": 38.8
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "5034": 50.0,
+      "5036": 39.7
+     },
+     "polls": 6
+    }
+   ],
+   "result": {
+    "5034": 51.6,
+    "5036": 47.1
+   },
+   "miss": {
+    "winner": 5034,
+    "runner_up": 5036,
+    "polled_margin": 10.3,
+    "actual_margin": 4.5,
+    "difference": -5.8
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 5034,
+   "name": "Alan Wilson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Wilson%20in%20August%202025.jpg",
+   "website": "https://wilsonforsc.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1051334,
+    "share": 0.5158,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5036,
+   "name": "Jermaine Johnson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://johnsonforsc.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 960534,
+    "share": 0.4713,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5033,
+   "name": "Pamela Evette",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pamela%20Evette%202019.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 100227,
+    "share": 0.3144,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5037,
+   "name": "Billy Webster",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 110303,
+    "share": 0.2965,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 534,
+   "name": "Ralph Norman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralph%20Norman%20official%20photo%20%28cropped%203%29.jpg",
+   "website": "https://norman.house.gov",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "SC",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 4806,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.461,
+      0.86
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.464,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.272,
+      0.99
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.459
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.459,
+      0.697
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.258,
+      0.576
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.994
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.544,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.223,
+      0.482
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.503,
+      0.687
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.323,
+      0.469
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.139,
+      0.618
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.228
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.4,
+      0.667
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.278
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.777,
+      0.887
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.18,
+      0.621
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 80790,
+    "share": 0.1708,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 73,
+   "money": null
+  },
+  {
+   "id": 5035,
+   "name": "Rom Reddy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 66992,
+    "share": 0.1416,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 853,
+   "name": "Nancy Mace",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nancy%20Mace.jpg",
+   "website": "https://mace.house.gov",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "SC",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.466,
+      0.751
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.451,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.219,
+      0.96
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.468
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.584
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.436
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.431,
+      0.982
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.774
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.39
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.694
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.254,
+      0.485
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.228
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.413,
+      0.639
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.384
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.495,
+      0.998
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.278
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.247,
+      0.595
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.657,
+      0.903
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.263,
+      0.484
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 57380,
+    "share": 0.1213,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 49,
+   "money": null
+  },
+  {
+   "id": 5038,
+   "name": "William Mullins McLeod Jr.",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 39739,
+    "share": 0.1068,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

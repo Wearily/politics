@@ -1,0 +1,252 @@
+{
+ "id": "wy-gov",
+ "state": "WY",
+ "name": "Wyoming Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-08-18",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-08-18",
+   "candidates": [
+    {
+     "id": 5079,
+     "name": "Eric Barlow"
+    },
+    {
+     "id": 5080,
+     "name": "Megan Degenfelder"
+    },
+    {
+     "id": 5081,
+     "name": "Brent Bien"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Barlow's campaign.",
+     "sample": 400,
+     "population": "LV",
+     "moe": null,
+     "undecided": 22.0,
+     "url": "https://cowboystatedaily.com/2026/07/21/barlow-poll-claims-he-has-huge-lead-over-degenfelder-bien-in-gop-governor-primary/",
+     "values": {
+      "5079": 42.0,
+      "5080": 19.0,
+      "5081": 14.0
+     },
+     "start": "2026-07-18",
+     "end": "2026-07-20",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "5079": 45.1,
+    "5080": 29.7,
+    "5081": 23.6
+   },
+   "miss": null
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5079,
+   "name": "Eric Barlow",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric%20Barlow%20at%20Frontier%20Park%20%28cropped%29.jpg",
+   "website": "https://www.barlowforwyo.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 128496,
+    "share": 0.6812,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5084,
+   "name": "Rebecca Bextel",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.rebeccaforwyoming.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 31444,
+    "share": 0.1667,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5083,
+   "name": "Kenneth Casner",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 27472,
+    "share": 0.1456,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5080,
+   "name": "Megan Degenfelder",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 38739,
+    "share": 0.2967,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5081,
+   "name": "Brent Bien",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 30843,
+    "share": 0.2362,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5082,
+   "name": "Curt Blake",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 2161,
+    "share": 0.0166,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

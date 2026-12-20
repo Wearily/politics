@@ -1,10 +1,10 @@
-"""Stages E-G for the record: labelled bills + votes and sponsorships ->
+"""Stages E-G for the record: labeled bills + votes and sponsorships ->
 evidence -> record positions.
 
 Rebuilds all record evidence and positions from scratch each run, which is
 cheap and keeps them an exact function of the labels and votes.
 
-Only labels both labelling runs agreed on are used, only from focused bills,
+Only labels both labeling runs agreed on are used, only from focused bills,
 and each counts in proportion to how central its provision is to the bill.
 A no vote is read as opposition at reduced weight until the stage that looks
 for the person's own explanation exists.
@@ -28,7 +28,7 @@ BROKE_WITH_PARTY_BONUS = 1.5          # a vote against one's own party says more
 
 def vote_evidence(vote: str, value: float, role: str, vote_type: str,
                   broke_with_party: bool | None) -> tuple[float, float, str] | None:
-    """(value, weight, reading) for one vote on one labelled provision, or
+    """(value, weight, reading) for one vote on one labeled provision, or
     None when the vote says nothing (absent, present, unscored vote type)."""
     if vote not in ("yea", "nay") or vote_type not in VOTE_TYPE_WEIGHT:
         return None

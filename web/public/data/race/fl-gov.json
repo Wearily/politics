@@ -1,0 +1,2706 @@
+{
+ "id": "fl-gov",
+ "state": "FL",
+ "name": "Florida Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 4882,
+     "name": "David Jolly"
+    },
+    {
+     "id": 4883,
+     "name": "Dayna Marie Foster"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 341,
+     "population": "LV",
+     "moe": 2.0,
+     "undecided": 42.0,
+     "url": null,
+     "values": {
+      "4882": 47.0,
+      "4883": 4.0
+     },
+     "start": "2026-07-20",
+     "end": "2026-07-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 40.0,
+     "url": null,
+     "values": {
+      "4882": 42.0,
+      "4883": 11.0
+     },
+     "start": "2026-07-09",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 31.0,
+     "url": null,
+     "values": {
+      "4882": 42.0
+     },
+     "start": "2026-05-13",
+     "end": "2026-05-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 362,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 53.0,
+     "url": null,
+     "values": {
+      "4882": 21.0,
+      "4883": 2.0
+     },
+     "start": "2026-03-29",
+     "end": "2026-03-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 471,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 44.0,
+     "url": null,
+     "values": {
+      "4882": 31.0
+     },
+     "start": "2026-02-20",
+     "end": "2026-02-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mason-Dixon Polling & Strategy",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "RV",
+     "moe": 5.0,
+     "undecided": 58.0,
+     "url": null,
+     "values": {
+      "4882": 23.0
+     },
+     "start": "2026-01-08",
+     "end": "2026-01-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Moving Florida Forward, which supports Demings.",
+     "sample": 616,
+     "population": "LV",
+     "moe": null,
+     "undecided": 56.0,
+     "url": "https://www.politico.com/f/?id=0000019b-2be8-dc32-a7bb-efec4eeb0000&nname=florida-playbook&nid=0000014f-1646-d88f-a1cf-5f46b4500000&nrid=0000015e-5c5d-d2d2-ad5e-fc5ddb950000",
+     "values": {
+      "4882": 22.0
+     },
+     "start": "2025-12-02",
+     "end": "2025-12-03",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 2,
+    "from": "2026-07-11",
+    "to": "2026-07-26",
+    "values": {
+     "4882": 44.5,
+     "4883": 7.5
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-07-26",
+    "to": "2026-07-26",
+    "values": {
+     "4882": 47.0,
+     "4883": 4.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "4882": 61.0,
+    "4883": 15.1
+   },
+   "miss": {
+    "winner": 4882,
+    "runner_up": 4883,
+    "polled_margin": 37.0,
+    "actual_margin": 45.8,
+    "difference": 8.8
+   }
+  },
+  "primary:REP": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 960,
+     "name": "Byron Donalds"
+    },
+    {
+     "id": 4877,
+     "name": "Jay Collins"
+    },
+    {
+     "id": 4878,
+     "name": "James Fishback"
+    },
+    {
+     "id": 4879,
+     "name": "Paul Renner"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "David J Wolfson",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 988,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 4.0,
+     "url": "https://floridianpress.com/2026/07/poll-jay-collins-accelerates-in-governors-race-leads-donalds-among-undecideds/",
+     "values": {
+      "960": 46.0,
+      "4877": 30.0,
+      "4878": 10.0,
+      "4879": 6.0
+     },
+     "start": "2026-07-28",
+     "end": "2026-07-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": "namr=AFI|Poll sponsored by American First Insight",
+     "sample": 635,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 13.0,
+     "url": "https://quantusinsights.org/polling/f/donalds-dominates-florida%E2%80%99s-republican-primary",
+     "values": {
+      "960": 50.0,
+      "4877": 16.0,
+      "4878": 12.0,
+      "4879": 4.0
+     },
+     "start": "2026-07-27",
+     "end": "2026-07-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 532,
+     "population": "LV",
+     "moe": 2.0,
+     "undecided": 17.0,
+     "url": "https://jamesmadison.org/wp-content/uploads/JMI-July-2026-Marginals.pdf",
+     "values": {
+      "960": 49.0,
+      "4877": 18.0,
+      "4878": 4.0,
+      "4879": 8.0
+     },
+     "start": "2026-07-20",
+     "end": "2026-07-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Listener Group/ Political Matrix News",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1020,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 32.0,
+     "url": "https://palafoxproductions.com/new-florida-statewide-poll/",
+     "values": {
+      "960": 32.0,
+      "4877": 2.0,
+      "4878": 13.0,
+      "4879": 19.0
+     },
+     "start": "2026-07-21",
+     "end": "2026-07-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": null,
+     "undecided": 24.0,
+     "url": "https://floridapolitics.com/archives/808651-byron-donalds-internal-polling-shows-him-continuing-to-hold-majority-support-in-gop-primary-race/",
+     "values": {
+      "960": 53.0,
+      "4877": 10.0,
+      "4878": 9.0,
+      "4879": 4.0
+     },
+     "start": "2026-07-14",
+     "end": "2026-07-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 31.0,
+     "url": "https://www.cygn.al/wp-content/uploads/2026/07/FL-Gov-Statewide-GOP-Primary.pdf",
+     "values": {
+      "960": 43.0,
+      "4877": 11.0,
+      "4878": 12.0,
+      "4879": 2.0
+     },
+     "start": "2026-07-12",
+     "end": "2026-07-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 30.0,
+     "url": null,
+     "values": {
+      "960": 37.0,
+      "4877": 14.0,
+      "4878": 12.0,
+      "4879": 2.0
+     },
+     "start": "2026-07-09",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Tyson Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 27.0,
+     "url": "https://data.ddhq.io/polls/2026/07/13/The-Tyson-Group-Florida",
+     "values": {
+      "960": 48.0,
+      "4877": 9.0,
+      "4878": 8.0,
+      "4879": 4.0
+     },
+     "start": "2026-07-08",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "David J Wolfson",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Collins' campaign.",
+     "sample": 934,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 28.0,
+     "url": "https://www.politico.com/newsletters/florida-playbook/2026/07/09/new-fl-gov-polling-drone-talk-in-coral-gables-00991486",
+     "values": {
+      "960": 38.0,
+      "4877": 20.0,
+      "4878": 10.0,
+      "4879": 2.0
+     },
+     "start": "2026-07-02",
+     "end": "2026-07-06",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "McLaughlin & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by the Associated Industries of Florida",
+     "sample": 386,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 31.0,
+     "url": "https://floridapolitics.com/archives/801165-aif-poll-shows-byron-donalds-leading-gop-primary-by-46-points/",
+     "values": {
+      "960": 54.0,
+      "4877": 5.0,
+      "4878": 8.0,
+      "4879": 2.0
+     },
+     "start": "2026-06-03",
+     "end": "2026-06-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Listener Group/ Political Matrix News",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 973,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 44.0,
+     "url": null,
+     "values": {
+      "960": 29.0,
+      "4877": 11.0,
+      "4878": 2.0,
+      "4879": 14.0
+     },
+     "start": "2026-05-31",
+     "end": "2026-06-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 28.0,
+     "url": "https://changeresearch.com/wp-content/uploads/2026/05/Deep-Dive-into-Florida-1.pdf",
+     "values": {
+      "960": 48.0,
+      "4877": 8.0,
+      "4878": 9.0,
+      "4879": 3.0
+     },
+     "start": "2026-05-13",
+     "end": "2026-05-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 420,
+     "population": "LV",
+     "moe": 4.78,
+     "undecided": 28.0,
+     "url": "https://files.constantcontact.com/8adf5bae901/4c7d617e-a616-410c-bf72-b9122a9a0231.pdf?rdr=true",
+     "values": {
+      "960": 54.0,
+      "4877": 7.0,
+      "4878": 9.0,
+      "4879": 2.0
+     },
+     "start": "2026-04-26",
+     "end": "2026-04-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stetson University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 373,
+     "population": "LV",
+     "moe": null,
+     "undecided": 28.0,
+     "url": "https://floridapolitics.com/archives/792853-poll-byron-donalds-leads-all-gop-challengers-by-30-points-but-even-more-republicans-are-open-to-other-options/",
+     "values": {
+      "960": 38.0,
+      "4877": 6.0,
+      "4878": 5.0,
+      "4879": 7.0
+     },
+     "start": "2026-03-25",
+     "end": "2026-04-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Keystone Analytics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 795,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 38.0,
+     "url": null,
+     "values": {
+      "960": 43.0,
+      "4878": 19.0
+     },
+     "start": "2026-03-27",
+     "end": "2026-04-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tarrance Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 466,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 32.0,
+     "url": null,
+     "values": {
+      "960": 50.0,
+      "4877": 6.0,
+      "4878": 9.0,
+      "4879": 3.0
+     },
+     "start": "2026-03-30",
+     "end": "2026-04-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 465,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 39.0,
+     "url": "https://emersoncollegepolling.com/florida-2026-poll-donalds-leads-gop-primary-for-governor-republicans-outpace-democrats-in-florida-elections/",
+     "values": {
+      "960": 46.0,
+      "4877": 4.0,
+      "4878": 4.0,
+      "4879": 3.0
+     },
+     "start": "2026-03-29",
+     "end": "2026-03-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The American Promise",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 45.0,
+     "url": "https://floridianpress.com/2026/02/lights-out-byron-donalds-surges-ahead-in-new-public-opinion-poll/",
+     "values": {
+      "960": 44.0,
+      "4877": 4.0,
+      "4878": 5.0,
+      "4879": 2.0
+     },
+     "start": "2026-02-23",
+     "end": "2026-02-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of North Florida",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 657,
+     "population": "LV",
+     "moe": 4.38,
+     "undecided": 51.0,
+     "url": "https://static1.squarespace.com/static/6994d571bce3436c60d86870/t/699cd80af62c293767b3bbed/1771886602401/UNF+PORL+Spring+Statewide+2026+Rep+LV+-+Press+Release+EMBARGO.pdf",
+     "values": {
+      "960": 31.0,
+      "4877": 4.0,
+      "4878": 6.0,
+      "4879": 1.0
+     },
+     "start": "2026-02-16",
+     "end": "2026-02-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of North Florida",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 657,
+     "population": "LV",
+     "moe": 4.38,
+     "undecided": 36.0,
+     "url": "https://static1.squarespace.com/static/6994d571bce3436c60d86870/t/699cd80af62c293767b3bbed/1771886602401/UNF+PORL+Spring+Statewide+2026+Rep+LV+-+Press+Release+EMBARGO.pdf",
+     "values": {
+      "960": 28.0,
+      "4877": 3.0,
+      "4878": 4.0,
+      "4879": 1.0
+     },
+     "start": "2026-02-16",
+     "end": "2026-02-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 401,
+     "population": "RV",
+     "moe": null,
+     "undecided": 40.0,
+     "url": "https://jamesmadison.org/the-james-madison-institute-releases-latest-jmi-poll-of-florida-voters-2/",
+     "values": {
+      "960": 33.0,
+      "4877": 15.0,
+      "4878": 3.0,
+      "4879": 9.0
+     },
+     "start": "2026-02-13",
+     "end": "2026-02-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Patriot Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 827,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 40.0,
+     "url": "https://drive.google.com/file/d/1ypa7UWQ7emdqULE-nQCfHdVHFXrFMnPf/view",
+     "values": {
+      "960": 37.0,
+      "4878": 23.0
+     },
+     "start": "2026-01-19",
+     "end": "2026-01-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mason-Dixon Polling & Strategy",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "RV",
+     "moe": 5.0,
+     "undecided": 49.0,
+     "url": "https://floridianpress.com/2026/01/poll-byron-donalds-david-jolly-lead-in-gubernatorial-primary-races/",
+     "values": {
+      "960": 37.0,
+      "4877": 7.0,
+      "4878": 3.0,
+      "4879": 4.0
+     },
+     "start": "2026-01-08",
+     "end": "2026-01-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Donalds' campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 41.0,
+     "url": "https://floridapolitics.com/archives/772573-byron-donalds-in-dominant-position-in-gop-primary-for-governor-new-poll-shows/",
+     "values": {
+      "960": 45.0,
+      "4877": 6.0,
+      "4878": 4.0,
+      "4879": 3.0
+     },
+     "start": "2026-01-04",
+     "end": "2026-01-06",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Donalds' campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 31.0,
+     "url": "https://floridapolitics.com/archives/772573-byron-donalds-in-dominant-position-in-gop-primary-for-governor-new-poll-shows/",
+     "values": {
+      "960": 39.0,
+      "4878": 3.0,
+      "4879": 1.0
+     },
+     "start": "2026-01-04",
+     "end": "2026-01-06",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Donalds' campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 43.0,
+     "url": "https://floridapolitics.com/archives/772573-byron-donalds-in-dominant-position-in-gop-primary-for-governor-new-poll-shows/",
+     "values": {
+      "960": 47.0,
+      "4878": 5.0,
+      "4879": 4.0
+     },
+     "start": "2026-01-04",
+     "end": "2026-01-06",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Public Opinion Strategies",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Florida Firefighters, which supports Collins",
+     "sample": 700,
+     "population": "RV",
+     "moe": 3.7,
+     "undecided": 38.0,
+     "url": "https://floridianpress.com/2025/12/new-poll-shows-collins-beating-donalds-if-desantis-endorses-in-governors-race/",
+     "values": {
+      "960": 40.0,
+      "4877": 13.0
+     },
+     "start": "2025-12-07",
+     "end": "2025-12-11",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "The Tyson Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 49.0,
+     "url": "https://floridapolitics.com/archives/769941-new-poll-shows-byron-donalds-maintains-front-runner-status-in-gop-primary/",
+     "values": {
+      "960": 38.0,
+      "4877": 9.0,
+      "4878": 2.0,
+      "4879": 1.0
+     },
+     "start": "2025-12-08",
+     "end": "2025-12-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The American Promise",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 54.0,
+     "url": "https://floridapolitics.com/archives/766790-byron-donalds-continues-to-dominate-gop-field-for-governor-poll-shows/",
+     "values": {
+      "960": 43.0,
+      "4877": 1.0,
+      "4878": 0.0,
+      "4879": 2.0
+     },
+     "start": "2025-11-17",
+     "end": "2025-11-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Victory Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": null,
+     "undecided": 49.0,
+     "url": "https://irp.cdn-website.com/07e08705/files/uploaded/PollSummary_FL-Gov_11-13-25.pdf",
+     "values": {
+      "960": 45.0,
+      "4877": 1.0,
+      "4878": 1.0,
+      "4879": 3.0
+     },
+     "start": "2025-11-11",
+     "end": "2025-11-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "St. Pete Polls",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1034,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 54.0,
+     "url": "https://www.scribd.com/document/933571590/StPetePolls-2025-State-REP-PRI-October15-G8B48S#fullscreen&from_embed",
+     "values": {
+      "960": 39.0,
+      "4877": 4.0,
+      "4879": 3.0
+     },
+     "start": "2025-10-13",
+     "end": "2025-10-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "St. Pete Polls",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1034,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 36.0,
+     "url": "https://www.scribd.com/document/933571590/StPetePolls-2025-State-REP-PRI-October15-G8B48S#fullscreen&from_embed",
+     "values": {
+      "960": 52.0,
+      "4877": 12.0
+     },
+     "start": "2025-10-13",
+     "end": "2025-10-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 506,
+     "population": "RV",
+     "moe": null,
+     "undecided": 62.0,
+     "url": null,
+     "values": {
+      "960": 29.0,
+      "4879": 9.0
+     },
+     "start": "2025-09-16",
+     "end": "2025-09-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The American Promise",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 54.0,
+     "url": "https://floridapolitics.com/archives/755069-poll-byron-donalds-already-crushing-primary-lead-is-growing/",
+     "values": {
+      "960": 40.0,
+      "4877": 2.0,
+      "4879": 2.0
+     },
+     "start": "2025-09-04",
+     "end": "2025-09-05",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 20.2,
+     "url": "https://votes.decisiondeskhq.com/races/2026-08-18/florida-governor-republican-primary/polling",
+     "values": {
+      "960": 37.2,
+      "4877": 16.6,
+      "4878": 18.4,
+      "4879": 7.6
+     },
+     "start": "2026-08-11",
+     "end": "2026-08-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 29.6,
+     "url": "https://fiftyplusone.news/polls/governor/republican-primary/florida",
+     "values": {
+      "960": 39.9,
+      "4877": 15.5,
+      "4878": 15.0
+     },
+     "start": "2026-08-11",
+     "end": "2026-08-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 25.5,
+     "url": "https://www.270towin.com/2026-governor-polls/florida",
+     "values": {
+      "960": 47.5,
+      "4877": 13.5,
+      "4878": 9.0,
+      "4879": 4.5
+     },
+     "start": "2026-07-13",
+     "end": "2026-08-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Race to the WH",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 24.1,
+     "url": "https://www.racetothewh.com/governor/26polls",
+     "values": {
+      "960": 45.5,
+      "4877": 16.0,
+      "4878": 9.5,
+      "4879": 4.9
+     },
+     "start": "2026-07-29",
+     "end": "2026-07-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 27.4,
+     "url": "https://www.realclearpolling.com/polls/governor/republican-primary/2026/florida",
+     "values": {
+      "960": 45.4,
+      "4877": 13.6,
+      "4878": 9.6,
+      "4879": 4.0
+     },
+     "start": "2026-07-08",
+     "end": "2026-07-29",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 4,
+    "from": "2026-07-23",
+    "to": "2026-07-29",
+    "values": {
+     "960": 44.2,
+     "4877": 16.5,
+     "4878": 9.8,
+     "4879": 9.2
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-07-26",
+    "to": "2026-07-29",
+    "values": {
+     "960": 47.5,
+     "4877": 24.0,
+     "4878": 7.0,
+     "4879": 7.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-03-03",
+     "values": {
+      "960": 35.0,
+      "4877": 7.3,
+      "4878": 4.0,
+      "4879": 4.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-04-07",
+     "values": {
+      "960": 46.3,
+      "4878": 10.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-04-14",
+     "values": {
+      "960": 44.2,
+      "4878": 9.2
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-04-21",
+     "values": {
+      "960": 44.2,
+      "4878": 9.2
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-07-14",
+     "values": {
+      "960": 42.7,
+      "4877": 11.3,
+      "4878": 10.7,
+      "4879": 2.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-07-21",
+     "values": {
+      "960": 45.2,
+      "4877": 11.0,
+      "4878": 10.2,
+      "4879": 3.0
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-07-28",
+     "values": {
+      "960": 43.7,
+      "4877": 10.7,
+      "4878": 9.7,
+      "4879": 6.5
+     },
+     "polls": 6
+    },
+    {
+     "date": "2026-08-04",
+     "values": {
+      "960": 46.0,
+      "4877": 15.2,
+      "4878": 9.6,
+      "4879": 8.2
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-08-11",
+     "values": {
+      "960": 44.2,
+      "4877": 16.5,
+      "4878": 9.8,
+      "4879": 9.2
+     },
+     "polls": 4
+    }
+   ],
+   "result": {
+    "960": 47.8,
+    "4877": 25.2,
+    "4878": 10.5,
+    "4879": 8.6
+   },
+   "miss": {
+    "winner": 960,
+    "runner_up": 4877,
+    "polled_margin": 27.7,
+    "actual_margin": 22.6,
+    "difference": -5.1
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 960,
+     "name": "Byron Donalds"
+    },
+    {
+     "id": 4882,
+     "name": "David Jolly"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 6.0,
+     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
+     "values": {
+      "960": 48.0,
+      "4882": 44.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/fl-governor/2026-10-31/",
+     "values": {
+      "960": 52.0,
+      "4882": 48.0
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RedBox Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 2898,
+     "population": "LV",
+     "moe": 2.1,
+     "undecided": 1.0,
+     "url": "https://afightworthhaving.com/polling/2026/florida",
+     "values": {
+      "960": 47.0,
+      "4882": 46.0
+     },
+     "start": "2026-10-30",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1067,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": null,
+     "url": "https://www.bigdatapoll.com/blog/sunshine-state-poll-ashley-moody-leads-angie-craig-governors-race-tight/",
+     "values": {
+      "960": 47.0,
+      "4882": 44.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1067,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 8.0,
+     "url": "https://www.bigdatapoll.com/blog/sunshine-state-poll-ashley-moody-leads-angie-craig-governors-race-tight/",
+     "values": {
+      "960": 44.0,
+      "4882": 41.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1122,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": null,
+     "url": "https://www.bigdatapoll.com/blog/sunshine-state-poll-ashley-moody-leads-angie-craig-governors-race-tight/",
+     "values": {
+      "960": 47.0,
+      "4882": 44.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1122,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 11.0,
+     "url": "https://www.bigdatapoll.com/blog/sunshine-state-poll-ashley-moody-leads-angie-craig-governors-race-tight/",
+     "values": {
+      "960": 43.0,
+      "4882": 40.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stetson University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 852,
+     "population": "RV",
+     "moe": 3.6,
+     "undecided": 2.0,
+     "url": "https://www.stetson.edu/artsci/cpor/media/cpor-fall-2026-report-wave-3-october.pdf",
+     "values": {
+      "960": 51.0,
+      "4882": 45.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 4.0,
+     "url": "https://insideradvantage.com/insideradvantage-florida-survey-donalds-49-jolly-45-moody-49-nixon-43/",
+     "values": {
+      "960": 49.0,
+      "4882": 45.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1014,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 4.0,
+     "url": "https://www.targoz.com/market-matters-blog/2026/11/2/republicans-lead-all-five-florida-statewide-races",
+     "values": {
+      "960": 50.0,
+      "4882": 43.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Political Matrix/The Listener Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 21.0,
+     "url": "https://palafoxproductions.com/new-florida-statewide-poll-for-november-election/",
+     "values": {
+      "960": 40.0,
+      "4882": 39.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "St. Pete Polls",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 916,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 3.0,
+     "url": "https://data.ddhq.io/polls/2026/10/28/St.-Pete-Polls-Florida",
+     "values": {
+      "960": 48.0,
+      "4882": 46.0
+     },
+     "start": "2026-10-25",
+     "end": "2026-10-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 813,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 7.0,
+     "url": "https://www.nytimes.com/interactive/2026/10/28/polls/times-siena-fl-poll-toplines.html",
+     "values": {
+      "960": 48.0,
+      "4882": 44.0
+     },
+     "start": "2026-10-19",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": "R",
+     "sponsor": "Poll conducted for NetChoice",
+     "sample": 515,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": 5.0,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "960": 50.0,
+      "4882": 44.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RedBox Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 4832,
+     "population": "LV",
+     "moe": 2.5,
+     "undecided": 4.0,
+     "url": "https://afightworthhaving.com/polling/2026/florida",
+     "values": {
+      "960": 49.0,
+      "4882": 44.0
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Workbench Strategy",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": null,
+     "url": "https://www.politico.com/newsletters/florida-playbook/2026/10/30/gop-closing-message-keep-florida-great-01142052",
+     "values": {
+      "960": 46.0,
+      "4882": 48.0
+     },
+     "start": "2026-10-18",
+     "end": "2026-10-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1014,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 11.0,
+     "url": "https://battlegrounds.coefficient.org/fl/",
+     "values": {
+      "960": 49.0,
+      "4882": 40.0
+     },
+     "start": "2026-10-18",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/fl-governor/",
+     "values": {
+      "960": 52.0,
+      "4882": 48.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of North Florida",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1471,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 4.0,
+     "url": "https://static1.squarespace.com/static/6994d571bce3436c60d86870/t/6ad8a5ec13c20404a1f8052b/1792583148294/UNF+PORL+FALL+Statewide+2026+FLLV+-+Press+Release+1021+EMBARGO.pdf",
+     "values": {
+      "960": 49.0,
+      "4882": 47.0
+     },
+     "start": "2026-10-12",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Univision/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 825,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 8.0,
+     "url": "https://st1.uvnimg.com/65/9b/a8b15584426684070c3d05cf6e34/n-univision-florida-poll-crosstabs-base-final.pdf",
+     "values": {
+      "960": 50.0,
+      "4882": 42.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": null,
+     "undecided": 8.0,
+     "url": "https://floridapolitics.com/archives/824726-poll-byron-donalds-up-6-over-david-jolly-with-3-weeks-until-election-day/",
+     "values": {
+      "960": 49.0,
+      "4882": 43.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 920,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 5.0,
+     "url": "https://changeresearch.com/research/2026/2026-10-12-florida-aapor-methodology-statement",
+     "values": {
+      "960": 47.0,
+      "4882": 47.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "MDW Communications",
+     "partisan": null,
+     "sponsor": "Poll conducted for EDGE Communications",
+     "sample": 2351,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 10.0,
+     "url": "https://www.mdwcomm.com/media/florida-statewide-poll-october-2026.html",
+     "values": {
+      "960": 46.0,
+      "4882": 44.0
+     },
+     "start": "2026-10-04",
+     "end": "2026-10-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stetson University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 716,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 5.0,
+     "url": "https://www.stetson.edu/artsci/cpor/media/cpor-fall-2026-report-wave-2-october.pdf",
+     "values": {
+      "960": 52.0,
+      "4882": 41.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "St. Pete Polls",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 836,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 7.0,
+     "url": "https://www.stpetepolls.org/files/StPetePolls_2026_State_Gov_October7_K7ZU3GA.pdf",
+     "values": {
+      "960": 45.0,
+      "4882": 45.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 3813,
+     "population": "LV",
+     "moe": 2.7,
+     "undecided": 7.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_fl_20260921_lv.pdf",
+     "values": {
+      "960": 47.0,
+      "4882": 45.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-10-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 849,
+     "population": "LV",
+     "moe": null,
+     "undecided": 3.0,
+     "url": "https://jamesmadison.org/wp-content/uploads/JMI-October-2026-Poll-Marginals.pdf",
+     "values": {
+      "960": 52.0,
+      "4882": 42.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1174,
+     "population": "RV",
+     "moe": 2.8,
+     "undecided": 8.0,
+     "url": "https://jamesmadison.org/wp-content/uploads/JMI-October-2026-Poll-Marginals.pdf",
+     "values": {
+      "960": 48.0,
+      "4882": 39.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mason-Dixon",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 625,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 10.0,
+     "url": "https://s3.documentcloud.org/documents/28724874/fl1026results.pdf",
+     "values": {
+      "960": 48.0,
+      "4882": 41.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1063,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 5.0,
+     "url": "https://changeresearch.com/research/2026/2026-09-28-florida-aapor-methodology-statement",
+     "values": {
+      "960": 46.0,
+      "4882": 48.0
+     },
+     "start": "2026-09-25",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stetson University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 830,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 5.0,
+     "url": "https://www.stetson.edu/artsci/cpor/media/cpor-sept.-2026-poll-final.pdf",
+     "values": {
+      "960": 51.0,
+      "4882": 39.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "St. Pete Polls",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Florida Politics",
+     "sample": 913,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 9.0,
+     "url": "http://stpetepolls.org/files/StPetePolls_2026_State_Gov_September17_G7V29XU6.pdf",
+     "values": {
+      "960": 44.0,
+      "4882": 43.0
+     },
+     "start": "2026-09-15",
+     "end": "2026-09-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1107,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 7.0,
+     "url": "https://changeresearch.com/research/2026/2026-09-10-florida-aapor-methodology-statement",
+     "values": {
+      "960": 44.0,
+      "4882": 47.0
+     },
+     "start": "2026-09-07",
+     "end": "2026-09-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Hart Research Associates",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by the Democratic Governors Association",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 9.0,
+     "url": "https://democraticgovernors.org/updates/new-poll-shows-david-jolly-leading-congressman-byron-donalds-in-the-florida-governors-race/",
+     "values": {
+      "960": 45.0,
+      "4882": 46.0
+     },
+     "start": "2026-08-10",
+     "end": "2026-08-13",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1026,
+     "population": "LV",
+     "moe": null,
+     "undecided": 17.0,
+     "url": null,
+     "values": {
+      "960": 45.0,
+      "4882": 38.0
+     },
+     "start": "2026-07-20",
+     "end": "2026-07-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1338,
+     "population": "RV",
+     "moe": 2.62,
+     "undecided": 24.0,
+     "url": null,
+     "values": {
+      "960": 40.0,
+      "4882": 36.0
+     },
+     "start": "2026-07-20",
+     "end": "2026-07-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of North Florida",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 848,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 6.0,
+     "url": "https://www.unfporl.org/presser-page",
+     "values": {
+      "960": 46.0,
+      "4882": 41.0
+     },
+     "start": "2026-07-08",
+     "end": "2026-07-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1348,
+     "population": "RV",
+     "moe": 2.8,
+     "undecided": 16.0,
+     "url": "https://changeresearch.com/florida-florida-florida/",
+     "values": {
+      "960": 37.0,
+      "4882": 37.0
+     },
+     "start": "2026-07-09",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1348,
+     "population": "RV",
+     "moe": 2.8,
+     "undecided": 12.0,
+     "url": "https://changeresearch.com/florida-florida-florida/",
+     "values": {
+      "960": 40.0,
+      "4882": 41.0
+     },
+     "start": "2026-07-09",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by Freedom Project USA",
+     "sample": 1593,
+     "population": "LV",
+     "moe": 2.3,
+     "undecided": 8.0,
+     "url": "https://www.freedomprojectusa.org/florida-crosstabs-may-13-16-2026.pdf",
+     "values": {
+      "960": 42.0,
+      "4882": 46.0
+     },
+     "start": "2026-05-13",
+     "end": "2026-05-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cherry Communications",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 604,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 14.0,
+     "url": null,
+     "values": {
+      "960": 47.0,
+      "4882": 39.0
+     },
+     "start": "2026-05-01",
+     "end": "2026-05-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stetson University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 848,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 7.0,
+     "url": null,
+     "values": {
+      "960": 47.0,
+      "4882": 40.0
+     },
+     "start": "2026-03-15",
+     "end": "2026-04-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 406,
+     "population": "LV",
+     "moe": 6.0,
+     "undecided": 8.0,
+     "url": null,
+     "values": {
+      "960": 49.0,
+      "4882": 43.0
+     },
+     "start": "2026-04-03",
+     "end": "2026-04-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "MDW Communications",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Edge Communications",
+     "sample": 1834,
+     "population": "LV",
+     "moe": 2.0,
+     "undecided": 18.0,
+     "url": "https://floridapolitics.com/archives/790357-poll-democrats-gaining-ground-key-races-tighten-in-florida-as-donald-trump-drags-gop/",
+     "values": {
+      "960": 41.0,
+      "4882": 41.0
+     },
+     "start": "2026-03-27",
+     "end": "2026-04-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1165,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 17.0,
+     "url": null,
+     "values": {
+      "960": 44.0,
+      "4882": 39.0
+     },
+     "start": "2026-03-29",
+     "end": "2026-03-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of North Florida",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 786,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 17.0,
+     "url": "https://www.orlandosentinel.com/2026/03/04/florida-poll-shows-republicans-lead-democrats-in-statewide-races-but-only-by-single-digits/",
+     "values": {
+      "960": 42.0,
+      "4882": 36.0
+     },
+     "start": "2026-02-21",
+     "end": "2026-03-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1129,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "960": 41.0,
+      "4882": 36.0
+     },
+     "start": "2026-02-13",
+     "end": "2026-02-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of North Florida",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 728,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 18.0,
+     "url": "https://www.unfporl.org/uploads/1/4/4/5/144559024/unf_porl_fall_statewide_2025_lv_-_press_release.pdf",
+     "values": {
+      "960": 45.0,
+      "4882": 34.0
+     },
+     "start": "2025-10-15",
+     "end": "2025-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1118,
+     "population": "RV",
+     "moe": 2.8,
+     "undecided": 28.0,
+     "url": null,
+     "values": {
+      "960": 36.0,
+      "4882": 32.0
+     },
+     "start": "2025-09-16",
+     "end": "2025-09-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Bendixen & Amandi International",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Jolly's campaign",
+     "sample": 631,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 19.0,
+     "url": "https://floridapolitics.com/archives/755557-poll-david-jolly-in-dead-heat-with-byron-donalds-paul-renner/",
+     "values": {
+      "960": 40.0,
+      "4882": 41.0
+     },
+     "start": "2025-09-07",
+     "end": "2025-09-09",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "AIF Center",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 11.0,
+     "url": "https://floridapolitics.com/archives/755696-new-poll-shows-byron-donalds-with-8-point-edge-on-david-jolly/",
+     "values": {
+      "960": 49.0,
+      "4882": 41.0
+     },
+     "start": "2025-08-25",
+     "end": "2025-08-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Victory Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 32.0,
+     "url": "https://irp.cdn-website.com/07e08705/files/uploaded/PollSummary_FL-Gov_06-11-2025.pdf",
+     "values": {
+      "960": 37.0,
+      "4882": 31.0
+     },
+     "start": "2025-06-07",
+     "end": "2025-06-10",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.0,
+     "url": "https://fiftyplusone.news/polls/governor/general/florida",
+     "values": {
+      "960": 48.7,
+      "4882": 44.3
+     },
+     "start": "2026-10-30",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.4,
+     "url": "https://www.realclearpolling.com/polls/governor/general/2026/florida/donalds-vs-jolly",
+     "values": {
+      "960": 48.6,
+      "4882": 44.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.3,
+     "url": null,
+     "values": {
+      "960": 48.4,
+      "4882": 44.3
+     },
+     "start": "2026-10-30",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.9,
+     "url": "https://www.270towin.com/2026-governor-polls/florida",
+     "values": {
+      "960": 48.8,
+      "4882": 44.3
+     },
+     "start": "2026-10-12",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.8,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/florida-governor-general-election/polling",
+     "values": {
+      "960": 48.0,
+      "4882": 44.2
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-27",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 15,
+    "from": "2026-10-15",
+    "to": "2026-11-02",
+    "values": {
+     "960": 48.1,
+     "4882": 44.1
+    }
+   },
+   "average_independent": {
+    "polls": 11,
+    "from": "2026-10-15",
+    "to": "2026-11-02",
+    "values": {
+     "960": 48.1,
+     "4882": 43.9
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-04-14",
+     "values": {
+      "960": 45.2,
+      "4882": 40.8
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-04-21",
+     "values": {
+      "960": 45.2,
+      "4882": 40.8
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-07-28",
+     "values": {
+      "960": 43.7,
+      "4882": 40.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-22",
+     "values": {
+      "960": 46.3,
+      "4882": 43.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-29",
+     "values": {
+      "960": 47.0,
+      "4882": 43.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-06",
+     "values": {
+      "960": 48.0,
+      "4882": 43.0
+     },
+     "polls": 6
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "960": 48.2,
+      "4882": 43.5
+     },
+     "polls": 8
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "960": 48.8,
+      "4882": 43.8
+     },
+     "polls": 12
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "960": 48.8,
+      "4882": 44.5
+     },
+     "polls": 13
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "960": 48.1,
+      "4882": 44.1
+     },
+     "polls": 15
+    }
+   ],
+   "result": {
+    "960": 50.0,
+    "4882": 48.7
+   },
+   "miss": {
+    "winner": 960,
+    "runner_up": 4882,
+    "polled_margin": 4.0,
+    "actual_margin": 1.3,
+    "difference": -2.7
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 960,
+   "name": "Byron Donalds",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Byron%20Donalds%20official%20photo%2C%20117th%20Congress.jpg",
+   "website": "https://byrondonalds.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.454,
+      0.656
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.453,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.311,
+      0.966
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.713
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.436
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.55,
+      0.996
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.705
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.39
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.577,
+      0.68
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.289,
+      0.598
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.228
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.413,
+      0.637
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.995
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.4,
+      0.941
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.953
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.278
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.52
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.354,
+      0.481
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.715,
+      0.818
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.263,
+      0.484
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 4135955,
+    "share": 0.5,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 48,
+   "money": null
+  },
+  {
+   "id": 4882,
+   "name": "David Jolly",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Jolly.jpg",
+   "website": "https://davidjolly.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "FL",
+    "from": 2014,
+    "to": 2017
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 4030579,
+    "share": 0.4873,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 54,
+   "money": null
+  },
+  {
+   "id": 4877,
+   "name": "Jay Collins",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official%20portrait%20of%20Lieutenant%20Governor%20of%20Florida%20Jay%20Collins%20%28cropped%205%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 426696,
+    "share": 0.2516,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4883,
+   "name": "Dayna Marie Foster",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 189205,
+    "share": 0.1514,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4878,
+   "name": "James Fishback",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Fishback%20at%20a%20public%20speaking%20event%20at%20Ave%20Maria%20University-2%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 177660,
+    "share": 0.1048,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4879,
+   "name": "Paul Renner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Speaker%20Paul%20Renner.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 144950,
+    "share": 0.0855,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4884,
+   "name": "Dotie Joseph",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dotie%20Joseph.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 119825,
+    "share": 0.0959,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4885,
+   "name": "Evelyn Castillo-Bach",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 96581,
+    "share": 0.0773,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4880,
+   "name": "Bobby Williams",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 69026,
+    "share": 0.0407,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4886,
+   "name": "Thomas Eloy Fernandez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 47261,
+    "share": 0.0378,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4887,
+   "name": "Stephann Norman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 34922,
+    "share": 0.028,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4881,
+   "name": "Rachel Rodriguez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 27602,
+    "share": 0.0163,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

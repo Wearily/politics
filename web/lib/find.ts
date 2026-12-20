@@ -4,7 +4,7 @@ import { STATE_NAMES, districtName } from "./places.ts";
 
 export type Hit = { href: string; title: string; note?: string };
 export type Places = { zips: Record<string, string>; cities: [string, string, string, number][] };
-export type Known = { house: Set<string>; senate: Set<string>; president?: string | null };
+export type Known = { house: Set<string>; senate: Set<string>; president?: string | null; governor?: Set<string>; legislatures?: Set<string> };
 
 const clean = (text: string) => text.toLowerCase().replace(/[.'’]/g, "").replace(/\s+/g, " ").trim();
 const CODES = Object.keys(STATE_NAMES);
@@ -14,6 +14,8 @@ const BY_NAME = new Map(CODES.map((code) => [clean(STATE_NAMES[code]), code]));
 export function raceTitle(id: string): string {
   const [state, seat] = id.split("-");
   if (state === "president") return `President ${seat}`;
+  if (state === "legislature") return `${STATE_NAMES[seat.toUpperCase()] ?? seat.toUpperCase()} Legislature`;
+  if (seat === "gov") return `${STATE_NAMES[state.toUpperCase()] ?? state.toUpperCase()} Governor`;
   const name = STATE_NAMES[state.toUpperCase()] ?? state.toUpperCase();
   if (!seat || seat === "special") return `${name} Senate${id.endsWith("-special") ? " (special)" : ""}`;
   return `${name} ${districtName(seat === "al" ? "00" : seat)}`;
@@ -51,7 +53,7 @@ export function cityHits(text: string, places: Places, limit = 5): Hit[] {
     .filter(([city, state]) => clean(city).startsWith(name) && (!where || where.includes(state)))
     .sort((x, y) => Number(clean(y[0]) === name) - Number(clean(x[0]) === name) || y[3] - x[3])
     .slice(0, limit)
-    .map(([city, state, race]) => ({ href: `/race/${race}`, title: `${city}, ${state}`, note: `${raceTitle(race)} at the city’s centre` }));
+    .map(([city, state, race]) => ({ href: `/race/${race}`, title: `${city}, ${state}`, note: `${raceTitle(race)} at the city’s center` }));
 }
 
 // Everything that needs no lookup of an address.
@@ -64,15 +66,17 @@ export function find(text: string, known: Known, places: Places | null, people: 
   const zip = /^\d{5}(-\d{4})?$/.test(q) ? zipIn(q) : null;
   if (zip && places) {
     const race = places.zips[zip];
-    if (race) hits.push({ href: `/race/${race}`, title: raceTitle(race), note: `at the centre of ZIP ${zip}` });
+    if (race) hits.push({ href: `/race/${race}`, title: raceTitle(race), note: `at the center of ZIP ${zip}` });
   }
   if (known.president && /^(pres|white house|potus)/i.test(q)) hits.push({ href: `/race/${known.president}`, title: raceTitle(known.president) });
   if (!/\d/.test(q)) {
     for (const state of statesMatching(q).slice(0, 4)) {
       const code = state.toLowerCase();
+      if (known.governor?.has(`${code}-gov`)) hits.push({ href: `/race/${code}-gov`, title: raceTitle(`${code}-gov`) });
       const seats = [...known.house].filter((id) => id.startsWith(`${code}-`));
       for (const id of [code, `${code}-special`]) if (known.senate.has(id)) hits.push({ href: `/race/${id}`, title: raceTitle(id) });
       if (seats.length === 1) hits.push({ href: `/race/${seats[0]}`, title: raceTitle(seats[0]) });
+      if (known.legislatures?.has(code)) hits.push({ href: `/legislature/${code}`, title: raceTitle(`legislature-${code}`), note: "members and their votes" });
       if (seats.length > 1) hits.push({ href: `/house/${code}`, title: `${STATE_NAMES[state]} House districts`, note: `${seats.length} districts, with a map` });
     }
     if (places) hits.push(...cityHits(q, places));

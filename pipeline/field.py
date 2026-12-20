@@ -61,9 +61,9 @@ def role_of(line: str, match: re.Match) -> str | None:
     """What the list says the person is or was, from the words around their
     name: a bullet's "television writer", a caption's "Governor of Kentucky (2019-present)"."""
     # A gallery caption (title, name, place, years); a line can hold more than one.
-    centred = next((c for c in re.findall(r"\{\{center\|(.*?)\}\}(?=\s*(?:\||$))", line) if match.group(0) in c), None)
-    if centred:
-        words = centred.replace(match.group(0), " ")
+    centered = next((c for c in re.findall(r"\{\{center\|(.*?)\}\}(?=\s*(?:\||$))", line) if match.group(0) in c), None)
+    if centered:
+        words = centered.replace(match.group(0), " ")
     elif line.lstrip().startswith("*"):            # a bullet: the name, a comma, then the description
         words = line[match.end():]
     else:
@@ -119,10 +119,14 @@ def _split(name: str) -> tuple[str, str, str | None]:
 
 
 def find_person(conn: psycopg.Connection, listed: Listed, legislators: dict[str, dict],
-                race_id: int, numbers: dict[str, int]) -> tuple[int, str]:
-    """The person's id and how they were found."""
-    known = conn.execute("select person_id from person_external_id where scheme = 'wikipedia' and value = %s",
-                         (listed.article,)).fetchone()
+                race_id: int, numbers: dict[str, int], scheme: str = "wikipedia",
+                by_name: bool = True) -> tuple[int, str]:
+    """The person's id and how they were found. `scheme` is the kind of key
+    `listed.article` is: a Wikipedia article, or a ballot line for someone
+    with no article. `by_name` allows a match on name alone to someone
+    already on a roster, which suits a small national field and nothing wider."""
+    known = conn.execute("select person_id from person_external_id where scheme = %s and value = %s",
+                         (scheme, listed.article)).fetchone()
     if known:
         return known[0], "seen before"
     legislator = legislators.get(listed.article)
@@ -131,7 +135,7 @@ def find_person(conn: psycopg.Connection, listed: Listed, legislators: dict[str,
     if legislator:
         person_id = roster._find_person(conn, {"bioguide": [legislator["id"]["bioguide"]]})
         how = "member of Congress"
-    if person_id is None:
+    if person_id is None and by_name:
         # Someone on a roster under the same name: this race's own filers first.
         rows = conn.execute(
             "select distinct p.id, p.first_name, p.last_name, rc.race_id = %s from person p "
@@ -145,7 +149,7 @@ def find_person(conn: psycopg.Connection, listed: Listed, legislators: dict[str,
             how = how if legislator else "same name on a roster"
     if person_id is None:
         first, last, suffix = _split(listed.name)
-        key = "wikipedia:" + listed.article
+        key = f"{scheme}:{listed.article}"
         number = numbers.get(key)
         if number and not conn.execute("select 1 from person where id = %s", (number,)).fetchone():
             person_id = conn.execute(
@@ -160,8 +164,8 @@ def find_person(conn: psycopg.Connection, listed: Listed, legislators: dict[str,
         numbers[key] = person_id
     if legislator:
         roster.attach_legislator(conn, person_id, legislator)
-    conn.execute("insert into person_external_id (person_id, scheme, value) values (%s, 'wikipedia', %s) "
-                 "on conflict (scheme, value) do nothing", (person_id, listed.article))
+    conn.execute("insert into person_external_id (person_id, scheme, value) values (%s, %s, %s) "
+                 "on conflict (scheme, value) do nothing", (person_id, scheme, listed.article))
     return person_id, how
 
 

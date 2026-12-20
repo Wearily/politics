@@ -17,7 +17,7 @@ from .bank import Bank, Question
 PRIOR_VARIANCE = 2.0          # "unknown": wide compared with the -1..+1 scale
 NOISE_SHARP = 0.25            # a question about one axis
 NOISE_BROAD = 0.35            # a core question: a reading of several axes at once
-NOISE_NARROW = 0.12           # a "how far" question between two neighbouring positions
+NOISE_NARROW = 0.12           # a "how far" question between two neighboring positions
 
 # A "how far" question is only worth asking once the person's general position
 # on its axis is known and lies near the two positions it compares.

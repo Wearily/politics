@@ -1,0 +1,1124 @@
+{
+ "id": "tn-gov",
+ "state": "TN",
+ "name": "Tennessee Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-08-06",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-08-06",
+   "candidates": [
+    {
+     "id": 5045,
+     "name": "Jerri Green"
+    },
+    {
+     "id": 5046,
+     "name": "Carnita Atwater"
+    },
+    {
+     "id": 5047,
+     "name": "Kevin Lee McCants"
+    },
+    {
+     "id": 5048,
+     "name": "Tim Cyr"
+    },
+    {
+     "id": 5049,
+     "name": "Adam Kurtz"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.8,
+     "undecided": 62.0,
+     "url": null,
+     "values": {
+      "5045": 14.0,
+      "5046": 8.0,
+      "5047": 11.0,
+      "5048": 3.0,
+      "5049": 2.0
+     },
+     "start": "2026-04-20",
+     "end": "2026-04-27",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "5045": 69.0,
+    "5046": 17.9,
+    "5047": 5.4,
+    "5048": 4.2,
+    "5049": 3.5
+   },
+   "miss": null
+  },
+  "primary:REP": {
+   "held": "2026-08-06",
+   "candidates": [
+    {
+     "id": 5043,
+     "name": "Marsha Blackburn"
+    },
+    {
+     "id": 4231,
+     "name": "John W. Rose"
+    },
+    {
+     "id": 5044,
+     "name": "Monty Fritts"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Wick",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Americans for Prosperity",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://wick.io/fortress-tn-gov-poll",
+     "values": {
+      "4231": 32.0,
+      "5043": 51.0,
+      "5044": 17.0
+     },
+     "start": "2026-07-29",
+     "end": "2026-08-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Wick",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Americans for Prosperity",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 9.0,
+     "url": "https://wick.io/fortress-tn-gov-poll",
+     "values": {
+      "4231": 28.0,
+      "5043": 45.0,
+      "5044": 17.0
+     },
+     "start": "2026-07-29",
+     "end": "2026-08-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 11.0,
+     "url": "https://nashvillebanner.com/2026/08/01/blackburn-unreleased-poll-tennessee-governors-race/",
+     "values": {
+      "4231": 25.0,
+      "5043": 42.0,
+      "5044": 22.0
+     },
+     "start": "2026-07-26",
+     "end": "2026-07-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "OnMessage Inc.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 9.0,
+     "url": "https://nashvillebanner.com/2026/07/30/tennessee-republican-primary-poll-blackburn-rose/",
+     "values": {
+      "4231": 31.0,
+      "5043": 35.0,
+      "5044": 26.0
+     },
+     "start": "2026-07-23",
+     "end": "2026-07-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 17.0,
+     "url": "https://pro.stateaffairs.com/tn/news/blackburn-poll-shows-big-lead",
+     "values": {
+      "4231": 20.0,
+      "5043": 51.0,
+      "5044": 12.0
+     },
+     "start": "2026-06-28",
+     "end": "2026-06-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "McLaughlin & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Rose's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": null,
+     "undecided": 14.0,
+     "url": "https://pro.stateaffairs.com/tn/news/rose-internal-poll-blackburn",
+     "values": {
+      "4231": 29.0,
+      "5043": 44.0,
+      "5044": 13.0
+     },
+     "start": "2026-06-28",
+     "end": "2026-06-30",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 529,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 22.0,
+     "url": "https://tennsight.com/polls/may-2026/",
+     "values": {
+      "4231": 10.0,
+      "5043": 63.0,
+      "5044": 5.0
+     },
+     "start": "2026-04-20",
+     "end": "2026-04-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "VictoryPhones",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 300,
+     "population": "LV",
+     "moe": 5.7,
+     "undecided": 20.0,
+     "url": "https://data.ddhq.io/polls/2026/03/26/VictoryPhones/Tennesseans-for-Student-Success-Tennessee-2026-03-18-2026-03-24",
+     "values": {
+      "4231": 14.0,
+      "5043": 56.0,
+      "5044": 11.0
+     },
+     "start": "2026-03-18",
+     "end": "2026-03-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 30.0,
+     "url": "https://www.cygn.al/wp-content/uploads/2026/03/TN-GOP-Primary-Gov-Poll-Memo.pdf",
+     "values": {
+      "4231": 7.0,
+      "5043": 58.0
+     },
+     "start": "2026-03-16",
+     "end": "2026-03-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "VictoryPhones",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Tennesseans for Student Success",
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 26.0,
+     "url": "https://static1.squarespace.com/static/66a14193b569bc003b6f3326/t/6994cf4f6b92712d032f015d/1771360079303/February2026Results.pdf#page=5",
+     "values": {
+      "4231": 8.0,
+      "5043": 61.0,
+      "5044": 5.0
+     },
+     "start": "2026-02-05",
+     "end": "2026-02-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 559,
+     "population": "LV",
+     "moe": null,
+     "undecided": 27.0,
+     "url": "https://tennsight.com/polls/january-2026/",
+     "values": {
+      "4231": 9.0,
+      "5043": 56.0,
+      "5044": 7.0
+     },
+     "start": "2026-01-11",
+     "end": "2026-01-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 545,
+     "population": "RV",
+     "moe": null,
+     "undecided": 29.0,
+     "url": "https://www.beacontn.org/november-2025-beacon-poll/",
+     "values": {
+      "4231": 9.0,
+      "5043": 58.0,
+      "5044": 5.0
+     },
+     "start": "2025-10-26",
+     "end": "2025-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 37.0,
+     "url": "https://drive.google.com/file/d/1e3buxlVGdwvx-2H11FwX9XI_y1EWvzu6/view",
+     "values": {
+      "4231": 6.0,
+      "5043": 35.0
+     },
+     "start": "2025-08-05",
+     "end": "2025-08-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the Beacon Center of Tennessee",
+     "sample": 623,
+     "population": "RV",
+     "moe": 2.8,
+     "undecided": 19.0,
+     "url": "https://www.beacontn.org/blackburn-rose-beaconpoll/",
+     "values": {
+      "4231": 14.0,
+      "5043": 66.0
+     },
+     "start": "2025-07-27",
+     "end": "2025-08-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Blackburn's campaign",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 16.0,
+     "url": "https://www.axios.com/2025/01/23/blackburn-tennessee-governor-frontrunner",
+     "values": {
+      "4231": 13.0,
+      "5043": 71.0
+     },
+     "start": "2025-01-13",
+     "end": "2025-01-16",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Race to the WH",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 10.5,
+     "url": "https://www.racetothewh.com/governor/26polls",
+     "values": {
+      "4231": 28.3,
+      "5043": 39.1,
+      "5044": 22.1
+     },
+     "start": "2026-08-01",
+     "end": "2026-08-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 3,
+    "from": "2026-07-25",
+    "to": "2026-08-01",
+    "values": {
+     "5043": 40.7,
+     "5044": 21.7,
+     "4231": 28.0
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-07-25",
+    "to": "2026-08-01",
+    "values": {
+     "5043": 40.0,
+     "5044": 21.5,
+     "4231": 29.5
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-08-06",
+     "values": {
+      "5043": 40.7,
+      "5044": 21.7,
+      "4231": 28.0
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "5043": 43.5,
+    "4231": 33.0,
+    "5044": 23.5
+   },
+   "miss": {
+    "winner": 5043,
+    "runner_up": 4231,
+    "polled_margin": 12.7,
+    "actual_margin": 10.6,
+    "difference": -2.1
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5043,
+     "name": "Marsha Blackburn"
+    },
+    {
+     "id": 5045,
+     "name": "Jerri Green"
+    },
+    {
+     "id": 5050,
+     "name": "David Hatley"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 718,
+     "population": "LV",
+     "moe": 3.58,
+     "undecided": 2.0,
+     "url": "https://www.targoz.com/market-matters-blog/2026/11/2/tennessee-poll-blackburn-leads-green-by-19-points-hagerty-leads-bradshaw-by-20-points",
+     "values": {
+      "5043": 54.0,
+      "5045": 35.0,
+      "5050": 7.0
+     },
+     "start": "2026-10-24",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GOTV Polling",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Hatley's campaign",
+     "sample": 1196,
+     "population": "V",
+     "moe": 2.8,
+     "undecided": 6.0,
+     "url": "https://gotvpolling.com/tn-gov-oct-27-2026",
+     "values": {
+      "5043": 35.0,
+      "5045": 30.0,
+      "5050": 26.0
+     },
+     "start": "2026-10-25",
+     "end": "2026-10-26",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Spry Strategies",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 635,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 10.0,
+     "url": "https://www.spryresearch.com/post/tennessee-statewide-survey-october-2026",
+     "values": {
+      "5043": 44.0,
+      "5045": 32.0,
+      "5050": 12.0
+     },
+     "start": "2026-10-10",
+     "end": "2026-10-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "TargetSmart",
+     "partisan": null,
+     "sponsor": "Poll sponsored by The Progress Fund, which supports Green",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://static1.squarespace.com/static/6a5f8cee70d79f7c81148115/t/6aac27e65ceec94e215a260b/1789667303333/TSmart_TN+Statewide+Baseline_Toplines_2026.09.14.pdf",
+     "values": {
+      "5043": 45.0,
+      "5045": 36.0,
+      "5050": 10.0
+     },
+     "start": "2026-09-09",
+     "end": "2026-09-12",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1149,
+     "population": "RV",
+     "moe": 2.77,
+     "undecided": 14.0,
+     "url": "https://tennsight.com/wp-content/uploads/2026/08/Beacon-Poll-of-TN-August-2026-Crosstabs-Party-Ideology-and-Region-1.pdf",
+     "values": {
+      "5043": 46.0,
+      "5045": 33.0
+     },
+     "start": "2026-08-15",
+     "end": "2026-08-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 601,
+     "population": "LV",
+     "moe": 2.77,
+     "undecided": 4.0,
+     "url": null,
+     "values": {
+      "5043": 55.0,
+      "5045": 34.0
+     },
+     "start": "2026-08-15",
+     "end": "2026-08-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Targoz Market Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1200,
+     "population": "RV",
+     "moe": 2.8,
+     "undecided": 22.0,
+     "url": null,
+     "values": {
+      "5043": 51.0,
+      "5045": 27.0
+     },
+     "start": "2026-04-20",
+     "end": "2026-04-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 17.0,
+     "url": null,
+     "values": {
+      "5043": 49.0,
+      "5045": 28.0
+     },
+     "start": "2025-08-05",
+     "end": "2025-08-07",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 2,
+    "from": "2026-10-15",
+    "to": "2026-11-02",
+    "values": {
+     "5050": 9.5,
+     "5043": 49.0,
+     "5045": 33.5
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-11-02",
+    "to": "2026-11-02",
+    "values": {
+     "5050": 7.0,
+     "5043": 54.0,
+     "5045": 35.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "5043": 45.5,
+    "5045": 43.0,
+    "5050": 9.3
+   },
+   "miss": {
+    "winner": 5043,
+    "runner_up": 5045,
+    "polled_margin": 15.5,
+    "actual_margin": 2.6,
+    "difference": -12.9
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 5043,
+   "name": "Marsha Blackburn",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sen.%20Marsha%20Blackburn%20%28R-TN%29%20official%20headshot%20-%20116th%20Congress%20%28cropped%29.jpg",
+   "website": "https://marshablackburn.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "TN",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 957136,
+    "share": 0.4552,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 74,
+   "money": null
+  },
+  {
+   "id": 5045,
+   "name": "Jerri Green",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerri%20Green%20%28cropped%29.3%20%28cropped%29.jpg",
+   "website": "https://greenforgovernor.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 902953,
+    "share": 0.4295,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5050,
+   "name": "David Hatley",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://hatleyforgovernor.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 195564,
+    "share": 0.093,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5051,
+   "name": "Lauren Pinkston",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://pinkstonfortn.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 26200,
+    "share": 0.0125,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4231,
+   "name": "John W. Rose",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Rose%20118th%20Congress.jpeg",
+   "website": "https://johnrose.house.gov/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "TN",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.449,
+      0.915
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.463,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.243,
+      0.988
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.45,
+      0.27
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.763
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.439,
+      0.343
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.493,
+      0.982
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.559,
+      0.988
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.85
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.041,
+      0.676
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.106,
+      0.651
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.884,
+      0.872
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.228
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.424,
+      0.762
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.366,
+      0.585
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.996
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.278
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.645,
+      0.92
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.212,
+      0.726
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 235561,
+    "share": 0.3295,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 61,
+   "money": null
+  },
+  {
+   "id": 5044,
+   "name": "Monty Fritts",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 168004,
+    "share": 0.235,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5046,
+   "name": "Carnita Atwater",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 63289,
+    "share": 0.1789,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5047,
+   "name": "Kevin Lee McCants",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 18972,
+    "share": 0.0536,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5048,
+   "name": "Tim Cyr",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14799,
+    "share": 0.0418,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5049,
+   "name": "Adam Kurtz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 12465,
+    "share": 0.0352,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

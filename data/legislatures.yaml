@@ -1,0 +1,13 @@
+# State legislatures the site covers. Members come from the Open States
+# people files, bills and roll calls from the Open States API.
+#   python -m pipeline statehouse --state mi [--refresh]
+# `session` is the Open States name of the session to read. `upper` and
+# `lower` are what the state calls its chambers.
+mi:
+  name: Michigan Legislature
+  session: "2025-2026"
+  upper: Senate
+  lower: House of Representatives
+  # Besides .gov sites, the places whose portraits are the members' official ones:
+  # the four caucus sites (the House Republicans' pictures sit on their file host).
+  photo_hosts: [senatedems.com, www.misenategop.com, housedems.com, dtj5wlj7ond0z.cloudfront.net]

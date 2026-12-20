@@ -1,0 +1,838 @@
+{
+ "id": "ok-gov",
+ "state": "OK",
+ "name": "Oklahoma Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-06-16",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-06-16",
+   "candidates": [
+    {
+     "id": 4999,
+     "name": "Gentner Drummond"
+    },
+    {
+     "id": 5000,
+     "name": "Mike Mazzei"
+    },
+    {
+     "id": 5001,
+     "name": "Chip Keating"
+    },
+    {
+     "id": 5002,
+     "name": "Jake A. Merrick"
+    },
+    {
+     "id": 5003,
+     "name": "Charles McCall"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "JMC Analytics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 550,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 17.0,
+     "url": "https://winwithjmc.com/wp-content/uploads/2026/06/JMC-OK-GOP-Primary-June-2-3-2026-Toplines.pdf",
+     "values": {
+      "4999": 21.0,
+      "5000": 26.0,
+      "5001": 12.0,
+      "5002": 12.0,
+      "5003": 8.0
+     },
+     "start": "2026-06-02",
+     "end": "2026-06-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Club for Growth, which opposes Drummond",
+     "sample": 608,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 13.0,
+     "url": "https://www.clubforgrowth.org/wp-content/uploads/securepdfs/2026/05/CfG_OK-Gov_PrimaryBrushfire_PollingMemo_V3.pdf",
+     "values": {
+      "4999": 24.0,
+      "5000": 22.0,
+      "5001": 17.0,
+      "5003": 12.0
+     },
+     "start": "2026-05-26",
+     "end": "2026-05-28",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "NonDoc Media",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 457,
+     "population": "RV",
+     "moe": null,
+     "undecided": null,
+     "url": "https://nondoc.com/wp-content/uploads/2026/05/NDM-survey-_Toplines_-May-2026-GOP-primary-and-AI-use.pdf",
+     "values": {
+      "4999": 22.0,
+      "5000": 22.0,
+      "5001": 21.0,
+      "5002": 7.0,
+      "5003": 18.0
+     },
+     "start": "2026-05-21",
+     "end": "2026-05-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 11.0,
+     "url": null,
+     "values": {
+      "4999": 33.0,
+      "5000": 15.0,
+      "5001": 21.0,
+      "5003": 12.0
+     },
+     "start": "2026-04-07",
+     "end": "2026-04-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cole Hargrave Snodgrass & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 19.0,
+     "url": "https://chs-inc.com/ok-gubernatorial-2026/",
+     "values": {
+      "4999": 36.0,
+      "5000": 13.0,
+      "5001": 13.0,
+      "5002": 5.0,
+      "5003": 14.0
+     },
+     "start": "2026-01-26",
+     "end": "2026-01-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "yes. every kid.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 513,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 44.0,
+     "url": "https://yeseverykidfoundation.org/oklahoma-republicans-want-more-education-freedom-and-will-reward-leaders-who-deliver/",
+     "values": {
+      "4999": 22.0,
+      "5000": 2.0,
+      "5001": 7.0,
+      "5002": 2.0,
+      "5003": 22.0
+     },
+     "start": "2025-10-29",
+     "end": "2025-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 855,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 38.0,
+     "url": "https://coefficient.org/our-work/oklahoma-governor-gop-primary-oct-2025/",
+     "values": {
+      "4999": 20.0,
+      "5000": 1.0,
+      "5001": 5.0,
+      "5002": 3.0,
+      "5003": 31.0
+     },
+     "start": "2025-10-25",
+     "end": "2025-10-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stratus Intelligence",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 806,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 19.0,
+     "url": "https://theokpost.com/news/new-poll-shows-charles-mccall-leading-gop-primary/2025/10/22/",
+     "values": {
+      "4999": 30.0,
+      "5000": 1.0,
+      "5001": 7.0,
+      "5002": 4.0,
+      "5003": 32.0
+     },
+     "start": "2025-10-15",
+     "end": "2025-10-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stratus Intelligence",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by McCall's campaign",
+     "sample": null,
+     "population": null,
+     "moe": 3.5,
+     "undecided": 32.0,
+     "url": "https://www.readfrontier.org/stories/numbers-game-drummond-mccall-and-the-road-to-the-2026-oklahoma-governor-election/",
+     "values": {
+      "4999": 35.0,
+      "5003": 33.0
+     },
+     "start": "2025-09-23",
+     "end": "2025-09-25",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Cole Hargrave Snodgrass & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 33.0,
+     "url": "https://chs-inc.com/2026-gubernatorial-drummond/",
+     "values": {
+      "4999": 48.0,
+      "5000": 2.0,
+      "5001": 4.0,
+      "5002": 4.0,
+      "5003": 10.0
+     },
+     "start": "2025-08-04",
+     "end": "2025-08-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Victory Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by the Calvin Coolidge Project",
+     "sample": 506,
+     "population": "LV",
+     "moe": null,
+     "undecided": 52.0,
+     "url": "https://irp.cdn-website.com/07e08705/files/uploaded/PollReport_OK-2026_2-26-25.pdf",
+     "values": {
+      "4999": 37.0,
+      "5000": 1.0,
+      "5001": 3.0,
+      "5003": 6.0
+     },
+     "start": "2025-02-23",
+     "end": "2025-02-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cole Hargrave Snodgrass & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "RV",
+     "moe": 4.3,
+     "undecided": 37.0,
+     "url": "https://chs-inc.com/2026-gov-contest/",
+     "values": {
+      "4999": 50.0,
+      "5001": 7.0,
+      "5003": 7.0
+     },
+     "start": "2025-02-10",
+     "end": "2025-02-15",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-06-03",
+    "to": "2026-06-03",
+    "values": {
+     "4999": 21.0,
+     "5000": 26.0,
+     "5001": 12.0,
+     "5002": 12.0,
+     "5003": 8.0
+    }
+   },
+   "average_independent": null,
+   "trend": [
+    {
+     "date": "2025-11-04",
+     "values": {
+      "4999": 24.0,
+      "5000": 1.3,
+      "5001": 6.3,
+      "5002": 3.0,
+      "5003": 28.3
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "4999": 26.2,
+    "5000": 26.0,
+    "5001": 18.4,
+    "5002": 14.5,
+    "5003": 11.8
+   },
+   "miss": {
+    "winner": 4999,
+    "runner_up": 5000,
+    "polled_margin": -5.0,
+    "actual_margin": 0.3,
+    "difference": 5.3
+   }
+  },
+  "primary_runoff:REP": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 5000,
+     "name": "Mike Mazzei"
+    },
+    {
+     "id": 4999,
+     "name": "Gentner Drummond"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "CHS & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 12.0,
+     "url": "https://chs-inc.com/drummond-mazzei-tie/",
+     "values": {
+      "4999": 44.0,
+      "5000": 44.0
+     },
+     "start": "2026-08-02",
+     "end": "2026-08-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 18.0,
+     "url": null,
+     "values": {
+      "4999": 38.0,
+      "5000": 44.0
+     },
+     "start": "2026-08-02",
+     "end": "2026-08-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 606,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 18.0,
+     "url": "https://www.clubforgrowth.org/wp-content/uploads/securepdfs/2026/06/CfG_OK-Gov_PrimaryRunoffBenchmark_PollingMemo_V3.pdf",
+     "values": {
+      "4999": 38.0,
+      "5000": 44.0
+     },
+     "start": "2026-06-21",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 14.0,
+     "url": "https://x.com/MattParker_USA/status/2069923895147372631",
+     "values": {
+      "4999": 44.0,
+      "5000": 42.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-19",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 2,
+    "from": "2026-08-04",
+    "to": "2026-08-04",
+    "values": {
+     "5000": 44.0,
+     "4999": 41.0
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "5000": 50.3,
+    "4999": 49.7
+   },
+   "miss": {
+    "winner": 5000,
+    "runner_up": 4999,
+    "polled_margin": 3.0,
+    "actual_margin": 0.6,
+    "difference": -2.4
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5000,
+     "name": "Mike Mazzei"
+    },
+    {
+     "id": 5005,
+     "name": "Cyndi Munson"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Workbench Strategy",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Munson's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 6.0,
+     "url": "https://www.politico.com/news/2026/10/20/democrats-make-a-play-for-oklahoma-after-bitter-gop-gubernatorial-primary-01127523",
+     "values": {
+      "5000": 49.0,
+      "5005": 45.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-13",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Cross Timbers Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 91,
+     "population": "LV",
+     "moe": 15.0,
+     "undecided": 17.0,
+     "url": "https://crosstimberspoll.org/",
+     "values": {
+      "5000": 39.0,
+      "5005": 36.0
+     },
+     "start": "2026-10-07",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cross Timbers Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 128,
+     "population": "RV",
+     "moe": 12.0,
+     "undecided": 32.0,
+     "url": "https://crosstimberspoll.org/",
+     "values": {
+      "5000": 33.0,
+      "5005": 30.0
+     },
+     "start": "2026-10-07",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cross Timbers Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 86,
+     "population": "LV",
+     "moe": 12.0,
+     "undecided": 18.0,
+     "url": "https://crosstimberspoll.org/ctp-2026-01.html",
+     "values": {
+      "5000": 46.0,
+      "5005": 36.0
+     },
+     "start": "2026-09-27",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cross Timbers Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 118,
+     "population": "RV",
+     "moe": 11.0,
+     "undecided": 27.0,
+     "url": "https://crosstimberspoll.org/ctp-2026-01.html",
+     "values": {
+      "5000": 38.0,
+      "5005": 34.0
+     },
+     "start": "2026-09-27",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "5000": 51.9,
+    "5005": 45.9
+   },
+   "miss": null
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5000,
+   "name": "Mike Mazzei",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Mazzei%20OK%20Senate%20Headshot.jpg",
+   "website": "https://www.mikeforok.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 582039,
+    "share": 0.5192,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5005,
+   "name": "Cyndi Munson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyndi%20Munson%20%28cropped%29.jpg",
+   "website": "https://www.cyndimunson.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 514776,
+    "share": 0.4592,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5008,
+   "name": "Robert E. Brooks Sr.",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 11660,
+    "share": 0.0104,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4999,
+   "name": "Gentner Drummond",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gentner%20Drummond%202024%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 184681,
+    "share": 0.4972,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5001,
+   "name": "Chip Keating",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 74379,
+    "share": 0.1845,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5002,
+   "name": "Jake A. Merrick",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jake%20Merrick.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 58341,
+    "share": 0.1447,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5003,
+   "name": "Charles McCall",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20McCall.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 47519,
+    "share": 0.1179,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5006,
+   "name": "Constance Johnson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Johnson%20c.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 38414,
+    "share": 0.2227,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5007,
+   "name": "Arya Azma",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4824,
+    "share": 0.028,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5004,
+   "name": "Leisa Mitchell Haynes",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 4121,
+    "share": 0.0102,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

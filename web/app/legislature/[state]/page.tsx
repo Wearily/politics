@@ -1,0 +1,87 @@
+import Link from "next/link";
+import { initials, legislature, legislatures, races } from "../../../lib/data";
+import type { Member } from "../../../lib/data";
+import { Chambers } from "../../../components/Chambers";
+import { TopBar } from "../../../components/TopBar";
+
+export function generateStaticParams() {
+  return legislatures().map((item) => ({ state: item.state.toLowerCase() }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ state: string }> }) {
+  return { title: `${legislature((await params).state).name} · Politics` };
+}
+
+const PARTY_ORDER = ["DEM", "REP"];
+const percent = (share: number) => `${Math.round(share * 100)}%`;
+
+export default async function LegislaturePage({ params }: { params: Promise<{ state: string }> }) {
+  const data = legislature((await params).state);
+  const code = data.state.toLowerCase();
+  const others = races().filter((item) => item.state === data.state && (item.office ?? "senate") !== "house").slice(0, 3);
+  return (
+    <main className="page">
+      <TopBar />
+      <Chambers current="legislatures" />
+      <p className="crumb"><Link href="/legislatures">State legislatures</Link></p>
+      <h1 className="h">{data.name}</h1>
+      <p className="summary">
+        {data.session} session · {data.bills.toLocaleString("en-US")} bills · {data.roll_calls.toLocaleString("en-US")} recorded votes
+      </p>
+      {data.complete === false && <p className="soft small">Still loading: not every bill and vote of the session is in yet.</p>}
+      <nav className="chips" aria-label="On this page">
+        {data.chambers.map((chamber) => <a key={chamber.key} href={`#${chamber.key}`}>{chamber.name}</a>)}
+        {others.map((item) => <Link key={item.id} href={`/race/${item.id}`}>{item.name}</Link>)}
+        {races().some((item) => item.office === "house" && item.state === data.state) && <Link href={`/house/${code}`}>U.S. House districts</Link>}
+      </nav>
+
+      {data.chambers.map((chamber) => {
+        const counts = new Map<string, { name: string; seats: number }>();
+        for (const member of chamber.members) {
+          const key = member.party ?? "";
+          counts.set(key, { name: member.party_name, seats: (counts.get(key)?.seats ?? 0) + 1 });
+        }
+        const parties = [...counts].sort(([x, a], [y, b]) =>
+          (PARTY_ORDER.includes(x) ? 0 : 1) - (PARTY_ORDER.includes(y) ? 0 : 1) || b.seats - a.seats);
+        return (
+          <section key={chamber.key} id={chamber.key} className="part">
+            <h2 className="sub">{chamber.name}</h2>
+            <p className="seats">
+              {parties.map(([party, count]) => (
+                <span key={party}><span className={`party p-${party.toLowerCase()}`}>{count.name}</span> <b>{count.seats}</b></span>
+              ))}
+            </p>
+            <div className="seatbar" aria-hidden="true">
+              {parties.map(([party, count]) => <span key={party} className={`p-${party.toLowerCase()}`} style={{ flexGrow: count.seats }} />)}
+            </div>
+            <ul className="members">
+              {chamber.members.map((member) => <MemberCard key={member.id} member={member} />)}
+            </ul>
+          </section>
+        );
+      })}
+      <p className="soft small" style={{ marginTop: "1.5rem" }}>
+        Members and votes come from Open States, which reads the legislature’s own journals. “With party” counts votes where the member sided with most of their own party.
+      </p>
+    </main>
+  );
+}
+
+function MemberCard({ member }: { member: Member }) {
+  return (
+    <li>
+      <Link href={`/candidate/${member.id}`}>
+        {member.photo
+          ? <img className="face" src={member.photo} alt="" loading="lazy" width={48} height={48} />
+          : <span className="face none" aria-hidden="true">{initials(member.name)}</span>}
+        <span>
+          <b>{member.name}</b>
+          <span className="soft small">
+            District {member.district} · <span className={`party p-${(member.party ?? "").toLowerCase()}`}>{(member.party ?? "").charAt(0) || "?"}</span>
+            {member.with_party !== null && ` · ${percent(member.with_party)} with party`}
+          </span>
+        </span>
+      </Link>
+    </li>
+  );
+}

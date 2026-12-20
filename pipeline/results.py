@@ -106,10 +106,10 @@ def publish(conn: psycopg.Connection, as_of: datetime | None = None, cycle: int 
     as_of = as_of or datetime.now(timezone.utc)
     RESULTS.mkdir(parents=True, exist_ok=True)
     index = {}
-    for race_id, state, special, district in conn.execute(
-            "select id, state, is_special, district from race where cycle = %s and office = any(%s)",
+    for race_id, state, special, district, office in conn.execute(
+            "select id, state, is_special, district, office from race where cycle = %s and office = any(%s)",
             (cycle, list(PUBLISHED_OFFICES))).fetchall():
-        race_slug = slug(state, special, district)
+        race_slug = slug(state, special, district, office, cycle)
         data = race_results(conn, race_id, as_of)
         path = RESULTS / f"{race_slug}.json"
         if data is None:

@@ -1,0 +1,1410 @@
+{
+ "id": "oh-gov",
+ "state": "OH",
+ "name": "Ohio Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 5114,
+     "name": "Vivek Ramaswamy"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Bowling Green State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 287,
+     "population": "RV",
+     "moe": null,
+     "undecided": null,
+     "url": "https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1013&amp;context=depo",
+     "values": {
+      "5114": 76.0
+     },
+     "start": "2025-10-02",
+     "end": "2025-10-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Bowling Green State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 359,
+     "population": "RV",
+     "moe": null,
+     "undecided": null,
+     "url": null,
+     "values": {
+      "5114": 64.0
+     },
+     "start": "2025-04-18",
+     "end": "2025-04-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 8.0,
+     "url": "https://cdn.sanity.io/files/ifn0l6bs/production/1aa7e3eef0c6857efa12c4ac95cebc264ce7f212.pdf",
+     "values": {
+      "5114": 71.0
+     },
+     "start": "2025-04-06",
+     "end": "2025-04-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 6.0,
+     "url": "https://cdn.sanity.io/files/ifn0l6bs/production/1aa7e3eef0c6857efa12c4ac95cebc264ce7f212.pdf",
+     "values": {
+      "5114": 75.0
+     },
+     "start": "2025-04-06",
+     "end": "2025-04-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Bowling Green State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 9.0,
+     "url": "https://thehill.com/homenews/state-watch/5175880-vivek-ramaswamy-sherrod-brown-ohio-governor-poll/",
+     "values": {
+      "5114": 61.0
+     },
+     "start": "2025-02-14",
+     "end": "2025-02-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Yost's campaign",
+     "sample": 602,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 34.0,
+     "url": "https://www.nationalreview.com/wp-content/uploads/2025/02/2026_OH_Governor_Republican_Primary_Research_Memo_-_Yost_Campaign.pdf",
+     "values": {
+      "5114": 46.0
+     },
+     "start": "2025-02-02",
+     "end": "2025-02-05",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "WPA Intelligence",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Club for Growth",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 10.0,
+     "url": "https://www.clubforgrowth.org/wp-content/uploads/2025/02/CfG_OH-Gov_Baseline_PollingMemo_V2.pdf",
+     "values": {
+      "5114": 57.0
+     },
+     "start": "2025-01-28",
+     "end": "2025-01-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio, Lee & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Ramaswamy's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 27.0,
+     "url": "https://www.documentcloud.org/documents/25507264-1-28-25-oh-sw-gop-memo/",
+     "values": {
+      "5114": 52.0
+     },
+     "start": "2025-01-26",
+     "end": "2025-01-27",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "5114": 82.4
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5116,
+     "name": "Amy Acton"
+    },
+    {
+     "id": 5114,
+     "name": "Vivek Ramaswamy"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "AtlasIntel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1801,
+     "population": "LV",
+     "moe": 2.0,
+     "undecided": 0.0,
+     "url": "https://atlasintel.org/poll/usa-ohio-atlaspollstergraph-poll-2026-11-02",
+     "values": {
+      "5114": 44.0,
+      "5116": 52.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Poll Vault, a Substack newsletter authored by Sean Trende.",
+     "sample": 930,
+     "population": "LV",
+     "moe": null,
+     "undecided": 1.0,
+     "url": "https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and",
+     "values": {
+      "5114": 48.0,
+      "5116": 48.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "HarrisX",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 496,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 4.0,
+     "url": "https://www.harrisx.com/posts/final-harrisx-2026-midterm-poll",
+     "values": {
+      "5114": 47.0,
+      "5116": 45.0
+     },
+     "start": "2026-10-30",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 717,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 8.0,
+     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-oh-poll-toplines.html",
+     "values": {
+      "5114": 43.0,
+      "5116": 49.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 9.0,
+     "url": "https://researchco.ca/2026/11/01/midterms-2026-one/",
+     "values": {
+      "5114": 42.0,
+      "5116": 48.0
+     },
+     "start": "2026-10-30",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Survey 160",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1122,
+     "population": "LV",
+     "moe": 5.4,
+     "undecided": 1.0,
+     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
+     "values": {
+      "5114": 44.0,
+      "5116": 51.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Survey 160",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1122,
+     "population": "LV",
+     "moe": 5.4,
+     "undecided": 2.0,
+     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
+     "values": {
+      "5114": 44.0,
+      "5116": 50.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Survey 160",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1159,
+     "population": "RV",
+     "moe": 5.4,
+     "undecided": 1.0,
+     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
+     "values": {
+      "5114": 43.0,
+      "5116": 51.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Survey 160",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1159,
+     "population": "RV",
+     "moe": 5.4,
+     "undecided": 3.0,
+     "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
+     "values": {
+      "5114": 43.0,
+      "5116": 51.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/oh-governor/",
+     "values": {
+      "5114": 49.0,
+      "5116": 51.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "InsiderAdvantage",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1200,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 2.0,
+     "url": "https://insideradvantage.com/final-insideradvantage-ohio-survey-brown-49-husted-47-acton-49-ramaswamy-46/",
+     "values": {
+      "5114": 46.0,
+      "5116": 49.0
+     },
+     "start": "2026-10-29",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2090,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 0.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_oh_20261026_lv.pdf",
+     "values": {
+      "5114": 46.0,
+      "5116": 52.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 3.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/10_28_2026_ohio_statewide_marginals.pdf",
+     "values": {
+      "5114": 44.0,
+      "5116": 48.0
+     },
+     "start": "2026-10-21",
+     "end": "2026-10-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 496,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 6.0,
+     "url": "https://concordpublicopinionpartners.org/polls/ohio-ge-2026-oct",
+     "values": {
+      "5114": 39.0,
+      "5116": 49.0
+     },
+     "start": "2026-10-22",
+     "end": "2026-10-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": "R",
+     "sponsor": "Poll conducted for NetChoice",
+     "sample": 508,
+     "population": "LV",
+     "moe": 5.2,
+     "undecided": 3.0,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "5114": 47.0,
+      "5116": 45.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RedBox Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by A Fight Worth Having, a Democratic-aligned super PAC.",
+     "sample": 2998,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 3.0,
+     "url": "https://afightworthhaving.com/polling/2026/ohio",
+     "values": {
+      "5114": 44.0,
+      "5116": 48.0
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-23",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Verasight/VoteHub",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 531,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 6.0,
+     "url": "https://cdn.votehub.com/pdfs/VoteHub_Verasight_Oct_2026_Ohio_Report_D1CB7735.pdf",
+     "values": {
+      "5114": 45.0,
+      "5116": 46.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Verasight/VoteHub",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 531,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": null,
+     "url": "https://cdn.votehub.com/pdfs/VoteHub_Verasight_Oct_2026_Ohio_Report_D1CB7735.pdf",
+     "values": {
+      "5114": 44.0,
+      "5116": 44.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/oh-governor/",
+     "values": {
+      "5114": 51.0,
+      "5116": 49.0
+     },
+     "start": "2026-09-27",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 2005,
+     "population": "RV",
+     "moe": 2.0,
+     "undecided": 1.0,
+     "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/fox_october-15-19-2026_ohio_topline_october-21-release.pdf",
+     "values": {
+      "5114": 47.0,
+      "5116": 51.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1592,
+     "population": "LV",
+     "moe": 2.0,
+     "undecided": 1.0,
+     "url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/fox_october-15-19-2026_ohio_topline_october-21-release.pdf",
+     "values": {
+      "5114": 48.0,
+      "5116": 50.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": 4.5,
+     "undecided": 2.0,
+     "url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_OH-NOS-and-Tables_202610191215zz9hjdV2l.pdf",
+     "values": {
+      "5114": 43.0,
+      "5116": 51.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1176,
+     "population": "RV",
+     "moe": 3.9,
+     "undecided": 3.0,
+     "url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_OH-NOS-and-Tables_202610191215zz9hjdV2l.pdf",
+     "values": {
+      "5114": 43.0,
+      "5116": 50.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GS Strategy Group (R)/ New River Strategies",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by The Cook Political Report.",
+     "sample": 959,
+     "population": "LV",
+     "moe": null,
+     "undecided": 1.0,
+     "url": "https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october",
+     "values": {
+      "5114": 44.0,
+      "5116": 49.0
+     },
+     "start": "2026-10-09",
+     "end": "2026-10-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Bowling Green State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1028&context=depo",
+     "values": {
+      "5114": 44.0,
+      "5116": 50.0
+     },
+     "start": "2026-09-29",
+     "end": "2026-10-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 925,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 8.0,
+     "url": "https://battlegrounds.coefficient.org/oh/",
+     "values": {
+      "5114": 45.0,
+      "5116": 43.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SSRS",
+     "partisan": null,
+     "sponsor": "Poll conducted for CNN",
+     "sample": 760,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 1.0,
+     "url": "https://www.documentcloud.org/documents/28729016-cnn-ohio-poll-conducted-by-ssrs/",
+     "values": {
+      "5114": 42.0,
+      "5116": 50.0
+     },
+     "start": "2026-09-29",
+     "end": "2026-10-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 616,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 6.0,
+     "url": "https://www.nytimes.com/interactive/2026/10/03/polls/times-siena-ohio-poll-crosstabs.html",
+     "values": {
+      "5114": 45.0,
+      "5116": 49.0
+     },
+     "start": "2026-09-22",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 3780,
+     "population": "LV",
+     "moe": 2.5,
+     "undecided": 6.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_oh_20260921_lv.pdf",
+     "values": {
+      "5114": 44.0,
+      "5116": 48.0
+     },
+     "start": "2026-09-18",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 680,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://www.bigdatapoll.com/blog/buckeye-state-poll-sherrod-brown-leads-jon-husted-for-us-senate-in-ohio/",
+     "values": {
+      "5114": 48.0,
+      "5116": 47.0
+     },
+     "start": "2026-09-26",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 680,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://www.bigdatapoll.com/blog/buckeye-state-poll-sherrod-brown-leads-jon-husted-for-us-senate-in-ohio/",
+     "values": {
+      "5114": 46.0,
+      "5116": 44.0
+     },
+     "start": "2026-09-26",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 735,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://www.bigdatapoll.com/blog/buckeye-state-poll-sherrod-brown-leads-jon-husted-for-us-senate-in-ohio/",
+     "values": {
+      "5114": 47.0,
+      "5116": 46.0
+     },
+     "start": "2026-09-26",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Big Data Poll",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 735,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 8.0,
+     "url": "https://www.bigdatapoll.com/blog/buckeye-state-poll-sherrod-brown-leads-jon-husted-for-us-senate-in-ohio/",
+     "values": {
+      "5114": 45.0,
+      "5116": 43.0
+     },
+     "start": "2026-09-26",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1298,
+     "population": "RV",
+     "moe": 3.8,
+     "undecided": 3.0,
+     "url": "https://maristpoll.marist.edu/polls/midterm-elections-in-ohio-september-2026/",
+     "values": {
+      "5114": 44.0,
+      "5116": 50.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": "Poll sponsored by USA Today",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 6.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/9_29_2026_ohio_embargoed_marginals_part_1.pdf",
+     "values": {
+      "5114": 41.0,
+      "5116": 50.0
+     },
+     "start": "2026-09-23",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Bowling Green State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://drive.google.com/file/d/16DCSUQaBOGTTk0u3flp6q0uwC6AO8euZ/view",
+     "values": {
+      "5114": 45.0,
+      "5116": 48.0
+     },
+     "start": "2026-09-01",
+     "end": "2026-09-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Democrats for Education Reform",
+     "sample": 504,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 12.0,
+     "url": "https://concordpublicopinionpartners.org/polls/ohio-ge-2026",
+     "values": {
+      "5114": 37.0,
+      "5116": 49.0
+     },
+     "start": "2026-08-29",
+     "end": "2026-08-31",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1008,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 2.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-economic-anxiety-candidate-concerns-define-ohio-senate-race",
+     "values": {
+      "5114": 50.0,
+      "5116": 48.0
+     },
+     "start": "2026-08-06",
+     "end": "2026-08-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tulchin Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 5.0,
+     "url": "https://www.documentcloud.org/documents/28549388-oh-sen-gov-ag-tulchin-research-for-john-kulewicz/",
+     "values": {
+      "5114": 44.0,
+      "5116": 46.0
+     },
+     "start": "2026-07-29",
+     "end": "2026-08-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 601,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 6.0,
+     "url": "https://www.nytimes.com/interactive/2026/07/01/polls/times-siena-battleground-poll-toplines.html",
+     "values": {
+      "5114": 47.0,
+      "5116": 47.0
+     },
+     "start": "2026-06-15",
+     "end": "2026-06-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio Ward (R)/ Impact Research",
+     "partisan": "D",
+     "sponsor": "Poll conducted for AARP",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 9.0,
+     "url": "https://www.aarp.org/press/releases/2026-06-25-ohio-poll-50-voters-key-tight-senate-governor-races/",
+     "values": {
+      "5114": 44.0,
+      "5116": 47.0
+     },
+     "start": "2026-06-14",
+     "end": "2026-06-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tulchin Research",
+     "partisan": "D",
+     "sponsor": "Poll conducted for John Kulewicz, Democratic candidate for Attorney General",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 9.0,
+     "url": "https://www.nbc4i.com/news/your-local-election-hq/new-poll-shows-democratic-candidates-ahead-in-ohio/",
+     "values": {
+      "5114": 44.0,
+      "5116": 47.0
+     },
+     "start": "2026-06-02",
+     "end": "2026-06-04",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Fox News",
+     "sample": 1015,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 1.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-democratic-unity-republican-crossovers-shape-ohio-senate-race",
+     "values": {
+      "5114": 49.0,
+      "5116": 50.0
+     },
+     "start": "2026-05-28",
+     "end": "2026-06-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Bowling Green State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "RV",
+     "moe": 4.5,
+     "undecided": null,
+     "url": "https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1021&context=depo",
+     "values": {
+      "5114": 48.0,
+      "5116": 47.0
+     },
+     "start": "2026-04-07",
+     "end": "2026-04-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by NetChoice",
+     "sample": 413,
+     "population": "LV",
+     "moe": 5.8,
+     "undecided": 7.0,
+     "url": "https://netchoice.org/wp-content/uploads/2026/04/NetChoice-Apr-2026-National-Antitrust-Survey-Topline.pdf",
+     "values": {
+      "5114": 49.0,
+      "5116": 44.0
+     },
+     "start": "2026-04-03",
+     "end": "2026-04-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 809,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 6.0,
+     "url": "https://quantusinsights.org/f/quantus-insights-ohio-voters-signal-competitive-2026-environment",
+     "values": {
+      "5114": 45.0,
+      "5116": 46.0
+     },
+     "start": "2026-03-13",
+     "end": "2026-03-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "EMC Research",
+     "partisan": "D",
+     "sponsor": "Polling commissioned by Ohio Environmental Council, an environmental organization",
+     "sample": 1343,
+     "population": "LV",
+     "moe": 2.7,
+     "undecided": 4.0,
+     "url": "https://theoec.org/wp-content/uploads/2026/03/OEC-Ohio-Survey-Results-2026.pdf",
+     "values": {
+      "5114": 43.0,
+      "5116": 53.0
+     },
+     "start": "2026-02-10",
+     "end": "2026-02-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Data Targeting",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by T. Roosevelt Action, a nonprofit organization committed to advocating for the rights of hunters and anglers across the United States.",
+     "sample": 603,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 12.0,
+     "url": "https://files.constantcontact.com/0298af4f501/e1c7247f-6c5b-4b40-8fd0-04ce6718023a.pdf?rdr=true",
+     "values": {
+      "5114": 45.0,
+      "5116": 43.0
+     },
+     "start": "2025-12-03",
+     "end": "2025-12-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 850,
+     "population": "RV",
+     "moe": 3.3,
+     "undecided": 9.0,
+     "url": "https://emersoncollegepolling.com/ohio-2026-poll-democrats-make-gains-in-races-for-governor-and-us-senate/",
+     "values": {
+      "5114": 45.0,
+      "5116": 46.0
+     },
+     "start": "2025-12-06",
+     "end": "2025-12-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Bowling Green State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.5,
+     "undecided": null,
+     "url": null,
+     "values": {
+      "5114": 50.0,
+      "5116": 47.0
+     },
+     "start": "2025-10-02",
+     "end": "2025-10-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Hart Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by the Ohio Federation of Teachers",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 9.0,
+     "url": "https://www.oft-aft.org/press/oft-poll-ohio-governors-race-toss-acton-outpaces-ramaswamy-favorability",
+     "values": {
+      "5114": 45.0,
+      "5116": 46.0
+     },
+     "start": "2025-09-19",
+     "end": "2025-09-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 12.0,
+     "url": "https://emersoncollegepolling.com/ohio-2026/",
+     "values": {
+      "5114": 49.0,
+      "5116": 39.0
+     },
+     "start": "2025-08-18",
+     "end": "2025-08-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Acton's campaign",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 7.0,
+     "url": "https://mcusercontent.com/350a1d4442fd0b270ac8072f7/files/a27b8473-e2e2-2c57-82a5-b046ce7e590a/Impact_Research_Amy_Acton_for_OH_Governor_August_Polling_Memo.pdf",
+     "values": {
+      "5114": 47.0,
+      "5116": 46.0
+     },
+     "start": "2025-07-24",
+     "end": "2025-07-28",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Bowling Green State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.1,
+     "undecided": null,
+     "url": "https://scholarworks.bgsu.edu/cgi/viewcontent.cgi?article=1009&context=depo",
+     "values": {
+      "5114": 50.0,
+      "5116": 45.0
+     },
+     "start": "2025-04-18",
+     "end": "2025-04-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 642,
+     "population": "RV",
+     "moe": 3.9,
+     "undecided": 11.0,
+     "url": null,
+     "values": {
+      "5114": 44.0,
+      "5116": 45.0
+     },
+     "start": "2025-02-19",
+     "end": "2025-02-20",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 4.5,
+     "url": "https://www.270towin.com/2026-governor-polls/ohio",
+     "values": {
+      "5114": 45.9,
+      "5116": 49.6
+     },
+     "start": "2026-10-16",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.6,
+     "url": "https://polls.decisiondeskhq.com/averages/general-ballot-test/2026-oh-governor/ohio/lv-rv-adults",
+     "values": {
+      "5114": 45.2,
+      "5116": 49.2
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.4,
+     "url": "https://fiftyplusone.news/polls/governor/general/ohio",
+     "values": {
+      "5114": 44.7,
+      "5116": 48.9
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.5,
+     "url": "https://www.realclearpolling.com/polls/governor/general/2026/ohio/ramaswamy-vs-acton",
+     "values": {
+      "5114": 44.9,
+      "5116": 49.6
+     },
+     "start": "2026-10-09",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.7,
+     "url": null,
+     "values": {
+      "5114": 44.6,
+      "5116": 48.7
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 16,
+    "from": "2026-10-13",
+    "to": "2026-11-01",
+    "values": {
+     "5114": 44.9,
+     "5116": 48.7
+    }
+   },
+   "average_independent": {
+    "polls": 11,
+    "from": "2026-10-18",
+    "to": "2026-11-01",
+    "values": {
+     "5114": 44.9,
+     "5116": 48.8
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-09-29",
+     "values": {
+      "5114": 44.0,
+      "5116": 48.0
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-10-06",
+     "values": {
+      "5114": 43.9,
+      "5116": 47.7
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "5114": 43.9,
+      "5116": 48.1
+     },
+     "polls": 9
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "5114": 45.0,
+      "5116": 48.2
+     },
+     "polls": 10
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "5114": 44.9,
+      "5116": 47.7
+     },
+     "polls": 10
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "5114": 44.9,
+      "5116": 48.7
+     },
+     "polls": 16
+    }
+   ],
+   "result": {
+    "5116": 52.6,
+    "5114": 44.1
+   },
+   "miss": {
+    "winner": 5116,
+    "runner_up": 5114,
+    "polled_margin": 3.8,
+    "actual_margin": 8.4,
+    "difference": 4.6
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5116,
+   "name": "Amy Acton",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Amy%20Acton%2005%20%28cropped%29.jpg",
+   "website": "https://www.actonforgovernor.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2460474,
+    "share": 0.5256,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5114,
+   "name": "Vivek Ramaswamy",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Vivek%20Ramaswamy%20%2855241367373%29%20%28cropped%29.jpg",
+   "website": "https://www.vivekforohio.com",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2065047,
+    "share": 0.4411,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5117,
+   "name": "Don Kissick",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://donkissick.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 154560,
+    "share": 0.033,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5115,
+   "name": "Casey Putsch",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 144184,
+    "share": 0.1757,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

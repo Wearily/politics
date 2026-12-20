@@ -36,7 +36,7 @@ from . import elections, sources
 
 # What kind of group is behind a committee, in words a reader knows. The FEC
 # records this as the committee's type, its designation and, for PACs tied to
-# an organisation, the kind of organisation.
+# an organization, the kind of organization.
 CATEGORIES = {
     "company": "Company PACs",
     "trade": "Industry association PACs",
@@ -71,7 +71,7 @@ def category(committee_type: str, designation: str, organisation_type: str) -> s
 
 
 def committee_index(rows: list[list[str]]) -> dict[str, dict]:
-    """Committee id -> name, the organisation behind it and its category."""
+    """Committee id -> name, the organization behind it and its category."""
     return {row[0]: {"name": row[1].strip(), "org": row[13].strip() or None,
                      "category": category(row[9], row[8], row[12])} for row in rows if len(row) > 13}
 

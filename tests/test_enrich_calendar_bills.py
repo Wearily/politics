@@ -1,18 +1,18 @@
 from pipeline.bills import parse_bill, strip_html
 from pipeline.election_calendar import rule_mismatches
-from pipeline.enrich import summarise
+from pipeline.enrich import summarize
 
 WD = "http://www.wikidata.org/entity/"
 
 
-def test_summarise_ties_rows_to_people_by_fec_id_or_known_wikidata_id():
+def test_summarize_ties_rows_to_people_by_fec_id_or_known_wikidata_id():
     rows = [
         {"item": WD + "Q1", "itemLabel": "Ann Example", "fec": "S1", "image": "http://img/a.jpg", "bioguide": "E000001"},
         {"item": WD + "Q1", "itemLabel": "Ann Example", "fec": "S1", "website": "https://ann.example"},
         {"item": WD + "Q2", "itemLabel": "Q2"},                      # known item, no English label
         {"item": WD + "Q9", "itemLabel": "Stranger", "fec": "S999"},  # not on our roster
     ]
-    records, conflicts = summarise(rows, {"S1": 10}, {"Q2": 20})
+    records, conflicts = summarize(rows, {"S1": 10}, {"Q2": 20})
     assert records == {
         10: {"wikidata": "Q1", "display_name": "Ann Example", "photo_url": "https://img/a.jpg",
              "bioguide": "E000001", "website": "https://ann.example"},
@@ -23,7 +23,7 @@ def test_summarise_ties_rows_to_people_by_fec_id_or_known_wikidata_id():
 
 def test_one_person_pointing_at_two_wikidata_items_is_a_conflict_not_a_record():
     rows = [{"item": WD + "Q1", "itemLabel": "A", "fec": "S1"}, {"item": WD + "Q2", "itemLabel": "B", "fec": "H1"}]
-    records, conflicts = summarise(rows, {"S1": 10, "H1": 10})
+    records, conflicts = summarize(rows, {"S1": 10, "H1": 10})
     assert records == {} and conflicts == {10: {"Q1", "Q2"}}
 
 
@@ -137,5 +137,5 @@ def test_occupations_keep_work_and_drop_offices_and_labels():
     rows = [{"item": "http://www.wikidata.org/entity/Q1", "itemLabel": "Pat Example", "fec": "S1", "occupationLabel": job}
             for job in ("politician", "lawyer", "ideologue", "governor", "anti-vaccine activist", "rancher", "Q999",
                         "presidential candidate", "political adviser")]
-    records, _ = enrich.summarise(rows, {"S1": 7})
+    records, _ = enrich.summarize(rows, {"S1": 7})
     assert records[7]["occupations"] == ["lawyer", "rancher", "political adviser"]

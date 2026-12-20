@@ -1,0 +1,770 @@
+{
+ "id": "ri-gov",
+ "state": "RI",
+ "name": "Rhode Island Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-09-09",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-09-09",
+   "candidates": [
+    {
+     "id": 5027,
+     "name": "Helena Foulkes"
+    },
+    {
+     "id": 5028,
+     "name": "Dan McKee"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 451,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 23.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1992&context=survey_center_polls",
+     "values": {
+      "5027": 56.0,
+      "5028": 18.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College/WPRI-TV",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 528,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 24.0,
+     "url": "https://www.wpri.com/12-news-emerson-college-poll-results-august-2026",
+     "values": {
+      "5027": 45.0,
+      "5028": 30.0
+     },
+     "start": "2026-08-21",
+     "end": "2026-08-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Embold Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Pell Center for International Relations and Public Policy.",
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 22.0,
+     "url": "https://salve.edu/documents/pell-center-vov-august-2026-report",
+     "values": {
+      "5027": 48.0,
+      "5028": 28.0
+     },
+     "start": "2026-08-03",
+     "end": "2026-08-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tavern Research",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by Working Rhode Island Forward, which supports McKee",
+     "sample": 777,
+     "population": "LV",
+     "moe": null,
+     "undecided": 28.0,
+     "url": "https://www.bostonglobe.com/2026/07/22/metro/mckee-foulkes-union-group-poll/",
+     "values": {
+      "5027": 39.0,
+      "5028": 33.0
+     },
+     "start": "2026-07-10",
+     "end": "2026-07-14",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 337,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": 31.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1970&context=survey_center_polls",
+     "values": {
+      "5027": 42.0,
+      "5028": 22.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College/WPRI-TV",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 565,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 37.0,
+     "url": "https://www.wpri.com/12-news-emerson-college-poll-results-may-2026/",
+     "values": {
+      "5027": 40.0,
+      "5028": 20.0
+     },
+     "start": "2026-05-14",
+     "end": "2026-05-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 327,
+     "population": "LV",
+     "moe": 5.4,
+     "undecided": 39.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1945&context=survey_center_polls",
+     "values": {
+      "5027": 45.0,
+      "5028": 11.0
+     },
+     "start": "2026-04-16",
+     "end": "2026-04-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Expedition Strategies",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 38.0,
+     "url": "https://www.yahoo.com/news/articles/poll-foulkes-still-ahead-mckee-164350417.html",
+     "values": {
+      "5027": 34.0,
+      "5028": 20.0
+     },
+     "start": "2026-03-24",
+     "end": "2026-03-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Democrats for Education Reform",
+     "sample": 319,
+     "population": "LV",
+     "moe": null,
+     "undecided": 58.0,
+     "url": "https://www.bostonglobe.com/2026/03/24/metro/governors-race-democratic-primary-foukles-mckee-ri/",
+     "values": {
+      "5027": 24.0,
+      "5028": 15.0
+     },
+     "start": "2026-02-28",
+     "end": "2026-02-28",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 364,
+     "population": "LV",
+     "moe": 5.1,
+     "undecided": 40.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1931&context=survey_center_polls",
+     "values": {
+      "5027": 34.0,
+      "5028": 18.0
+     },
+     "start": "2026-02-12",
+     "end": "2026-02-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 275,
+     "population": "LV",
+     "moe": 5.9,
+     "undecided": 40.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1889&context=survey_center_polls",
+     "values": {
+      "5027": 35.0,
+      "5028": 19.0
+     },
+     "start": "2025-09-17",
+     "end": "2025-09-23",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 25.0,
+     "url": "https://www.270towin.com/2026-governor-polls/rhode-island",
+     "values": {
+      "5027": 49.7,
+      "5028": 25.3
+     },
+     "start": "2026-08-18",
+     "end": "2026-08-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Race to the WH",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 25.1,
+     "url": "https://www.racetothewh.com/governor/26polls",
+     "values": {
+      "5027": 46.0,
+      "5028": 27.6
+     },
+     "start": "2026-08-11",
+     "end": "2026-08-11",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 2,
+    "from": "2026-08-22",
+    "to": "2026-08-24",
+    "values": {
+     "5027": 50.5,
+     "5028": 24.0
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-08-22",
+    "to": "2026-08-24",
+    "values": {
+     "5027": 50.5,
+     "5028": 24.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-08-26",
+     "values": {
+      "5027": 49.7,
+      "5028": 25.3
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "5027": 62.5,
+    "5028": 37.5
+   },
+   "miss": {
+    "winner": 5027,
+    "runner_up": 5028,
+    "polled_margin": 26.5,
+    "actual_margin": 24.9,
+    "difference": -1.6
+   }
+  },
+  "primary:REP": {
+   "held": "2026-09-09",
+   "candidates": [
+    {
+     "id": 5029,
+     "name": "Aaron Guckian"
+    },
+    {
+     "id": 5030,
+     "name": "Elaine Pelino"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Embold Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 44.0,
+     "url": null,
+     "values": {
+      "5029": 17.0,
+      "5030": 37.0
+     },
+     "start": "2026-08-03",
+     "end": "2026-08-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 145,
+     "population": "LV",
+     "moe": 8.1,
+     "undecided": 39.0,
+     "url": null,
+     "values": {
+      "5029": 17.0,
+      "5030": 42.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "5029": 50.6,
+    "5030": 49.4
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5027,
+     "name": "Helena Foulkes"
+    },
+    {
+     "id": 5031,
+     "name": "Kenneth Block"
+    },
+    {
+     "id": 5029,
+     "name": "Aaron Guckian"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 753,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 2.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/1015/",
+     "values": {
+      "5027": 55.0,
+      "5029": 8.0,
+      "5031": 34.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College/WPRI-TV",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": null,
+     "url": "https://www.wpri.com/12-news-emerson-college-poll-results-october-2026/",
+     "values": {
+      "5027": 48.0,
+      "5029": 12.0,
+      "5031": 38.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College/WPRI-TV",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 9.0,
+     "url": "https://www.wpri.com/12-news-emerson-college-poll-results-october-2026/",
+     "values": {
+      "5027": 44.0,
+      "5029": 10.0,
+      "5031": 35.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Embold Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 815,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 13.0,
+     "url": "https://salve.edu/documents/pell-center-vov-october-2026-report",
+     "values": {
+      "5027": 39.0,
+      "5029": 17.0,
+      "5031": 28.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 16.0,
+     "url": "https://www.golocalprov.com/politics/new-blocks-campaign-poll-shows-he-leads-foulkes-head-to-head-in-race-for-gov-guckian-on-track-for-the-worst-gop-result-on-record",
+     "values": {
+      "5027": 41.0,
+      "5029": 19.0,
+      "5031": 24.0
+     },
+     "start": "2026-09-23",
+     "end": "2026-09-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 17.0,
+     "url": "https://www.golocalprov.com/politics/new-blocks-campaign-poll-shows-he-leads-foulkes-head-to-head-in-race-for-gov-guckian-on-track-for-the-worst-gop-result-on-record",
+     "values": {
+      "5027": 39.0,
+      "5031": 44.0
+     },
+     "start": "2026-09-23",
+     "end": "2026-09-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 598,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 10.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/1009/",
+     "values": {
+      "5027": 44.0,
+      "5029": 17.0,
+      "5031": 25.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 750,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 19.0,
+     "url": null,
+     "values": {
+      "5027": 40.0,
+      "5029": 15.0,
+      "5031": 19.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College/WPRI-TV",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 14.0,
+     "url": null,
+     "values": {
+      "5027": 45.0,
+      "5029": 18.0,
+      "5031": 21.0
+     },
+     "start": "2026-08-21",
+     "end": "2026-08-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 664,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 21.0,
+     "url": null,
+     "values": {
+      "5027": 38.0,
+      "5029": 22.0,
+      "5031": 19.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Opinion Diagnostics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 802,
+     "population": "LV",
+     "moe": null,
+     "undecided": 33.0,
+     "url": null,
+     "values": {
+      "5027": 33.0,
+      "5029": 16.0,
+      "5031": 18.0
+     },
+     "start": "2026-04-13",
+     "end": "2026-04-16",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-10-31",
+    "to": "2026-10-31",
+    "values": {
+     "5027": 55.0,
+     "5029": 8.0,
+     "5031": 34.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-10-31",
+    "to": "2026-10-31",
+    "values": {
+     "5027": 55.0,
+     "5029": 8.0,
+     "5031": 34.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-10-13",
+     "values": {
+      "5027": 40.7,
+      "5031": 35.7
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "5027": 57.7,
+    "5031": 27.8,
+    "5029": 13.2
+   },
+   "miss": {
+    "winner": 5027,
+    "runner_up": 5031,
+    "polled_margin": 21.0,
+    "actual_margin": 30.0,
+    "difference": 9.0
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5027,
+   "name": "Helena Foulkes",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/HelenaFoulkes%20CROP%20%28cropped%29.jpg",
+   "website": "https://helenafoulkes.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 207600,
+    "share": 0.5771,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5031,
+   "name": "Kenneth Block",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.blockforgovernor.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 99835,
+    "share": 0.2775,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5029,
+   "name": "Aaron Guckian",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.aaronforri.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 47402,
+    "share": 0.1318,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5028,
+   "name": "Dan McKee",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/RI%20Governor%20Daniel%20McKee.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 48872,
+    "share": 0.3754,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5030,
+   "name": "Elaine Pelino",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 11432,
+    "share": 0.4944,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

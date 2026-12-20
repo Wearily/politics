@@ -56,7 +56,7 @@ def lookup(keys: list[str], by: str = "fec") -> list[dict]:
     return rows
 
 
-def summarise(rows: list[dict], fec_to_person: dict[str, int],
+def summarize(rows: list[dict], fec_to_person: dict[str, int],
               item_to_person: dict[str, int] | None = None) -> tuple[dict[int, dict], dict[int, set]]:
     """Collapse Wikidata rows to one record per person. A row is tied to a
     person by its FEC id or, failing that, by a Wikidata id we already hold.
@@ -179,7 +179,7 @@ def run(conn: psycopg.Connection, refresh: bool = False) -> dict:
     item_to_person = dict(conn.execute(
         "select value, person_id from person_external_id where scheme = 'wikidata'").fetchall())
     rows = lookup(sorted(fec_to_person)) + lookup(sorted(item_to_person), by="item")
-    records, conflicts = summarise(rows, fec_to_person, item_to_person)
+    records, conflicts = summarize(rows, fec_to_person, item_to_person)
 
     has_bioguide = {row[0] for row in conn.execute(
         "select person_id from person_external_id where scheme = 'bioguide'")}

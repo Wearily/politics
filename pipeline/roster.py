@@ -373,8 +373,9 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
     election = election or elections.load()
     race_file = election.spec
     legislators = sources.legislators(refresh)
-    entries = build_entries(sources.fec_candidates(election.cycle, election.office.fec_office, refresh, election.fec_period),
-                            legislators, election.seats)
+    filers = sources.fec_candidates(election.cycle, election.office.fec_office, refresh, election.fec_period) \
+        if election.office.fec_office else []          # a state office has no FEC filers
+    entries = build_entries(filers, legislators, election.seats)
 
     run_id = conn.execute(
         "insert into pipeline_run (stage) values ('roster') returning id").fetchone()[0]
@@ -406,7 +407,7 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
     # A person merged into another this run no longer stands in the race.
     stale = conn.execute(
         "delete from race_candidate where race_id = any(%s) and not person_id = any(%s) "
-        "and status is null returning person_id",
+        "and status is null and fec_candidate_id is not null returning person_id",
         (list(race_ids.values()), list(person_ids.values()))).fetchall()
     conn.execute(
         "delete from person p where p.id = any(%s) "

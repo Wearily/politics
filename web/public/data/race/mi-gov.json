@@ -1,0 +1,2221 @@
+{
+ "id": "mi-gov",
+ "state": "MI",
+ "name": "Michigan Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-08-04",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-08-04",
+   "candidates": [
+    {
+     "id": 4953,
+     "name": "Jocelyn Benson"
+    },
+    {
+     "id": 4954,
+     "name": "Chris Swanson"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Glengariff Group",
+     "partisan": null,
+     "sponsor": "Poll commissioned by WDIV-TV and The Detroit News.",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 16.0,
+     "url": "https://www.clickondetroit.com/news/local/2026/07/15/where-do-michigan-democratic-voters-stand-in-the-gubernatorial-race-here-are-the-poll-results/",
+     "values": {
+      "4953": 72.0,
+      "4954": 12.0
+     },
+     "start": "2026-07-08",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mitchell Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 405,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 30.0,
+     "url": "https://www.metrotimes.com/news/politics-elections/new-poll-finds-abdul-el-sayed-surging-in-michigan-u-s-senate-race/",
+     "values": {
+      "4953": 62.0,
+      "4954": 8.0
+     },
+     "start": "2026-05-01",
+     "end": "2026-05-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Glengariff Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 23.0,
+     "url": "https://www.detroitchamber.com/new-polling-gives-insight-on-the-august-primary-races/",
+     "values": {
+      "4953": 66.0,
+      "4954": 8.0
+     },
+     "start": "2026-04-17",
+     "end": "2026-04-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 519,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 36.0,
+     "url": "https://emersoncollegepolling.com/michigan-2026-poll-abdul-el-sayed-mallory-mcmorrow-tied-for-lead-in-democratic-senate-primary/",
+     "values": {
+      "4953": 52.0,
+      "4954": 5.0
+     },
+     "start": "2026-04-11",
+     "end": "2026-04-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mitchell Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 261,
+     "population": "LV",
+     "moe": 6.1,
+     "undecided": 35.0,
+     "url": "https://mirs-polls.s3.us-east-2.amazonaws.com/c7ba70f28c3812c553cbf07db509f469.pdf",
+     "values": {
+      "4953": 48.0,
+      "4954": 5.0
+     },
+     "start": "2025-11-18",
+     "end": "2025-11-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rosetta Stone Communications",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 287,
+     "population": "LV",
+     "moe": 5.8,
+     "undecided": 21.0,
+     "url": null,
+     "values": {
+      "4953": 58.0,
+      "4954": 6.0
+     },
+     "start": "2025-10-23",
+     "end": "2025-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Impact Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Benson's campaign",
+     "sample": 453,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 22.0,
+     "url": "https://michiganadvance.com/2025/10/21/internal-polling-shows-michigans-benson-with-mighty-lead-in-democratic-gubernatorial-hunt/",
+     "values": {
+      "4953": 56.0,
+      "4954": 5.0
+     },
+     "start": "2025-09-30",
+     "end": "2025-10-06",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Mitchell Research",
+     "partisan": null,
+     "sponsor": "Poll commissioned by MIRS, a nonpartisan tipsheet",
+     "sample": 303,
+     "population": "LV",
+     "moe": 5.6,
+     "undecided": 30.0,
+     "url": "https://www.realclearpolitics.com/docs/2025/Mitchell-MIRS_MI_Poll_1115PM_3-18-25_Press_Release_Gov_Race_A.pdf",
+     "values": {
+      "4953": 46.0,
+      "4954": 11.0
+     },
+     "start": "2025-03-13",
+     "end": "2025-03-13",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "4953": 83.2,
+    "4954": 16.8
+   },
+   "miss": null
+  },
+  "primary:REP": {
+   "held": "2026-08-04",
+   "candidates": [
+    {
+     "id": 635,
+     "name": "John James"
+    },
+    {
+     "id": 4955,
+     "name": "Perry Johnson"
+    },
+    {
+     "id": 4956,
+     "name": "Mike Cox"
+    },
+    {
+     "id": 4957,
+     "name": "Aric Nesbitt"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Mitchell Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 332,
+     "population": "LV",
+     "moe": 5.34,
+     "undecided": 10.0,
+     "url": "https://static1.squarespace.com/static/5f14ae6fb2a20e01e9c6d608/t/6a6d4352efc7155acbe04419/1785545554394/MITCHELL+GOP+Gov+Press+Release+830PM+8-1-26.pdf",
+     "values": {
+      "635": 50.0,
+      "4955": 22.0,
+      "4956": 13.0,
+      "4957": 5.0
+     },
+     "start": "2026-07-28",
+     "end": "2026-07-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by WLNS 6 News and WOOD-TV",
+     "sample": 350,
+     "population": "LV",
+     "moe": 5.2,
+     "undecided": null,
+     "url": "https://emersoncollegepolling.com/michigan-2026-poll-abdul-el-sayed-leads-haley-stevens-for-democratic-us-senate-nomination/",
+     "values": {
+      "635": 48.0,
+      "4955": 33.0,
+      "4956": 13.0,
+      "4957": 6.0
+     },
+     "start": "2026-07-26",
+     "end": "2026-07-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by WLNS 6 News and WOOD-TV",
+     "sample": 350,
+     "population": "LV",
+     "moe": 5.2,
+     "undecided": 17.0,
+     "url": "https://emersoncollegepolling.com/michigan-2026-poll-abdul-el-sayed-leads-haley-stevens-for-democratic-us-senate-nomination/",
+     "values": {
+      "635": 40.0,
+      "4955": 32.0,
+      "4956": 9.0,
+      "4957": 3.0
+     },
+     "start": "2026-07-26",
+     "end": "2026-07-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Cox's campaign",
+     "sample": 773,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 17.0,
+     "url": "https://app.coefficient.org/public/0bbc6695-e2f3-4f23-8d7d-74a1d6291a31",
+     "values": {
+      "635": 36.0,
+      "4955": 23.0,
+      "4956": 21.0,
+      "4957": 3.0
+     },
+     "start": "2026-07-14",
+     "end": "2026-07-16",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1101,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 18.0,
+     "url": "https://app.coefficient.org/public/ba4630ef-69b5-413f-badd-7c85fa2894b7",
+     "values": {
+      "635": 35.0,
+      "4955": 23.0,
+      "4956": 20.0,
+      "4957": 4.0
+     },
+     "start": "2026-06-30",
+     "end": "2026-07-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "OnMessage Inc.",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": null,
+     "undecided": 19.0,
+     "url": "https://hub.nationaljournal.com/the-michigan-mishap",
+     "values": {
+      "635": 46.0,
+      "4955": 21.0,
+      "4956": 14.0
+     },
+     "start": "2026-06-28",
+     "end": "2026-06-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Strategic National",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 31.0,
+     "url": null,
+     "values": {
+      "635": 24.0,
+      "4955": 27.0,
+      "4956": 12.0,
+      "4957": 6.0
+     },
+     "start": "2026-06-10",
+     "end": "2026-06-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Susquehanna Polling & Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 175,
+     "population": "LV",
+     "moe": 7.4,
+     "undecided": 24.0,
+     "url": "https://www.realclearpolitics.com/docs/2026/Topline-MichiganStatewide-Public-June2026.pdf",
+     "values": {
+      "635": 38.0,
+      "4955": 10.0,
+      "4956": 20.0,
+      "4957": 3.0
+     },
+     "start": "2026-06-09",
+     "end": "2026-06-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mitchell Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 404,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 18.0,
+     "url": "https://www.realclearpolitics.com/docs/2026/MIRS-MITCHELL_GOP_Gov_Press_Release_6-15-2026_1100AM.pdf",
+     "values": {
+      "635": 28.0,
+      "4955": 23.0,
+      "4956": 27.0,
+      "4957": 4.0
+     },
+     "start": "2026-06-11",
+     "end": "2026-06-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Tarrance Group",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 2.0,
+     "url": "https://JohnJamesMI.com.",
+     "values": {
+      "635": 38.0,
+      "4955": 26.0,
+      "4956": 22.0,
+      "4957": 12.0
+     },
+     "start": "2026-06-01",
+     "end": "2026-06-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "TIPP Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by the League of American Workers, a conservative advocacy group founded by Steve Cortes, former senior advisor to President Donald Trump.",
+     "sample": 555,
+     "population": "LV",
+     "moe": null,
+     "undecided": 21.0,
+     "url": "https://tippinsights.com/league-of-american-workers-survey-michigan/",
+     "values": {
+      "635": 31.0,
+      "4955": 19.0,
+      "4956": 20.0,
+      "4957": 3.0
+     },
+     "start": "2026-05-20",
+     "end": "2026-05-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "1892 Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 681,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 39.0,
+     "url": "https://mcusercontent.com/7ce8a9e540a24d2ddb97a522f/files/f4768caa-a738-c832-5d79-e1f0d85eff04/Memo_MI_GOV_051826.pdf",
+     "values": {
+      "635": 24.0,
+      "4955": 23.0,
+      "4956": 7.0,
+      "4957": 7.0
+     },
+     "start": "2026-05-12",
+     "end": "2026-05-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mitchell Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 17.0,
+     "url": "https://www.dropbox.com/scl/fi/mn7vp0flq1l0g1hr2qv08/MIRS-MITCHELL-GOP-Gov-Press-Release-5-12-26-915PM_B.pdf?rlkey=rr7eital668y8esyzyex59gbu&e=2&st=pmtwuoiv&dl=0",
+     "values": {
+      "635": 32.0,
+      "4955": 23.0,
+      "4956": 19.0,
+      "4957": 7.0
+     },
+     "start": "2026-05-01",
+     "end": "2026-05-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Glengariff Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": null,
+     "undecided": 20.0,
+     "url": "https://www.deadlinedetroit.com/articles/34511/poll_john_james_holds_comfortable_lead_in_governor_s_race_over_perry_johnson_others",
+     "values": {
+      "635": 37.0,
+      "4955": 20.0,
+      "4956": 10.0,
+      "4957": 7.0
+     },
+     "start": "2026-04-21",
+     "end": "2026-04-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "OnMessage Inc.",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by James' campaign",
+     "sample": 400,
+     "population": "LV",
+     "moe": null,
+     "undecided": null,
+     "url": null,
+     "values": {
+      "635": 41.0,
+      "4955": 18.0,
+      "4956": 7.0,
+      "4957": 5.0
+     },
+     "start": "2026-04-15",
+     "end": "2026-04-18",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 452,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 39.0,
+     "url": null,
+     "values": {
+      "635": 20.0,
+      "4955": 21.0,
+      "4956": 10.0,
+      "4957": 3.0
+     },
+     "start": "2026-04-11",
+     "end": "2026-04-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "1892 Polling",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Johnson's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 42.0,
+     "url": null,
+     "values": {
+      "635": 26.0,
+      "4955": 21.0,
+      "4956": 6.0,
+      "4957": 4.0
+     },
+     "start": "2026-03-25",
+     "end": "2026-03-26",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "JMC Analytics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 43.0,
+     "url": "https://winwithjmc.com/wp-content/uploads/2026/03/Michigan-Governor-GOP-Toplines.pdf",
+     "values": {
+      "635": 23.0,
+      "4955": 20.0,
+      "4956": 6.0,
+      "4957": 5.0
+     },
+     "start": "2026-03-21",
+     "end": "2026-03-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "OnMessage Inc.",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by James' campaign",
+     "sample": 509,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 30.0,
+     "url": "https://johnjamesmi.com/press-release-2026-11/",
+     "values": {
+      "635": 37.0,
+      "4955": 19.0,
+      "4956": 10.0,
+      "4957": 4.0
+     },
+     "start": "2026-03-16",
+     "end": "2026-03-19",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Mitchell Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 255,
+     "population": "LV",
+     "moe": 6.1,
+     "undecided": 33.0,
+     "url": null,
+     "values": {
+      "635": 48.0,
+      "4956": 11.0,
+      "4957": 2.0
+     },
+     "start": "2025-11-18",
+     "end": "2025-11-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rosetta Stone Communications",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 252,
+     "population": "LV",
+     "moe": 6.2,
+     "undecided": 25.0,
+     "url": null,
+     "values": {
+      "635": 44.0,
+      "4955": 4.0,
+      "4956": 13.0,
+      "4957": 6.0
+     },
+     "start": "2025-10-23",
+     "end": "2025-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Target Insyght",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 336,
+     "population": "V",
+     "moe": 5.7,
+     "undecided": 23.0,
+     "url": null,
+     "values": {
+      "635": 57.0,
+      "4955": 1.0,
+      "4956": 5.0,
+      "4957": 13.0
+     },
+     "start": "2025-03-03",
+     "end": "2025-03-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Research",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by GOPAC, which supports Nesbitt",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 27.0,
+     "url": "https://bsky.app/profile/the-downballot.com/post/3ljnzcdf5w22u",
+     "values": {
+      "635": 38.0,
+      "4956": 10.0,
+      "4957": 17.0
+     },
+     "start": "2025-02-17",
+     "end": "2025-02-19",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "OnMessage Inc.",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Harbor Strategic Public Affairs",
+     "sample": 1000,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 35.0,
+     "url": "https://mailchi.mp/96a9bc9188ee/harbor-michigan-governors-race-polling",
+     "values": {
+      "635": 46.0,
+      "4956": 4.0,
+      "4957": 6.0
+     },
+     "start": "2025-01-17",
+     "end": "2025-01-19",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 17.0,
+     "url": "https://www.270towin.com/2026-governor-polls/michigan",
+     "values": {
+      "635": 45.0,
+      "4955": 27.0,
+      "4956": 11.0
+     },
+     "start": "2026-07-30",
+     "end": "2026-08-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 2,
+    "from": "2026-07-27",
+    "to": "2026-07-29",
+    "values": {
+     "635": 45.0,
+     "4955": 27.0,
+     "4956": 11.0,
+     "4957": 4.0
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-07-27",
+    "to": "2026-07-29",
+    "values": {
+     "635": 45.0,
+     "4955": 27.0,
+     "4956": 11.0,
+     "4957": 4.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-05-26",
+     "values": {
+      "635": 29.0,
+      "4955": 21.7,
+      "4956": 15.3,
+      "4957": 5.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-06-16",
+     "values": {
+      "635": 32.0,
+      "4955": 21.5,
+      "4956": 20.2,
+      "4957": 6.2
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-06-23",
+     "values": {
+      "635": 32.0,
+      "4955": 21.5,
+      "4956": 20.2,
+      "4957": 6.2
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-06-30",
+     "values": {
+      "635": 34.0,
+      "4955": 20.2,
+      "4956": 18.2
+     },
+     "polls": 4
+    }
+   ],
+   "result": {
+    "635": 50.0,
+    "4955": 35.2,
+    "4956": 13.0,
+    "4957": 1.8
+   },
+   "miss": {
+    "winner": 635,
+    "runner_up": 4955,
+    "polled_margin": 18.0,
+    "actual_margin": 14.9,
+    "difference": -3.1
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4953,
+     "name": "Jocelyn Benson"
+    },
+    {
+     "id": 635,
+     "name": "John James"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "AtlasIntel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1316,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 1.0,
+     "url": "https://atlasintel.org/poll/usa-michigan-atlaspollstergraph-poll-2026-11-02",
+     "values": {
+      "635": 45.0,
+      "4953": 53.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 510,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 4.0,
+     "url": "https://concordpublicopinionpartners.org/blog/michigan-ge-2026",
+     "values": {
+      "635": 41.0,
+      "4953": 50.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Poll Vault, a Substack newsletter authored by Sean Trende.",
+     "sample": 500,
+     "population": "LV",
+     "moe": null,
+     "undecided": null,
+     "url": "https://pollvault.substack.com/p/new-poll-vault-emerson-senate-and",
+     "values": {
+      "635": 46.0,
+      "4953": 50.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "HarrisX",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 663,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 3.0,
+     "url": "https://www.harrisx.com/posts/final-harrisx-2026-midterm-poll",
+     "values": {
+      "635": 41.0,
+      "4953": 53.0
+     },
+     "start": "2026-10-30",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1011,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 8.0,
+     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-mi-poll-toplines.html",
+     "values": {
+      "635": 39.0,
+      "4953": 52.0
+     },
+     "start": "2026-10-23",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 5.0,
+     "url": "https://researchco.ca/2026/11/01/midterms-2026-one/",
+     "values": {
+      "635": 41.0,
+      "4953": 53.0
+     },
+     "start": "2026-10-30",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rasmussen Reports",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 745,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 7.0,
+     "url": "https://www.rasmussenreports.com/public_content/politics/public_surveys/crosstabs_2_michigan_governor_october_28_29_2026",
+     "values": {
+      "635": 40.0,
+      "4953": 50.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2093,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 0.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20261026_lv.pdf",
+     "values": {
+      "635": 46.0,
+      "4953": 52.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mitchell Research & Communications",
+     "partisan": null,
+     "sponsor": "Poll conducted for CBS Detroit.",
+     "sample": 636,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 4.0,
+     "url": "https://www.cbsnews.com/detroit/news/jocelyn-benson-john-james-october-michigan-gubernatorial-poll/",
+     "values": {
+      "635": 44.0,
+      "4953": 49.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SSRS",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 768,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 1.0,
+     "url": "https://www.documentcloud.org/documents/28856720-cnn-poll-conducted-by-ssrs-michigan-october/",
+     "values": {
+      "635": 41.0,
+      "4953": 53.0
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Data for Progress",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 622,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 3.0,
+     "url": "https://www.dataforprogress.org/blog/2026/10/30/democratic-senate-candidates-lead-in-maine-michigan-and-texas",
+     "values": {
+      "635": 46.0,
+      "4953": 50.0
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Michigan State University/Verasight",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1383,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": null,
+     "url": "https://polisci.msu.edu/news-events/news/smidt-poll102926.html",
+     "values": {
+      "635": 42.0,
+      "4953": 51.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Michigan State University/Verasight",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1383,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 10.0,
+     "url": "https://polisci.msu.edu/news-events/news/smidt-poll102926.html",
+     "values": {
+      "635": 39.0,
+      "4953": 49.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Glengariff Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 4.0,
+     "url": "https://www.detroitnews.com/story/news/politics/2026/10/27/jocelyn-bensons-lead-over-john-james-grows-in-michigan-governor-race/92441176007/",
+     "values": {
+      "635": 45.0,
+      "4953": 51.0
+     },
+     "start": "2026-10-19",
+     "end": "2026-10-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Michigan State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 836,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 9.0,
+     "url": "https://ippsr.msu.edu/sites/default/files/soss/soss95.pdf",
+     "values": {
+      "635": 40.0,
+      "4953": 52.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Michigan State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 836,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 6.0,
+     "url": "https://ippsr.msu.edu/sites/default/files/soss/soss95.pdf",
+     "values": {
+      "635": 41.0,
+      "4953": 53.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Michigan State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "A",
+     "moe": 4.1,
+     "undecided": 21.0,
+     "url": "https://ippsr.msu.edu/sites/default/files/soss/soss95.pdf",
+     "values": {
+      "635": 35.0,
+      "4953": 44.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Michigan State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "A",
+     "moe": 4.1,
+     "undecided": 18.0,
+     "url": "https://ippsr.msu.edu/sites/default/files/soss/soss95.pdf",
+     "values": {
+      "635": 37.0,
+      "4953": 46.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": 4.3,
+     "undecided": 1.0,
+     "url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_MI-NOS-and-Tables_202610191238FFx09@Jal.pdf",
+     "values": {
+      "635": 45.0,
+      "4953": 51.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1185,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 2.0,
+     "url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_MI-NOS-and-Tables_202610191238FFx09@Jal.pdf",
+     "values": {
+      "635": 42.0,
+      "4953": 53.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 3949,
+     "population": "LV",
+     "moe": 2.5,
+     "undecided": 6.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20260921_lv.pdf",
+     "values": {
+      "635": 45.0,
+      "4953": 48.0
+     },
+     "start": "2026-09-22",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mitchell Research & Communications",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 682,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 9.0,
+     "url": "https://static1.squarespace.com/static/5f14ae6fb2a20e01e9c6d608/t/6ac5723418810b6ec90c70b7/1791324724665/Mitchell+MI+Poll+GOVERNOR+Press+Release+5PM+10-6-26_A.pdf",
+     "values": {
+      "635": 39.0,
+      "4953": 46.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Z to A Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Rust Belt Rising, which supports Democrats",
+     "sample": 483,
+     "population": "LV",
+     "moe": null,
+     "undecided": 2.0,
+     "url": "https://x.com/rbrtraining/status/2108302504446337272",
+     "values": {
+      "635": 40.0,
+      "4953": 50.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-10-01",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Fox News",
+     "sample": 1203,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 1.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-michigan-voters-split-between-el-sayed-rogers",
+     "values": {
+      "635": 45.0,
+      "4953": 54.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-09-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Guidant Polling & Strategy",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Public First Action",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 5.0,
+     "url": "https://static01.nyt.com/newsgraphics/documenttools/517739e11050c66b/43ffa3c2-full.pdf",
+     "values": {
+      "635": 45.0,
+      "4953": 50.0
+     },
+     "start": "2026-09-20",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1235,
+     "population": "RV",
+     "moe": 3.8,
+     "undecided": 3.0,
+     "url": "https://maristpoll.marist.edu/polls/midterm-elections-in-michigan-september-2026/",
+     "values": {
+      "635": 41.0,
+      "4953": 53.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 843,
+     "population": "LV",
+     "moe": 3.36,
+     "undecided": 8.0,
+     "url": "https://battlegrounds.coefficient.org/mi/",
+     "values": {
+      "635": 44.0,
+      "4953": 47.0
+     },
+     "start": "2026-09-21",
+     "end": "2026-09-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 605,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 9.0,
+     "url": "https://www.nytimes.com/2026/09/25/us/governor-polls-maine-michigan-new-hampshire-pennsylvania.html",
+     "values": {
+      "635": 43.0,
+      "4953": 48.0
+     },
+     "start": "2026-09-15",
+     "end": "2026-09-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Cygnal",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Michigan Enjoyer",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 11.0,
+     "url": "https://enjoyer.com/michigan-poll-fall-2026/",
+     "values": {
+      "635": 38.0,
+      "4953": 45.0
+     },
+     "start": "2026-09-18",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 8.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/9_22_2026_michigan_statewide_marginals.pdf?la=en&hash=6738E3056D284CD6D4733F5FB9C38684431D4884",
+     "values": {
+      "635": 34.0,
+      "4953": 51.0
+     },
+     "start": "2026-09-16",
+     "end": "2026-09-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Torchlight Strategies",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Common Sense for America PAC, which supports Republicans",
+     "sample": 643,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 13.0,
+     "url": "https://washingtonreporter.news/exclusive-mike-rogers-leads-in-michigan-john-james-nearly-tied-poll-shows/",
+     "values": {
+      "635": 41.0,
+      "4953": 42.0
+     },
+     "start": "2026-09-15",
+     "end": "2026-09-19",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1000,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 6.0,
+     "url": "https://emersoncollegepolling.com/michigan-2026-poll-el-sayed-and-rogers-locked-in-close-election/",
+     "values": {
+      "635": 42.0,
+      "4953": 49.0
+     },
+     "start": "2026-09-12",
+     "end": "2026-09-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Washington Post/SSPG",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 803,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 1.0,
+     "url": "https://www.washingtonpost.com/documents/08fa9b5e-43ac-456c-a706-4c33ec6506dc.pdf?itid=lk_inline_manual_2",
+     "values": {
+      "635": 41.0,
+      "4953": 53.0
+     },
+     "start": "2026-09-10",
+     "end": "2026-09-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SSRS",
+     "partisan": null,
+     "sponsor": "Poll conducted for CNN",
+     "sample": 843,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": null,
+     "url": "https://www.documentcloud.org/documents/28608784-cnn-poll-conducted-by-ssrs-michigan/",
+     "values": {
+      "635": 41.0,
+      "4953": 50.0
+     },
+     "start": "2026-08-31",
+     "end": "2026-09-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Glengariff Group",
+     "partisan": null,
+     "sponsor": "Poll conducted for The Detroit News and WDIV-TV",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 10.0,
+     "url": "https://www.detroitnews.com/story/news/politics/2026/09/08/michigan-senate-poll-mike-rogers-abdul-el-sayed/91653231007/",
+     "values": {
+      "635": 43.0,
+      "4953": 47.0
+     },
+     "start": "2026-08-31",
+     "end": "2026-09-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "EPIC-MRA",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 8.0,
+     "url": "https://data.ddhq.io/polls/2026/08/29/EPIC-MRA-Michigan",
+     "values": {
+      "635": 44.0,
+      "4953": 48.0
+     },
+     "start": "2026-08-22",
+     "end": "2026-08-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "EPIC-MRA",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 14.0,
+     "url": "https://data.ddhq.io/polls/2026/08/29/EPIC-MRA-Michigan",
+     "values": {
+      "635": 41.0,
+      "4953": 45.0
+     },
+     "start": "2026-08-22",
+     "end": "2026-08-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Michigan State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 913,
+     "population": "RV",
+     "moe": 3.4,
+     "undecided": 8.0,
+     "url": "https://ippsr.msu.edu/news/msu-poll-shows-democrats-lead-republicans-coalesce-behind-rogers",
+     "values": {
+      "635": 39.0,
+      "4953": 49.0
+     },
+     "start": "2026-08-10",
+     "end": "2026-08-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Michigan State University/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 779,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 5.0,
+     "url": "https://ippsr.msu.edu/news/msu-poll-shows-democrats-lead-republicans-coalesce-behind-rogers",
+     "values": {
+      "635": 43.0,
+      "4953": 52.0
+     },
+     "start": "2026-08-10",
+     "end": "2026-08-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio Ward (R)/ Impact Research",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by AARP",
+     "sample": 877,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 6.0,
+     "url": "https://www.aarp.org/content/dam/aarp/research/topics/voter-opinion-research/politics/2026-midterm-election-poll-michigan.doi.10.26419-2fres.01065.010.pdf",
+     "values": {
+      "635": 44.0,
+      "4953": 49.0
+     },
+     "start": "2026-08-09",
+     "end": "2026-08-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Fox News",
+     "sample": 1006,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 1.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-senate-battle-looms-michigan",
+     "values": {
+      "635": 47.0,
+      "4953": 52.0
+     },
+     "start": "2026-08-06",
+     "end": "2026-08-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "TIPP Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1528,
+     "population": "RV",
+     "moe": 2.6,
+     "undecided": 11.0,
+     "url": "https://tippinsights.com/league-of-american-workers-survey-michigan-2/",
+     "values": {
+      "635": 34.0,
+      "4953": 48.0
+     },
+     "start": "2026-08-06",
+     "end": "2026-08-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "TIPP Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1215,
+     "population": "LV",
+     "moe": 2.7,
+     "undecided": 5.0,
+     "url": "https://tippinsights.com/league-of-american-workers-survey-michigan-2/",
+     "values": {
+      "635": 37.0,
+      "4953": 53.0
+     },
+     "start": "2026-08-06",
+     "end": "2026-08-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "EPIC-MRA",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 15.0,
+     "url": "https://ssl2002.webhosting.comcast.net/epic-mra/press/Stwd_Survey_July2026_Media_Freq.pdf",
+     "values": {
+      "635": 38.0,
+      "4953": 47.0
+     },
+     "start": "2026-07-24",
+     "end": "2026-07-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mitchell Research & Communications",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 672,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 10.0,
+     "url": "https://static1.squarespace.com/static/5f14ae6fb2a20e01e9c6d608/t/6a6d26262f442f133d15fa49/1785538087149/MITCHELL+MI+Poll+Nov+Electio+Press+Release+7-31-2026+305PM_A.pdf",
+     "values": {
+      "635": 44.0,
+      "4953": 46.0
+     },
+     "start": "2026-07-28",
+     "end": "2026-07-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Glengariff Group",
+     "partisan": null,
+     "sponsor": "Poll commissioned jointly by the Michigan Education Association and Business Leaders for Michigan",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 16.0,
+     "url": "https://mea.org/wp-content/uploads/2026/07/MICHIGAN-EDUCATION-SURVEY-REPORT-FINAL54.pdf",
+     "values": {
+      "635": 39.0,
+      "4953": 44.0
+     },
+     "start": "2026-07-22",
+     "end": "2026-07-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mitchell Research & Communications",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 827,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 9.0,
+     "url": null,
+     "values": {
+      "635": 40.0,
+      "4953": 51.0
+     },
+     "start": "2026-06-11",
+     "end": "2026-06-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "TIPP Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1456,
+     "population": "RV",
+     "moe": 2.7,
+     "undecided": 11.0,
+     "url": "https://tippinsights.com/league-of-american-workers-survey-michigan/",
+     "values": {
+      "635": 35.0,
+      "4953": 46.0
+     },
+     "start": "2026-05-20",
+     "end": "2026-05-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "TIPP Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1163,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 7.0,
+     "url": "https://tippinsights.com/league-of-american-workers-survey-michigan/",
+     "values": {
+      "635": 38.0,
+      "4953": 49.0
+     },
+     "start": "2026-05-20",
+     "end": "2026-05-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Glengariff Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": 2.0,
+     "undecided": 14.0,
+     "url": null,
+     "values": {
+      "635": 41.0,
+      "4953": 45.0
+     },
+     "start": "2026-01-27",
+     "end": "2026-02-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Glengariff Group",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": null,
+     "values": {
+      "635": 45.0,
+      "4953": 47.0
+     },
+     "start": "2026-01-02",
+     "end": "2026-01-06",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 4.9,
+     "url": "https://www.270towin.com/2026-governor-polls/michigan",
+     "values": {
+      "635": 42.7,
+      "4953": 52.4
+     },
+     "start": "2026-10-08",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.1,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/michigan-governor-general-election/polling",
+     "values": {
+      "635": 42.5,
+      "4953": 51.4
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.2,
+     "url": "https://fiftyplusone.news/polls/governor/general/michigan",
+     "values": {
+      "635": 42.2,
+      "4953": 51.6
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.0,
+     "url": "https://www.realclearpolling.com/polls/governor/general/2026/michigan/benson-vs-james",
+     "values": {
+      "635": 42.6,
+      "4953": 51.4
+     },
+     "start": "2026-10-02",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.8,
+     "url": null,
+     "values": {
+      "635": 42.4,
+      "4953": 51.8
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 15,
+    "from": "2026-10-18",
+    "to": "2026-11-01",
+    "values": {
+     "4953": 51.4,
+     "635": 42.5
+    }
+   },
+   "average_independent": {
+    "polls": 12,
+    "from": "2026-10-18",
+    "to": "2026-11-01",
+    "values": {
+     "4953": 51.8,
+     "635": 42.5
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-08-04",
+     "values": {
+      "4953": 45.7,
+      "635": 40.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-08-11",
+     "values": {
+      "4953": 48.5,
+      "635": 41.5
+     },
+     "polls": 6
+    },
+    {
+     "date": "2026-08-18",
+     "values": {
+      "4953": 49.4,
+      "635": 42.0
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-08-25",
+     "values": {
+      "4953": 51.5,
+      "635": 42.8
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-09-01",
+     "values": {
+      "4953": 48.7,
+      "635": 42.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-08",
+     "values": {
+      "4953": 48.5,
+      "635": 42.0
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-09-15",
+     "values": {
+      "4953": 48.8,
+      "635": 41.6
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-09-22",
+     "values": {
+      "4953": 49.0,
+      "635": 40.3
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-09-29",
+     "values": {
+      "4953": 50.0,
+      "635": 41.4
+     },
+     "polls": 9
+    },
+    {
+     "date": "2026-10-06",
+     "values": {
+      "4953": 49.1,
+      "635": 41.6
+     },
+     "polls": 9
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "4953": 49.4,
+      "635": 43.1
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "4953": 50.0,
+      "635": 41.8
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "4953": 51.1,
+      "635": 42.6
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "4953": 51.4,
+      "635": 42.5
+     },
+     "polls": 15
+    }
+   ],
+   "result": {
+    "4953": 54.6,
+    "635": 43.7
+   },
+   "miss": {
+    "winner": 4953,
+    "runner_up": 635,
+    "polled_margin": 8.9,
+    "actual_margin": 10.9,
+    "difference": 2.0
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4953,
+   "name": "Jocelyn Benson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/SOS%20Jocelyn%20Benson%20web%20%28cropped%29.jpg",
+   "website": "https://jocelynbenson.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2615251,
+    "share": 0.5457,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 635,
+   "name": "John James",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20John%20James%20official%20photo%2C%20118th%20Congress.jpg",
+   "website": "https://web.archive.org/web/20261101171707/https://johnjamesmi.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "MI",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 1973,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.858
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.483,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.5,
+      0.884
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.584
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.436
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.999
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.705
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.5,
+      0.254
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.673,
+      0.8
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.268,
+      0.684
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.75,
+      0.287
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.5,
+      0.393
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.692
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.228
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.5,
+      0.279
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.377
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.994
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.5,
+      0.775
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.272,
+      0.67
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2094566,
+    "share": 0.4371,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 45,
+   "money": null
+  },
+  {
+   "id": 4955,
+   "name": "Perry Johnson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Perry%20Johnson%20Portrait.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 328194,
+    "share": 0.352,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4954,
+   "name": "Chris Swanson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 252236,
+    "share": 0.1678,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4956,
+   "name": "Mike Cox",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Cox%20Summer%202009.JPG",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 121261,
+    "share": 0.13,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4957,
+   "name": "Aric Nesbitt",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://www.misenategop.com/wp-content/uploads/2019/01/Nesbitt-580x770.jpg",
+   "website": "https://www.senatoraricnesbitt.com",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "MI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 491,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 16295,
+    "share": 0.0175,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": true,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 46,
+   "money": null
+  }
+ ]
+}

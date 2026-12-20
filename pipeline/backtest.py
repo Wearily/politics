@@ -9,7 +9,7 @@ Two checks, neither of which needs us to call any axis "left" or "right":
 
 - Per axis: how strongly the axis tracks NOMINATE, in either direction. An
   axis near zero is either a real cross-cutting issue (trade, surveillance)
-  or a badly labelled one, so those are listed for a person to look at.
+  or a badly labeled one, so those are listed for a person to look at.
 - Overall: across pairs of members, do distances in our positions rise with
   distances on NOMINATE?
 

@@ -18,7 +18,7 @@ The stages one at a time, in the order `run` runs them:
     python -m pipeline votes             load roll calls and votes for rostered members
     python -m pipeline bills             load bill titles, summaries and sponsors
     python -m pipeline label-bills       AI: what each bill means for each axis (costs money)
-    python -m pipeline score-record      labelled votes and sponsorships -> record positions
+    python -m pipeline score-record      labeled votes and sponsorships -> record positions
     python -m pipeline wiki-results      final results and who was on each ballot, from Wikipedia's race pages
     python -m pipeline money             where each campaign's money came from, and outside spending
     python -m pipeline polls             opinion polls and trackers' averages from Wikipedia's race pages
@@ -37,7 +37,7 @@ import argparse
 import json
 from datetime import datetime, timedelta
 
-from . import checks, elections, judgments, run as runner, polls, money, wikipedia, backtest, bills, db, label_bills, publish, race_issues, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes
+from . import checks, elections, judgments, run as runner, polls, money, wikipedia, backtest, bills, db, label_bills, publish, race_issues, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes, statehouse
 
 
 def main() -> None:
@@ -94,6 +94,10 @@ def main() -> None:
     commands.add_parser("wiki-results").add_argument("--refresh", action="store_true")
     commands.choices["money"].add_argument("--donors", action="store_true")
     commands.add_parser("polls")
+    statehouse_cmd = commands.add_parser("statehouse")
+    statehouse_cmd.add_argument("--state", required=True)
+    statehouse_cmd.add_argument("--refresh", action="store_true")
+    statehouse_cmd.add_argument("--members-only", action="store_true")
     commands.add_parser("websites").add_argument("--limit", type=int, default=None)
     commands.add_parser("publish").add_argument("--cycle", type=int, default=2026)
     review_cmd = commands.add_parser("review")
@@ -149,6 +153,9 @@ def main() -> None:
             result = money.run(conn, elections.load(args.election))
             if args.donors:
                 result["donors"] = money.load_donors(conn, elections.load(args.election))
+        elif args.command == "statehouse":
+            db.migrate(conn)
+            result = statehouse.run(conn, args.state, refresh=args.refresh, members_only=args.members_only)
         elif args.command == "polls":
             result = polls.run(conn)
         elif args.command == "websites":

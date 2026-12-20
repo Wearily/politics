@@ -9,7 +9,7 @@ to go deeper.
 There are two quizzes with different jobs.
 
 - **The base quiz** builds the person's political profile. It is the same for
-  everyone, has nothing to do with any race, and is the centre of onboarding.
+  everyone, has nothing to do with any race, and is the center of onboarding.
 - **A race quiz** is a short optional follow-up on one race's page. It asks
   only about what separates the candidates in that race.
 
@@ -165,7 +165,7 @@ political compass is, but with far more than two dimensions behind it.
 - **The map.** One picture: the person as a dot among all sitting senators.
   The 50-60 axes are reduced to the two directions along which senators
   actually differ most, worked out from the data rather than assumed. Each
-  direction is labelled by the axes that drive it. The map is a summary for
+  direction is labeled by the axes that drive it. The map is a summary for
   orientation; matching never uses it.
 - **Closest and furthest.** The few senators nearest to and furthest from the
   person overall, as a first taste of matching.

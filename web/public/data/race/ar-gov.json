@@ -1,0 +1,235 @@
+{
+ "id": "ar-gov",
+ "state": "AR",
+ "name": "Arkansas Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-03-03",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4858,
+     "name": "Sarah Huckabee Sanders"
+    },
+    {
+     "id": 4856,
+     "name": "Fredrick Love"
+    },
+    {
+     "id": 4859,
+     "name": "Colt Shelby"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Hendrix College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Talk Business & Politics",
+     "sample": 709,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": 6.0,
+     "url": "https://talkbusiness.net/2026/10/poll-gov-sanders-stretches-lead-over-two-opponents-shelby-support-grows/",
+     "values": {
+      "4856": 32.0,
+      "4858": 51.0,
+      "4859": 11.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Hendrix College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1217,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 8.0,
+     "url": "https://talkbusiness.net/2026/08/poll-gov-sanders-holds-lead-over-two-opponents/",
+     "values": {
+      "4856": 40.0,
+      "4858": 45.0,
+      "4859": 7.0
+     },
+     "start": "2026-08-11",
+     "end": "2026-08-12",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-10-13",
+    "to": "2026-10-13",
+    "values": {
+     "4856": 32.0,
+     "4858": 51.0,
+     "4859": 11.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-10-13",
+    "to": "2026-10-13",
+    "values": {
+     "4856": 32.0,
+     "4858": 51.0,
+     "4859": 11.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "4858": 53.8,
+    "4856": 38.6,
+    "4859": 7.5
+   },
+   "miss": {
+    "winner": 4858,
+    "runner_up": 4856,
+    "polled_margin": 19.0,
+    "actual_margin": 15.2,
+    "difference": -3.8
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 4858,
+   "name": "Sarah Huckabee Sanders",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor%20Sarah%20Huckabee%20Sanders%202026.jpg",
+   "website": "https://www.sarahforgovernor.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 477996,
+    "share": 0.5382,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4856,
+   "name": "Fredrick Love",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep%20Fredrick%20J%20Love%20%28cropped%29.jpg",
+   "website": "https://www.fredloveforarkansas.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 343057,
+    "share": 0.3863,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4859,
+   "name": "Colt Shelby",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.colt4arkansas.org/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 67025,
+    "share": 0.0755,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4857,
+   "name": "Supha Xayprasith-Mays",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 24520,
+    "share": 0.1897,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -274,9 +274,11 @@ def average(polls: list[dict], on: date, window_days: int = WINDOW_DAYS, indepen
 def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
     report = {"races_with_polls": 0, "polls": 0, "outside_averages": 0, "tables_skipped_no_ballot_match": 0}
     conn.execute("delete from poll where contest_id in (select c.id from contest c join race r on r.id = c.race_id where r.cycle = %s)", (cycle,))
-    for race_id, state, special in conn.execute(
-            "select id, state, is_special from race where cycle = %s and office = 'us_senate' order by state", (cycle,)).fetchall():
-        title = wikipedia.page_title(state, special, cycle)
+    # Statewide races with a page of their own. House polls sit on a shared state page and are not read yet.
+    for race_id, state, special, office in conn.execute(
+            "select id, state, is_special, office from race where cycle = %s and office in ('us_senate', 'governor') "
+            "order by office desc, state", (cycle,)).fetchall():
+        title = wikipedia.page_title(state, special, cycle, office)
         text = wikipedia.fetch(title)
         if not text:
             continue

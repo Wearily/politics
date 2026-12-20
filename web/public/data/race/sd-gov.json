@@ -1,0 +1,728 @@
+{
+ "id": "sd-gov",
+ "state": "SD",
+ "name": "South Dakota Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-06-02",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-06-02",
+   "candidates": [
+    {
+     "id": 5039,
+     "name": "Toby Doeden"
+    },
+    {
+     "id": 5040,
+     "name": "Larry Rhoden"
+    },
+    {
+     "id": 4229,
+     "name": "Dusty Johnson"
+    },
+    {
+     "id": 5041,
+     "name": "Jon Hansen"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "The Public Sentiment Institute",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 3.0,
+     "url": "https://tpsiofficial.substack.com/p/tpsi-south-dakota-republican-gubernatorial",
+     "values": {
+      "4229": 27.0,
+      "5039": 24.0,
+      "5040": 32.0,
+      "5041": 13.0
+     },
+     "start": "2026-05-26",
+     "end": "2026-05-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Meeting Street Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Conservative Agenda for America",
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 15.0,
+     "url": "https://northernplainsnews.substack.com/p/virginia-nonprofits-poll-memo-casts",
+     "values": {
+      "4229": 19.0,
+      "5039": 22.0,
+      "5040": 23.0,
+      "5041": 21.0
+     },
+     "start": "2026-05-18",
+     "end": "2026-05-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 432,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 16.0,
+     "url": "https://www.keloland.com/keloland-com-original/doeden-surpasses-johnson-in-latest-keloland-emerson-poll/",
+     "values": {
+      "4229": 23.0,
+      "5039": 26.0,
+      "5040": 19.0,
+      "5041": 16.0
+     },
+     "start": "2026-05-18",
+     "end": "2026-05-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Mason-Dixon Polling & Strategy",
+     "partisan": null,
+     "sponsor": "Poll sponsored by South Dakota News Watch and the Chiesman Center for Democracy at the University of South Dakota",
+     "sample": 500,
+     "population": "RV",
+     "moe": 4.5,
+     "undecided": 14.0,
+     "url": "https://www.sdnewswatch.org/south-dakota-republican-gop-primary-governor-gubernatorial/",
+     "values": {
+      "4229": 34.0,
+      "5039": 17.0,
+      "5040": 17.0,
+      "5041": 18.0
+     },
+     "start": "2026-04-07",
+     "end": "2026-04-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by KELO-TV and Nexstar Media",
+     "sample": 413,
+     "population": "LV",
+     "moe": 4.8,
+     "undecided": 23.0,
+     "url": "https://emersoncollegepolling.com/south-dakota-2026-poll-dusty-johnson-leads-incumbent-larry-rhoden-in-governor-election/",
+     "values": {
+      "4229": 28.0,
+      "5039": 18.0,
+      "5040": 17.0,
+      "5041": 14.0
+     },
+     "start": "2026-03-07",
+     "end": "2026-03-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Opinion Strategies",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Rhoden's campaign",
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "4229": 33.0,
+      "5039": 16.0,
+      "5040": 28.0,
+      "5041": 10.0
+     },
+     "start": "2026-03-02",
+     "end": "2026-03-05",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Mason-Dixon Polling & Strategy",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 502,
+     "population": "RV",
+     "moe": 4.5,
+     "undecided": 21.0,
+     "url": "https://www.sdnewswatch.org/sd-poll-gop-gubernatorial-governor-rhoden-johnson-doeden-hanson/",
+     "values": {
+      "4229": 28.0,
+      "5039": 15.0,
+      "5040": 27.0,
+      "5041": 10.0
+     },
+     "start": "2025-10-16",
+     "end": "2025-10-20",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 3,
+    "from": "2026-05-19",
+    "to": "2026-05-27",
+    "values": {
+     "5040": 24.7,
+     "5041": 16.7,
+     "4229": 23.0,
+     "5039": 24.0
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-05-19",
+    "to": "2026-05-27",
+    "values": {
+     "5040": 25.5,
+     "5041": 14.5,
+     "4229": 25.0,
+     "5039": 25.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-06-02",
+     "values": {
+      "5040": 24.7,
+      "5041": 16.7,
+      "4229": 23.0,
+      "5039": 24.0
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "5039": 30.6,
+    "5040": 25.2,
+    "4229": 23.4,
+    "5041": 20.8
+   },
+   "miss": {
+    "winner": 5039,
+    "runner_up": 5040,
+    "polled_margin": -0.7,
+    "actual_margin": 5.4,
+    "difference": 6.1
+   }
+  },
+  "primary_runoff:REP": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 5040,
+     "name": "Larry Rhoden"
+    },
+    {
+     "id": 5039,
+     "name": "Toby Doeden"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 7.0,
+     "url": "https://www.keloland.com/keloland-com-original/republicans-picking-rhoden-by-wide-margin-in-new-poll/",
+     "values": {
+      "5039": 32.0,
+      "5040": 62.0
+     },
+     "start": "2026-07-12",
+     "end": "2026-07-13",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-07-13",
+    "to": "2026-07-13",
+    "values": {
+     "5040": 62.0,
+     "5039": 32.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-07-13",
+    "to": "2026-07-13",
+    "values": {
+     "5040": 62.0,
+     "5039": 32.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "5040": 70.8,
+    "5039": 29.2
+   },
+   "miss": {
+    "winner": 5040,
+    "runner_up": 5039,
+    "polled_margin": 30.0,
+    "actual_margin": 41.7,
+    "difference": 11.7
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5040,
+     "name": "Larry Rhoden"
+    },
+    {
+     "id": 5042,
+     "name": "Dan Ahlers"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Mason-Dixon Polling & Strategy",
+     "partisan": null,
+     "sponsor": "Poll sponsored by South Dakota News Watch & Chiesman Center for Democracy at the University of South Dakota.",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 8.0,
+     "url": "https://www.sdnewswatch.org/south-dakota-poll-2026-governor-ahlers-rhoden/",
+     "values": {
+      "5040": 56.0,
+      "5042": 36.0
+     },
+     "start": "2026-10-12",
+     "end": "2026-10-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Democrats for Education Reform",
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 10.0,
+     "url": "https://www.documentcloud.org/documents/28817212-sd-sen-gov-concord-public-opinion-partners-oct-2026/",
+     "values": {
+      "5040": 48.0,
+      "5042": 38.0
+     },
+     "start": "2026-10-06",
+     "end": "2026-10-08",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-10-14",
+    "to": "2026-10-14",
+    "values": {
+     "5040": 56.0,
+     "5042": 36.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-10-14",
+    "to": "2026-10-14",
+    "values": {
+     "5040": 56.0,
+     "5042": 36.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "5040": 63.5,
+    "5042": 36.5
+   },
+   "miss": {
+    "winner": 5040,
+    "runner_up": 5042,
+    "polled_margin": 20.0,
+    "actual_margin": 27.0,
+    "difference": 7.0
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 5040,
+   "name": "Larry Rhoden",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Rhoden%202025%20%28cropped%29.jpg",
+   "website": "https://governorlarryrhoden.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 193335,
+    "share": 0.6349,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5042,
+   "name": "Dan Ahlers",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.danahlers.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 111161,
+    "share": 0.3651,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5039,
+   "name": "Toby Doeden",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary_runoff",
+    "party": "REP",
+    "votes": 34430,
+    "share": 0.2917,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "primary_runoff:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4229,
+   "name": "Dusty Johnson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dusty%20Johnson%20-%20117th%20Congress.jpg",
+   "website": "https://www.dustyjohnson.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "SD",
+    "from": 2019,
+    "to": null
+   },
+   "votes_on_record": 3921,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.443,
+      0.89
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.467,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.203,
+      0.992
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.45,
+      0.27
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.468
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.657
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.551,
+      0.994
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.817
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.001,
+      0.492
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.85
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.586,
+      0.697
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.349,
+      0.765
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.201,
+      0.722
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.283,
+      0.252
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.334,
+      0.508
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.996
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.419,
+      0.899
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.278
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.645,
+      0.92
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.036,
+      0.744
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 31856,
+    "share": 0.2338,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 50,
+   "money": null
+  },
+  {
+   "id": 5041,
+   "name": "Jon Hansen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 28341,
+    "share": 0.208,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

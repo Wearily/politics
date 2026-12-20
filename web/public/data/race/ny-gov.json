@@ -1,0 +1,885 @@
+{
+ "id": "ny-gov",
+ "state": "NY",
+ "name": "New York Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5112,
+     "name": "Kathy Hochul"
+    },
+    {
+     "id": 5113,
+     "name": "Bruce Blakeman"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 5.0,
+     "url": "https://researchco.ca/2026/11/01/midterms-2026-one/",
+     "values": {
+      "5112": 52.0,
+      "5113": 43.0
+     },
+     "start": "2026-10-30",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": 3.9,
+     "undecided": 4.0,
+     "url": "https://maristpoll.marist.edu/polls/the-midterm-elections-in-new-york-october-2026/",
+     "values": {
+      "5112": 53.0,
+      "5113": 42.0
+     },
+     "start": "2026-10-22",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1448,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 4.0,
+     "url": "https://maristpoll.marist.edu/polls/the-midterm-elections-in-new-york-october-2026/",
+     "values": {
+      "5112": 55.0,
+      "5113": 41.0
+     },
+     "start": "2026-10-22",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/ny-governor/2026-10-23/",
+     "values": {
+      "5112": 59.0,
+      "5113": 41.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 807,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 6.0,
+     "url": "https://sri.siena.edu/2026/10/28/siena-poll-of-likely-new-york-state-voters/",
+     "values": {
+      "5112": 54.0,
+      "5113": 40.0
+     },
+     "start": "2026-10-19",
+     "end": "2026-10-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quinnipiac University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1167,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 2.0,
+     "url": "https://poll.qu.edu/poll-release?releaseid=3972",
+     "values": {
+      "5112": 55.0,
+      "5113": 41.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 820,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 16.0,
+     "url": "https://www.politico.com/f/?id=000001a1-3bf3-d058-adf3-3bfb56120000",
+     "values": {
+      "5112": 53.0,
+      "5113": 31.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "OnMessage Inc.",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by the campaign of Saritha Komatireddy, the Republican nominee for Attorney General",
+     "sample": 1000,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 4.0,
+     "url": "https://nypost.com/2026/10/20/us-news/hochul-leads-blakeman-by-only-4-points-in-ny-governors-race-gop-internal-poll-claims/",
+     "values": {
+      "5112": 50.0,
+      "5113": 46.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-06",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by WPIX",
+     "sample": 900,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 8.0,
+     "url": "https://emersoncollegepolling.com/new-york-2026-poll-governor-hochul-leads-blakeman-by-12/",
+     "values": {
+      "5112": 52.0,
+      "5113": 40.0
+     },
+     "start": "2026-10-03",
+     "end": "2026-10-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1361,
+     "population": "RV",
+     "moe": 3.6,
+     "undecided": 5.0,
+     "url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_NYS_NOS-and-Tables_202610051034565bVw9_q.pdf",
+     "values": {
+      "5112": 53.0,
+      "5113": 42.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1046,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 11.0,
+     "url": "https://nypost.com/2026/10/05/us-news/more-than-half-of-new-york-voters-concerned-about-rise-of-socialism-poll/",
+     "values": {
+      "5112": 48.0,
+      "5113": 41.0
+     },
+     "start": "2026-09-23",
+     "end": "2026-09-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quinnipiac University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1026,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 2.0,
+     "url": "https://poll.qu.edu/poll-release?releaseid=3967",
+     "values": {
+      "5112": 58.0,
+      "5113": 39.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Siena College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1144,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 9.0,
+     "url": "https://sri.siena.edu/2026/09/23/siena-poll-of-likely-new-york-state-voters-hochul-50-blakeman-41/",
+     "values": {
+      "5112": 50.0,
+      "5113": 41.0
+     },
+     "start": "2026-09-11",
+     "end": "2026-09-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "McLaughlin & Associates",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 5.0,
+     "url": "https://nypost.com/2026/09/08/us-news/blakeman-poll-claims-hes-within-4-points-of-toppling-hochul/",
+     "values": {
+      "5112": 50.0,
+      "5113": 46.0
+     },
+     "start": "2026-08-27",
+     "end": "2026-08-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Education Reform Now",
+     "sample": 505,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 11.0,
+     "url": "https://www.politico.com/f/?id=000001a0-63f8-d286-a1b8-fffc39b00000",
+     "values": {
+      "5112": 50.0,
+      "5113": 34.0
+     },
+     "start": "2026-08-19",
+     "end": "2026-08-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Siena College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 811,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 11.0,
+     "url": "https://sri.siena.edu/2026/08/12/siena-poll-of-likely-new-york-state-voters-hochul-49-blakeman-39/",
+     "values": {
+      "5112": 49.0,
+      "5113": 39.0
+     },
+     "start": "2026-08-03",
+     "end": "2026-08-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Moxie Strategies",
+     "partisan": null,
+     "sponsor": "Poll sponsored by the Firefighters Association of the State of New York",
+     "sample": 813,
+     "population": "RV",
+     "moe": 4.3,
+     "undecided": 7.0,
+     "url": "https://empirereportnewyork.com/poll-new-york-voters-overwhelmingly-say-its-time-to-quadruple-the-volunteer-firefighter-tax-credit/",
+     "values": {
+      "5112": 49.0,
+      "5113": 37.0
+     },
+     "start": "2026-07-22",
+     "end": "2026-07-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Red Oak Strategic",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Strong And Safe, a super PAC supporting Blakeman",
+     "sample": 2000,
+     "population": "RV",
+     "moe": 2.2,
+     "undecided": 10.0,
+     "url": "https://vinnews.com/2026/07/28/nyp-hochul-leads-blakeman-by-4-points-in-gop-backed-poll-as-new-york-governors-race-tightens/",
+     "values": {
+      "5112": 47.0,
+      "5113": 43.0
+     },
+     "start": "2026-07-07",
+     "end": "2026-07-12",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Coalition to Protect Nassau Taxpayers",
+     "sample": 1085,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 12.0,
+     "url": "https://nypost.com/2026/07/06/us-news/nyc-ny-state-politics-live-updates-on-governors-race-more/",
+     "values": {
+      "5112": 47.0,
+      "5113": 41.0
+     },
+     "start": "2026-06-30",
+     "end": "2026-07-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1120,
+     "population": "RV",
+     "moe": 3.6,
+     "undecided": 15.0,
+     "url": "https://sri.siena.edu/2026/06/25/hochul-favorability-approval-ratings-edge-up-as-does-her-general-election-lead-over-blakeman-now-52-32-from-49-33/",
+     "values": {
+      "5112": 52.0,
+      "5113": 32.0
+     },
+     "start": "2026-06-17",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pollfinity Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 229,
+     "population": "RV",
+     "moe": 6.5,
+     "undecided": 10.0,
+     "url": "https://pollfinity.com/polls/ny-governor-2026",
+     "values": {
+      "5112": 50.0,
+      "5113": 40.0
+     },
+     "start": "2026-06-11",
+     "end": "2026-06-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pollfinity Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 229,
+     "population": "RV",
+     "moe": 6.5,
+     "undecided": 14.0,
+     "url": "https://pollfinity.com/polls/ny-governor-2026",
+     "values": {
+      "5112": 46.0,
+      "5113": 35.0
+     },
+     "start": "2026-06-11",
+     "end": "2026-06-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Siena College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 806,
+     "population": "RV",
+     "moe": 4.2,
+     "undecided": 16.0,
+     "url": "https://sri.siena.edu/wp-content/uploads/2026/05/SNY0426-Release-Crosstabs.pdf",
+     "values": {
+      "5112": 49.0,
+      "5113": 33.0
+     },
+     "start": "2026-04-27",
+     "end": "2026-04-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights/Tusk Strategies",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "RV",
+     "moe": 5.4,
+     "undecided": 5.0,
+     "url": "https://www.politico.com/f/?id=0000019d-407c-d107-a19d-e6ff72210000",
+     "values": {
+      "5112": 55.0,
+      "5113": 40.0
+     },
+     "start": "2026-03-24",
+     "end": "2026-03-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Siena College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 804,
+     "population": "RV",
+     "moe": 4.5,
+     "undecided": 16.0,
+     "url": "https://sri.siena.edu/wp-content/uploads/2026/03/SNY-March-2026-Poll-Release-3-31-26-FINAL.pdf",
+     "values": {
+      "5112": 47.0,
+      "5113": 34.0
+     },
+     "start": "2026-03-23",
+     "end": "2026-03-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "McLaughlin & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Blakeman's campaign",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 5.0,
+     "url": "https://www.politico.com/newsletters/new-york-playbook/2026/03/25/bruce-is-no-lee-00843339",
+     "values": {
+      "5112": 52.0,
+      "5113": 43.0
+     },
+     "start": "2026-03-04",
+     "end": "2026-03-08",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 805,
+     "population": "RV",
+     "moe": 4.5,
+     "undecided": 15.0,
+     "url": "https://sri.siena.edu/2026/03/04/strong-majorities-of-democrats-nyc-voters-support-gov-leg-giving-nyc-ability-to-raise-income-tax-on-its-residents-earning-at-least-1m/",
+     "values": {
+      "5112": 51.0,
+      "5113": 31.0
+     },
+     "start": "2026-02-23",
+     "end": "2026-02-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1442,
+     "population": "RV",
+     "moe": 3.3,
+     "undecided": 15.0,
+     "url": "https://maristpoll.marist.edu/polls/the-state-of-new-york-in-an-election-year-february-2026/",
+     "values": {
+      "5112": 50.0,
+      "5113": 33.0
+     },
+     "start": "2026-02-16",
+     "end": "2026-02-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "MAD Global Strategy",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Natural Allies for a Clean Energy Future",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 19.0,
+     "url": "https://yonkerstimes.com/new-poll-shows-new-york-voters-support-hochuls-pragmatic-leadership-on-natural-gas-and-renewables-by-wide-margins/",
+     "values": {
+      "5112": 47.0,
+      "5113": 34.0
+     },
+     "start": "2026-02-02",
+     "end": "2026-02-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Siena College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 802,
+     "population": "RV",
+     "moe": 4.3,
+     "undecided": 17.0,
+     "url": "https://sri.siena.edu/2026/02/03/hochul-with-her-best-ever-favorability-rating-49-40-continues-to-hold-commanding-leads-over-blakeman-54-28-among-dems-delgado-64-11/",
+     "values": {
+      "5112": 54.0,
+      "5113": 28.0
+     },
+     "start": "2026-01-26",
+     "end": "2026-01-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "John Zogby Strategies",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 844,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 8.0,
+     "url": "https://johnzogbystrategies.com/new-john-zogby-strategies-poll-hochul-leads-comfortably-today-but-could-lose-support-from-independents-and-upstate/",
+     "values": {
+      "5112": 53.0,
+      "5113": 39.0
+     },
+     "start": "2026-01-06",
+     "end": "2026-01-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "John Zogby Strategies",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 844,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 9.0,
+     "url": "https://johnzogbystrategies.com/new-john-zogby-strategies-poll-hochul-leads-comfortably-today-but-could-lose-support-from-independents-and-upstate/",
+     "values": {
+      "5112": 49.0,
+      "5113": 34.0
+     },
+     "start": "2026-01-06",
+     "end": "2026-01-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 801,
+     "population": "RV",
+     "moe": 4.1,
+     "undecided": 21.0,
+     "url": null,
+     "values": {
+      "5112": 50.0,
+      "5113": 25.0
+     },
+     "start": "2025-12-08",
+     "end": "2025-12-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "J.L. Partners",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 17.0,
+     "url": null,
+     "values": {
+      "5112": 47.0,
+      "5113": 36.0
+     },
+     "start": "2025-11-09",
+     "end": "2025-11-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Siena College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 37.0,
+     "url": null,
+     "values": {
+      "5112": 44.0,
+      "5113": 19.0
+     },
+     "start": "2025-06-23",
+     "end": "2025-06-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GrayHouse",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 20.0,
+     "url": null,
+     "values": {
+      "5112": 44.0,
+      "5113": 36.0
+     },
+     "start": "2025-04-22",
+     "end": "2025-04-24",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.7,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/new-york-governor-general-election/polling",
+     "values": {
+      "5112": 53.3,
+      "5113": 41.0
+     },
+     "start": "2026-10-19",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.4,
+     "url": "https://fiftyplusone.news/polls/governor/general/new-york",
+     "values": {
+      "5112": 52.9,
+      "5113": 40.7
+     },
+     "start": "2026-10-19",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 6.5,
+     "url": "https://www.realclearpolling.com/polls/governor/general/2026/new-york/hochul-vs-blakeman",
+     "values": {
+      "5112": 52.5,
+      "5113": 41.0
+     },
+     "start": "2026-09-11",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.9,
+     "url": null,
+     "values": {
+      "5112": 53.2,
+      "5113": 40.9
+     },
+     "start": "2026-10-14",
+     "end": "2026-10-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 8.7,
+     "url": "https://www.270towin.com/2026-governor-polls/new-york",
+     "values": {
+      "5112": 52.3,
+      "5113": 39.0
+     },
+     "start": "2026-09-11",
+     "end": "2026-10-06",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 5,
+    "from": "2026-10-19",
+    "to": "2026-11-01",
+    "values": {
+     "5112": 55.0,
+     "5113": 41.2
+    }
+   },
+   "average_independent": {
+    "polls": 5,
+    "from": "2026-10-19",
+    "to": "2026-11-01",
+    "values": {
+     "5112": 55.0,
+     "5113": 41.2
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-09-29",
+     "values": {
+      "5112": 52.0,
+      "5113": 40.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-06",
+     "values": {
+      "5112": 52.3,
+      "5113": 39.0
+     },
+     "polls": 6
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "5112": 51.5,
+      "5113": 38.5
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "5112": 53.2,
+      "5113": 38.5
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "5112": 55.2,
+      "5113": 38.8
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "5112": 55.0,
+      "5113": 41.2
+     },
+     "polls": 5
+    }
+   ],
+   "result": {
+    "5112": 30.1,
+    "5113": 19.8
+   },
+   "miss": {
+    "winner": 5112,
+    "runner_up": 5113,
+    "polled_margin": 13.8,
+    "actual_margin": 10.3,
+    "difference": -3.5
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5112,
+   "name": "Kathy Hochul",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kathy%20Hochul%2C%20November%202017.jpeg",
+   "website": "https://kathyhochul.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 2011,
+    "to": 2013
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 3795641,
+    "share": 0.3011,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 68,
+   "money": null
+  },
+  {
+   "id": 5113,
+   "name": "Bruce Blakeman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Donald%20J.%20Trump%20delivers%20remarks%20on%20the%20economy%20at%20Rockland%20Community%20College%20in%20Suffern%2C%20New%20York%20on%20Friday%2C%20May%2022%2C%202026%20-%2017%20%28cropped%29.jpg",
+   "website": "https://www.blakemanfornewyork.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2499721,
+    "share": 0.1983,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

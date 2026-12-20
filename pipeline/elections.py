@@ -21,7 +21,7 @@ class Office:
     code: str                 # as stored on race.office
     title: str                # what the holder is called
     body: str                 # "Senate", "House": used in race names
-    fec_office: str           # the FEC's letter for the office on its candidate file
+    fec_office: str | None    # the FEC's letter for the office; None for a state office, which has no FEC filers
     by_district: bool         # one seat per district rather than per state
     term_years: int           # how long a campaign for it can raise money: the length of the term
     unsupported: frozenset    # stages that cannot yet read this office, with the reason in the docs
@@ -36,6 +36,9 @@ OFFICES = {
     # One national race. State-by-state primaries, the calendar and results are not built.
     "us_president": Office("us_president", "President", "President", "P", False, 4,
                            frozenset({"calendar", "wiki-results", "polls"})),
+    # A state office: candidates come from the ballots, not the FEC. Money is filed with the state.
+    "governor": Office("governor", "Governor", "Governor", None, False, 4,
+                       frozenset({"calendar", "money", "donors"})),
 }
 
 

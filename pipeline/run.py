@@ -24,7 +24,7 @@ from typing import Callable
 
 import psycopg
 
-from . import (bills, checks, db, election_calendar, elections, enrich, field, judgments, label_bills, money, polls,
+from . import (ballot_roster, bills, checks, db, election_calendar, elections, enrich, field, judgments, label_bills, money, polls,
                publish, race_issues, roster, score_record, taxonomy, votes, wikipedia)
 
 
@@ -49,6 +49,8 @@ STAGES = [
           lambda conn, e, o: taxonomy.load_taxonomy(conn)),
     Stage("roster", "races from the election file, candidates from FEC registrations",
           lambda conn, e, o: roster.run(conn, e, refresh=o.refresh), downloads=True),
+    Stage("ballot-roster", "candidates from the ballots, for an office with no FEC filers",
+          lambda conn, e, o: ballot_roster.run(conn, e, refresh=o.refresh), downloads=True, optional=True),
     Stage("field", "people who have declared or said they may run, from the pages the election file names",
           lambda conn, e, o: field.run(conn, e, refresh=o.refresh), downloads=True, optional=True),
     Stage("race-issues", "issues that matter in one race only, from data/race_issues",

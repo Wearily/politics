@@ -1,0 +1,727 @@
+{
+ "id": "nm-gov",
+ "state": "NM",
+ "name": "New Mexico Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-06-02",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-06-02",
+   "candidates": [
+    {
+     "id": 4978,
+     "name": "Deb Haaland"
+    },
+    {
+     "id": 4979,
+     "name": "Sam Bregman"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research & Polling Inc.",
+     "partisan": null,
+     "sponsor": "Poll conducted for the Albuquerque Journal",
+     "sample": 534,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 18.0,
+     "url": "https://www.abqjournal.com/news/journal-poll-haaland-holds-solid-lead-over-bregman-in-hotly-contested-gubernatorial-primary-race/3029283",
+     "values": {
+      "4978": 52.0,
+      "4979": 30.0
+     },
+     "start": "2026-04-17",
+     "end": "2026-04-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by KRQE News 13",
+     "sample": 568,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 36.0,
+     "url": "https://emersoncollegepolling.com/new-mexico-2026-poll/",
+     "values": {
+      "4978": 40.0,
+      "4979": 24.0
+     },
+     "start": "2026-04-18",
+     "end": "2026-04-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Bregman's campaign",
+     "sample": 696,
+     "population": "RV",
+     "moe": 4.1,
+     "undecided": 29.0,
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGAztmKqDJOsMlUc-QHrg6mYi82YUTr_eWB4A6DMi3Wgwg4m1f_SI9icOp_tBGwuqwIhi4lWkfXL9ADgJD4zGrPGiH752w2oFIMXteXO16eXI2VHRC0T_3MalesmoiF2DrAPBaXs42GWZl3CoWfef2lCEPefFd8GgcEYHMIhUMF0mPdp5zbFJl/s2496/Bregman%20poll%20primary%20'26y.jpg",
+     "values": {
+      "4978": 46.0,
+      "4979": 25.0
+     },
+     "start": "2026-02-21",
+     "end": "2026-02-24",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "GBAO",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 18.0,
+     "url": "https://nmpoliticalreport.com/2026/02/20/new-poll-shows-haaland-still-comfortably-ahead-of-bregman-as-dem-primary-for-gov-heats-up/",
+     "values": {
+      "4978": 56.0,
+      "4979": 26.0
+     },
+     "start": "2026-02-09",
+     "end": "2026-02-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 909,
+     "population": "LV",
+     "moe": null,
+     "undecided": 27.0,
+     "url": null,
+     "values": {
+      "4978": 50.0,
+      "4979": 23.0
+     },
+     "start": "2026-01-12",
+     "end": "2026-01-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1000,
+     "population": "LV",
+     "moe": null,
+     "undecided": 24.0,
+     "url": "https://www.nytimes.com/interactive/polls/new-mexico-governor-election-polls-2026.html",
+     "values": {
+      "4978": 54.0,
+      "4979": 22.0
+     },
+     "start": "2025-10-08",
+     "end": "2025-10-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GBAO",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Haaland's campaign",
+     "sample": 355,
+     "population": "LV",
+     "moe": 5.2,
+     "undecided": 16.0,
+     "url": "https://nmpoliticalreport.com/2025/09/12/poll-shows-haaland-with-a-commanding-lead-in-dem-race-for-gov/",
+     "values": {
+      "4978": 55.0,
+      "4979": 19.0
+     },
+     "start": "2025-08-06",
+     "end": "2025-08-11",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1014,
+     "population": "LV",
+     "moe": null,
+     "undecided": 23.0,
+     "url": null,
+     "values": {
+      "4978": 63.0,
+      "4979": 14.0
+     },
+     "start": "2025-03-09",
+     "end": "2025-03-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 557,
+     "population": "LV",
+     "moe": null,
+     "undecided": 27.0,
+     "url": "https://joemonahansnewmexico.blogspot.com/2025/04/haaland-camp-sharpens-knives-as-bregman.html",
+     "values": {
+      "4978": 50.0,
+      "4979": 18.0
+     },
+     "start": "2024-12-04",
+     "end": "2024-12-05",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "4978": 72.4,
+    "4979": 27.6
+   },
+   "miss": null
+  },
+  "primary:REP": {
+   "held": "2026-06-02",
+   "candidates": [
+    {
+     "id": 4982,
+     "name": "Gregg Hull"
+    },
+    {
+     "id": 4983,
+     "name": "Doug Turner"
+    },
+    {
+     "id": 4984,
+     "name": "Duke Rodriguez"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Public Opinion Strategies",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 25.0,
+     "url": "https://www.santafenewmexican.com/news/elections/doug-turner-gaining-ground-on-gregg-hull-in-gop-primary-for-new-mexico-governor-poll/article_ff23f92f-addb-456f-a3ee-9abed5cb7468.html",
+     "values": {
+      "4982": 33.0,
+      "4983": 30.0,
+      "4984": 12.0
+     },
+     "start": "2026-05-18",
+     "end": "2026-05-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Research & Polling Inc.",
+     "partisan": null,
+     "sponsor": "Poll conducted for the Albuquerque Journal",
+     "sample": 477,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 40.0,
+     "url": "https://www.yahoo.com/news/articles/journal-poll-hull-leads-three-140200961.html",
+     "values": {
+      "4982": 30.0,
+      "4983": 21.0,
+      "4984": 9.0
+     },
+     "start": "2026-04-24",
+     "end": "2026-05-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 432,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 61.0,
+     "url": null,
+     "values": {
+      "4982": 21.0,
+      "4983": 9.0,
+      "4984": 10.0
+     },
+     "start": "2026-04-18",
+     "end": "2026-04-19",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-05-20",
+    "to": "2026-05-20",
+    "values": {
+     "4984": 12.0,
+     "4982": 33.0,
+     "4983": 30.0
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "4982": 47.0,
+    "4983": 36.9,
+    "4984": 16.1
+   },
+   "miss": {
+    "winner": 4982,
+    "runner_up": 4983,
+    "polled_margin": 3.0,
+    "actual_margin": 10.1,
+    "difference": 7.1
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4978,
+     "name": "Deb Haaland"
+    },
+    {
+     "id": 4982,
+     "name": "Gregg Hull"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 5.0,
+     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
+     "values": {
+      "4978": 51.0,
+      "4982": 44.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Research & Polling Inc.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1125,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 9.0,
+     "url": "https://www.abqjournal.com/news/journal-poll-haaland-maintains-lead-over-hull-as-new-mexicos-race-for-governor-nears-homestretch/3139307",
+     "values": {
+      "4978": 49.0,
+      "4982": 42.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SurveyUSA",
+     "partisan": null,
+     "sponsor": "Poll commissioned by KOB",
+     "sample": 567,
+     "population": "LV",
+     "moe": 5.1,
+     "undecided": 12.0,
+     "url": "https://www.kob.com/new-mexico/kob-poll-finds-haaland-leading-hull-by-6-points-in-head-to-head-race/",
+     "values": {
+      "4978": 47.0,
+      "4982": 41.0
+     },
+     "start": "2026-09-25",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Research & Polling Inc.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 516,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 8.0,
+     "url": "https://www.abqjournal.com/news/journal-poll-haaland-leads-hull-by-closer-than-expected-margin-in-new-mexicos-race-for-governor/3111874",
+     "values": {
+      "4978": 49.0,
+      "4982": 43.0
+     },
+     "start": "2026-08-21",
+     "end": "2026-08-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "BSP Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 800,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 27.0,
+     "url": "https://bspresearch.substack.com/p/deb-haaland-has-a-commanding-17-advantage",
+     "values": {
+      "4978": 41.0,
+      "4982": 24.0
+     },
+     "start": "2026-07-22",
+     "end": "2026-08-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "McLaughlin & Associates",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Hull's campaign",
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 9.0,
+     "url": "https://www.santafenewmexican.com/news/elections/hull-campaigns-poll-race-for-governor-of-new-mexico-statistically-tied/article_60922cf5-4d63-46e0-842b-fea10d355c53.html",
+     "values": {
+      "4978": 46.0,
+      "4982": 45.0
+     },
+     "start": "2026-07-13",
+     "end": "2026-07-15",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 11.9,
+     "url": null,
+     "values": {
+      "4978": 48.0,
+      "4982": 40.1
+     },
+     "start": "2026-10-09",
+     "end": "2026-10-09",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 1,
+    "from": "2026-11-02",
+    "to": "2026-11-02",
+    "values": {
+     "4978": 51.0,
+     "4982": 44.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-11-02",
+    "to": "2026-11-02",
+    "values": {
+     "4978": 51.0,
+     "4982": 44.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "4978": 57.4,
+    "4982": 42.6
+   },
+   "miss": {
+    "winner": 4978,
+    "runner_up": 4982,
+    "polled_margin": 7.0,
+    "actual_margin": 14.7,
+    "difference": 7.7
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 4978,
+   "name": "Deb Haaland",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Deb%20Haaland%2C%20official%20portrait%2C%20116th%20Congress%20%28cropped%29.jpg",
+   "website": "https://debhaaland.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NM",
+    "from": 2019,
+    "to": 2021
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 416455,
+    "share": 0.5736,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 66,
+   "money": null
+  },
+  {
+   "id": 4982,
+   "name": "Gregg Hull",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://gregghull.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 309547,
+    "share": 0.4264,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4979,
+   "name": "Sam Bregman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 60619,
+    "share": 0.2764,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4983,
+   "name": "Doug Turner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 44480,
+    "share": 0.3689,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4984,
+   "name": "Duke Rodriguez",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 19393,
+    "share": 0.1608,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4986,
+   "name": "Aubrey Blair Dunn",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4985,
+   "name": "David Gallegos",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.gallegosfornm.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4987,
+   "name": "Manuel Lardizabal",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4980,
+   "name": "Maggie Toulouse Oliver",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Maggie%20Toulouse%20Oliver.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4981,
+   "name": "Harold Pope Jr.",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

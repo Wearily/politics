@@ -1,0 +1,434 @@
+{
+ "id": "il-gov",
+ "state": "IL",
+ "name": "Illinois Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-03-17",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-03-17",
+   "candidates": [
+    {
+     "id": 5090,
+     "name": "Darren Bailey"
+    },
+    {
+     "id": 5091,
+     "name": "Ted Dabrowski"
+    },
+    {
+     "id": 5092,
+     "name": "James Mendrick"
+    },
+    {
+     "id": 5093,
+     "name": "Rick Heidner"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Osage Research",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Bailey's campaign",
+     "sample": 412,
+     "population": "LV",
+     "moe": 5.7,
+     "undecided": 22.0,
+     "url": "https://www.politico.com/f/?id=0000019c-07d8-d452-a99e-6ffee3750000",
+     "values": {
+      "5090": 57.0,
+      "5091": 8.0,
+      "5092": 4.0,
+      "5093": 9.0
+     },
+     "start": "2026-01-20",
+     "end": "2026-01-23",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Emerson College/WGN-TV",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 432,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 46.0,
+     "url": "https://emersoncollegepolling.com/illinois-2026-poll-krishamoorthi-leads-democratic-senate-primary-plurality-still-undecided/",
+     "values": {
+      "5090": 34.0,
+      "5091": 8.0,
+      "5092": 5.0,
+      "5093": 1.0
+     },
+     "start": "2026-01-03",
+     "end": "2026-01-05",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "5090": 53.3,
+    "5091": 29.0,
+    "5092": 9.6,
+    "5093": 8.1
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5089,
+     "name": "JB Pritzker"
+    },
+    {
+     "id": 5090,
+     "name": "Darren Bailey"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 6.0,
+     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
+     "values": {
+      "5089": 57.0,
+      "5090": 36.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/il-governor/2026-10-31/",
+     "values": {
+      "5089": 59.0,
+      "5090": 41.0
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "ActiVote",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": null,
+     "url": "https://www.activote.net/polls/2026/il-governor/2026-10-22/",
+     "values": {
+      "5089": 59.0,
+      "5090": 41.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of Illinois Springfield",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 550,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": 2.0,
+     "url": "https://www.nprillinois.org/government-politics/2026-10-30/how-much-weight-to-put-on-an-election-poll",
+     "values": {
+      "5089": 56.0,
+      "5090": 34.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll conducted for Chicago News Weekly",
+     "sample": 569,
+     "population": "LV",
+     "moe": null,
+     "undecided": 6.0,
+     "url": "https://www.cnwmedia.com/article/cnw-poll-pritzker-leads-bailey-by-20-points-democrats-ahead-in-four-other-statewide-races",
+     "values": {
+      "5089": 54.0,
+      "5090": 34.0
+     },
+     "start": "2026-09-30",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Victory Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1208,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 12.0,
+     "url": "https://www.fox32chicago.com/news/illinois-jb-pritzker-poll-nov-25",
+     "values": {
+      "5089": 54.0,
+      "5090": 34.0
+     },
+     "start": "2025-11-20",
+     "end": "2025-11-24",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 3,
+    "from": "2026-10-22",
+    "to": "2026-11-02",
+    "values": {
+     "5089": 57.3,
+     "5090": 37.0
+    }
+   },
+   "average_independent": {
+    "polls": 3,
+    "from": "2026-10-22",
+    "to": "2026-11-02",
+    "values": {
+     "5089": 57.3,
+     "5090": 37.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-11-03",
+     "values": {
+      "5089": 57.3,
+      "5090": 37.0
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "5089": 60.8,
+    "5090": 35.8
+   },
+   "miss": {
+    "winner": 5089,
+    "runner_up": 5090,
+    "polled_margin": 20.3,
+    "actual_margin": 25.0,
+    "difference": 4.7
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5089,
+   "name": "JB Pritzker",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JB%20Pritzker%202026%20%28cropped%203x4%29.jpg",
+   "website": "https://jbpritzker.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2582134,
+    "share": 0.6079,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5090,
+   "name": "Darren Bailey",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Darren%20Bailey%20at%20a%202022%20Campaign%20Event%20%28cropped2%29.jpg",
+   "website": "https://baileyforillinois.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1520909,
+    "share": 0.3581,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5094,
+   "name": "Collin Corbett",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.collinforil.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 143014,
+    "share": 0.0337,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5091,
+   "name": "Ted Dabrowski",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 165229,
+    "share": 0.2897,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5092,
+   "name": "James Mendrick",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 54599,
+    "share": 0.0957,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5093,
+   "name": "Rick Heidner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 46374,
+    "share": 0.0813,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

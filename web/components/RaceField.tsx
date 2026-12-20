@@ -146,7 +146,7 @@ function Card({ person, early }: { person: Candidate; early: boolean }) {
         </p>
         <p className="soft small">
           {person.votes_on_record > 0 ? `${person.votes_on_record.toLocaleString("en-US")} votes on record` : office ? "No votes loaded (served before 2013)" : "No voting record"}
-          {" · "}{person.status && person.raised == null ? "Not registered with the FEC yet" : `Raised ${money(person.raised)}`}
+          {person.status && person.raised == null ? " · Not registered with the FEC yet" : person.raised != null || person.money ? ` · Raised ${money(person.raised)}` : ""}
           {smallShare(person) !== null && ` · ${smallShare(person)}% from small donors`}
         </p>
         {person.photo && <p className="credit"><a href={person.photo}>Photo: Wikimedia Commons</a></p>}

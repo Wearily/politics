@@ -1,0 +1,59 @@
+# The 36 governor's races of 2026.
+#
+# A governor's race has no FEC filers. Its candidates are everyone who was on
+# a primary or general ballot, read from the race's Wikipedia page (the
+# ballot-roster stage), which cites each state's election office.
+#
+# NOT YET VERIFIED. Rules are copied from the same state's Senate race where
+# there is one and otherwise left at the defaults; a state can run its own
+# offices under different rules (Vermont and New Hampshire elect a governor
+# every two years, Georgia needs a majority in November). Check each against
+# the state's election office before relying on it. Campaign money is filed
+# with each state, not the FEC, and is not loaded.
+cycle: 2026
+office: governor
+general_date: 2026-11-03
+
+defaults:
+  special: false
+  primary_type: partisan
+  primary_method: plurality
+  general_method: plurality
+
+races:
+  - {state: AL, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AK, primary_type: top_four, general_method: ranked_choice}
+  - {state: AZ}
+  - {state: AR, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: CA, primary_type: top_two}
+  - {state: CO}
+  - {state: CT}
+  - {state: FL}
+  - {state: GA, primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: HI}
+  - {state: ID}
+  - {state: IL}
+  - {state: IA}
+  - {state: KS}
+  - {state: ME, primary_method: ranked_choice, general_method: ranked_choice}
+  - {state: MD}
+  - {state: MA}
+  - {state: MI}
+  - {state: MN}
+  - {state: NE}
+  - {state: NV}
+  - {state: NH}
+  - {state: NM}
+  - {state: NY}
+  - {state: OH}
+  - {state: OK, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: OR}
+  - {state: PA}
+  - {state: RI}
+  - {state: SC, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SD, primary_method: majority_runoff, primary_runoff_threshold: 0.35}
+  - {state: TN}
+  - {state: TX, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: VT}
+  - {state: WI}
+  - {state: WY}

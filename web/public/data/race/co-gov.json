@@ -1,0 +1,554 @@
+{
+ "id": "co-gov",
+ "state": "CO",
+ "name": "Colorado Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-06-30",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": "2026-06-30",
+   "candidates": [
+    {
+     "id": 4870,
+     "name": "Phil Weiser"
+    },
+    {
+     "id": 4871,
+     "name": "Michael Bennet"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 19.0,
+     "url": "https://coloradosun.com/2026/06/25/phil-weiser-michael-bennet-poll-colorado-governors-race/",
+     "values": {
+      "4870": 45.0,
+      "4871": 36.0
+     },
+     "start": "2026-06-24",
+     "end": "2026-06-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Fighting For Colorado PAC, which supports Weiser",
+     "sample": 505,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 34.0,
+     "url": "https://onsightpublicaffairs.com/2026/06/weiser-and-bennet-locked-in-a-tight-race-in-colorados-democratic-primary-for-governor/",
+     "values": {
+      "4870": 30.0,
+      "4871": 36.0
+     },
+     "start": "2026-06-01",
+     "end": "2026-06-02",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Tavern Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Rocky Mountain Way PAC, which supports Bennett",
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 36.0,
+     "url": null,
+     "values": {
+      "4870": 28.0,
+      "4871": 35.0
+     },
+     "start": "2026-05-31",
+     "end": "2026-06-01",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Colorado Community Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 796,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 25.0,
+     "url": "https://www.coloradocommunityresearch.com/past-polls-surveys/weiser-leads-bennet-particularly-among-voters-who-are-disillusioned-with-the-colorado-democratic-party",
+     "values": {
+      "4870": 41.0,
+      "4871": 34.0
+     },
+     "start": "2026-05-22",
+     "end": "2026-05-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Keating Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Colorado Professional Fire Fighters, which supports Bennet",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 21.0,
+     "url": null,
+     "values": {
+      "4870": 26.0,
+      "4871": 53.0
+     },
+     "start": "2026-01-26",
+     "end": "2026-02-01",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Global Strategy Group",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Bennet's campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 25.0,
+     "url": "https://www.michaelbennet.com/wp-content/uploads/2025/06/CO-Gov-Dem-Primary-Polling-Memo-F06.13.25.pdf",
+     "values": {
+      "4870": 22.0,
+      "4871": 53.0
+     },
+     "start": "2025-06-09",
+     "end": "2025-06-11",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-06-25",
+    "to": "2026-06-25",
+    "values": {
+     "4870": 45.0,
+     "4871": 36.0
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "4870": 56.9,
+    "4871": 43.1
+   },
+   "miss": {
+    "winner": 4870,
+    "runner_up": 4871,
+    "polled_margin": 9.0,
+    "actual_margin": 13.8,
+    "difference": 4.8
+   }
+  },
+  "primary:REP": {
+   "held": "2026-06-30",
+   "candidates": [
+    {
+     "id": 4872,
+     "name": "Victor Marx"
+    },
+    {
+     "id": 4873,
+     "name": "Barbara Kirkmeyer"
+    },
+    {
+     "id": 4874,
+     "name": "Scott Bottoms"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Freedom IEC, which supports Marx",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 38.0,
+     "url": "https://artthreat.net/34970-87490-victor-marx-leads-colorado-gop-primary-with-42-support-in-first-public-poll/",
+     "values": {
+      "4872": 42.0,
+      "4873": 13.0,
+      "4874": 7.0
+     },
+     "start": "2026-05-07",
+     "end": "2026-05-08",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "4872": 39.9,
+    "4873": 39.4,
+    "4874": 20.8
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4870,
+     "name": "Phil Weiser"
+    },
+    {
+     "id": 4872,
+     "name": "Victor Marx"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Keating Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 4.0,
+     "url": "https://keatingresearch.com/polls/colorado-statewide-november-2026/",
+     "values": {
+      "4870": 59.0,
+      "4872": 33.0
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Research Co.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 450,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 7.0,
+     "url": "https://researchco.ca/2026/11/02/midterms-2026-two/",
+     "values": {
+      "4870": 53.0,
+      "4872": 38.0
+     },
+     "start": "2026-10-31",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "CU Boulder/YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 710,
+     "population": "LV",
+     "moe": 4.5,
+     "undecided": null,
+     "url": "https://www.colorado.edu/lab/aprl/media/84",
+     "values": {
+      "4870": 57.0,
+      "4872": 37.0
+     },
+     "start": "2026-10-09",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by the Ballot Initiative Strategy Center.",
+     "sample": 600,
+     "population": "RV",
+     "moe": null,
+     "undecided": 10.0,
+     "url": "https://ballot.org/wp-content/uploads/2026/10/LRP-Topline-CO-BISC-State-Partners-10.8.26.pdf",
+     "values": {
+      "4870": 51.0,
+      "4872": 36.0
+     },
+     "start": "2026-09-16",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 3,
+    "from": "2026-10-20",
+    "to": "2026-11-02",
+    "values": {
+     "4872": 36.0,
+     "4870": 56.3
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-10-20",
+    "to": "2026-11-02",
+    "values": {
+     "4872": 37.5,
+     "4870": 55.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-11-03",
+     "values": {
+      "4872": 36.0,
+      "4870": 56.3
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "4870": 61.1,
+    "4872": 33.2
+   },
+   "miss": {
+    "winner": 4870,
+    "runner_up": 4872,
+    "polled_margin": 20.3,
+    "actual_margin": 27.9,
+    "difference": 7.6
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 4870,
+   "name": "Phil Weiser",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/AG%20Phil%20Weiser.jpg",
+   "website": "https://philforcolorado.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1639208,
+    "share": 0.6113,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4872,
+   "name": "Victor Marx",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20Marx%20%2852125665777%29%20%28cropped%29.jpg",
+   "website": "https://www.victor2026.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 890538,
+    "share": 0.3321,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5086,
+   "name": "Greg Lopez",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Greg%20Lopez%20in%202024.jpg",
+   "website": "https://www.greglopez.co/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "CO",
+    "from": 2024,
+    "to": 2025
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 74140,
+    "share": 0.0276,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": true,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 62,
+   "money": null
+  },
+  {
+   "id": 5087,
+   "name": "Erik Mulder",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 44651,
+    "share": 0.0167,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4871,
+   "name": "Michael Bennet",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruhle%2C%20Bennet%20and%20Carville.jpg",
+   "website": "https://michaelbennet.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "CO",
+    "from": 2009,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 383138,
+    "share": 0.4312,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 62,
+   "money": null
+  },
+  {
+   "id": 4873,
+   "name": "Barbara Kirkmeyer",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Colorado%20Senator%20Barbara%20Kirkmeyer%20in%202023%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 205992,
+    "share": 0.3938,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4874,
+   "name": "Scott Bottoms",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Bottoms%20by%20Gage%20Skidmore.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 108535,
+    "share": 0.2075,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

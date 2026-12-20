@@ -1,0 +1,1768 @@
+{
+ "id": "az-gov",
+ "state": "AZ",
+ "name": "Arizona Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 1600,
+     "name": "Andy Biggs"
+    },
+    {
+     "id": 1175,
+     "name": "David Schweikert"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "NextGen P",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1707,
+     "population": "LV",
+     "moe": 2.5,
+     "undecided": 17.0,
+     "url": "https://nxtgenp.com/post/July-Statewide-Flashpoll",
+     "values": {
+      "1175": 10.0,
+      "1600": 66.0
+     },
+     "start": "2026-07-08",
+     "end": "2026-07-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 425,
+     "population": "LV",
+     "moe": 4.8,
+     "undecided": 26.0,
+     "url": "https://www.noblepredictiveinsights.com/post/azgov-gop-primary-biggs-goes-big-before-primary-day",
+     "values": {
+      "1175": 10.0,
+      "1600": 60.0
+     },
+     "start": "2026-06-29",
+     "end": "2026-07-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NextGen P",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1683,
+     "population": "LV",
+     "moe": 2.5,
+     "undecided": 27.0,
+     "url": "https://nxtgenp.com/post/Republican-Primaries",
+     "values": {
+      "1175": 11.0,
+      "1600": 57.0
+     },
+     "start": "2026-06-16",
+     "end": "2026-06-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stealth Analytics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1100,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 34.0,
+     "url": "https://www.stealth-analytics.com/dispatches/az-gop-gubernatorial-primary-may-2026",
+     "values": {
+      "1175": 9.0,
+      "1600": 55.0
+     },
+     "start": "2026-05-13",
+     "end": "2026-05-15",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 375,
+     "population": "RV",
+     "moe": 5.0,
+     "undecided": 34.0,
+     "url": null,
+     "values": {
+      "1175": 18.0,
+      "1600": 48.0
+     },
+     "start": "2026-05-05",
+     "end": "2026-05-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NextGen P",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1255,
+     "population": "LV",
+     "moe": 2.7,
+     "undecided": 35.0,
+     "url": "https://nxtgenp.com/post/Biggs-Insurmountable-Lead",
+     "values": {
+      "1175": 10.0,
+      "1600": 52.0
+     },
+     "start": "2026-04-13",
+     "end": "2026-04-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 384,
+     "population": "RV",
+     "moe": 5.0,
+     "undecided": 41.0,
+     "url": "https://www.noblepredictiveinsights.com/post/azgov-biggs-benefits-from-field-consolidation-hobbs-holds-early-edge",
+     "values": {
+      "1175": 19.0,
+      "1600": 40.0
+     },
+     "start": "2026-02-23",
+     "end": "2026-02-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Center for Excellence in Polling",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 41.0,
+     "url": null,
+     "values": {
+      "1175": 12.0,
+      "1600": 28.0
+     },
+     "start": "2026-01-22",
+     "end": "2026-01-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 381,
+     "population": "RV",
+     "moe": 5.0,
+     "undecided": 24.0,
+     "url": "https://emersoncollegepolling.com/arizona-2026-governor/",
+     "values": {
+      "1175": 8.0,
+      "1600": 50.0
+     },
+     "start": "2025-11-08",
+     "end": "2025-11-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GrayHouse",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 397,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 36.0,
+     "url": "https://www.grayhouse.com/post/arizona-2026-statewide-elections-republican-opportunities-across-the-ballot",
+     "values": {
+      "1175": 2.0,
+      "1600": 43.0
+     },
+     "start": "2025-10-26",
+     "end": "2025-10-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 502,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 15.0,
+     "url": "https://azfreenews.com/2025/09/biggs-holds-commanding-lead-in-arizona-republican-gubernatorial-primary/",
+     "values": {
+      "1175": 11.0,
+      "1600": 48.0
+     },
+     "start": "2025-09-08",
+     "end": "2025-09-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 502,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 14.0,
+     "url": "https://azfreenews.com/2025/09/biggs-holds-commanding-lead-in-arizona-republican-gubernatorial-primary/",
+     "values": {
+      "1600": 55.0
+     },
+     "start": "2025-09-08",
+     "end": "2025-09-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 502,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 16.0,
+     "url": "https://azfreenews.com/2025/09/biggs-holds-commanding-lead-in-arizona-republican-gubernatorial-primary/",
+     "values": {
+      "1175": 23.0,
+      "1600": 61.0
+     },
+     "start": "2025-09-08",
+     "end": "2025-09-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Kreate Strategies",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 679,
+     "population": "RV",
+     "moe": null,
+     "undecided": 21.0,
+     "url": "https://cactuspolitics.com/2025/08/republican-primary-poll-shows-congressman-biggs-with-strong-lead-in-2026-governors-race",
+     "values": {
+      "1600": 65.0
+     },
+     "start": "2025-08-19",
+     "end": "2025-08-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 385,
+     "population": "RV",
+     "moe": 5.0,
+     "undecided": 36.0,
+     "url": "https://www.noblepredictiveinsights.com/post/robson-rewrites-the-2022-playbook-as-she-opens-with-an-early-lead-in-arizona-gop-primary",
+     "values": {
+      "1600": 27.0
+     },
+     "start": "2025-08-11",
+     "end": "2025-08-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NextGen P",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1380,
+     "population": "LV",
+     "moe": 2.6,
+     "undecided": 17.0,
+     "url": "https://nxtgenp.com/post/andy-biggs-continues-to-hold-massive-lead-in-2026-republican-governor-primary",
+     "values": {
+      "1600": 49.0
+     },
+     "start": "2025-06-17",
+     "end": "2025-06-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Kreate Strategies",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by American Commitment",
+     "sample": 1147,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 18.0,
+     "url": "https://www.americancommitment.org/new-poll-andy-biggs-has-commanding-lead-in-arizona-gubernatorial-primary/",
+     "values": {
+      "1600": 57.0
+     },
+     "start": "2025-05-23",
+     "end": "2025-05-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Club for Growth",
+     "sample": 511,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 39.0,
+     "url": "https://www.politico.com/news/2025/04/21/club-for-growth-arizona-governor-race-00302151",
+     "values": {
+      "1600": 45.0
+     },
+     "start": "2025-04-06",
+     "end": "2025-04-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NicoPAC",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 477,
+     "population": "RV",
+     "moe": 4.5,
+     "undecided": 15.0,
+     "url": "https://nico.republican/2025/04/08/nicopac-poll-april-2025/",
+     "values": {
+      "1600": 66.0
+     },
+     "start": "2025-04-02",
+     "end": "2025-04-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NicoPAC",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 512,
+     "population": "RV",
+     "moe": 4.3,
+     "undecided": 15.0,
+     "url": null,
+     "values": {
+      "1600": 71.0
+     },
+     "start": "2025-01-24",
+     "end": "2025-01-26",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 31.0,
+     "url": null,
+     "values": {
+      "1175": 10.0,
+      "1600": 63.0
+     },
+     "start": "2025-06-29",
+     "end": "2025-07-09",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 2,
+    "from": "2026-07-01",
+    "to": "2026-07-09",
+    "values": {
+     "1600": 63.0,
+     "1175": 10.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-07-01",
+    "to": "2026-07-01",
+    "values": {
+     "1600": 60.0,
+     "1175": 10.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "1600": 74.0,
+    "1175": 14.4
+   },
+   "miss": {
+    "winner": 1600,
+    "runner_up": 1175,
+    "polled_margin": 53.0,
+    "actual_margin": 59.6,
+    "difference": 6.6
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4860,
+     "name": "Katie Hobbs"
+    },
+    {
+     "id": 1600,
+     "name": "Andy Biggs"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "GrayHouse",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": null,
+     "url": null,
+     "values": {
+      "1600": 45.0,
+      "4860": 50.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 511,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 3.0,
+     "url": "https://www.noblepredictiveinsights.com/post/az-poll-of-record-hobbs-6-yee-bucks-the-trend",
+     "values": {
+      "1600": 45.0,
+      "4860": 51.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "HighGround, Inc.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 6.0,
+     "url": "https://azhighground.com/trailing-republicans-gain-ground-in-latest-survey/",
+     "values": {
+      "1600": 39.0,
+      "4860": 52.0
+     },
+     "start": "2026-10-21",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RedBox Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by A Fight Worth Having",
+     "sample": 2686,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 5.0,
+     "url": "https://afightworthhaving.com/polling/2026/arizona",
+     "values": {
+      "1600": 42.0,
+      "4860": 47.0
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GrayHouse",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 550,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 2.0,
+     "url": "https://data.ddhq.io/polls/2026/10/23/GrayHouse-Arizona",
+     "values": {
+      "1600": 45.0,
+      "4860": 51.0
+     },
+     "start": "2026-10-18",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GrayHouse",
+     "partisan": "R",
+     "sponsor": "Poll commissioned by the campaign of Elijah Norton, the Republican candidate running for state treasurer",
+     "sample": 550,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 4.0,
+     "url": "https://www.grayhouse.com/post/new-grayhouse-poll-norton-leads-for-arizona-treasurer",
+     "values": {
+      "1600": 44.0,
+      "4860": 50.0
+     },
+     "start": "2026-10-06",
+     "end": "2026-10-08",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "HighGround, Inc.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 400,
+     "population": "LV",
+     "moe": 4.9,
+     "undecided": 10.0,
+     "url": "https://azhighground.com/hurricane-season-for-arizona-republicans/",
+     "values": {
+      "1600": 34.0,
+      "4860": 51.0
+     },
+     "start": "2026-10-06",
+     "end": "2026-10-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Wick",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1513,
+     "population": "LV",
+     "moe": 2.6,
+     "undecided": 5.0,
+     "url": "https://wick.io/research-arizona-governor-survey-october-2026",
+     "values": {
+      "1600": 43.0,
+      "4860": 49.0
+     },
+     "start": "2026-10-03",
+     "end": "2026-10-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GQR",
+     "partisan": "D",
+     "sponsor": "Poll commissioned by Hobbs' campaign",
+     "sample": 600,
+     "population": "LV",
+     "moe": null,
+     "undecided": 4.0,
+     "url": "https://data.ddhq.io/polls/2026/10/08/GQR-Arizona",
+     "values": {
+      "1600": 45.0,
+      "4860": 49.0
+     },
+     "start": "2026-09-30",
+     "end": "2026-10-05",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by the Ballot Initiative Strategy Center.",
+     "sample": 600,
+     "population": "RV",
+     "moe": null,
+     "undecided": 8.0,
+     "url": "https://ballot.org/wp-content/uploads/2026/10/LRP-Topline-AZ-BISC-State-Partners-10.8.26.pdf",
+     "values": {
+      "1600": 33.0,
+      "4860": 56.0
+     },
+     "start": "2026-09-16",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Equis Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1214,
+     "population": "RV",
+     "moe": 3.2,
+     "undecided": 8.0,
+     "url": "https://www.weareequis.us/research/memo-arizona-voter-research---sept-2026",
+     "values": {
+      "1600": 43.0,
+      "4860": 49.0
+     },
+     "start": "2026-09-01",
+     "end": "2026-09-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Arizona State University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1300,
+     "population": "RV",
+     "moe": 2.7,
+     "undecided": 16.0,
+     "url": "https://www.dropbox.com/scl/fi/wwuz99s4jj7q4eot3gjak/Topline-ASU-Survey-August-2026.pdf?rlkey=ftd9j7m13txzpvche7encqmqm&st=tf10u4h2&e=2&dl=0",
+     "values": {
+      "1600": 34.0,
+      "4860": 47.0
+     },
+     "start": "2026-08-18",
+     "end": "2026-09-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NextGen Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1627,
+     "population": "LV",
+     "moe": 2.6,
+     "undecided": 22.0,
+     "url": "https://nxtgenp.com/post/new-blog-post-6092",
+     "values": {
+      "1600": 38.0,
+      "4860": 39.0
+     },
+     "start": "2026-08-17",
+     "end": "2026-08-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 780,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 6.0,
+     "url": "https://quantusinsights.org/polling/f/arizona-2026-hobbs-holds-the-edge",
+     "values": {
+      "1600": 43.0,
+      "4860": 49.0
+     },
+     "start": "2026-08-14",
+     "end": "2026-08-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Kreate Strategies",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 900,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 13.0,
+     "url": "https://kstrat.net/press/arizona-2026-governor-biggs-trails-hobbs-august",
+     "values": {
+      "1600": 40.0,
+      "4860": 45.0
+     },
+     "start": "2026-08-13",
+     "end": "2026-08-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 923,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 12.0,
+     "url": "https://www.noblepredictiveinsights.com/post/katie-hobbs-leads-andy-biggs-in-the-grand-canyon-state",
+     "values": {
+      "1600": 35.0,
+      "4860": 48.0
+     },
+     "start": "2026-08-10",
+     "end": "2026-08-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1040,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 16.0,
+     "url": "https://www.noblepredictiveinsights.com/post/katie-hobbs-leads-andy-biggs-in-the-grand-canyon-state",
+     "values": {
+      "1600": 32.0,
+      "4860": 46.0
+     },
+     "start": "2026-08-10",
+     "end": "2026-08-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Stealth Analytics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 530,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 18.0,
+     "url": "https://www.stealth-analytics.com/dispatches/az-general-lv-statewide-august-2026.pdf",
+     "values": {
+      "1600": 38.0,
+      "4860": 43.0
+     },
+     "start": "2026-08-11",
+     "end": "2026-08-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Grayhouse",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 6.0,
+     "url": null,
+     "values": {
+      "1600": 45.0,
+      "4860": 49.0
+     },
+     "start": "2026-08-09",
+     "end": "2026-08-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Tarrance Group",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by the Democracy Defense Foundation, a 501(c)(3) organization, led by former Governor Jan Brewer.",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": null,
+     "url": "https://www.democracydefensefoundation.org/news/az/new-poll-arizona-voters-remain-concerned-about-election-integrity-headed-into-general-election",
+     "values": {
+      "1600": 48.0,
+      "4860": 52.0
+     },
+     "start": "2026-07-27",
+     "end": "2026-07-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio Ward (R)/ Impact Research",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by AARP",
+     "sample": 913,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 4.0,
+     "url": "https://www.aarp.org/content/dam/aarp/research/topics/voter-opinion-research/politics/2026-midterm-election-poll-arizona.doi.10.26419-2fres.01065.007.pdf",
+     "values": {
+      "1600": 44.0,
+      "4860": 52.0
+     },
+     "start": "2026-07-26",
+     "end": "2026-07-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 996,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 16.0,
+     "url": "https://noblepredictiveinsights.com",
+     "values": {
+      "1600": 37.0,
+      "4860": 41.0
+     },
+     "start": "2026-05-05",
+     "end": "2026-05-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "TIPP Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by League of American Workers",
+     "sample": 1159,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 12.0,
+     "url": "https://tippinsights.com",
+     "values": {
+      "1600": 38.0,
+      "4860": 48.0
+     },
+     "start": "2026-04-20",
+     "end": "2026-04-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "TIPP Insights",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by League of American Workers",
+     "sample": 1501,
+     "population": "RV",
+     "moe": 2.8,
+     "undecided": 18.0,
+     "url": "https://tippinsights.com",
+     "values": {
+      "1600": 35.0,
+      "4860": 45.0
+     },
+     "start": "2026-04-20",
+     "end": "2026-04-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1023,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 18.0,
+     "url": null,
+     "values": {
+      "1600": 35.0,
+      "4860": 42.0
+     },
+     "start": "2026-02-23",
+     "end": "2026-02-26",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Center for Excellence in Polling",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 519,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 9.0,
+     "url": "https://newsweek.com",
+     "values": {
+      "1600": 41.0,
+      "4860": 50.0
+     },
+     "start": "2026-01-22",
+     "end": "2026-01-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NextGen Polling",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 2725,
+     "population": "LV",
+     "moe": 1.9,
+     "undecided": 9.0,
+     "url": "https://nxtgenp.com",
+     "values": {
+      "1600": 32.0,
+      "4860": 51.0
+     },
+     "start": "2025-12-15",
+     "end": "2025-12-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 850,
+     "population": "RV",
+     "moe": 3.3,
+     "undecided": 13.0,
+     "url": null,
+     "values": {
+      "1600": 43.0,
+      "4860": 44.0
+     },
+     "start": "2025-11-08",
+     "end": "2025-11-10",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 948,
+     "population": "RV",
+     "moe": 3.2,
+     "undecided": 20.0,
+     "url": null,
+     "values": {
+      "1600": 37.0,
+      "4860": 39.0
+     },
+     "start": "2025-08-11",
+     "end": "2025-08-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1026,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 17.0,
+     "url": null,
+     "values": {
+      "1600": 38.0,
+      "4860": 40.0
+     },
+     "start": "2025-05-12",
+     "end": "2025-05-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Pulse Decision Science",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 501,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 12.0,
+     "url": null,
+     "values": {
+      "1600": 42.0,
+      "4860": 46.0
+     },
+     "start": "2025-04-06",
+     "end": "2025-04-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Noble Predictive Insights",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1006,
+     "population": "RV",
+     "moe": 3.1,
+     "undecided": 17.0,
+     "url": null,
+     "values": {
+      "1600": 38.0,
+      "4860": 40.0
+     },
+     "start": "2025-02-11",
+     "end": "2025-02-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Kreate Strategies",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by American Encore, which supports the Republican Party.",
+     "sample": 924,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 13.0,
+     "url": "https://projects.fivethirtyeight.com/polls/250212_AZ_KStrategiesdeck.pdf",
+     "values": {
+      "1600": 44.0,
+      "4860": 43.0
+     },
+     "start": "2025-02-05",
+     "end": "2025-02-07",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 5.6,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/arizona-governor-general-election/polling",
+     "values": {
+      "1600": 43.8,
+      "4860": 50.6
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 8.5,
+     "url": "https://fiftyplusone.news/polls/governor/general/arizona",
+     "values": {
+      "1600": 41.9,
+      "4860": 49.6
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 9.8,
+     "url": null,
+     "values": {
+      "1600": 40.2,
+      "4860": 50.0
+     },
+     "start": "2026-10-20",
+     "end": "2026-10-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 11.9,
+     "url": "https://www.270towin.com/2026-governor-polls/arizona",
+     "values": {
+      "1600": 38.8,
+      "4860": 49.3
+     },
+     "start": "2026-08-18",
+     "end": "2026-10-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 12.6,
+     "url": "https://www.realclearpolling.com/polls/governor/general/2026/arizona/hobbs-vs-biggs",
+     "values": {
+      "1600": 38.0,
+      "4860": 49.4
+     },
+     "start": "2026-07-26",
+     "end": "2026-10-08",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 4,
+    "from": "2026-10-23",
+    "to": "2026-10-29",
+    "values": {
+     "1600": 42.8,
+     "4860": 50.0
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-10-25",
+    "to": "2026-10-28",
+    "values": {
+     "1600": 42.0,
+     "4860": 51.5
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-08-11",
+     "values": {
+      "1600": 45.7,
+      "4860": 51.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-08-18",
+     "values": {
+      "1600": 41.9,
+      "4860": 48.3
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-08-25",
+     "values": {
+      "1600": 39.8,
+      "4860": 45.5
+     },
+     "polls": 6
+    },
+    {
+     "date": "2026-09-01",
+     "values": {
+      "1600": 39.8,
+      "4860": 45.5
+     },
+     "polls": 6
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "1600": 36.7,
+      "4860": 52.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "1600": 38.8,
+      "4860": 51.8
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "1600": 42.2,
+      "4860": 49.8
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "1600": 42.8,
+      "4860": 50.0
+     },
+     "polls": 4
+    }
+   ],
+   "result": {
+    "4860": 55.7,
+    "1600": 42.5
+   },
+   "miss": {
+    "winner": 4860,
+    "runner_up": 1600,
+    "polled_margin": 7.2,
+    "actual_margin": 13.2,
+    "difference": 6.0
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4860,
+   "name": "Katie Hobbs",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Katie%20Hobbs%202026.jpg",
+   "website": "https://katiehobbs.org/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1434824,
+    "share": 0.5567,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 1600,
+   "name": "Andy Biggs",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy%20Biggs%20official%20portrait%20%28wider%20cropped%29.jpg",
+   "website": "https://www.biggsforarizona.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AZ",
+    "from": 2017,
+    "to": null
+   },
+   "votes_on_record": 5128,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.442,
+      0.885
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.481,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.276,
+      0.992
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.483
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.482
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.466,
+      0.763
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      0.25,
+      0.242
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.419,
+      0.517
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.462,
+      0.491
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.494,
+      0.992
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.546,
+      0.997
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.705
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.351,
+      0.544
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.503,
+      0.687
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      0.376,
+      0.593
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.7,
+      0.555
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.204,
+      0.693
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.228
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.429,
+      0.788
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.364,
+      0.248
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.411,
+      0.711
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.494,
+      0.997
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.399,
+      0.94
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.923
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.278
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.702,
+      0.95
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.271,
+      0.742
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1094393,
+    "share": 0.4246,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 68,
+   "money": null
+  },
+  {
+   "id": 1175,
+   "name": "David Schweikert",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Schweikert%20official%20portrait%20116th%20Congress.jpg",
+   "website": "http://schweikert.house.gov",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "AZ",
+    "from": 2011,
+    "to": null
+   },
+   "votes_on_record": 7652,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.432,
+      0.842
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.453,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.296,
+      0.995
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.709,
+      0.686
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.021,
+      0.595
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.455,
+      0.657
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.265
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.389,
+      0.414
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.404,
+      0.513
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.995
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.553,
+      0.999
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.748
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.266,
+      0.248
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.451,
+      0.606
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.628,
+      0.739
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.338,
+      0.766
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.312,
+      0.772
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.851,
+      0.798
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.367,
+      0.298
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.418,
+      0.739
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.394,
+      0.333
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.657,
+      0.847
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.368,
+      0.589
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.493,
+      0.993
+     ]
+    },
+    "imm_status": {
+     "record": [
+      0.234,
+      0.306
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.246
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.365,
+      0.878
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.909
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.124,
+      0.45
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.119,
+      0.495
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.477,
+      0.377
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.704,
+      0.835
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "safety_work": {
+     "record": [
+      0.364,
+      0.231
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.035,
+      0.835
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 88284,
+    "share": 0.144,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 64,
+   "money": null
+  },
+  {
+   "id": 4861,
+   "name": "Scott Neely",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 42871,
+    "share": 0.0699,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4862,
+   "name": "Ken Miceli",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 28026,
+    "share": 0.0457,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

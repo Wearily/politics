@@ -4,7 +4,7 @@ For each bill, a model reads the official summary, splits the bill into its
 main provisions, and says which axes a vote for each provision bears on and
 where a supporter of it sits. See docs/1-candidate-positions.md, stage E.
 
-Every bill is labelled twice. The second run sees each axis with its two
+Every bill is labeled twice. The second run sees each axis with its two
 sides swapped and its positions listed in reverse, so a label that depends on
 which side happened to be listed first does not survive. Only labels the two
 runs agree on are used; disagreements go to the review queue.
@@ -214,7 +214,7 @@ class Usage:
 
 def ask(model: Reader, bank: Bank, title: str | None, summary: str,
         flipped: bool, usage: Usage) -> BillLabel | None:
-    """One labelling call. Returns None if the model declined or ran out of room."""
+    """One labeling call. Returns None if the model declined or ran out of room."""
     answer, tokens = model.read(system_prompt(bank, flipped), user_prompt(title, summary), BillLabel)
     usage.add(tokens)
     return answer
@@ -245,7 +245,7 @@ def store(conn: psycopg.Connection, bill_id: int, result: Reconciled, labelled_w
 
 
 def pending(conn: psycopg.Connection, limit: int | None) -> list[tuple]:
-    """Bills with a summary and a final-passage vote, not yet labelled by this
+    """Bills with a summary and a final-passage vote, not yet labeled by this
     version of the instructions (whichever model read them). Most recent first, since recent votes carry the most weight."""
     return conn.execute(
         """

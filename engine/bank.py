@@ -26,7 +26,7 @@ class Question:
     b: str
     loadings: tuple[tuple[str, int], ...]     # (axis id, +1 or -1)
     # Where the two statements sit on the axis. Most questions set one end of
-    # an axis against the other. A "how far" question sets two neighbouring
+    # an axis against the other. A "how far" question sets two neighboring
     # positions against each other, to place someone more exactly.
     span: tuple[float, float] = (-1.0, 1.0)
 
@@ -86,7 +86,7 @@ def first_person(anchor: str) -> str:
 
 
 def how_far_questions(axis: Axis) -> list[Question]:
-    """One question for each pair of neighbouring positions on an axis, using
+    """One question for each pair of neighboring positions on an axis, using
     the positions' own fixed wording."""
     step = 2.0 / (len(axis.anchors) - 1)
     return [Question(f"far_{axis.id}_{k}", axis.topic, False, first_person(axis.anchors[k]),

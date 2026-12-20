@@ -1,0 +1,1233 @@
+{
+ "id": "ia-gov",
+ "state": "IA",
+ "name": "Iowa Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-06-02",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-06-02",
+   "candidates": [
+    {
+     "id": 4913,
+     "name": "Zach Lahn"
+    },
+    {
+     "id": 808,
+     "name": "Randy Feenstra"
+    },
+    {
+     "id": 4914,
+     "name": "Adam Steen"
+    },
+    {
+     "id": 4915,
+     "name": "Brad Sherman"
+    },
+    {
+     "id": 4916,
+     "name": "Eddie Andrews"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "JMC Analytics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 550,
+     "population": "A",
+     "moe": 4.2,
+     "undecided": 27.0,
+     "url": "https://winwithjmc.com/wp-content/uploads/2026/05/IA-Republican-Primary-Toplines-May-27-28-2026.pdf",
+     "values": {
+      "808": 22.0,
+      "4913": 24.0,
+      "4914": 15.0,
+      "4915": 8.0,
+      "4916": 4.0
+     },
+     "start": "2026-05-27",
+     "end": "2026-05-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "JMC Analytics",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 550,
+     "population": "A",
+     "moe": 4.2,
+     "undecided": 19.0,
+     "url": "https://winwithjmc.com/wp-content/uploads/2026/05/IA-Republican-Primary-Toplines-May-27-28-2026.pdf",
+     "values": {
+      "808": 24.0,
+      "4913": 27.0,
+      "4914": 16.0,
+      "4915": 9.0,
+      "4916": 4.0
+     },
+     "start": "2026-05-27",
+     "end": "2026-05-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Victory Enterprises",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Feenstra's campaign",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 32.0,
+     "url": "https://kiwaradio.com/news/survey-feenstra-holds-commanding-lead-for-republican-nomination-for-governor/",
+     "values": {
+      "808": 41.0,
+      "4913": 8.0,
+      "4914": 9.0,
+      "4915": 5.0,
+      "4916": 5.0
+     },
+     "start": "2026-04-14",
+     "end": "2026-04-15",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-05-28",
+    "to": "2026-05-28",
+    "values": {
+     "4913": 27.0,
+     "4914": 16.0,
+     "4915": 9.0,
+     "4916": 4.0,
+     "808": 24.0
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "4913": 37.8,
+    "808": 37.1,
+    "4914": 14.4,
+    "4915": 6.9,
+    "4916": 3.4
+   },
+   "miss": {
+    "winner": 4913,
+    "runner_up": 808,
+    "polled_margin": 3.0,
+    "actual_margin": 0.8,
+    "difference": -2.2
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4917,
+     "name": "Rob Sand"
+    },
+    {
+     "id": 4913,
+     "name": "Zach Lahn"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "AtlasIntel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1219,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 0.0,
+     "url": "https://atlasintel.org/poll/usa-iowa-atlaspollstergraph-poll-2026-11-02",
+     "values": {
+      "4913": 44.0,
+      "4917": 54.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 705,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 6.0,
+     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ia-poll-toplines.html",
+     "values": {
+      "4913": 43.0,
+      "4917": 51.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Rasmussen Reports",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 901,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 5.0,
+     "url": "https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_iowa_governor",
+     "values": {
+      "4913": 45.0,
+      "4917": 50.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2020,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 0.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ia_20261026_lv.pdf",
+     "values": {
+      "4913": 46.0,
+      "4917": 53.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1020,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 5.0,
+     "url": "https://battlegrounds.coefficient.org/ia/",
+     "values": {
+      "4913": 45.0,
+      "4917": 50.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-10-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": "R",
+     "sponsor": "Poll conducted for NetChoice",
+     "sample": 403,
+     "population": "LV",
+     "moe": 6.5,
+     "undecided": 3.0,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "4913": 46.0,
+      "4917": 50.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 678,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 6.0,
+     "url": "https://battlegrounds.coefficient.org/ia/",
+     "values": {
+      "4913": 45.0,
+      "4917": 49.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "GS Strategy Group (R)/ New River Strategies",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by The Cook Political Report.",
+     "sample": 602,
+     "population": "LV",
+     "moe": null,
+     "undecided": 3.0,
+     "url": "https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october",
+     "values": {
+      "4913": 43.0,
+      "4917": 54.0
+     },
+     "start": "2026-10-09",
+     "end": "2026-10-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "NPA Polling",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 678,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 5.0,
+     "url": "https://backend.natpublicaffairs.com/media/Iowa_General_Election_Memo_101526.3.pdf",
+     "values": {
+      "4913": 45.0,
+      "4917": 50.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2245,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 6.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ia_20261006_lv.pdf",
+     "values": {
+      "4913": 44.0,
+      "4917": 50.0
+     },
+     "start": "2026-10-06",
+     "end": "2026-10-12",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": 6.6,
+     "undecided": 2.0,
+     "url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_Iowa_NOS-and-Tables_202610131230@3bcy%5Ew.pdf",
+     "values": {
+      "4913": 45.0,
+      "4917": 52.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1100,
+     "population": "RV",
+     "moe": 4.5,
+     "undecided": 2.0,
+     "url": "https://maristpoll.marist.edu/wp-content/uploads/2026/10/Marist-Poll_Iowa_NOS-and-Tables_202610131230@3bcy%5Ew.pdf",
+     "values": {
+      "4913": 43.0,
+      "4917": 54.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Nexstar Media Group",
+     "sample": 650,
+     "population": "LV",
+     "moe": 3.8,
+     "undecided": 6.0,
+     "url": "https://emersoncollegepolling.com/iowa-2026-poll-u-s-senate-race-tightens-sand-maintains-edge-for-governor/",
+     "values": {
+      "4913": 45.0,
+      "4917": 49.0
+     },
+     "start": "2026-10-05",
+     "end": "2026-10-06",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "SSRS",
+     "partisan": null,
+     "sponsor": "Poll conducted for CNN",
+     "sample": 801,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": null,
+     "url": "https://www.documentcloud.org/documents/28729018-cnn-iowa-poll-conducted-by-ssrs/",
+     "values": {
+      "4913": 42.0,
+      "4917": 51.0
+     },
+     "start": "2026-09-29",
+     "end": "2026-10-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 2.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/10_7_2026_iowa_statewide_marginals.pdf?la=en&hash=2D72AC4AC373F8C2FA39466A7E5CD59D2370B6F9",
+     "values": {
+      "4913": 43.0,
+      "4917": 55.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 606,
+     "population": "LV",
+     "moe": 4.6,
+     "undecided": 7.0,
+     "url": "https://www.nytimes.com/interactive/2026/10/03/polls/times-siena-iowa-poll-toplines.html",
+     "values": {
+      "4913": 41.0,
+      "4917": 52.0
+     },
+     "start": "2026-09-22",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1008,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 3.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-turek-hinson-close-iowa-senate-race",
+     "values": {
+      "4913": 44.0,
+      "4917": 53.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-09-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1204,
+     "population": "RV",
+     "moe": 2.5,
+     "undecided": 3.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-turek-hinson-close-iowa-senate-race",
+     "values": {
+      "4913": 43.0,
+      "4917": 53.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-09-28",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Marist University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1050,
+     "population": "RV",
+     "moe": 4.4,
+     "undecided": 2.0,
+     "url": "https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-september-2026/",
+     "values": {
+      "4913": 42.0,
+      "4917": 54.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 831,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 12.0,
+     "url": "https://battlegrounds.coefficient.org/ia/",
+     "values": {
+      "4913": 42.0,
+      "4917": 46.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by the Iowans for Tax Relief Foundation",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 8.0,
+     "url": "https://itrfoundation.org/wp-content/uploads/2026/09/ITR-Foundation-Poll-Toplines-09-11-2026.pdf",
+     "values": {
+      "4913": 44.0,
+      "4917": 48.0
+     },
+     "start": "2026-09-09",
+     "end": "2026-09-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2169,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 10.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/iowa_election_20260903.pdf",
+     "values": {
+      "4913": 39.0,
+      "4917": 50.0
+     },
+     "start": "2026-09-03",
+     "end": "2026-09-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 2041,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 8.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/iowa_election_20260903.pdf",
+     "values": {
+      "4913": 41.0,
+      "4917": 51.0
+     },
+     "start": "2026-09-03",
+     "end": "2026-09-08",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 750,
+     "population": "LV",
+     "moe": 3.6,
+     "undecided": 6.0,
+     "url": "https://emersoncollegepolling.com/iowa-2026-poll-hinson-leads-turek/",
+     "values": {
+      "4913": 46.0,
+      "4917": 49.0
+     },
+     "start": "2026-08-31",
+     "end": "2026-09-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Suffolk University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 8.0,
+     "url": "https://www.suffolk.edu/-/media/suffolk/documents/academics/research-at-suffolk/suprc/polls/other-states/2026/8_26_2026_iowa_statewide_marginals.pdf?la=en&hash=1F0EFC7A92F26315BCC8577EDA5577A5F0843093",
+     "values": {
+      "4913": 44.0,
+      "4917": 48.0
+     },
+     "start": "2026-08-20",
+     "end": "2026-08-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Emerson College",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 712,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 7.0,
+     "url": "https://emersoncollegepolling.com/iowa-2026-poll/",
+     "values": {
+      "4913": 43.0,
+      "4917": 48.0
+     },
+     "start": "2026-08-02",
+     "end": "2026-08-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Beacon Research (D)/ Shaw & Co. Research",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Fox News",
+     "sample": 1003,
+     "population": "RV",
+     "moe": 3.0,
+     "undecided": 3.0,
+     "url": "https://www.foxnews.com/politics/fox-news-poll-close-senate-contest-brewing-iowa",
+     "values": {
+      "4913": 44.0,
+      "4917": 53.0
+     },
+     "start": "2026-06-23",
+     "end": "2026-06-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/ Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.7,
+     "undecided": 5.0,
+     "url": "https://www.nytimes.com/interactive/2026/07/01/polls/times-siena-battleground-poll-crosstabs.html",
+     "values": {
+      "4913": 47.0,
+      "4917": 48.0
+     },
+     "start": "2026-06-15",
+     "end": "2026-06-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 9.0,
+     "url": "https://taxrelief.org/itr-foundation-poll-shows-iowans-want-taxpayer-protection/",
+     "values": {
+      "4913": 43.0,
+      "4917": 48.0
+     },
+     "start": "2026-06-16",
+     "end": "2026-06-19",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "FiftyPlusOne",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 3.7,
+     "url": "https://fiftyplusone.news/polls/governor/general/iowa",
+     "values": {
+      "4913": 44.3,
+      "4917": 52.0
+     },
+     "start": "2026-11-02",
+     "end": "2026-11-02",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "270toWin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 3.8,
+     "url": "https://www.270towin.com/2026-governor-polls/iowa",
+     "values": {
+      "4913": 44.6,
+      "4917": 51.6
+     },
+     "start": "2026-10-08",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Decision Desk HQ",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 3.6,
+     "url": "https://votes.decisiondeskhq.com/races/2026-11-03/iowa-governor-general-election/polling",
+     "values": {
+      "4913": 45.1,
+      "4917": 51.3
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RealClearPolitics",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 3.7,
+     "url": "https://www.realclearpolling.com/polls/governor/general/2026/iowa/lahn-vs-sand",
+     "values": {
+      "4913": 44.4,
+      "4917": 51.9
+     },
+     "start": "2026-10-08",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 3.7,
+     "url": null,
+     "values": {
+      "4913": 44.5,
+      "4917": 51.8
+     },
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 7,
+    "from": "2026-10-13",
+    "to": "2026-11-01",
+    "values": {
+     "4913": 44.6,
+     "4917": 51.7
+    }
+   },
+   "average_independent": {
+    "polls": 3,
+    "from": "2026-10-29",
+    "to": "2026-11-01",
+    "values": {
+     "4913": 44.3,
+     "4917": 52.7
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-06-30",
+     "values": {
+      "4913": 44.7,
+      "4917": 49.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-07-07",
+     "values": {
+      "4913": 44.7,
+      "4917": 49.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-08",
+     "values": {
+      "4913": 43.7,
+      "4917": 49.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-15",
+     "values": {
+      "4913": 43.7,
+      "4917": 49.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-09-22",
+     "values": {
+      "4913": 43.0,
+      "4917": 49.6
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-09-29",
+     "values": {
+      "4913": 42.6,
+      "4917": 50.4
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-10-06",
+     "values": {
+      "4913": 42.7,
+      "4917": 51.4
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "4913": 43.3,
+      "4917": 52.0
+     },
+     "polls": 9
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "4913": 43.4,
+      "4917": 51.6
+     },
+     "polls": 9
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "4913": 44.4,
+      "4917": 50.9
+     },
+     "polls": 7
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "4913": 44.6,
+      "4917": 51.7
+     },
+     "polls": 7
+    }
+   ],
+   "result": {
+    "4917": 55.5,
+    "4913": 44.4
+   },
+   "miss": {
+    "winner": 4917,
+    "runner_up": 4913,
+    "polled_margin": 7.1,
+    "actual_margin": 11.1,
+    "difference": 4.0
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 4917,
+   "name": "Rob Sand",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tama%20County%20-%2054813051747%20%28cropped%202%29.png",
+   "website": "https://robsand.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 759570,
+    "share": 0.5547,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4913,
+   "name": "Zach Lahn",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://zachlahn.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 608025,
+    "share": 0.444,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 808,
+   "name": "Randy Feenstra",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Randy%20Feenstra%20117th%20U.S%20Congress.jpg",
+   "website": "https://feenstraforgovernor.com",
+   "raised": null,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "IA",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2969,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.451,
+      0.858
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.475,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.384,
+      0.974
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.563
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.584
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.491
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.5,
+      0.436
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.495,
+      0.997
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.557,
+      0.993
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.705
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      0.093,
+      0.39
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.646,
+      0.85
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.28,
+      0.712
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      -0.647,
+      0.324
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.366,
+      0.456
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.029,
+      0.34
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.904,
+      0.916
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.5,
+      0.409
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.448,
+      0.816
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -0.437,
+      0.492
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.475
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.495,
+      0.998
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      -1.0,
+      0.46
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      -0.39,
+      0.861
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.953
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      -0.25,
+      0.278
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.366
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.315,
+      0.404
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.64,
+      0.927
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.222
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.043,
+      0.681
+     ]
+    }
+   },
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 78763,
+    "share": 0.3707,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 57,
+   "money": null
+  },
+  {
+   "id": 4914,
+   "name": "Adam Steen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 30675,
+    "share": 0.1444,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4915,
+   "name": "Brad Sherman",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Sherman%20%28Iowa%20politician%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 14669,
+    "share": 0.069,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4916,
+   "name": "Eddie Andrews",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/EddieAndrews.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 7264,
+    "share": 0.0342,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

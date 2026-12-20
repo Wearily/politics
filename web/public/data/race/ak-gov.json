@@ -1,0 +1,896 @@
+{
+ "id": "ak-gov",
+ "state": "AK",
+ "name": "Alaska Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-08-18",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "top_four",
+  "primary_method": "plurality",
+  "general_method": "ranked_choice",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:": {
+   "held": "2026-08-18",
+   "candidates": [
+    {
+     "id": 4836,
+     "name": "Jonathan Kreiss-Tomkins<br>Zac Johnson"
+    },
+    {
+     "id": 4837,
+     "name": "Tom Begich '<br>Julia Hnilicka"
+    },
+    {
+     "id": 5085,
+     "name": "Bernadette Wilson"
+    },
+    {
+     "id": 4839,
+     "name": "Dave Bronson<br>Josh Church"
+    },
+    {
+     "id": 4841,
+     "name": "Click Bishop '<br>Greta Schuerch"
+    },
+    {
+     "id": 4844,
+     "name": "Bill Walker<br>Randy Hoffbeck"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Change Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 604,
+     "population": "LV",
+     "moe": null,
+     "undecided": 27.0,
+     "url": "https://static1.squarespace.com/static/6982d88f853910439067d086/t/6a5e8590bc7a433fdb80e04f/1784579473215/Memo_+Alaska+Governors+Race+July.pdf",
+     "values": {
+      "4836": 15.0,
+      "4837": 17.0,
+      "4839": 6.0,
+      "4841": 4.0,
+      "4844": 7.0,
+      "5085": 14.0
+     },
+     "start": "2026-07-17",
+     "end": "2026-07-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Alaska Survey Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1528,
+     "population": "RV",
+     "moe": 2.7,
+     "undecided": 24.0,
+     "url": "https://bsky.app/profile/alaskasurvey.bsky.social/post/3mq5ys4ybsc2r",
+     "values": {
+      "4836": 12.0,
+      "4837": 20.0,
+      "4839": 11.0,
+      "4841": 9.0,
+      "4844": 9.0,
+      "5085": 15.0
+     },
+     "start": "2026-06-30",
+     "end": "2026-07-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Kreiss-Tomkins's campaign.",
+     "sample": 529,
+     "population": "LV",
+     "moe": 4.2,
+     "undecided": 25.0,
+     "url": "https://static1.squarespace.com/static/6982d88f853910439067d086/t/6a45940d2187097951bec0a4/1782944781841/PPP+Alaska+Memo+June+2026.pdf",
+     "values": {
+      "4836": 13.0,
+      "4837": 16.0,
+      "4839": 13.0,
+      "4841": 10.0,
+      "4844": 8.0,
+      "5085": 12.0
+     },
+     "start": "2026-06-24",
+     "end": "2026-06-25",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Alaska Survey Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1401,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 22.0,
+     "url": "https://bsky.app/profile/alaskasurvey.bsky.social/post/3mmeqzp7nuc2l",
+     "values": {
+      "4836": 8.0,
+      "4837": 21.0,
+      "4839": 11.0,
+      "4841": 10.0,
+      "5085": 16.0
+     },
+     "start": "2026-05-14",
+     "end": "2026-05-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Dittman Research",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Bronson's campaign",
+     "sample": 451,
+     "population": "LV",
+     "moe": null,
+     "undecided": 35.0,
+     "url": null,
+     "values": {
+      "4836": 5.0,
+      "4837": 21.0,
+      "4839": 7.0,
+      "4841": 6.0,
+      "5085": 6.0
+     },
+     "start": "2026-04-27",
+     "end": "2026-04-30",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Alaska Survey Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1612,
+     "population": "LV",
+     "moe": 2.5,
+     "undecided": 48.0,
+     "url": "https://bsky.app/profile/alaskasurvey.bsky.social/post/3mk6urydmko27",
+     "values": {
+      "4837": 19.0,
+      "4839": 10.0,
+      "4841": 9.0,
+      "5085": 14.0
+     },
+     "start": "2026-04-16",
+     "end": "2026-04-19",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Alaska Survey Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1061,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": 47.0,
+     "url": null,
+     "values": {
+      "4837": 19.0,
+      "4839": 10.0,
+      "5085": 14.0
+     },
+     "start": "2026-03-19",
+     "end": "2026-03-22",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Begich's campaign.",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 23.0,
+     "url": null,
+     "values": {
+      "4836": 9.0,
+      "4837": 22.0,
+      "4839": 8.0,
+      "4841": 6.0,
+      "5085": 14.0
+     },
+     "start": "2026-02-05",
+     "end": "2026-02-11",
+     "paid_by_a_side": true
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "4836": 22.5,
+    "4837": 20.8,
+    "5085": 10.0,
+    "4839": 8.1,
+    "4841": 7.0,
+    "4844": 4.5
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4836,
+     "name": "Jonathan Kreiss-Tomkins<br>Zac Johnson"
+    },
+    {
+     "id": 5085,
+     "name": "Bernadette Wilson"
+    },
+    {
+     "id": 4839,
+     "name": "Dave Bronson<br>Josh Church"
+    },
+    {
+     "id": 4840,
+     "name": "Treg Taylor<br>Candice English"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "AtlasIntel",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 522,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": null,
+     "url": "https://atlasintel.org/poll/usa-alaska-atlaspollstergraph-poll-2026-11-02",
+     "values": {
+      "4836": 52.0,
+      "4839": 9.0,
+      "4840": 4.0,
+      "5085": 34.0
+     },
+     "start": "2026-10-28",
+     "end": "2026-11-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 610,
+     "population": "LV",
+     "moe": 5.0,
+     "undecided": 17.0,
+     "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ak-poll-toplines.html",
+     "values": {
+      "4836": 42.0,
+      "4839": 7.0,
+      "4840": 8.0,
+      "5085": 25.0
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Alaska Survey Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1568,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": null,
+     "url": null,
+     "values": {
+      "4836": 50.0,
+      "4839": 12.0,
+      "4840": 8.0,
+      "5085": 30.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Data for Progress",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 694,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 5.0,
+     "url": null,
+     "values": {
+      "4836": 46.0,
+      "4839": 12.0,
+      "4840": 9.0,
+      "5085": 28.0
+     },
+     "start": "2026-10-08",
+     "end": "2026-10-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Alaska Survey Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1512,
+     "population": "LV",
+     "moe": 3.0,
+     "undecided": null,
+     "url": null,
+     "values": {
+      "4836": 48.0,
+      "4839": 15.0,
+      "4840": 10.0,
+      "5085": 27.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 504,
+     "population": "LV",
+     "moe": 5.1,
+     "undecided": 18.0,
+     "url": null,
+     "values": {
+      "4836": 40.0,
+      "4839": 14.0,
+      "4840": 7.0,
+      "5085": 20.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 502,
+     "population": "LV",
+     "moe": 4.37,
+     "undecided": 15.0,
+     "url": "https://www.cygn.al/wp-content/uploads/2026/10/AK_GOV_Memo.pdf",
+     "values": {
+      "4836": 44.0,
+      "4839": 8.0,
+      "4840": 9.0,
+      "5085": 24.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 799,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 14.0,
+     "url": "https://battlegrounds.coefficient.org/ak/",
+     "values": {
+      "4836": 43.0,
+      "4839": 17.0,
+      "4840": 6.0,
+      "5085": 20.0
+     },
+     "start": "2026-09-14",
+     "end": "2026-09-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Fabrizio Ward (R)/ Impact Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 18.0,
+     "url": null,
+     "values": {
+      "4836": 40.0,
+      "4839": 14.0,
+      "4840": 7.0,
+      "5085": 20.0
+     },
+     "start": "2026-09-08",
+     "end": "2026-09-11",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 4,
+    "from": "2026-10-16",
+    "to": "2026-11-01",
+    "values": {
+     "4840": 7.2,
+     "4836": 47.5,
+     "5085": 29.2,
+     "4839": 10.0
+    }
+   },
+   "average_independent": {
+    "polls": 3,
+    "from": "2026-10-18",
+    "to": "2026-11-01",
+    "values": {
+     "4840": 6.7,
+     "4836": 48.0,
+     "5085": 29.7,
+     "4839": 9.3
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-09-29",
+     "values": {
+      "4840": 7.3,
+      "4836": 42.3,
+      "5085": 21.3,
+      "4839": 13.0
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-06",
+     "values": {
+      "4840": 8.0,
+      "4836": 43.8,
+      "5085": 22.8,
+      "4839": 13.5
+     },
+     "polls": 4
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "4840": 8.7,
+      "4836": 44.0,
+      "5085": 23.7,
+      "4839": 12.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "4840": 8.0,
+      "4836": 45.3,
+      "5085": 26.0,
+      "4839": 12.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "4840": 7.2,
+      "4836": 47.5,
+      "5085": 29.2,
+      "4839": 10.0
+     },
+     "polls": 4
+    }
+   ],
+   "result": {
+    "4836": 51.1,
+    "5085": 27.9,
+    "4839": 13.6,
+    "4840": 7.1
+   },
+   "miss": {
+    "winner": 4836,
+    "runner_up": 5085,
+    "polled_margin": 18.3,
+    "actual_margin": 23.2,
+    "difference": 4.9
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 4836,
+   "name": "Jonathan Kreiss-Tomkins<br>Zac Johnson",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JKTphoto%20%28cropped%29.jpg",
+   "website": "https://www.jktforak.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 145546,
+    "share": 0.5109,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5085,
+   "name": "Bernadette Wilson",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernadette%20Wilson%202021%20%28cropped%29.png",
+   "website": "https://bernadetteforgovernor.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 79363,
+    "share": 0.2786,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4839,
+   "name": "Dave Bronson<br>Josh Church",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dave%20Bronson%20March%202022.jpg",
+   "website": "https://davebronson.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 38785,
+    "share": 0.1361,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4840,
+   "name": "Treg Taylor<br>Candice English",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://tregforak.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 20383,
+    "share": 0.0715,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4837,
+   "name": "Tom Begich '<br>Julia Hnilicka",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Begich.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 34172,
+    "share": 0.208,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4841,
+   "name": "Click Bishop '<br>Greta Schuerch",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Click%20Bishop%20portrait%2C%202019%20%283X4%20crop%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 11527,
+    "share": 0.0702,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5119,
+   "name": "Adam Crum",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 8922,
+    "share": 0.0543,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4843,
+   "name": "Shelley Hughes<br>Blake Gettys",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shelley%20Hughes%20by%20Heather%20Dunn.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 8776,
+    "share": 0.0534,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4844,
+   "name": "Bill Walker<br>Randy Hoffbeck",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Walker%20at%20Joint%20Base%20Elmendorf-Richardson%202018%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 7341,
+    "share": 0.0447,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5120,
+   "name": "Matt Heilala",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 4330,
+    "share": 0.0264,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5121,
+   "name": "Meda DeWitt",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 4184,
+    "share": 0.0255,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4847,
+   "name": "Edna DeVries<br>George Hightower",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Edna%20DeVries%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 2167,
+    "share": 0.0132,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4848,
+   "name": "Lesil McGuire<br>Elizabeth Rexford",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Senator%20Lesil%20McGuire.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 2098,
+    "share": 0.0128,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

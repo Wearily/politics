@@ -1,0 +1,673 @@
+{
+ "id": "or-gov",
+ "state": "OR",
+ "name": "Oregon Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-05-19",
+   "candidates": [
+    {
+     "id": 5016,
+     "name": "Christine Drazan"
+    },
+    {
+     "id": 5017,
+     "name": "Ed Diehl"
+    },
+    {
+     "id": 5018,
+     "name": "Chris Dudley"
+    },
+    {
+     "id": 5019,
+     "name": "David Medina"
+    },
+    {
+     "id": 5020,
+     "name": "Danielle Bethell"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Hoffman Research Group",
+     "partisan": "R",
+     "sponsor": "Poll commissioned by Crosstabs, a podcast that supports Republicans",
+     "sample": 620,
+     "population": "LV",
+     "moe": 3.9,
+     "undecided": 25.0,
+     "url": "https://www.crosstabs.studio/p/exclusive-crosstabs-releases-governor",
+     "values": {
+      "5016": 35.0,
+      "5017": 18.0,
+      "5018": 14.0
+     },
+     "start": "2026-04-23",
+     "end": "2026-04-24",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Nelson Research",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 515,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 18.0,
+     "url": "https://www.opb.org/pdf/OR_STATE_GOP%20Gov%20Track_TOPLINE_04_1776795768997.pdf",
+     "values": {
+      "5016": 37.0,
+      "5017": 18.0,
+      "5018": 18.0,
+      "5019": 7.0,
+      "5020": 2.0
+     },
+     "start": "2026-04-14",
+     "end": "2026-04-17",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "5016": 40.5,
+    "5017": 33.0,
+    "5018": 16.9,
+    "5019": 5.1,
+    "5020": 2.3
+   },
+   "miss": null
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5009,
+     "name": "Tina Kotek"
+    },
+    {
+     "id": 5016,
+     "name": "Christine Drazan"
+    },
+    {
+     "id": 5021,
+     "name": "Brett Smith"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "GBAO",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Kotek's campaign",
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 6.0,
+     "url": "https://www.opb.org/article/2026/10/08/new-polls-kotek-may-lead/",
+     "values": {
+      "5009": 46.0,
+      "5016": 42.0,
+      "5021": 6.0
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-04",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "DHM Research",
+     "partisan": null,
+     "sponsor": "Poll conducted on behalf of The Oregonian",
+     "sample": 549,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://www.oregonlive.com/politics/2026/10/oregon-governors-race-may-be-shifting-new-poll-shows.html",
+     "values": {
+      "5009": 46.0,
+      "5016": 44.0,
+      "5021": 3.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "DHM Research",
+     "partisan": null,
+     "sponsor": "Poll conducted on behalf of Oregon Public Broadcasting",
+     "sample": 915,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 5.0,
+     "url": "https://www.opb.org/article/2026/09/30/opb-poll-shows-oregon-governors-race-virtually-deadlocked/",
+     "values": {
+      "5009": 46.0,
+      "5016": 47.0,
+      "5021": 3.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "DHM Research",
+     "partisan": null,
+     "sponsor": "Poll conducted on behalf of Oregon Public Broadcasting",
+     "sample": 915,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 8.0,
+     "url": "https://www.opb.org/article/2026/09/30/opb-poll-shows-oregon-governors-race-virtually-deadlocked/",
+     "values": {
+      "5009": 44.0,
+      "5016": 46.0,
+      "5021": 3.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-27",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "DHM Research",
+     "partisan": null,
+     "sponsor": "Poll conducted on behalf of Grow Oregon",
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 13.0,
+     "url": "https://www.oregonjournalismproject.org/new-poll-shows-drazan-with-slight-lead-in-governors-race",
+     "values": {
+      "5009": 43.0,
+      "5016": 45.0,
+      "5021": 4.0
+     },
+     "start": "2026-09-03",
+     "end": "2026-09-09",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Opinion Strategies",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Drazan's campaign",
+     "sample": 600,
+     "population": "RV",
+     "moe": 4.0,
+     "undecided": 8.0,
+     "url": "https://www.oregonlive.com/politics/2026/07/new-poll-shows-oregon-governors-race-is-far-from-settled.html",
+     "values": {
+      "5009": 44.0,
+      "5016": 48.0
+     },
+     "start": "2026-06-22",
+     "end": "2026-06-24",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Hoffman Research Group",
+     "partisan": "R",
+     "sponsor": "Poll sponsored by Dudley's campaign",
+     "sample": 603,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 10.0,
+     "url": null,
+     "values": {
+      "5009": 45.0,
+      "5016": 45.0
+     },
+     "start": "2026-05-11",
+     "end": "2026-05-12",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "FM3 Research",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 1065,
+     "population": "LV",
+     "moe": 3.1,
+     "undecided": 15.0,
+     "url": null,
+     "values": {
+      "5009": 45.0,
+      "5016": 40.0
+     },
+     "start": "2026-01-28",
+     "end": "2026-02-04",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 7.2,
+     "url": null,
+     "values": {
+      "5009": 45.9,
+      "5016": 43.9
+     },
+     "start": "2026-10-01",
+     "end": "2026-10-01",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": null,
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "5009": 53.3,
+    "5016": 43.6,
+    "5021": 2.9
+   },
+   "miss": null
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5009,
+   "name": "Tina Kotek",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S.%20Department%20of%20the%20Interior%2C%20Columbia%20River%20Salmon%20Agreement%20Ceremonial%20Event%2C%20Washington%20DC%20on%2023%20February%202024%20-%2067%20%28cropped%292.jpg",
+   "website": "https://www.tinafororegon.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 1062797,
+    "share": 0.5332,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5016,
+   "name": "Christine Drazan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Christine%20Drazan%20in%20August%202022%20%28cropped%29.jpg",
+   "website": "https://www.christinefororegon.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 869594,
+    "share": 0.4363,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5021,
+   "name": "Brett Smith",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://brett-smith.us/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 58308,
+    "share": 0.0293,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5017,
+   "name": "Ed Diehl",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ed%20Diehl%20by%20Gage%20Skidmore.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 140458,
+    "share": 0.3301,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5018,
+   "name": "Chris Dudley",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Dudley%20at%20the%20NEBBHOF%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 71929,
+    "share": 0.169,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5019,
+   "name": "David Medina",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 21742,
+    "share": 0.0511,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5010,
+   "name": "Brittany N. Jones",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 13939,
+    "share": 0.0302,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5011,
+   "name": "Forest \"Fora\" Alexander",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 12684,
+    "share": 0.0275,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5012,
+   "name": "Miranda Weigler",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 10161,
+    "share": 0.022,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5020,
+   "name": "Danielle Bethell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 9629,
+    "share": 0.0226,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5013,
+   "name": "Tristan Sheppard",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6006,
+    "share": 0.013,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5014,
+   "name": "James Atkinson IV",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 5902,
+    "share": 0.0128,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5015,
+   "name": "David Beem",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4863,
+    "share": 0.0105,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

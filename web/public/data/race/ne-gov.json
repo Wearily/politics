@@ -1,0 +1,711 @@
+{
+ "id": "ne-gov",
+ "state": "NE",
+ "name": "Nebraska Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-05-12",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 4966,
+     "name": "Jim Pillen"
+    },
+    {
+     "id": 4971,
+     "name": "Lynne Walz"
+    },
+    {
+     "id": 5110,
+     "name": "Brett Lindstrom"
+    },
+    {
+     "id": 5111,
+     "name": "Rick Beard"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "New York Times/Siena University",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 809,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 7.0,
+     "url": "https://www.nytimes.com/interactive/2026/10/31/polls/times-siena-ne-poll-toplines.html",
+     "values": {
+      "4966": 53.0,
+      "4971": 40.0
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1979,
+     "population": "LV",
+     "moe": 2.8,
+     "undecided": 0.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ne_20261026_lv.pdf",
+     "values": {
+      "4966": 50.0,
+      "4971": 47.0
+     },
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Echelon Insights",
+     "partisan": "R",
+     "sponsor": "Poll conducted for NetChoice",
+     "sample": 407,
+     "population": "LV",
+     "moe": 6.3,
+     "undecided": 2.0,
+     "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
+     "values": {
+      "4966": 47.0,
+      "4971": 40.0,
+      "5110": 4.0,
+      "5111": 7.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-23",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Concord Public Opinion Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Education Reform Now Advocacy",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 8.0,
+     "url": "https://concordpublicopinionpartners.org/polls/nebraska-ge-2026",
+     "values": {
+      "4966": 40.0,
+      "4971": 43.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Global Strategy Group",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 800,
+     "population": "LV",
+     "moe": 3.5,
+     "undecided": 11.0,
+     "url": "https://drive.google.com/file/d/1ym0Wv6bIEaTDRzmS-KSMMAXDvx_7zcYu/view",
+     "values": {
+      "4966": 40.0,
+      "4971": 39.0,
+      "5110": 5.0,
+      "5111": 5.0
+     },
+     "start": "2026-10-13",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 598,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 4.0,
+     "url": "https://backend.natpublicaffairs.com/media/NE_Tracker_R2_Trend_Memo_102226.7.pdf",
+     "values": {
+      "4966": 47.0,
+      "4971": 41.0,
+      "5110": 5.0,
+      "5111": 3.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-18",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 571,
+     "population": "RV",
+     "moe": 4.1,
+     "undecided": 6.0,
+     "url": "https://journalstar.com/news/state-regional/government-politics/article_7517739e-8b45-53fc-a3be-81783361c874.html",
+     "values": {
+      "4966": 48.0,
+      "4971": 46.0
+     },
+     "start": "2026-10-13",
+     "end": "2026-10-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 571,
+     "population": "RV",
+     "moe": 4.1,
+     "undecided": 5.0,
+     "url": "https://journalstar.com/news/state-regional/government-politics/article_7517739e-8b45-53fc-a3be-81783361c874.html",
+     "values": {
+      "4966": 44.0,
+      "4971": 43.0,
+      "5110": 5.0,
+      "5111": 3.0
+     },
+     "start": "2026-10-13",
+     "end": "2026-10-14",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "National Public Affairs",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 6.0,
+     "url": "https://backend.natpublicaffairs.com/media/Nebraska_General_Election_Memo_100926.pdf",
+     "values": {
+      "4966": 44.0,
+      "4971": 40.0,
+      "5110": 7.0,
+      "5111": 5.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-05",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "YouGov",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1809,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 10.0,
+     "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ne_20260921_lv.pdf",
+     "values": {
+      "4966": 44.0,
+      "4971": 43.0
+     },
+     "start": "2026-09-24",
+     "end": "2026-10-03",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "co/efficient",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1113,
+     "population": "LV",
+     "moe": 2.92,
+     "undecided": 10.0,
+     "url": "https://battlegrounds.coefficient.org/ne/",
+     "values": {
+      "4966": 43.0,
+      "4971": 38.0,
+      "5110": 5.0,
+      "5111": 3.0
+     },
+     "start": "2026-09-28",
+     "end": "2026-09-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Walz's campaign",
+     "sample": null,
+     "population": null,
+     "moe": 3.5,
+     "undecided": 7.0,
+     "url": "https://omaha.com/news/state-regional/government-politics/elections/article_7261e7ba-664d-4d70-8e0e-5655e663f593.html",
+     "values": {
+      "4966": 40.0,
+      "4971": 40.0,
+      "5110": 9.0,
+      "5111": 4.0
+     },
+     "start": "2026-09-08",
+     "end": "2026-09-14",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "SurveyUSA",
+     "partisan": null,
+     "sponsor": "Poll sponsored by Grant Forbes, LLC.",
+     "sample": 503,
+     "population": "LV",
+     "moe": 6.4,
+     "undecided": 9.0,
+     "url": "https://results.surveyusa.com/client/PollReport.aspx?g=d94236a7-5861-4b7f-9d81-d5a81ab786cc",
+     "values": {
+      "4966": 43.0,
+      "4971": 35.0
+     },
+     "start": "2026-09-08",
+     "end": "2026-09-13",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": "Poll sponsored by Walz's campaign",
+     "sample": 900,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 5.0,
+     "url": "https://drive.google.com/file/d/1wV-lUKPfH16Ke16fX63fjMeAMzNQxzhA/view",
+     "values": {
+      "4966": 47.0,
+      "4971": 45.0
+     },
+     "start": "2026-04-25",
+     "end": "2026-04-29",
+     "paid_by_a_side": true
+    },
+    {
+     "pollster": "Public Policy Polling",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 670,
+     "population": "RV",
+     "moe": 3.8,
+     "undecided": 17.0,
+     "url": "https://x.com/PollTracker2024/status/2044076429176877138",
+     "values": {
+      "4966": 38.0,
+      "4971": 33.0,
+      "5111": 12.0
+     },
+     "start": "2026-04-06",
+     "end": "2026-04-07",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 900,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 9.0,
+     "url": null,
+     "values": {
+      "4966": 48.0,
+      "4971": 43.0
+     },
+     "start": "2025-12-11",
+     "end": "2025-12-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Lake Research Partners",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 900,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 10.0,
+     "url": null,
+     "values": {
+      "4966": 51.0,
+      "4971": 39.0
+     },
+     "start": "2025-07-23",
+     "end": "2025-07-29",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [
+    {
+     "pollster": "Silver Bulletin",
+     "partisan": null,
+     "sponsor": null,
+     "sample": null,
+     "population": null,
+     "moe": null,
+     "undecided": 11.6,
+     "url": null,
+     "values": {
+      "4966": 47.0,
+      "4971": 41.4
+     },
+     "start": "2026-10-29",
+     "end": "2026-10-29",
+     "paid_by_a_side": false
+    }
+   ],
+   "average": {
+    "polls": 7,
+    "from": "2026-10-14",
+    "to": "2026-10-29",
+    "values": {
+     "4971": 41.9,
+     "4966": 45.9
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-10-29",
+    "to": "2026-10-29",
+    "values": {
+     "4971": 43.5,
+     "4966": 51.5
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-10-06",
+     "values": {
+      "4971": 40.3,
+      "4966": 43.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-13",
+     "values": {
+      "4971": 40.3,
+      "4966": 43.7
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-10-20",
+     "values": {
+      "4971": 41.2,
+      "4966": 43.0
+     },
+     "polls": 6
+    },
+    {
+     "date": "2026-10-27",
+     "values": {
+      "4971": 41.2,
+      "4966": 43.6
+     },
+     "polls": 5
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "4971": 41.9,
+      "4966": 45.9
+     },
+     "polls": 7
+    }
+   ],
+   "result": {
+    "4966": 50.2,
+    "4971": 42.7,
+    "5110": 4.4,
+    "5111": 2.7
+   },
+   "miss": {
+    "winner": 4966,
+    "runner_up": 4971,
+    "polled_margin": 4.0,
+    "actual_margin": 7.4,
+    "difference": 3.4
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 4966,
+   "name": "Jim Pillen",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jim%20Pillen%20SelectUSA%20%2855251574792%29.jpg",
+   "website": "https://www.jimpillen.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 385502,
+    "share": 0.5018,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4971,
+   "name": "Lynne Walz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://lynnewalz.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 328306,
+    "share": 0.4273,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5110,
+   "name": "Brett Lindstrom",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Brett%20Lindstrom.jpg",
+   "website": "https://votelindstrom.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 33765,
+    "share": 0.0439,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5111,
+   "name": "Rick Beard",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.rickforgov.org/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 20694,
+    "share": 0.0269,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4967,
+   "name": "John Walz",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 18066,
+    "share": 0.0957,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4968,
+   "name": "Sheila Korth-Focken",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 14621,
+    "share": 0.0775,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4972,
+   "name": "Larry Marvin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 10847,
+    "share": 0.0852,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4969,
+   "name": "Gary Rogge",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 6986,
+    "share": 0.037,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4970,
+   "name": "Jacy Todd",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 5125,
+    "share": 0.0272,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

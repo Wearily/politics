@@ -1,0 +1,423 @@
+{
+ "id": "vt-gov",
+ "state": "VT",
+ "name": "Vermont Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:DEM": {
+   "held": null,
+   "candidates": [
+    {
+     "id": 5067,
+     "name": "Amanda Janoo"
+    },
+    {
+     "id": 5068,
+     "name": "Aly Richards"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 560,
+     "population": "LV",
+     "moe": 4.1,
+     "undecided": 52.0,
+     "url": null,
+     "values": {
+      "5067": 26.0,
+      "5068": 19.0
+     },
+     "start": "2026-07-15",
+     "end": "2026-07-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 511,
+     "population": "LV",
+     "moe": 4.3,
+     "undecided": 64.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1969&context=survey_center_polls",
+     "values": {
+      "5067": 20.0,
+      "5068": 12.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-07-20",
+    "to": "2026-07-20",
+    "values": {
+     "5067": 26.0,
+     "5068": 19.0
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-07-20",
+    "to": "2026-07-20",
+    "values": {
+     "5067": 26.0,
+     "5068": 19.0
+    }
+   },
+   "trend": [],
+   "result": {
+    "5067": 49.1,
+    "5068": 46.6
+   },
+   "miss": {
+    "winner": 5067,
+    "runner_up": 5068,
+    "polled_margin": 7.0,
+    "actual_margin": 2.5,
+    "difference": -4.5
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 5066,
+     "name": "Phil Scott"
+    },
+    {
+     "id": 5067,
+     "name": "Amanda Janoo"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1172,
+     "population": "LV",
+     "moe": 2.9,
+     "undecided": 1.0,
+     "url": "https://scholars.unh.edu/survey_center_polls/1012/",
+     "values": {
+      "5066": 43.0,
+      "5067": 51.0
+     },
+     "start": "2026-10-27",
+     "end": "2026-10-31",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "State Navigate",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1752,
+     "population": "LV",
+     "moe": 2.3,
+     "undecided": 3.0,
+     "url": "https://articles.statenavigate.com/vt/final-vermont-governor-poll-has-phil-scott-holding-a-3-point-lead/",
+     "values": {
+      "5066": 49.0,
+      "5067": 46.0
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "State Navigate",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 1752,
+     "population": "LV",
+     "moe": 2.3,
+     "undecided": 5.0,
+     "url": "https://articles.statenavigate.com/vt/final-vermont-governor-poll-has-phil-scott-holding-a-3-point-lead/",
+     "values": {
+      "5066": 48.0,
+      "5067": 46.0
+     },
+     "start": "2026-10-23",
+     "end": "2026-10-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "State Navigate",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 948,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 8.0,
+     "url": "https://projects.statenavigate.com/interactives/vt/statewide-poll-october-2026/#governor",
+     "values": {
+      "5066": 46.0,
+      "5067": 43.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "State Navigate",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 948,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 14.0,
+     "url": "https://projects.statenavigate.com/interactives/vt/statewide-poll-october-2026/#governor",
+     "values": {
+      "5066": 43.0,
+      "5067": 41.0
+     },
+     "start": "2026-10-02",
+     "end": "2026-10-04",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Braun Research/Vermont Public",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 817,
+     "population": "RV",
+     "moe": 3.4,
+     "undecided": 20.0,
+     "url": "https://www.vermontpublic.org/local-news/2026-09-28/vermont-general-election-poll-results-2026",
+     "values": {
+      "5066": 42.0,
+      "5067": 32.0
+     },
+     "start": "2026-09-10",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Braun Research/Vermont Public",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 737,
+     "population": "LV",
+     "moe": 3.4,
+     "undecided": 16.0,
+     "url": "https://www.vermontpublic.org/local-news/2026-09-28/vermont-general-election-poll-results-2026",
+     "values": {
+      "5066": 44.0,
+      "5067": 34.0
+     },
+     "start": "2026-09-10",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 829,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 6.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=2005&context=survey_center_polls",
+     "values": {
+      "5066": 43.0,
+      "5067": 49.0
+     },
+     "start": "2026-09-17",
+     "end": "2026-09-21",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 954,
+     "population": "LV",
+     "moe": 3.2,
+     "undecided": 17.0,
+     "url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1981&context=survey_center_polls",
+     "values": {
+      "5066": 44.0,
+      "5067": 33.0
+     },
+     "start": "2026-07-15",
+     "end": "2026-07-20",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "University of New Hampshire",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 887,
+     "population": "LV",
+     "moe": 3.3,
+     "undecided": 26.0,
+     "url": null,
+     "values": {
+      "5066": 42.0,
+      "5067": 27.0
+     },
+     "start": "2026-06-18",
+     "end": "2026-06-23",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 2,
+    "from": "2026-10-25",
+    "to": "2026-10-31",
+    "values": {
+     "5066": 45.5,
+     "5067": 48.5
+    }
+   },
+   "average_independent": {
+    "polls": 2,
+    "from": "2026-10-25",
+    "to": "2026-10-31",
+    "values": {
+     "5066": 45.5,
+     "5067": 48.5
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-10-06",
+     "values": {
+      "5066": 43.3,
+      "5067": 41.3
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "5066": 52.4,
+    "5067": 45.8
+   },
+   "miss": {
+    "winner": 5066,
+    "runner_up": 5067,
+    "polled_margin": -3.0,
+    "actual_margin": 6.6,
+    "difference": 9.6
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5066,
+   "name": "Phil Scott",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Phil%20Scott%202019%20%28cropped%29.jpg",
+   "website": "https://www.philscott.org/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 162048,
+    "share": 0.5243,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5067,
+   "name": "Amanda Janoo",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Amanda%20Janoo%20at%20candidate%20forum%20in%20May%202026%20%28cropped%29.png",
+   "website": "https://www.janooforvt.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 141631,
+    "share": 0.4583,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 5068,
+   "name": "Aly Richards",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 37570,
+    "share": 0.4656,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

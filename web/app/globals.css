@@ -1,5 +1,5 @@
 /* Agreement and position are never shown in red or blue: those are kept for
-   party labels. One ink colour, one accent, and shape carries meaning too. */
+   party labels. One ink color, one accent, and shape carries meaning too. */
 :root {
   --paper: #f7f5f0;
   --card: #ffffff;
@@ -124,7 +124,7 @@ a.wordmark { text-decoration: none; }
 .face { flex: none; width: 4rem; height: 4rem; border-radius: 50%; object-fit: cover; object-position: top; background: var(--line); }
 .face.none { display: grid; place-items: center; font-weight: 600; color: var(--soft); background: transparent; border: 1.5px dashed var(--line); }
 .partyline { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.2rem 0; font-size: 0.875rem; }
-/* Party colours appear only here, on the party label. */
+/* Party colors appear only here, on the party label. */
 .party::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 2px; margin-right: 0.35rem; background: #8d897f; }
 .party.p-dem::before, .party.p-dfl::before { background: #2f6fb5; }
 .party.p-rep::before { background: #c0392b; }
@@ -165,7 +165,7 @@ details[open] .votetitle { display: block; }
 .matchname { display: block; font: 500 1.2rem/1.2 var(--serif); text-decoration: none; }
 .matchnote { display: block; margin: 0.1rem 0 0.45rem; }
 .topicrow { display: flex; gap: 3px; }
-/* Closeness is shown by how full the square is, so it never depends on colour. */
+/* Closeness is shown by how full the square is, so it never depends on color. */
 .sq { position: relative; flex: none; width: 0.95rem; height: 0.95rem; border: 1.5px solid var(--ink); border-radius: 2px; overflow: hidden; }
 .sq b { position: absolute; left: 0; right: 0; bottom: 0; background: var(--ink); }
 .sq.none { border-style: dashed; border-color: #a8a398; }
@@ -189,7 +189,7 @@ details[open] .votetitle { display: block; }
 .calls { list-style: none; margin: 0; padding: 0; }
 .calls li { display: grid; grid-template-columns: auto 1fr auto; gap: 0.6rem; align-items: baseline; padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
 .check { width: 1.3rem; height: 1.3rem; display: inline-grid; place-items: center; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 0.75rem; font-weight: 700; }
-/* Map status: counting is striped, projected carries a dot. Shape, not colour. */
+/* Map status: counting is striped, projected carries a dot. Shape, not color. */
 .tile.t-counting, .swatch.t-counting { background: repeating-linear-gradient(135deg, var(--ink) 0 4px, #6b675f 4px 8px); }
 .tile.t-projected { position: relative; }
 .tile.t-projected::after, .swatch.t-projected::after { content: ""; position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: var(--paper); }
@@ -334,7 +334,7 @@ a.wordmark { display: inline-block; padding: 0.35rem 0; color: inherit; }
 /* The small picture before an issue's title */
 h3 .icon { display: inline-block; vertical-align: -0.2em; margin-right: 0.45em; color: var(--ink); flex: none; }
 
-/* Outside spending: helping or opposing. Green and rust, never the party colours. */
+/* Outside spending: helping or opposing. Green and rust, never the party colors. */
 .tag.for { background: #dcefe2; border-color: #1f6b45; color: #17512f; }
 .tag.against { background: #f8e1d4; border-color: #9a3d12; color: #7a2f0c; }
 .tag.with { background: #eceae4; border-color: var(--soft); color: var(--soft); }
@@ -372,8 +372,8 @@ details.more[open] > summary { display: none; }
 
 /* A drawn map: each shape is a link. */
 .shapemap { width: 100%; height: auto; margin: 1rem 0 0.5rem; }
-.shapemap path { fill: var(--ink); stroke: var(--paper); stroke-width: 1; stroke-linejoin: round; transition: fill 0.1s; }
-.shapemap text { fill: var(--paper); font: 600 11px var(--sans); pointer-events: none; }
+.shapemap path { fill: var(--ink); stroke: var(--paper); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; transition: fill 0.1s; }
+.shapemap text { fill: var(--paper); font: 600 calc(11px / var(--k, 1)) var(--sans); pointer-events: none; user-select: none; }
 .shapemap a:hover path, .shapemap a:focus-visible path { fill: var(--accent); }
 .shapemap a:focus-visible { outline: none; }
 
@@ -391,3 +391,43 @@ details.more[open] > summary { display: none; }
 .billsum ul { margin: 0.2rem 0 0.4rem 1.1rem; padding: 0; }
 .billsum li { margin: 0.15rem 0; }
 .tag.ai { font-weight: 500; border-width: 1px; }
+
+/* State legislatures */
+.statelist { list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.statelist a { display: grid; gap: 0.2rem; padding: 0.9rem 1rem; border: 1.5px solid var(--line); border-radius: 0.75rem; background: var(--card); text-decoration: none; color: inherit; }
+.statelist a:hover { border-color: var(--ink); }
+nav.chips a { padding: 0.45rem 0.8rem; border-radius: 2rem; background: var(--card); border: 1.5px solid var(--line); font-size: 0.9rem; text-decoration: none; color: inherit; }
+nav.chips a:hover { border-color: var(--ink); }
+.seats { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 0.75rem 0 0.5rem; }
+.seatbar { display: flex; height: 0.5rem; border-radius: 0.25rem; overflow: hidden; gap: 2px; margin-bottom: 1.25rem; }
+.seatbar span { background: #8d897f; }
+.seatbar .p-dem, .seatbar .p-dfl { background: #2f6fb5; }
+.seatbar .p-rep { background: #c0392b; }
+.members { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); }
+.members a { display: flex; align-items: center; gap: 0.75rem; padding: 0.6rem 0.75rem; border: 1.5px solid var(--line); border-radius: 0.75rem; background: var(--card); text-decoration: none; color: inherit; }
+.members a:hover { border-color: var(--ink); }
+.members a > span:last-child { display: grid; gap: 0.1rem; min-width: 0; }
+.members .face { width: 3rem; height: 3rem; font-size: 0.85rem; }
+.face.big.none { font-size: 1.6rem; }
+.billlist { list-style: none; margin: 0.75rem 0 0; padding: 0; display: grid; gap: 0.6rem; }
+.billlist li { display: grid; grid-template-columns: 5.5rem 1fr; column-gap: 0.75rem; }
+.billlist li span.small { grid-column: 2; }
+
+/* Zoomable map */
+.zoommap { position: relative; margin: 1rem 0 0.5rem; }
+.zoommap .shapemap { margin: 0; display: block; overflow: hidden; border-radius: 0.75rem; }
+.zoommap .shapemap.zoomed { cursor: grab; background: var(--card); outline: 1.5px solid var(--line); }
+.zoommap .shapemap.zoomed:active { cursor: grabbing; }
+.mapbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 0.4rem; }
+.mapbar p { margin: 0; }
+.mapkeys { display: flex; gap: 0.3rem; }
+.mapkeys button { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 0.6rem; background: var(--paper); border: 1.5px solid var(--line); color: var(--ink); }
+.mapkeys button:hover:not(:disabled) { border-color: var(--ink); }
+.mapkeys button:disabled { opacity: 0.35; }
+.maptip { position: absolute; transform: translate(-50%, calc(-100% - 0.75rem)); padding: 0.3rem 0.6rem; border-radius: 0.5rem; background: var(--ink); color: var(--paper); font-size: 0.85rem; font-weight: 600; white-space: nowrap; pointer-events: none; z-index: 2; }
+.shapemap .districts path { fill: var(--ink); stroke: color-mix(in srgb, var(--paper) 45%, var(--ink)); stroke-width: 0.75; }
+.shapemap .districts .outline { fill: none; stroke: var(--paper); stroke-width: calc(2px / var(--k, 1)); pointer-events: none; }
+.shapemap .districts a:hover path, .shapemap .districts a:focus-visible path { fill: var(--accent); }
+.maphint { margin: 0.4rem 0 0; text-align: center; }
+.shapemap .off path { fill: color-mix(in srgb, var(--ink) 14%, var(--paper)); }
+.shapemap .off text { fill: var(--soft); }

@@ -15,4 +15,4 @@ const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : ["
 export const districtName = (district: string) => (district === "00" ? "At-large" : `${ordinal(Number(district))} District`);
 // "Michigan Senate", "Michigan 7th District", "Wyoming At-large".
 export const seatName = (seat: { state: string; office?: string; district?: string | null }) =>
-  seat.office === "president" ? "President" : seat.office === "house" && seat.district ? `${STATE_NAMES[seat.state]} ${districtName(seat.district)}` : `${STATE_NAMES[seat.state]} Senate`;
+  seat.office === "president" ? "President" : seat.office === "governor" ? `${STATE_NAMES[seat.state]} Governor` : seat.office === "house" && seat.district ? `${STATE_NAMES[seat.state]} ${districtName(seat.district)}` : `${STATE_NAMES[seat.state]} Senate`;

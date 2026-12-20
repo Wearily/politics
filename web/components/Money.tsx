@@ -26,12 +26,15 @@ function period(asOf: string | null | undefined, since?: number | null): string 
 
 // `campaign` names the race the money was raised for ("Texas Senate 2026"):
 // each race has its own figures, and none of it is a career total.
-export function Money({ data, campaign }: { data: MoneyDetail | null; campaign?: string }) {
+export function Money({ data, campaign, stateOffice = false }: { data: MoneyDetail | null; campaign?: string; stateOffice?: boolean }) {
   if (!data) {
     return (
       <>
         <h2 className="sub">Money</h2>
-        <p className="soft" style={{ marginTop: "0.75rem" }}>No fundraising report found for this candidate.</p>
+        <p className="soft" style={{ marginTop: "0.75rem" }}>
+          {stateOffice ? "Money for a state office is filed with the state, not the Federal Election Commission, and is not shown yet."
+            : "No fundraising report found for this candidate."}
+        </p>
       </>
     );
   }

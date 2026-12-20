@@ -4,7 +4,7 @@ import { NORMAL, axisEstimate } from "./quiz.ts";
 import type { Bank, Profile } from "./quiz.ts";
 
 const RECORD_MIN_CONFIDENCE = 0.5;   // below this the stated position is used instead
-const LIMITED_COVERAGE = 0.5;        // below this the match is labelled "limited information"
+const LIMITED_COVERAGE = 0.5;        // below this the match is labeled "limited information"
 const MIN_COMPARED = 3;               // with fewer issues in common than this, no percentage is shown
 const ONE_SIDED = 0.15;              // race-quiz weight of an axis only one candidate has a position on      // below this no percentage is shown
 

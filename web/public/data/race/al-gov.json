@@ -1,0 +1,638 @@
+{
+ "id": "al-gov",
+ "state": "AL",
+ "name": "Alabama Governor 2026",
+ "special": false,
+ "office": "governor",
+ "district": null,
+ "cycle": 2026,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {
+  "primary:REP": {
+   "held": "2026-05-19",
+   "candidates": [
+    {
+     "id": 1,
+     "name": "Tommy Tuberville"
+    },
+    {
+     "id": 4849,
+     "name": "Ken McFeeters"
+    },
+    {
+     "id": 4850,
+     "name": "\"Alabama\" Will Santivasci"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.38,
+     "undecided": 25.0,
+     "url": "https://www.wbrc.com/2026/05/05/alabama-gop-primary-voters-optimistic-state-direction-tuberville-dominates-governors-race/",
+     "values": {
+      "1": 65.0,
+      "4849": 7.0,
+      "4850": 3.0
+     },
+     "start": "2026-04-29",
+     "end": "2026-04-30",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Quantus Insights",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 1050,
+     "population": "RV",
+     "moe": 3.2,
+     "undecided": 22.0,
+     "url": "https://drive.google.com/file/d/1WRYbrj1K7ZsQvsx0jRwmHDpjJLR2xdW0/view",
+     "values": {
+      "1": 63.0,
+      "4849": 4.0
+     },
+     "start": "2025-10-13",
+     "end": "2025-10-14",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 1,
+    "from": "2026-04-30",
+    "to": "2026-04-30",
+    "values": {
+     "1": 65.0,
+     "4850": 3.0,
+     "4849": 7.0
+    }
+   },
+   "average_independent": null,
+   "trend": [],
+   "result": {
+    "1": 85.5,
+    "4849": 9.6,
+    "4850": 5.0
+   },
+   "miss": {
+    "winner": 1,
+    "runner_up": 4849,
+    "polled_margin": 58.0,
+    "actual_margin": 75.9,
+    "difference": 17.9
+   }
+  },
+  "general:": {
+   "held": "2026-11-03",
+   "candidates": [
+    {
+     "id": 1,
+     "name": "Tommy Tuberville"
+    },
+    {
+     "id": 4851,
+     "name": "Doug Jones"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Chism Strategies",
+     "partisan": "D",
+     "sponsor": null,
+     "sample": 695,
+     "population": "LV",
+     "moe": 3.7,
+     "undecided": 7.0,
+     "url": "https://www.al.com/politics/2026/10/alabama-governors-race-new-poll-finds-genuine-toss-up-between-tuberville-jones.html",
+     "values": {
+      "1": 48.0,
+      "4851": 45.0
+     },
+     "start": "2026-10-22",
+     "end": "2026-10-24",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Alabama Daily News and Gray Media Alabama",
+     "sample": 500,
+     "population": "LV",
+     "moe": 4.4,
+     "undecided": 9.0,
+     "url": "https://www.wbrc.com/2026/10/20/tuberville-leads-jones-51-40-percent-exclusive-gray-alabama-daily-news-poll/",
+     "values": {
+      "1": 51.0,
+      "4851": 40.0
+     },
+     "start": "2026-10-16",
+     "end": "2026-10-17",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "The Alabama Poll",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 600,
+     "population": "LV",
+     "moe": null,
+     "undecided": 10.0,
+     "url": "https://www.al.com/politics/2026/10/gop-faces-election-downturn-but-theres-no-blue-wave-for-alabama-democrats-poll-shows.html",
+     "values": {
+      "1": 51.0,
+      "4851": 39.0
+     },
+     "start": "2026-10-15",
+     "end": "2026-10-16",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "RMG Research",
+     "partisan": "R",
+     "sponsor": "Poll conducted for Alabama Policy Action",
+     "sample": 800,
+     "population": "RV",
+     "moe": 3.5,
+     "undecided": 13.0,
+     "url": "https://yellowhammernews.com/report-doug-jones-is-polling-worse-than-2020-blowout-election/",
+     "values": {
+      "1": 50.0,
+      "4851": 37.0
+     },
+     "start": "2026-09-21",
+     "end": "2026-09-25",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "yes. every kid.",
+     "partisan": null,
+     "sponsor": null,
+     "sample": 601,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 11.0,
+     "url": "https://yeseverykidfoundation.org/alabama-likely-voters-support-fully-funding-the-choose-act/",
+     "values": {
+      "1": 49.0,
+      "4851": 41.0
+     },
+     "start": "2026-07-08",
+     "end": "2026-07-11",
+     "paid_by_a_side": false
+    },
+    {
+     "pollster": "Cygnal",
+     "partisan": "R",
+     "sponsor": null,
+     "sample": 605,
+     "population": "LV",
+     "moe": 4.0,
+     "undecided": 13.0,
+     "url": "https://www.cygn.al/wp-content/uploads/2025/11/AL-Gov-Gen-Elect-Poll-Memo.pdf",
+     "values": {
+      "1": 53.0,
+      "4851": 34.0
+     },
+     "start": "2025-11-12",
+     "end": "2025-11-13",
+     "paid_by_a_side": false
+    }
+   ],
+   "trackers": [],
+   "average": {
+    "polls": 3,
+    "from": "2026-10-16",
+    "to": "2026-10-24",
+    "values": {
+     "1": 50.0,
+     "4851": 41.3
+    }
+   },
+   "average_independent": {
+    "polls": 1,
+    "from": "2026-10-16",
+    "to": "2026-10-16",
+    "values": {
+     "1": 51.0,
+     "4851": 39.0
+    }
+   },
+   "trend": [
+    {
+     "date": "2026-10-27",
+     "values": {
+      "1": 50.0,
+      "4851": 41.3
+     },
+     "polls": 3
+    },
+    {
+     "date": "2026-11-03",
+     "values": {
+      "1": 50.0,
+      "4851": 41.3
+     },
+     "polls": 3
+    }
+   ],
+   "result": {
+    "1": 51.8,
+    "4851": 47.9
+   },
+   "miss": {
+    "winner": 1,
+    "runner_up": 4851,
+    "polled_margin": 8.7,
+    "actual_margin": 3.9,
+    "difference": -4.8
+   }
+  }
+ },
+ "issues": [],
+ "positions_trial": true,
+ "candidates": [
+  {
+   "id": 1,
+   "name": "Tommy Tuberville",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommy%20Tuberville%20117th%20Congress%20Portrait.jpg",
+   "website": "https://www.coachforgovernor.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "AL",
+    "from": 2021,
+    "to": null
+   },
+   "votes_on_record": 2613,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      -0.5,
+      0.226
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.418,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      -0.288,
+      0.883
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.145,
+      0.789
+     ]
+    },
+    "edu_college": {
+     "record": [
+      0.5,
+      0.571
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.494,
+      0.988
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.429,
+      0.918
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.026,
+      0.592
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.128,
+      0.526
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      -0.25,
+      0.882
+     ]
+    },
+    "gov_money": {
+     "record": [
+      -0.25,
+      0.237
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.567,
+      0.663
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      -0.358,
+      0.428
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      0.5,
+      0.706
+     ]
+    },
+    "imm_legal_levels": {
+     "record": [
+      -0.464,
+      0.237
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.435
+     ]
+    },
+    "repro_access": {
+     "record": [
+      0.324,
+      0.265
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      -0.25,
+      0.231
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.546,
+      0.568
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.0,
+      0.376
+     ]
+    }
+   },
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 872910,
+    "share": 0.5178,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 72,
+   "money": null
+  },
+  {
+   "id": 4851,
+   "name": "Doug Jones",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Doug%20Jones%20Flag.jpg",
+   "website": "https://www.dougjones.com/",
+   "raised": null,
+   "office": {
+    "title": "U.S. Senator",
+    "state": "AL",
+    "from": 2018,
+    "to": 2021
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 806868,
+    "share": 0.4787,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 72,
+   "money": null
+  },
+  {
+   "id": 4849,
+   "name": "Ken McFeeters",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 47166,
+    "share": 0.0956,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4852,
+   "name": "Will Boyd",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 35267,
+    "share": 0.0967,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4850,
+   "name": "\"Alabama\" Will Santivasci",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 24456,
+    "share": 0.0496,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4853,
+   "name": "Yolanda Rochelle Flowers",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 18230,
+    "share": 0.05,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4854,
+   "name": "Jamel J. Brown",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 15808,
+    "share": 0.0434,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 4855,
+   "name": "Chad \"Chig\" Martin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 5765,
+    "share": 0.0158,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

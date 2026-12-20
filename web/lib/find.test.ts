@@ -46,3 +46,9 @@ test("a point is placed in the right shape, holes respected", () => {
   assert.equal(shapeAt(20.5, 20.5, features), "b");
   assert.equal(shapeAt(50, 50, features), null);
 });
+
+test("governor races have their own names and come up for a state", () => {
+  assert.equal(raceTitle("tx-gov"), "Texas Governor");
+  const hits = find("texas", { house: new Set(), senate: new Set(), governor: new Set(["tx-gov"]) }, null, null);
+  assert.deepEqual(hits.map((hit) => hit.href), ["/race/tx-gov"]);
+});

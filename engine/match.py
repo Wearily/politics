@@ -11,7 +11,7 @@ from .bank import Bank
 from .quiz import Profile
 
 RECORD_MIN_CONFIDENCE = 0.5   # below this the stated position is used instead
-LIMITED_COVERAGE = 0.5        # below this the match is labelled "limited information"
+LIMITED_COVERAGE = 0.5        # below this the match is labeled "limited information"
 MIN_COMPARED = 3              # with fewer issues in common than this, no percentage is shown
 
 

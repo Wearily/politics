@@ -31,7 +31,9 @@ function locate(address: string): Promise<Address | null> {
   });
 }
 
-export function Search({ races, senate, within, president = null }: { races: string[]; senate: string[]; within?: string; president?: string | null }) {
+const NONE: string[] = [];
+
+export function Search({ races, senate, within, president = null, governor = NONE, statehouses = NONE }: { races: string[]; senate: string[]; within?: string; president?: string | null; governor?: string[]; statehouses?: string[] }) {
   const router = useRouter();
   const [text, setText] = useState("");
   const [places, setPlaces] = useState<Places | null>(null);
@@ -39,7 +41,7 @@ export function Search({ races, senate, within, president = null }: { races: str
   const [found, setFound] = useState<Hit | null>(null);
   const [state, setState] = useState<"idle" | "looking" | "none">("idle");
   const asked = useRef(false);
-  const known = useMemo(() => ({ house: new Set(races), senate: new Set(senate), president }), [races, senate, president]);
+  const known = useMemo(() => ({ house: new Set(races), senate: new Set(senate), president, governor: new Set(governor), legislatures: new Set(statehouses) }), [races, senate, president, governor, statehouses]);
 
   const load = () => {
     if (asked.current) return;
@@ -73,7 +75,7 @@ export function Search({ races, senate, within, president = null }: { races: str
     if (!race) {           // no match for the street: fall back on the ZIP code, and say so
       const zip = zipIn(text);
       race = (zip && places?.zips[zip]) || null;
-      note = race ? `Address not found; this is the centre of ZIP ${zip}` : "";
+      note = race ? `Address not found; this is the center of ZIP ${zip}` : "";
     }
     setFound(race ? { href: `/race/${race}`, title: raceTitle(race), note } : null);
     setState(race ? "idle" : "none");

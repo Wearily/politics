@@ -29,9 +29,9 @@ night hits the CDN instead of the database.
 - No paragraph longer than one sentence on a race or candidate page. Detail
   sits one tap away.
 - Any number can be opened to show its evidence within two taps.
-- Agreement is never shown in red or blue. Party colours are for party labels
+- Agreement is never shown in red or blue. Party colors are for party labels
   only; closeness uses a neutral scale plus a shape or icon so it does not
-  depend on colour.
+  depend on color.
 - All descriptive text comes from the axis anchors or from quotes. No
   generated summaries.
 - Missing information is stated ("No voting record", "No position found"), not
@@ -74,7 +74,7 @@ vote with most of their party, and their latest party breaks and latest votes
 on bills. Each vote opens to its context: what kind of vote it was, the
 official summary of the bill, the result, the split by party, and links to
 the roll call and the bill. Not built yet: positions by topic with record and
-stated markers (they need labelled bills and statements), and the member's
+stated markers (they need labeled bills and statements), and the member's
 own explanation of a vote.
 
 ## 3.5 Quiz
@@ -99,7 +99,7 @@ positions), the race quiz, and saving to an account.
 
 **Goal**: see the whole country and jump to a race.
 
-States with a race are tappable and coloured by status: upcoming, in progress,
+States with a race are tappable and colored by status: upcoming, in progress,
 projected, final. A list view carries the same information for small screens
 and screen readers.
 
@@ -114,7 +114,7 @@ and each candidate's photo, party, last office, votes on record and money
 raised; the page can be narrowed to any one contest of the race (each party's
 primary, a runoff, the general), and the results, the match list and the
 candidates all follow the choice. Each card says how far the person got. Not built yet: match numbers and topic icons (they need positions),
-status colours and results (no results feed yet), ballot status, and the
+status colors and results (no results feed yet), ballot status, and the
 candidate page.
 
 ## 3.7 Election night
@@ -185,7 +185,7 @@ evidence, and questions with no evidence get the "nothing on record" reply.
 **Goal**: keep the automated pipeline honest with little effort.
 
 A queue of items to check: uncertain identity matches, bills where the two
-labelling runs disagreed, the random evidence sample, flagged no-votes. Each
+labeling runs disagreed, the random evidence sample, flagged no-votes. Each
 shows the source next to the model's reading with approve, correct or reject.
 Corrections are stored and reused when the pipeline re-runs, and feed the
 per-party accuracy numbers.
@@ -216,7 +216,7 @@ corrections made. This is part of being credibly nonpartisan, not an extra.
 Unchanged from the main plan, with one addition at the front:
 
 0. **Axis list and question bank drafts.** Everything depends on them, and
-   they need the most human judgement.
+   they need the most human judgment.
 1. Schema and roster.
 2. Record pipeline, then accuracy test.
 3. Stated pipeline and gap detection.
@@ -238,7 +238,7 @@ The candidate page has a Money section, all from FEC bulk files:
   from how it registered with the FEC: company, industry association, labor
   union, membership group, cooperative, another politician's PAC, another
   candidate's campaign, party, issue and ideology. The ten biggest givers are
-  listed with the organisation behind them.
+  listed with the organization behind them.
 - **Outside groups.** Independent spending to help and against, party spending
   agreed with the campaign, and the ten biggest spenders with which way.
 
@@ -289,7 +289,7 @@ pollster track records, and any forecast, which this site will not make.
   little, so there is something to ask when records are thin. If there is
   nothing to ask, the page says so.
 - **"How far" questions** (`engine/bank.py`, `how_far_questions`). Four per
-  scale, each setting two neighbouring positions against each other in the
+  scale, each setting two neighboring positions against each other in the
   positions' own fixed wording. One is asked only once the reader's general
   place on that scale is known and lies near those two positions, so the
   first questions stay broad and later ones narrow. The bank goes from 64 to
@@ -299,7 +299,7 @@ pollster track records, and any forecast, which this site will not make.
   placed so that people who agree on more sit closer (classical
   multidimensional scaling on the average gap over shared scales). The five
   closest are named with links. Directions on the map have no meaning and
-  the page says so. No party colours.
+  the page says so. No party colors.
 - **The site name** is a link home on every page, including during the quiz.
 - **Where they stand** (`web/components/Stands.tsx`, `stands` in
   `pipeline/publish.py`). On each candidate page: one line per issue in the
@@ -343,7 +343,7 @@ pollster track records, and any forecast, which this site will not make.
   the 120th Congress, cut at the shoreline; each shape is a plain link. A
   state with one district links straight to its race. The search takes a
   state, a district ("MI-7"), a ZIP code, a city, a candidate's name or a
-  street address. ZIP codes and cities give the district at their centre and
+  street address. ZIP codes and cities give the district at their center and
   say so. A street address is the only thing that leaves the device: it goes
   to the Census Bureau's address service for a point, and the district is
   worked out in the browser from the same lines.
