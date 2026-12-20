@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { cityHits, districtAsked, find, looksLikeAddress, raceTitle, shapeAt, statesMatching, zipIn } from "./find.ts";
+import { districtKey, sittingFor, cityHits, districtAsked, find, looksLikeAddress, raceTitle, shapeAt, statesMatching, zipIn } from "./find.ts";
 
 const known = { house: new Set(["mi-07", "mi-08", "wy-al"]), senate: new Set(["mi", "fl-special"]) };
 const places = { zips: { "48823": "mi-07" }, cities: [["Lansing", "MI", "mi-07", 100], ["Lansing", "KS", "ks-02", 30], ["Lansingburgh", "NY", "ny-20", 5]] as [string, string, string, number][] };
@@ -56,4 +56,17 @@ test("governor races have their own names and come up for a state", () => {
 test("a delegate's race is named as one", () => {
   assert.equal(raceTitle("gu-al"), "Guam Delegate (non-voting)");
   assert.equal(raceTitle("wy-al"), "Wyoming At-large");
+});
+
+test("district names match across spellings, and shared districts list everyone", () => {
+  assert.equal(districtKey("First Suffolk"), districtKey("1st Suffolk"));
+  assert.equal(districtKey("05"), districtKey("5"));
+  assert.notEqual(districtKey("30A"), districtKey("30B"));
+  const chambers = [
+    { key: "upper", name: "Senate", members: [{ id: 1, name: "A", district: "21" }, { id: 2, name: "B", district: "2" }] },
+    { key: "lower", name: "House", members: [{ id: 3, name: "C", district: "77" }, { id: 4, name: "D", district: "77" }, { id: 5, name: "E", district: "7" }] },
+  ];
+  const hits = sittingFor(chambers, { upper: "21", lower: "077" });
+  assert.deepEqual(hits.map((hit) => hit.href), ["/candidate/1", "/candidate/3", "/candidate/4"]);
+  assert.match(hits[0].note!, /member of the state Senate · District 21/);
 });

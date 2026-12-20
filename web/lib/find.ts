@@ -108,3 +108,25 @@ export function shapeAt(x: number, y: number, features: { geometry: { type: stri
   }
   return null;
 }
+
+// A district's name as two sources write it: "05" and "5", "First Suffolk" and "1st Suffolk".
+const ORDINALS: Record<string, string> = { first: "1st", second: "2nd", third: "3rd", fourth: "4th", fifth: "5th", sixth: "6th", seventh: "7th", eighth: "8th", ninth: "9th", tenth: "10th" };
+export function districtKey(name: string): string {
+  return name.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ")
+    .map((word) => ORDINALS[word] ?? word.replace(/^0+(?=\d)/, "")).join(" ");
+}
+
+// The people who sit for an address: everyone in the chamber whose district has the name the
+// Census gave. Some districts elect more than one member, so this can be several people.
+type Sitting = { id: number; name: string; district: string };
+export function sittingFor(chambers: { key: string; name: string; members: Sitting[] }[], districts: { upper?: string | null; lower?: string | null }): Hit[] {
+  const hits: Hit[] = [];
+  for (const chamber of chambers) {
+    const wanted = chamber.key === "upper" ? districts.upper : districts.lower;
+    if (!wanted) continue;
+    for (const member of chamber.members)
+      if (districtKey(member.district) === districtKey(wanted))
+        hits.push({ href: `/candidate/${member.id}`, title: member.name, note: `Your member of the state ${chamber.name} · District ${member.district}` });
+  }
+  return hits;
+}

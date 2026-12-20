@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { at } from "../lib/base";
-import { find, looksLikeAddress, raceTitle, shapeAt, zipIn } from "../lib/find";
+import { find, looksLikeAddress, raceTitle, shapeAt, sittingFor, zipIn } from "../lib/find";
 import type { Hit, Places } from "../lib/find";
 import { STATE_NAMES } from "../lib/places";
 
@@ -13,19 +13,22 @@ import { STATE_NAMES } from "../lib/places";
 // goes to the Census Bureau's address service, which answers with a point on
 // the map, and the district is worked out here from the Census's own lines.
 
-type Address = { x: number; y: number; state: string; matched: string };
+type Address = { x: number; y: number; state: string; matched: string; upper: string | null; lower: string | null };
+type Layers = Record<string, { BASENAME?: string }[]>;
+const layer = (all: Layers | undefined, word: string) => Object.entries(all ?? {}).find(([name]) => name.includes(word))?.[1]?.[0]?.BASENAME ?? null;
 
 function locate(address: string): Promise<Address | null> {
   return new Promise((resolve) => {
     const name = `census${Date.now()}`;
     const script = document.createElement("script");
     const done = (value: Address | null) => { delete (window as never as Record<string, unknown>)[name]; script.remove(); resolve(value); };
-    (window as never as Record<string, unknown>)[name] = (data: { result?: { addressMatches?: { matchedAddress: string; coordinates: { x: number; y: number }; addressComponents: { state: string } }[] } }) => {
+    (window as never as Record<string, unknown>)[name] = (data: { result?: { addressMatches?: { matchedAddress: string; coordinates: { x: number; y: number }; addressComponents: { state: string }; geographies?: Layers }[] } }) => {
       const match = data.result?.addressMatches?.[0];
-      done(match ? { x: match.coordinates.x, y: match.coordinates.y, state: match.addressComponents.state, matched: match.matchedAddress } : null);
+      done(match ? { x: match.coordinates.x, y: match.coordinates.y, state: match.addressComponents.state, matched: match.matchedAddress,
+        upper: layer(match.geographies, "Legislative Districts - Upper"), lower: layer(match.geographies, "Legislative Districts - Lower") } : null);
     };
     script.onerror = () => done(null);
-    script.src = `https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=${encodeURIComponent(address)}&benchmark=Public_AR_Current&format=jsonp&callback=${name}`;
+    script.src = `https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address=${encodeURIComponent(address)}&benchmark=Public_AR_Current&vintage=Current_Current&layers=54,56,58&format=jsonp&callback=${name}`;
     document.head.appendChild(script);
     setTimeout(() => done(null), 15000);
   });
@@ -38,7 +41,7 @@ export function Search({ races, senate, within, president = null, governor = NON
   const [text, setText] = useState("");
   const [places, setPlaces] = useState<Places | null>(null);
   const [people, setPeople] = useState<[number, string, string][] | null>(null);
-  const [found, setFound] = useState<Hit | null>(null);
+  const [found, setFound] = useState<Hit[]>([]);
   const [state, setState] = useState<"idle" | "looking" | "none">("idle");
   const asked = useRef(false);
   const known = useMemo(() => ({ house: new Set(races), senate: new Set(senate), president, governor: new Set(governor), legislatures: new Set(statehouses) }), [races, senate, president, governor, statehouses]);
@@ -58,7 +61,7 @@ export function Search({ races, senate, within, president = null, governor = NON
 
   async function lookUp() {
     setState("looking");
-    setFound(null);
+    setFound([]);
     const spot = await locate(text);
     let race: string | null = null;
     let note = "";
@@ -77,8 +80,20 @@ export function Search({ races, senate, within, president = null, governor = NON
       race = (zip && places?.zips[zip]) || null;
       note = race ? `Address not found; this is the center of ZIP ${zip}` : "";
     }
-    setFound(race ? { href: `/race/${race}`, title: raceTitle(race), note } : null);
-    setState(race ? "idle" : "none");
+    if (!race) { setState("none"); return; }
+    // Everything this address votes on: the House seat first, then statewide races, then who sits for it in the state capitol.
+    const code = race.split("-")[0];
+    const list: Hit[] = [{ href: `/race/${race}`, title: raceTitle(race), note }];
+    for (const id of [...senate.filter((item) => item === code || item.startsWith(`${code}-`)), ...governor.filter((item) => item === `${code}-gov`)])
+      list.push({ href: `/race/${id}`, title: raceTitle(id) });
+    if (spot && statehouses.includes(code) && (spot.upper || spot.lower)) {
+      const file = await fetch(at(`/data/legislature/${code}.json`)).then((r) => r.json()).catch(() => null);
+      const sitting = file ? sittingFor(file.chambers, spot) : [];
+      list.push(...sitting);
+      if (file && sitting.length === 0) list.push({ href: `/legislature/${code}`, title: file.name, note: "Your state legislature" });
+    }
+    setFound(list);
+    setState("idle");
   }
 
   return (
@@ -89,15 +104,15 @@ export function Search({ races, senate, within, president = null, governor = NON
       <label htmlFor="find" className="soft small">Find your race</label>
       <div className="searchrow">
         <input id="find" type="search" value={text} autoComplete="off" placeholder="Address, ZIP, city, state or name"
-               onFocus={load} onChange={(event) => { setText(event.target.value); setFound(null); setState("idle"); load(); }} />
+               onFocus={load} onChange={(event) => { setText(event.target.value); setFound([]); setState("idle"); load(); }} />
         {address && <button type="submit" className="primary">{state === "looking" ? "Looking…" : "Find"}</button>}
       </div>
       <ul className="hits" aria-live="polite">
-        {found && <Row hit={found} />}
+        {found.map((hit) => <Row key={hit.href} hit={hit} />)}
         {!address && hits.map((hit) => <Row key={hit.href + hit.title} hit={hit} />)}
       </ul>
       {state === "none" && <p className="soft small">No match for that address. Try adding the city, state and ZIP code.</p>}
-      {address && !found && state === "idle" && <p className="soft small">A street address is sent to the Census Bureau’s address service to place it.</p>}
+      {address && found.length === 0 && state === "idle" && <p className="soft small">A street address is sent to the Census Bureau’s address service to place it.</p>}
       {!address && text.trim().length >= 3 && hits.length === 0 && places && <p className="soft small">Nothing found.</p>}
     </form>
   );
