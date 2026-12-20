@@ -1,0 +1,94 @@
+{
+ "id": "mi-hd-050",
+ "state": "MI",
+ "name": "Michigan State House district 50 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "050",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-04",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5167,
+   "name": "Jason Woolford",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": null,
+   "website": "https://jasonwoolford.com",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "MI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 714,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 32456,
+    "share": 0.6426,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 54,
+   "money": null
+  },
+  {
+   "id": 12610,
+   "name": "Cassie Canedo",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 18049,
+    "share": 0.3574,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

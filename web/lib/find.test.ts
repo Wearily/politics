@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { seatName } from "./places.ts";
 import { districtKey, sittingFor, cityHits, districtAsked, find, looksLikeAddress, raceTitle, shapeAt, statesMatching, zipIn } from "./find.ts";
 
 const known = { house: new Set(["mi-07", "mi-08", "wy-al"]), senate: new Set(["mi", "fl-special"]) };
@@ -69,4 +70,22 @@ test("district names match across spellings, and shared districts list everyone"
   const hits = sittingFor(chambers, { upper: "21", lower: "077" });
   assert.deepEqual(hits.map((hit) => hit.href), ["/candidate/1", "/candidate/3", "/candidate/4"]);
   assert.match(hits[0].note!, /member of the state Senate · District 21/);
+});
+
+test("a state legislature's district race is named by chamber and district", () => {
+  assert.equal(raceTitle("mi-sd-021"), "Michigan State Senate District 21");
+  assert.equal(raceTitle("mi-hd-077"), "Michigan State House District 77");
+  assert.equal(raceTitle("mi-hd-110"), "Michigan State House District 110");
+  assert.equal(raceTitle("sd-sd-003"), "South Dakota State Senate District 3");
+  assert.equal(raceTitle("mi-sd-035-special"), "Michigan State Senate District 35 (special)");
+  assert.equal(raceTitle("ma-hd-1st-suffolk"), "Massachusetts State House District 1st Suffolk");
+  // the seats it must not be confused with
+  assert.equal(raceTitle("sd-al"), "South Dakota At-large");
+  assert.equal(raceTitle("mi-07"), "Michigan 7th District");
+  assert.equal(raceTitle("mi"), "Michigan Senate");
+  assert.equal(seatName({ state: "MI", office: "state-senate", district: "021" }), "Michigan State Senate District 21");
+  assert.equal(seatName({ state: "MI", office: "state-house", district: "077" }), "Michigan State House District 77");
+  assert.equal(seatName({ state: "MI", office: "house", district: "07" }), "Michigan 7th District");
+  assert.equal(seatName({ state: "MI" }), "Michigan Senate");
+  assert.equal(seatName({ state: "MI", office: "state-senate", district: "021" }), raceTitle("mi-sd-021"));
 });

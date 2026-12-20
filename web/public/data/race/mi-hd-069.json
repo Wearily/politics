@@ -1,0 +1,123 @@
+{
+ "id": "mi-hd-069",
+ "state": "MI",
+ "name": "Michigan State House district 69 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "069",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-04",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5168,
+   "name": "Jaz Martus",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://www.house.mi.gov/media/Representatives/Martus-069.jpg",
+   "website": "https://housedems.com/Jasper-Martus/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "MI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 712,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 24019,
+    "share": 0.6018,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 12647,
+   "name": "Patrick Duvendeck",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 15103,
+    "share": 0.3784,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 12648,
+   "name": "Adam Blake Childress",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 790,
+    "share": 0.0198,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

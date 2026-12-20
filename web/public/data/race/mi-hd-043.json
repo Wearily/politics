@@ -1,0 +1,94 @@
+{
+ "id": "mi-hd-043",
+ "state": "MI",
+ "name": "Michigan State House district 43 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "043",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-04",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5231,
+   "name": "Rachelle Smit",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://www.house.mi.gov/media/Representatives/Smit-043.jpg",
+   "website": "https://smitforstaterep.com",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "MI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 651,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 31847,
+    "share": 0.6871,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 46,
+   "money": null
+  },
+  {
+   "id": 12602,
+   "name": "Alan Swank",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.alanswankformichigan43.com",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 14502,
+    "share": 0.3129,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

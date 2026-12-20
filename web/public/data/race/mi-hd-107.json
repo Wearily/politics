@@ -1,0 +1,123 @@
+{
+ "id": "mi-hd-107",
+ "state": "MI",
+ "name": "Michigan State House district 107 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "107",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-04",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5223,
+   "name": "Parker Fairbairn",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": null,
+   "website": "https://www.parkerformichigan.com",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "MI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 714,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 28127,
+    "share": 0.5742,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 27,
+   "money": null
+  },
+  {
+   "id": 12728,
+   "name": "Melissa Perron",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.perronformichigan.com",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 20855,
+    "share": 0.4258,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 12729,
+   "name": "Brendan Ryan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4686,
+    "share": 0.3743,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

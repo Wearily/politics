@@ -105,6 +105,7 @@ class Line:
     votes: int
     winner: bool
     article: str | None = None      # the Wikipedia article about the person, when the table links one
+    incumbent: bool = False         # the table marks them "(incumbent)"
 
 
 @dataclass
@@ -123,6 +124,7 @@ class Box:
 def plain(text: str) -> str:
     """Wiki markup down to the words a reader sees."""
     text = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", text, flags=re.S)
+    text = re.split(r"<br\s*/?>", text)[0]             # a ticket: keep the name at its head, not the running mate
     text = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", text)
     text = re.sub(r"\{\{[^{}]*\}\}", "", text)
     text = re.sub(r"\([^)]*\)", "", text)              # (incumbent), (withdrew), (write-in)
@@ -206,7 +208,8 @@ def parse_boxes(wikitext: str) -> list[Box]:
             else:
                 link = re.search(r"\[\[([^\]|#]+)", values.get("candidate", ""))
                 box.lines.append(Line(person, plain(values.get("party", "")), votes, "winning" in name,
-                                      link and link.group(1).strip()))
+                                      link and link.group(1).strip(),
+                                      bool(re.search(r"\(\s*incumbent\b", values.get("candidate", ""), re.I))))
     return [b for b in boxes if b.lines]
 
 
@@ -400,7 +403,13 @@ def withdrawn(wikitext: str) -> list[str]:
     return names
 
 
-def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, office: str = "us_senate") -> dict:
+def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, office: str = "us_senate",
+        page_titles: dict | None = None) -> dict:
+    """`page_titles` are the pages an election file names for a state's
+    legislative chamber, where Wikipedia's title is not the usual one."""
+    from . import state_races            # here, not at the top: that module reads this one
+    state_office = office in state_races.OFFICES
+    sort = state_races.classify if state_office else classify
     now = datetime.now(timezone.utc)
     report = {"races_with_results": 0, "contests_loaded": 0, "pages_missing": [], "tables_not_placed": [],
               "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0, "wikidata_links_added": 0,
@@ -418,14 +427,15 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
             title = page_title(state, special, cycle, office)
             text = fetch(title, refresh)
         else:
-            title = house_page_title(state, seats[state], cycle)
+            title = state_races.page_title(state, office, cycle, page_titles) if state_office \
+                else house_page_title(state, seats[state], cycle)
             if title not in pages:
                 try:
                     whole = fetch(title, refresh)
                 except requests.RequestException:      # one state's page being unreachable does not stop the rest
                     whole = None
-                pages[title] = district_sections(whole) if whole else {}
-                if whole and seats[state] > 1 and set(pages[title]) == {"00"}:
+                pages[title] = (state_races.sections(whole) if state_office else district_sections(whole)) if whole else {}
+                if whole and not state_office and seats[state] > 1 and set(pages[title]) == {"00"}:
                     # A big state's page hands its districts to sub-pages ("... (districts 1–26)").
                     pages[title] = {}
                     for part in re.findall(r"\{\{[Mm]ain\|([^}|]*House of Representatives elections in[^}|]*)", whole):
@@ -436,9 +446,9 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
                     pages[title].pop("00", None)
                 if not whole:
                     report["pages_missing"].append(title)
-            text = pages[title].get(district if seats[state] > 1 else "00")
+            text = pages[title].get(district if seats[state] > 1 or state_office else "00")
             if pages[title] and not text:
-                report["tables_not_placed"].append(f"{slug(state, special, district)}: no section on the state's page")
+                report["tables_not_placed"].append(f"{slug(state, special, district, office, cycle)}: no section on the state's page")
         race_slug = slug(state, special, district, office, cycle)
         if not text:
             if district is None:
@@ -479,7 +489,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
             "select id, stage, party, held_on from contest where race_id = %s", (race_id,))}
         best: dict[tuple, Box] = {}
         for box in parse_boxes(text):
-            key = classify(box)
+            key = sort(box)
             if key is None:
                 continue
             if key not in best or box.total > best[key].total:      # a page may repeat a table in a summary

@@ -394,7 +394,7 @@
    }
   },
   "primary_runoff:REP": {
-   "held": null,
+   "held": "2026-06-16",
    "candidates": [
     {
      "id": 103,
@@ -494,12 +494,12 @@
    ],
    "trackers": [],
    "average": {
-    "polls": 4,
-    "from": "2026-05-18",
+    "polls": 3,
+    "from": "2026-05-28",
     "to": "2026-06-04",
     "values": {
-     "100": 41.0,
-     "103": 43.8
+     "100": 42.7,
+     "103": 40.7
     }
    },
    "average_independent": {
@@ -513,12 +513,20 @@
    },
    "trend": [
     {
-     "date": "2026-06-04",
+     "date": "2026-06-09",
      "values": {
-      "100": 41.0,
-      "103": 43.8
+      "100": 42.7,
+      "103": 40.7
      },
-     "polls": 4
+     "polls": 3
+    },
+    {
+     "date": "2026-06-16",
+     "values": {
+      "100": 42.7,
+      "103": 40.7
+     },
+     "polls": 3
     }
    ],
    "result": {
@@ -528,9 +536,9 @@
    "miss": {
     "winner": 103,
     "runner_up": 100,
-    "polled_margin": 2.8,
+    "polled_margin": -2.0,
     "actual_margin": 11.6,
-    "difference": 8.8
+    "difference": 13.6
    }
   },
   "general:": {
@@ -1097,7 +1105,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Marshall%20%2841773693585%29.jpg",
    "website": null,
    "raised": 1298351,
-   "office": null,
+   "office": {
+    "title": "Attorney General",
+    "state": "AL",
+    "from": 2017,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {
     "imm_status": {

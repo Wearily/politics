@@ -172,7 +172,8 @@ def race_name(state: str, district: str | None, body: str, cycle: int, special: 
     """'Michigan Senate 2026', 'Michigan House district 7 2026', 'Wyoming House 2026' (one seat)."""
     if body == "President":
         return f"President {cycle}"
-    seat = "" if district in (None, "00") else f" district {int(district)}"
+    # a state legislature's district can have a name rather than a number ("1st-suffolk")
+    seat = "" if district in (None, "00") else f" district {int(district) if district.isdigit() else district}"
     if state in NON_VOTING and body == "House":
         return f"{STATE_NAMES[state]} delegate {cycle}"
     return f"{STATE_NAMES[state]} {body}{seat} {cycle}" + (" (special)" if special else "")

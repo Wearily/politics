@@ -9,7 +9,7 @@ export type RaceSummary = {
   held: boolean; has_results: boolean; candidates: number;
   winner?: { name: string; party: string | null; party_name: string } | null;
 };
-export type Chamber = "senate" | "house" | "president" | "governor";
+export type Chamber = "senate" | "house" | "president" | "governor" | "state-senate" | "state-house";
 // A seat as a person's page refers to it.
 export type RaceRef = {
   id: string; state: string; special: boolean; office?: Chamber; district?: string | null; cycle?: number;
@@ -55,10 +55,16 @@ export type Seat = { state: string; chamber: "upper" | "lower"; chamber_name: st
 export type Member = {
   id: number; name: string; party: string | null; party_name: string; district: string; photo: string | null;
   votes: number; with_party: number | null;
+  race?: string | null;      // the election for this seat, where the site has one
+};
+// The election for one district of a state legislature, as its legislature's file lists it.
+export type SeatRace = {
+  id: string; district: string; cycle: number; special: boolean; general: string | null; held: boolean; candidates: number;
+  winner?: RaceSummary["winner"];
 };
 export type Legislature = {
   state: string; name: string; session: string | null; roll_calls: number; bills: number; complete?: boolean; from: string | null; to: string | null;
-  chambers: { key: "upper" | "lower"; name: string; members: Member[] }[];
+  chambers: { key: "upper" | "lower"; name: string; members: Member[]; races?: SeatRace[] }[];
 };
 export type LegislatureSummary = { state: string; name: string; members: number; roll_calls: number };
 export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_name" | "incumbent" | "photo" | "website" | "raised" | "reached" | "age"> & {
@@ -88,7 +94,11 @@ export const legislatures = (): LegislatureSummary[] => { try { return read("leg
 export const legislature = (state: string): Legislature => read(`legislature/${state.toLowerCase()}.json`);
 
 export { initials, longDate, money, years } from "./format";
-export { NON_VOTING, STATE_NAMES, districtName, seatName } from "./places";
+// Races for seats in state legislatures. They are listed with each legislature, not in races.json.
+export const stateRaces = (): SeatRace[] =>
+  legislatures().flatMap((item) => legislature(item.state).chambers.flatMap((chamber) => chamber.races ?? []));
+
+export { NON_VOTING, STATE_CHAMBERS, STATE_NAMES, districtName, seatName, stateDistrict } from "./places";
 import type { FeatureCollection } from "geojson";
 
 // A map file written by tools/build_maps.py.

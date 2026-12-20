@@ -19,7 +19,11 @@ type State =
 
 const percent = (share: number) => `${Math.round(share * 100)}%`;
 
-export function RaceMatches({ raceId, only = null }: { raceId: string; only?: number[] | null }) {
+export type RaceMatch = State;
+
+// Reads the saved quiz and scores everyone in the race against it. The candidates
+// section uses this to show each person's match on their own card.
+export function useRaceMatch(raceId: string): State {
   const [state, setState] = useState<State>({ kind: "loading" });
 
   useEffect(() => {
@@ -36,25 +40,22 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
       const importance = Object.fromEntries(saved.important.map((topic) => [topic, IMPORTANT]));
       const profile = replay(bank, saved.answers, importance);
       const rows = scored.map((person) => ({ person, result: match(profile, person.positions, bank) }));
-      // Candidates with a number first, closest at the top; the rest keep their order.
       rows.sort((x, y) => (y.result.score ?? -1) - (x.result.score ?? -1));
       setState({ kind: "matches", rows, bank, blank, trial: Boolean(race.positions_trial) });
     }).catch(() => setState({ kind: "no_positions" }));
   }, [raceId]);
+  return state;
+}
 
-  if (state.kind === "loading") return <div className="notice" aria-busy="true"><h3>How you match</h3></div>;
+// The line above the candidates: what the match numbers are, or how to get them.
+export function MatchIntro({ state, raceId }: { state: State; raceId: string }) {
+  if (state.kind === "loading") return null;
   if (state.kind === "no_positions") {
-    return (
-      <div className="notice">
-        <h3>How you match</h3>
-        <p className="soft small">Not available yet. Candidates’ positions are still being worked out.</p>
-        <p className="small" style={{ marginTop: "0.4rem" }}><Link href="/quiz">Take the quiz now</Link> so your side is ready.</p>
-      </div>
-    );
+    return <p className="soft small matchintro">Match scores are not available yet for this race: candidates’ positions are still being worked out. <Link href="/quiz">Take the quiz now</Link> so your side is ready.</p>;
   }
   if (state.kind === "no_quiz") {
     return (
-      <div className="notice">
+      <div className="notice matchintro">
         <h3>How you match</h3>
         <p className="soft small">Answer 13 questions to see who in this race is closest to you.</p>
         <div className="actions" style={{ margin: "0.75rem 0 0" }}><Link className="primary" href={`/quiz?race=${raceId}`}>See how you match</Link></div>
@@ -62,60 +63,47 @@ export function RaceMatches({ raceId, only = null }: { raceId: string; only?: nu
     );
   }
   return (
-    <section className="matches">
-      <h2 className="sub">How you match</h2>
-      {state.trial && (
-        <p className="soft small" style={{ margin: "0 0 0.6rem" }}>
-          Trial run. These positions come from a sample of votes and a few lines from or about each campaign,
-          and have not been checked by a person.
-        </p>
-      )}
-      <ol>
-        {state.rows.filter(({ person }) => !only || only.includes(person.id)).map(({ person, result }) => (
-          <li key={person.id}>
-            <details>
-              <summary>
-                <span className="score">{result.score === null ? "–" : percent(result.score)}</span>
-                <span>
-                  <Link className="matchname" href={`/candidate/${person.id}`}>{person.name}</Link>
-                  <span className="soft small matchnote">
-                    {person.party_name} · {result.score === null ? "Too few issues in common to compare"
-                      : result.limited ? `Limited: ${basis(result).toLowerCase()}, ${count(result)}` : `${basis(result)}, ${count(result)}`}
-                  </span>
-                  <span className="topicrow" aria-hidden="true">
-                    {state.bank.topics.map((topic) => <Square key={topic.id} score={result.topics[topic.id].score} />)}
-                  </span>
-                </span>
-              </summary>
-              <ul className="topiclist">
-                {state.bank.topics.map((topic) => {
-                  const score = result.topics[topic.id].score;
-                  return (
-                    <li key={topic.id}>
-                      <Square score={score} />
-                      <span>{topic.name}</span>
-                      <span className="soft">{score === null ? "No position found" : percent(score)}</span>
-                    </li>
-                  );
-                })}
-              </ul>
-            </details>
-          </li>
-        ))}
-      </ol>
-      {(() => {
-        const missing = state.blank.filter((person) => !only || only.includes(person.id));
-        if (missing.length === 0) return null;
-        const shown = missing.slice(0, 4).map((person) => person.name).join(", ");
-        return (
-          <p className="soft small" style={{ margin: "0 0 0.6rem" }}>
-            Nothing on file yet for {shown}{missing.length > 4 ? ` and ${missing.length - 4} more` : ""}, so they cannot be compared.
-          </p>
-        );
-      })()}
-      <p className="soft small">Agreement on the issues you answered, counted more where you said it matters. Tap a candidate for topics.</p>
-      <div className="actions"><Link className="secondary" href={`/quiz?race=${raceId}`}>Sharpen for this race</Link></div>
-    </section>
+    <p className="soft small matchintro">
+      Closest to you first. Tap a score to see it by topic.
+      {state.trial && " Trial run: positions come from a sample of votes and statements, not yet checked by a person."}
+      {" "}<Link href={`/quiz?race=${raceId}`}>Sharpen for this race</Link>
+    </p>
+  );
+}
+
+// One candidate's match, on their card.
+export function MatchLine({ state, personId }: { state: State; personId: number }) {
+  if (state.kind !== "matches") return null;
+  const row = state.rows.find((item) => item.person.id === personId);
+  if (!row) return <p className="soft small cardmatch none">No positions on file, so no match score.</p>;
+  const { result } = row;
+  return (
+    <details className="cardmatch">
+      <summary>
+        <span className="score">{result.score === null ? "–" : percent(result.score)}</span>
+        <span>
+          <span className="soft small matchnote">
+            {result.score === null ? "Too few issues in common to compare"
+              : result.limited ? `Limited match: ${basis(result).toLowerCase()}, ${count(result)}` : `Match. ${basis(result)}, ${count(result)}`}
+          </span>
+          <span className="topicrow" aria-hidden="true">
+            {state.bank.topics.map((topic) => <Square key={topic.id} score={result.topics[topic.id].score} />)}
+          </span>
+        </span>
+      </summary>
+      <ul className="topiclist">
+        {state.bank.topics.map((topic) => {
+          const score = result.topics[topic.id].score;
+          return (
+            <li key={topic.id}>
+              <Square score={score} />
+              <span>{topic.name}</span>
+              <span className="soft">{score === null ? "No position" : percent(score)}</span>
+            </li>
+          );
+        })}
+      </ul>
+    </details>
   );
 }
 

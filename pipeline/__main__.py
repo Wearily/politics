@@ -22,6 +22,7 @@ The stages one at a time, in the order `run` runs them:
     python -m pipeline wiki-results      final results and who was on each ballot, from Wikipedia's race pages
     python -m pipeline money             where each campaign's money came from, and outside spending
     python -m pipeline polls             opinion polls and trackers' averages from Wikipedia's race pages
+    python -m pipeline offices-held      offices candidates hold or held, from Wikidata (governor races first)
     python -m pipeline websites          campaign websites from FEC committee registrations (slow without a key)
     python -m pipeline results ...       publish the count as of a time, replay a night, record a projection
     python -m pipeline backtest          compare record positions with Voteview's scores
@@ -94,6 +95,9 @@ def main() -> None:
     commands.add_parser("wiki-results").add_argument("--refresh", action="store_true")
     commands.choices["money"].add_argument("--donors", action="store_true")
     commands.add_parser("polls")
+    offices_cmd = commands.add_parser("offices-held")
+    offices_cmd.add_argument("--refresh", action="store_true", help="ask Wikidata again instead of using saved answers")
+    offices_cmd.add_argument("--limit", type=int, default=None, help="look up only the first N people")
     statehouse_cmd = commands.add_parser("statehouse")
     statehouse_cmd.add_argument("--state", required=True)
     statehouse_cmd.add_argument("--refresh", action="store_true")
@@ -161,6 +165,9 @@ def main() -> None:
             result = result[args.state] if args.state != "all" else {
                 "states": len(result), "members": sum(r["members"] for r in result.values()),
                 "already_on_file": {state: r["already_on_file"] for state, r in result.items() if r["already_on_file"]}}
+        elif args.command == "offices-held":
+            from . import offices_held
+            result = offices_held.run(conn, refresh=args.refresh, limit=args.limit)
         elif args.command == "polls":
             result = polls.run(conn)
         elif args.command == "websites":

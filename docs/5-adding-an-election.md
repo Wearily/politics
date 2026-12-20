@@ -259,9 +259,104 @@ A member's page shows the seat, their votes and the bills they introduced.
 State votes are not read into positions: state bills come with no official
 summary, so there is nothing yet for a reader to work from.
 
+## State legislative elections
+
+    python -m pipeline run --election state-senate-2026 --only roster,ballot-roster,wiki-results
+    python -m pipeline run --election state-house-2026 --only roster,ballot-roster,wiki-results
+    python -m pipeline publish && python -m pipeline results publish
+
+A race for one district of a state senate or state house. The offices are
+`state_senate` and `state_house`; one election file covers one chamber in
+every state it lists (`data/elections/state-senate-2026.yaml`,
+`state-house-2026.yaml`). **Adding a state is one line in each file:**
+
+    states:
+      MI: {districts: 38}
+      XX: {districts: [1, 3, 5], page: "2026 Xx State Senate election", primary_type: top_two}
+
+`districts` is a count (1 to N) or a list where only some seats were up.
+Anything else on the line is that state's rule for all its districts. `page`
+is needed only when Wikipedia's page is not called "<year> <chamber's name in
+`data/legislatures.yaml`> election". The file is expanded into one race per
+district when it is loaded.
+
+- **Addresses.** `/race/mi-sd-021` for Senate district 21, `/race/mi-hd-077`
+  for House district 77. The district is stored as three digits.
+- **Roster and results** come from the chamber's one Wikipedia page, cut up by
+  its "District N" headings at whatever depth (`state_races.sections`). A
+  table is placed by its own title first ("Republican primary results"), then
+  by the heading it is under; a district listed under a "Special election"
+  heading is another election and is not read. Everyone with at least 1% in a
+  primary or the general is on the roster. The FEC stages, the FEC calendar,
+  money and polls are marked unsupported; primary dates are the state's dates
+  for Congress.
+- **One person, one page.** A candidate is tied to a sitting legislator by the
+  Wikipedia article the table links (on file from Open States); failing that
+  by this very seat with the same name and party; failing that by exactly the
+  same full name and party when one sitting member of the state's legislature
+  has it (a representative running for the senate). A name alone, or a line
+  with no party, never joins two people. Everyone else is keyed by their
+  ballot line (`2026/mi-hd-077/Name`), so a later run finds them again. Run
+  `python -m pipeline statehouse --state xx --members-only` first so the
+  sitting members are on file.
+- **Publishing.** Each race gets `race/<id>.json` and `results/<id>.json`
+  like any other. There are thousands of these seats, so they are left out of
+  `races.json`; `legislature/<st>.json` lists them per chamber (`races`) and
+  gives each sitting member the `race` for their seat.
+
+Not built: state campaign money, special elections for a state seat, and
+districts that elect more than one member (the tables would load, but the
+page assumes one winner). A state whose page has no "District N" headings,
+or puts its results in plain tables rather than election boxes, loads nothing
+and is reported under `pages_missing` or `races_without_ballots`.
+
 ## Photos
 
 In order: Wikidata's picture of the person; the picture beside their name in
 the race page's summary box; the picture at the top of their Wikipedia
 article; for state legislators, the legislature's own portrait. Someone with
 none of these gets their initials.
+
+## Election dates
+
+    python -m pipeline run --election us-house-2026 --only calendar
+
+The `calendar` stage reads the FEC's election calendar for the Senate and for
+the House (the House's covers every state) and always does the whole cycle,
+whichever election it is started for. It dates each primary and general
+contest, records a state's scheduled runoff dates on the race, and dates a
+runoff contest once the results have created one. Special elections, events
+for one party and, in a state with several districts, events the FEC wrote
+for a single district are kept in `election_calendar` and set no date.
+
+A governor's race has no FEC calendar. It takes the state's dates for
+Congress: the Senate race's where there is one, otherwise the House races'
+when they agree. The date's source then reads "same day as the state's
+primary for Congress".
+
+Every page of the calendar is saved under `.cache/` and read from there until
+`--refresh`. Without `FEC_API_KEY` the shared public key is used (40 calls an
+hour for everyone). A refusal falls back on the saved copy; with no saved
+copy the stage waits five minutes and asks again, three times at most, and
+gives up at once when the FEC asks for longer than that.
+`FEC_CALENDAR_WAIT_MINUTES` raises how long it may wait in total.
+
+## The automatic rule check
+
+A race's rules are written by hand in its election file. `verified: true`
+(`race.rules_verified`) means a person checked them against the state
+election office. Short of that, the `check` stage compares each race's rules
+with two things already loaded and records the answer on the race:
+
+- `race.rules_check`: `agrees`, `differs`, or empty when there was nothing to
+  compare;
+- `race.rules_check_basis`: `calendar`, `count` or `calendar and count`;
+- `race.rules_check_note`: what was compared and what differs.
+
+The calendar says whether the state schedules a primary runoff or a general
+runoff. The count says whether a runoff was held, whether a contest was won
+with under half the votes and no runoff after it, and how many candidates
+went on from a primary. Ranked-choice counting is tested by neither. This
+check never sets `rules_verified`. A race that differs is listed as a warning
+by `python -m pipeline check --election ...`; fix the election file, run the
+`roster` stage, and check again.

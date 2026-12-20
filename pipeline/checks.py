@@ -53,6 +53,145 @@ def dropped(name: str, before: int, now: int) -> str | None:
     return None
 
 
+# What a rule lets through a primary: how many candidates may go on from one ballot.
+MAY_ADVANCE = {"top_two": 2, "top_four": 4}
+
+
+def compare_rules(rules: dict, calendar: set[str] | None, contests: list[dict]) -> tuple[str | None, str | None, str | None]:
+    """Compare a race's written rules with the official calendar and with the count.
+
+    This is not the check `rules_verified` stands for, which is a person
+    reading the state election office's own pages. It can only say that the
+    written rules do, or do not, fit two things already loaded:
+
+    `calendar`: the regular events the FEC calendar schedules for the race
+    ("P", "R" primary runoff, "G", "GR" general runoff), or None when the
+    calendar does not cover it.
+
+    `contests`: each contest with a finished count, as
+    {"stage", "party", "advanced": [share of each candidate who went on or won]}.
+
+    `rules`: primary_type, primary_method, primary_runoff_threshold, general_method.
+
+    Returns (check, basis, note): 'agrees' or 'differs', what it rests on
+    ('calendar', 'count', 'calendar and count'), and a sentence or two saying
+    what was compared. All three are None when there was nothing to compare."""
+    differs, agrees, untested = [], [], []
+    calendar = calendar or set()
+    primary_runoff = rules["primary_method"] == "majority_runoff"
+    general_runoff = rules["general_method"] == "majority_runoff"
+
+    if calendar:
+        for expected, code, label, method in ((primary_runoff, "R", "primary", rules["primary_method"]),
+                                              (general_runoff, "GR", "general", rules["general_method"])):
+            if (code in calendar) == expected:
+                agrees.append(("calendar", f"{'a' if expected else 'no'} {label} runoff"))
+            elif code in calendar:
+                differs.append(("calendar", f"a {label} runoff where the rules say {method.replace('_', ' ')}"))
+            else:
+                differs.append(("calendar", f"no {label} runoff where the rules expect one"))
+
+    held = {(contest["stage"], contest["party"]) for contest in contests}
+    for contest in contests:
+        stage, party, advanced = contest["stage"], contest["party"], contest["advanced"]
+        name = f"the {party} primary" if party else "the primary"
+        if stage == "primary":
+            allowed = MAY_ADVANCE.get(rules["primary_type"], 2 if primary_runoff else 1)
+            if len(advanced) > allowed:
+                differs.append(("count", f"{len(advanced)} candidates went on from {name}, but the rules allow {allowed}"))
+            elif rules["primary_type"] in MAY_ADVANCE and len(advanced) == allowed:
+                agrees.append(("count", f"{allowed} candidates went on from {name}"))
+            if rules["primary_type"] != "partisan" or len(advanced) != 1 or ("primary_runoff", party) in held:
+                continue
+            # One nominee and no runoff: what share was enough?
+            share = advanced[0]
+            if primary_runoff and share < float(rules["primary_runoff_threshold"]):
+                problem = (f"{name} was led with {share:.0%}, under the {float(rules['primary_runoff_threshold']):.0%} "
+                           "the rules require, and no runoff is on record")
+                # Where the calendar schedules the runoff, the rule stands and it is the count that is short
+                # (a runoff called off when a candidate stood down, or one not loaded).
+                (untested if "R" in calendar else differs).append(("count", problem))
+            elif rules["primary_method"] == "plurality" and share < 0.5:
+                agrees.append(("count", f"{name} was won with {share:.0%} and no runoff followed"))
+        elif stage == "primary_runoff":
+            if primary_runoff:
+                agrees.append(("count", f"a runoff followed {name}"))
+            else:
+                differs.append(("count", f"a runoff followed {name}, but the rules say "
+                                         f"{rules['primary_method'].replace('_', ' ')}"))
+        elif stage == "general_runoff":
+            if general_runoff:
+                agrees.append(("count", "a general runoff was held"))
+            else:
+                differs.append(("count", "a general runoff was held, but the rules say "
+                                         f"{rules['general_method'].replace('_', ' ')}"))
+        elif stage == "general" and len(advanced) == 1 and ("general_runoff", None) not in held:
+            share = advanced[0]
+            if general_runoff and share < 0.5:
+                problem = f"the general was led with {share:.0%} and no runoff is on record"
+                (untested if "GR" in calendar else differs).append(("count", problem))
+            elif rules["general_method"] == "plurality" and share < 0.5:
+                agrees.append(("count", f"the general was won with {share:.0%} and no runoff followed"))
+
+    if "ranked_choice" in (rules["primary_method"], rules["general_method"]):
+        untested.append(("rules", "ranked-choice counting is not something the calendar or a final count shows"))
+    if not differs and not agrees:
+        return None, None, None
+
+    def sentence(lead: str, points: list[tuple[str, str]]) -> str:
+        said = []
+        for source, label, joint in (("calendar", "the FEC calendar lists ", " and "),
+                                     ("count", "in the count, ", ", and "), ("rules", "", ", ")):
+            texts = list(dict.fromkeys(text for origin, text in points if origin == source))
+            if texts:
+                said.append(label + joint.join(texts))
+        return f"{lead}: " + "; ".join(said) + "." if said else ""
+
+    sources = [source for source in ("calendar", "count") if any(origin == source for origin, _ in differs + agrees)]
+    note = " ".join(filter(None, (sentence("Differs", differs), sentence("Agrees", agrees),
+                                  sentence("Not settled", untested))))
+    return ("differs" if differs else "agrees"), " and ".join(sources), note
+
+
+def check_rules(conn: psycopg.Connection, cycle: int, office: str) -> dict:
+    """Run compare_rules for every race of an office and record the answer on
+    the race (rules_check, rules_check_basis, rules_check_note). It never
+    touches rules_verified: this is a machine's comparison, not a person's
+    reading of the state's own rules."""
+    from . import election_calendar
+    # Runoff contests appear with the results, after the calendar stage; give them their scheduled date.
+    election_calendar.date_runoff_contests(conn, cycle)
+    calendar = election_calendar.listed_events(conn, cycle)
+    counted: dict[int, list[dict]] = {}
+    for race_id, stage, party, advanced in conn.execute(
+            """
+            select c.race_id, c.stage, c.party,
+                   coalesce(array_agg(cd.vote_share order by cd.vote_share desc)
+                            filter (where cd.outcome in ('advanced', 'won')), '{}')
+            from contest c join race r on r.id = c.race_id join candidacy cd on cd.contest_id = c.id
+            where r.cycle = %s and r.office = %s and c.status = 'final' and cd.vote_share is not null
+            group by c.id order by c.id
+            """, (cycle, office)):
+        counted.setdefault(race_id, []).append(
+            {"stage": stage, "party": party, "advanced": [float(share) for share in advanced]})
+    report = {"agrees": 0, "differs": {}, "nothing_to_compare": 0}
+    for race_id, name, primary_type, primary_method, threshold, general_method in conn.execute(
+            "select id, name, primary_type, primary_method, primary_runoff_threshold, general_method from race "
+            "where cycle = %s and office = %s order by name", (cycle, office)).fetchall():
+        rules = {"primary_type": primary_type, "primary_method": primary_method,
+                 "primary_runoff_threshold": threshold, "general_method": general_method}
+        check, basis, note = compare_rules(rules, calendar.get(race_id), counted.get(race_id, []))
+        conn.execute("update race set rules_check = %s, rules_check_basis = %s, rules_check_note = %s where id = %s",
+                     (check, basis, note, race_id))
+        if check == "differs":
+            report["differs"][name] = note
+        elif check == "agrees":
+            report["agrees"] += 1
+        else:
+            report["nothing_to_compare"] += 1
+    return report
+
+
 def run(conn: psycopg.Connection, election: elections.Election | None = None) -> dict:
     election = election or elections.load()
     where = (election.cycle, election.office.code)
@@ -138,10 +277,18 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None) ->
             if problem:
                 errors.append(problem)
 
+    # The written rules against the official calendar and the count. A machine's
+    # comparison: it is recorded on the race, apart from rules_verified.
+    rules = check_rules(conn, election.cycle, election.office.code)
+    for name, note in rules["differs"].items():
+        warnings.append(f"{name}: the written rules do not fit the calendar or the count. {note}")
+
     # Things a person should know about, none of which make the data wrong.
     unverified = one("select count(*) from race where cycle = %s and office = %s and not rules_verified", where)
     if unverified:
-        warnings.append(f"{unverified} races have election rules nobody has checked against the state")
+        warnings.append(f"{unverified} races have election rules nobody has checked against the state "
+                        f"({rules['agrees']} of all races fit the calendar and the count, "
+                        f"{len(rules['differs'])} do not, {rules['nothing_to_compare']} had nothing to compare)")
     waiting = one("select count(*) from review_item where status = 'open' and kind = 'identity_match'")
     if waiting:
         warnings.append(f"{waiting} possible identity matches are waiting for a reviewer")
@@ -149,4 +296,4 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None) ->
     if trial:
         warnings.append(f"{trial} bills were read in a trial, not by the production reader")
 
-    return {"ok": not errors, "errors": errors, "warnings": warnings}
+    return {"ok": not errors, "errors": errors, "warnings": warnings, "rules_check": rules}

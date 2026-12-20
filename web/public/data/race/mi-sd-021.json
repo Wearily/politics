@@ -1,0 +1,94 @@
+{
+ "id": "mi-sd-021",
+ "state": "MI",
+ "name": "Michigan State Senate district 21 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "021",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-04",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5244,
+   "name": "Sarah Anthony",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://senatedems.com/anthony/wp-content/uploads/sites/21/2022/12/MDS_Anthony_DSC5449.jpg",
+   "website": "https://www.votesarahanthony.com",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "MI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 491,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 77151,
+    "share": 0.6256,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 43,
+   "money": null
+  },
+  {
+   "id": 12429,
+   "name": "Josh Burns",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://joshburns.me",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 46170,
+    "share": 0.3744,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

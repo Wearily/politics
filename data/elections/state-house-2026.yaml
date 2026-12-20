@@ -1,0 +1,19 @@
+# State house elections held with the 2026 general. One line per state adds
+# all of its districts: see "State legislative elections" in
+# docs/5-adding-an-election.md.
+#   python -m pipeline run --election state-house-2026 --only roster,ballot-roster,wiki-results
+cycle: 2026
+office: state_house
+general_date: 2026-11-03
+
+defaults:
+  special: false
+  primary_type: partisan
+  primary_method: plurality
+  general_method: plurality
+
+# districts: how many (1 to N), or a list where only some seats were up.
+# page: the Wikipedia page, when it is not "<year> <State> <lower chamber's name> election".
+# verified: true only after the rules are checked against the state's election office.
+states:
+  MI: {districts: 110}

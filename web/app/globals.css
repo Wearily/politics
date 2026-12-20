@@ -201,7 +201,7 @@ details[open] .votetitle { display: block; }
 .tabs button { flex: 1; padding: 0.7rem 0.25rem; background: none; border: 0; font-weight: 600; color: var(--soft); border-bottom: 3px solid transparent; margin-bottom: -1.5px; }
 .tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
 .racegrid .panel { display: none; }
-.racegrid[data-tab="results"] .p-results, .racegrid[data-tab="polls"] .p-polls, .racegrid[data-tab="match"] .p-match, .racegrid[data-tab="people"] .p-people, .racegrid[data-tab="issues"] .p-issues { display: block; }
+.racegrid[data-tab="results"] .p-results, .racegrid[data-tab="polls"] .p-polls, .racegrid[data-tab="people"] .p-people, .racegrid[data-tab="issues"] .p-issues { display: block; }
 .racegrid .sub { border-bottom: 0; margin-top: 1rem; }
 @media (min-width: 60rem) {
   .page.wide { max-width: 72rem; }
@@ -212,7 +212,6 @@ details[open] .votetitle { display: block; }
   .racegrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 0 3rem; align-items: start; margin-top: 0.5rem; }
   .racegrid .panel { display: block; }
   .racegrid .p-results { grid-column: 1; grid-row: 1; }
-  .racegrid .p-match { grid-column: 1; grid-row: 2; }
   .racegrid .p-polls { grid-column: 1 / -1; grid-row: 3; }
   /* Polls fill the full width as two balanced columns, so no side is left empty. */
   .racegrid .polls { columns: 2; column-gap: 3rem; }
@@ -497,3 +496,23 @@ nav.chips a:hover { border-color: var(--ink); }
   .landing .homeraces { margin-top: 0; }
   .landing .homeraces > .sub { margin-top: 0; }
 }
+
+/* === State legislative races: the link from a member's card to the election for the seat. (appended; keep at the end) === */
+.members li { display: flex; flex-direction: column; gap: 0.15rem; }
+.members a.seatrace { display: block; padding: 0 0.75rem; border: 0; background: none; font-size: 0.78rem; color: var(--soft, inherit); text-decoration: underline; }
+.members a.seatrace:hover { color: var(--ink); }
+/* === end state legislative races === */
+
+/* The match score sits on each candidate's card. */
+.matchintro { margin: 0.6rem 0 0.2rem; }
+.notice.matchintro { margin: 0.9rem 0 0.4rem; }
+.cardmatch { margin-top: 0.45rem; }
+.cardmatch.none { margin-top: 0.35rem; }
+.cardmatch summary { display: flex; gap: 0.7rem; align-items: center; cursor: pointer; list-style: none; }
+.cardmatch summary::-webkit-details-marker { display: none; }
+.cardmatch .score { width: auto; min-width: 3.4rem; font-size: 1.7rem; }
+.cardmatch .matchnote { margin: 0 0 0.3rem; }
+.cardmatch .topiclist { padding: 0.6rem 0 0.2rem; }
+.card > div { min-width: 0; flex: 1; }
+.cardmatch .topicrow { flex-wrap: wrap; row-gap: 3px; }
+.cardmatch summary > span:last-child { min-width: 0; }

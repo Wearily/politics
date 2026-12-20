@@ -27,15 +27,15 @@
    "candidates": [
     {
      "id": 4933,
-     "name": "Cindy Holscher<br />KC Ohaebosim"
+     "name": "Cindy Holscher"
     },
     {
      "id": 4934,
-     "name": "Ethan Corson<br />Renee Duxler"
+     "name": "Ethan Corson"
     },
     {
      "id": 4935,
-     "name": "Curt Skoog<br />Jennifer Bacani McKenny"
+     "name": "Curt Skoog"
     }
    ],
    "polls": [
@@ -91,11 +91,11 @@
    "candidates": [
     {
      "id": 4933,
-     "name": "Cindy Holscher<br />KC Ohaebosim"
+     "name": "Cindy Holscher"
     },
     {
      "id": 4936,
-     "name": "Ty Masterson<br />Jeff Klemp"
+     "name": "Ty Masterson"
     }
    ],
    "polls": [
@@ -555,7 +555,7 @@
  "candidates": [
   {
    "id": 4933,
-   "name": "Cindy Holscher<br />KC Ohaebosim",
+   "name": "Cindy Holscher",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
@@ -590,7 +590,7 @@
   },
   {
    "id": 4936,
-   "name": "Ty Masterson<br />Jeff Klemp",
+   "name": "Ty Masterson",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
@@ -625,7 +625,7 @@
   },
   {
    "id": 4934,
-   "name": "Ethan Corson<br />Renee Duxler",
+   "name": "Ethan Corson",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
@@ -688,14 +688,19 @@
   },
   {
    "id": 4938,
-   "name": "Vicki Schmidt<br />Joe Newland",
+   "name": "Vicki Schmidt",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/2023%20Commissioner%20Schmidt%20Portrait.jpg",
    "website": null,
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "Insurance Commissioner",
+    "state": "KS",
+    "from": 2019,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -717,7 +722,7 @@
   },
   {
    "id": 4939,
-   "name": "Scott Schwab<br />Ken Rahjes",
+   "name": "Scott Schwab",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
@@ -751,14 +756,19 @@
   },
   {
    "id": 4935,
-   "name": "Curt Skoog<br />Jennifer Bacani McKenny",
+   "name": "Curt Skoog",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Curt%20Skoog%20%28Democratic%20Gubernatorial%20candidate%20for%20Kansas%202026%29.jpg",
    "website": null,
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "Mayor of Overland Park",
+    "state": "KS",
+    "from": 2021,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -780,7 +790,7 @@
   },
   {
    "id": 4940,
-   "name": "Charlotte O'Hara<br />Michelle Dombrosky",
+   "name": "Charlotte O'Hara",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,

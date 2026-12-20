@@ -17,6 +17,12 @@ export const NON_VOTING = new Set(["DC", "AS", "GU", "MP", "VI", "PR"]);
 const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] ?? "th"}`;
 // "7th District", or "At-large" where the whole state is one seat.
 export const districtName = (district: string) => (district === "00" ? "At-large" : `${ordinal(Number(district))} District`);
-// "Michigan Senate", "Michigan 7th District", "Wyoming At-large".
+// A state legislature's district as people say it: "007" -> "7", "1st-suffolk" -> "1st Suffolk".
+export const stateDistrict = (district: string) =>
+  /^\d+$/.test(district) ? String(Number(district)) : district.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+// The two chambers of a state legislature, as an office on a race.
+export const STATE_CHAMBERS: Record<string, string> = { "state-senate": "State Senate", "state-house": "State House" };
+// "Michigan Senate", "Michigan 7th District", "Wyoming At-large", "Michigan State Senate District 21".
 export const seatName = (seat: { state: string; office?: string; district?: string | null }) =>
+  seat.office && STATE_CHAMBERS[seat.office] ? `${STATE_NAMES[seat.state]} ${STATE_CHAMBERS[seat.office]}${seat.district ? ` District ${stateDistrict(seat.district)}` : ""}` :
   seat.office === "president" ? "President" : seat.office === "governor" ? `${STATE_NAMES[seat.state]} Governor` : seat.office === "house" && NON_VOTING.has(seat.state) ? `${STATE_NAMES[seat.state]} Delegate` : seat.office === "house" && seat.district ? `${STATE_NAMES[seat.state]} ${districtName(seat.district)}` : `${STATE_NAMES[seat.state]} Senate`;

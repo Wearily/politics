@@ -1,0 +1,94 @@
+{
+ "id": "mi-sd-018",
+ "state": "MI",
+ "name": "Michigan State Senate district 18 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "018",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-04",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5254,
+   "name": "Thomas Albert",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://www.misenategop.com/wp-content/uploads/2023/01/Albert-580x770.jpg",
+   "website": "https://www.votealbert.com",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "MI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 491,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 71722,
+    "share": 0.5837,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 41,
+   "money": null
+  },
+  {
+   "id": 12422,
+   "name": "Anthony Pennock",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.pennock4misenate.com",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 51145,
+    "share": 0.4163,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

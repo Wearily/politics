@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { initials, legislature, legislatures, races } from "../../../lib/data";
-import type { Member } from "../../../lib/data";
+import type { Member, SeatRace } from "../../../lib/data";
 import { Chambers } from "../../../components/Chambers";
 import { TopBar } from "../../../components/TopBar";
 
@@ -58,7 +58,7 @@ export default async function LegislaturePage({ params }: { params: Promise<{ st
               {parties.map(([party, count]) => <span key={party} className={`p-${party.toLowerCase()}`} style={{ flexGrow: count.seats }} />)}
             </div>
             <ul className="members">
-              {chamber.members.map((member) => <MemberCard key={member.id} member={member} />)}
+              {chamber.members.map((member) => <MemberCard key={member.id} member={member} races={chamber.races ?? []} />)}
             </ul>
           </section>
         );
@@ -70,7 +70,9 @@ export default async function LegislaturePage({ params }: { params: Promise<{ st
   );
 }
 
-function MemberCard({ member }: { member: Member }) {
+const raceYear = (id: string, races: SeatRace[]) => races.find((item) => item.id === id)?.cycle ?? "";
+
+function MemberCard({ member, races }: { member: Member; races: SeatRace[] }) {
   return (
     <li>
       <Link href={`/candidate/${member.id}`}>
@@ -85,6 +87,7 @@ function MemberCard({ member }: { member: Member }) {
           </span>
         </span>
       </Link>
+      {member.race && <Link className="seatrace" href={`/race/${member.race}`}>{raceYear(member.race, races)} election for this seat</Link>}
     </li>
   );
 }

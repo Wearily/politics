@@ -1,0 +1,94 @@
+{
+ "id": "mi-sd-008",
+ "state": "MI",
+ "name": "Michigan State Senate district 8 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "008",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-04",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5148,
+   "name": "Dayna Polehanki",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://senatedems.com/polehanki/wp-content/uploads/sites/11/2022/12/Polehanki-Official-Portrait.jpeg",
+   "website": "https://www.daynaforsenate.com",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "MI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 491,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 85083,
+    "share": 0.6002,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 12394,
+   "name": "Kenneth D. Massey",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://kenmassey.org",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 56675,
+    "share": 0.3998,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

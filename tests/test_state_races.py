@@ -1,0 +1,196 @@
+"""State legislative elections: the election file's shorthand, cutting a
+chamber's Wikipedia page into districts, telling its tables apart, and tying
+a candidate to the legislator they already are. The page is a saved fixture
+in the two layouts Michigan's 2026 pages use."""
+from pathlib import Path
+
+import pytest
+
+from pipeline import ballot_roster, db, elections, roster, state_races, wikipedia
+from pipeline.publish import district_number, slug
+
+PAGE = (Path(__file__).parent / "fixtures" / "state_legislature_page.wiki").read_text()
+RULES = {"special": False, "primary_type": "partisan", "primary_method": "plurality", "general_method": "plurality"}
+
+
+def spec(states, office="state_senate"):
+    return {"cycle": 2026, "office": office, "general_date": "2026-11-03", "defaults": dict(RULES), "states": states}
+
+
+def test_offices_and_the_stages_they_skip():
+    for code in ("state_senate", "state_house"):
+        office = elections.OFFICES[code]
+        assert office.by_district and office.fec_office is None
+        assert {"calendar", "money", "donors", "polls", "field"} <= office.unsupported
+        assert not {"roster", "ballot-roster", "wiki-results", "check", "publish"} & office.unsupported
+
+
+def test_a_state_is_one_line_in_the_election_file():
+    one = spec({"MI": {"districts": 38}, "XX": {"districts": [1, 5], "page": "2026 Xx State Senate election",
+                                                "primary_type": "top_two"}})
+    assert elections.expand_states(one) == [] and elections.check_spec(one) == []
+    assert len(one["races"]) == 40
+    assert one["races"][0] == {"state": "MI", "district": "001"} and one["races"][37]["district"] == "038"
+    assert one["races"][-1] == {"state": "XX", "district": "005", "primary_type": "top_two"}
+    assert one["pages"] == {"XX": "2026 Xx State Senate election"}
+    assert elections.expand_states(spec({"MI": {}})) == ["MI: districts must be a count or a list"]
+    assert elections.expand_states(spec({})) == ["states must list at least one state"]
+    assert "MI-001: listed twice" in elections.check_spec(
+        {**spec({}), "races": [{"state": "MI", "district": "001"}, {"state": "MI", "district": "001"}]})
+
+
+def test_the_election_files_load():
+    senate, house = elections.load("state-senate-2026"), elections.load("state-house-2026")
+    assert ("MI", "021") in senate.seats and ("MI", "077") in house.seats
+    assert len([seat for seat in senate.seats if seat[0] == "MI"]) == 38
+    assert len([seat for seat in house.seats if seat[0] == "MI"]) == 110
+
+
+def test_addresses_and_names():
+    assert slug("MI", False, "021", "state_senate", 2026) == "mi-sd-021"
+    assert slug("MI", False, "077", "state_house", 2026) == "mi-hd-077"
+    assert slug("MI", True, "035", "state_senate", 2026) == "mi-sd-035-special"
+    # the addresses already in use are unchanged
+    assert slug("TX", False) == "tx" and slug("TX", False, "07") == "tx-07" and slug("WY", False, "00") == "wy-al"
+    assert slug("TX", False, None, "governor") == "tx-gov" and slug("US", False, None, "us_president", 2028) == "president-2028"
+    assert elections.district_code("7") == "007" and elections.district_code(110) == "110"
+    assert elections.district_code("1st Suffolk") == "1st-suffolk"
+    assert district_number("007") == "7" and district_number("1st-suffolk") == "1st-suffolk"
+    assert roster.race_name("MI", "021", "State Senate", 2026, False) == "Michigan State Senate district 21 2026"
+    assert roster.race_name("MI", "077", "State House", 2026, False) == "Michigan State House district 77 2026"
+    assert roster.race_name("MI", "07", "House", 2026, False) == "Michigan House district 7 2026"
+
+
+def test_page_titles():
+    assert state_races.page_title("MI", "state_senate", 2026) == "2026 Michigan Senate election"
+    assert state_races.page_title("MI", "state_house", 2026) == "2026 Michigan House of Representatives election"
+    assert state_races.page_title("MI", "state_house", 2026, {"MI": "Another title"}) == "Another title"
+
+
+def test_a_chamber_page_is_cut_into_districts():
+    parts = state_races.sections(PAGE)
+    assert sorted(parts) == ["001", "002", "077"]
+    # headings are raised so each part reads like a page about one race
+    assert "\n== Democratic primary ==" in parts["001"] and "\n=== Results ===" in parts["001"]
+    assert "Lee Rival" in parts["001"] and "Jo Red" not in parts["001"]
+    # the special election for district 2 is another election
+    assert "Rae Other" not in parts["002"] and "Jo Red" in parts["002"]
+    assert "Emily Seated" in parts["077"] and "notelist" not in parts["077"]
+    # each district gets the campaign sites the page lists for it
+    assert wikipedia.campaign_sites(parts["001"]) == [("Ann Holder", "https://www.annholder.example/"),
+                                                      ("Lee Rival", "https://leerival.example/")]
+    assert wikipedia.campaign_sites(parts["077"]) == [("Emily Seated", "https://www.voteseated.example/")]
+    assert wikipedia.campaign_sites(parts["002"]) == []
+    assert state_races.sections("no districts here\n== Results ==\ntext") == {}
+
+
+def contests(text):
+    return {state_races.classify(box): box for box in wikipedia.parse_boxes(text) if state_races.classify(box)}
+
+
+def test_tables_are_told_apart_by_heading_or_by_title():
+    parts = state_races.sections(PAGE)
+    by_heading = contests(parts["001"])
+    assert set(by_heading) == {("primary", "DEM"), ("primary", "REP"), ("general", None)}
+    assert by_heading[("general", None)].total == 70000
+    winner = next(line for line in by_heading[("general", None)].lines if line.winner)
+    assert (winner.name, winner.article, winner.incumbent, winner.votes) == ("Ann Holder", "Ann Holder", True, 40000)
+    assert not by_heading[("primary", "REP")].lines[0].incumbent
+    # a table under the wrong heading is believed by its own title
+    wrong_heading = contests(parts["002"])
+    assert [line.name for line in wrong_heading[("primary", "REP")].lines] == ["Jo Red"]
+    assert [line.name for line in wrong_heading[("primary", "DEM")].lines] == ["Sam Special"]
+    # with no headings at all, the titles say which is which; a minor party's primary is not tracked
+    by_title = contests(parts["077"])
+    assert set(by_title) == {("primary", "DEM"), ("primary", "REP"), ("general", None)}
+    assert by_title[("general", None)].total == 29355
+    assert all(line.name != "Min Or" for box in by_title.values() for line in box.lines)
+
+
+def test_classify_edges():
+    box = lambda headings, title: wikipedia.Box(headings, title, None)
+    assert state_races.classify(box([], "")) == ("general", None)
+    assert state_races.classify(box([], "2026 Michigan's 3rd Senate district election results")) == ("general", None)
+    assert state_races.classify(box(["Results"], "3rd district")) == ("general", None)
+    assert state_races.classify(box([], "Primary election results")) == ("primary", None)
+    assert state_races.classify(box([], "Green primary results")) is None
+    assert state_races.classify(box(["Independents"], "Signatures")) is None
+    assert state_races.classify(box([], "Results by county")) is None
+    assert state_races.classify(box([], "Republican primary runoff results")) == ("primary_runoff", "REP")
+
+
+def test_the_roster_is_everyone_with_a_counted_line():
+    parts = state_races.sections(PAGE)
+    people = ballot_roster.candidates(parts["001"], state_races.classify)
+    assert set(people) == {"Ann Holder", "Pat Challenger", "Lee Rival"}          # under 1%: left off
+    assert people["Ann Holder"] == {"article": "Ann Holder", "party": "DEM", "share": 0.8, "incumbent": True}
+    assert people["Lee Rival"]["party"] == "REP" and not people["Lee Rival"]["incumbent"]
+    assert wikipedia.withdrawn(parts["001"]) == ["Will Gone"]
+
+
+# --- against the local database; everything is rolled back ---
+
+@pytest.fixture
+def conn():
+    try:
+        connection = db.connect()
+        connection.execute("select 1 from race where office = 'state_senate' limit 1")
+    except Exception:
+        pytest.skip("no local database")
+    yield connection
+    connection.rollback()
+    connection.close()
+
+
+def seat_member(conn, name, party, office, district, article=None, state="ZZ"):
+    first, last = name.rsplit(" ", 1)
+    person_id = conn.execute("insert into person (full_name, first_name, last_name, display_name) "
+                             "values (%s, %s, %s, %s) returning id", (name, first, last, name)).fetchone()[0]
+    conn.execute("insert into person_external_id (person_id, scheme, value) values (%s, 'open_states', %s)",
+                 (person_id, f"test-ocd-person/{name}/{district}"))
+    if article:
+        conn.execute("insert into person_external_id (person_id, scheme, value) values (%s, 'wikipedia', %s)",
+                     (person_id, article))
+    conn.execute("insert into office_term (person_id, office, state, district, party, start_date, source, is_current) "
+                 "values (%s, %s, %s, %s, %s, '2025-01-01', 'open_states', true)", (person_id, office, state, district, party))
+    return person_id
+
+
+def find(conn, name, party, article, office, district, numbers):
+    return state_races.find_candidate(conn, name, party, article, "ZZ", office, district,
+                                      f"2026/zz-test-{district}/{name}", numbers, {}, "https://example.org/page")
+
+
+def test_a_sitting_legislator_keeps_their_page(conn):
+    numbers = roster.load_numbers()
+    holder = seat_member(conn, "Ann Testholder", "DEM", "state_senate", "1", article="Ann Testholder (Zz politician)")
+    plain = seat_member(conn, "Robert Testplain", "REP", "state_house", "77")
+    mover = seat_member(conn, "Jason Testmover", "DEM", "state_house", "18")
+    # by the article the table links, whatever the name on the ballot
+    assert find(conn, "Annie Testholder", "DEM", "Ann_Testholder (Zz politician)", "state_senate", "001", numbers) \
+        == (holder, "sitting legislator, by Wikipedia article")
+    # by seat, name and party; a short form of the first name is the same name
+    assert find(conn, "Bob Testplain", "REP", None, "state_house", "077", numbers) \
+        == (plain, "sitting legislator, by seat, name and party")
+    # a representative running for the senate: the same full name and party, and the only one
+    assert find(conn, "Jason Testmover", "DEM", None, "state_senate", "007", numbers) \
+        == (mover, "sitting legislator, by the same full name and party in the state's legislature")
+    # found the same way on the next run, by the ballot line remembered
+    assert find(conn, "Bob Testplain", "REP", None, "state_house", "077", numbers) == (plain, "seen before")
+
+
+def test_a_name_alone_never_merges(conn):
+    numbers = roster.load_numbers()
+    plain = seat_member(conn, "Robert Testplain", "REP", "state_house", "77")
+    seat_member(conn, "Jason Testmover", "DEM", "state_house", "18")
+    for name, party, office, district in (
+            ("Robert Testplain", "DEM", "state_house", "077"),      # the seat's holder by name, but the other party
+            ("Rob Testplain", None, "state_house", "077"),          # no party on the line
+            ("Jay Testmover", "DEM", "state_senate", "007"),        # another seat needs the full name to be the same
+            ("Dana Testplain", "REP", "state_house", "077")):       # a relative in the same seat's race
+        person_id, how = find(conn, name, party, None, office, district, numbers)
+        assert how == "new" and person_id != plain, (name, party, district)
+    # two sitting members with one name and party: neither is chosen
+    seat_member(conn, "Pat Testtwin", "DEM", "state_house", "3")
+    seat_member(conn, "Pat Testtwin", "DEM", "state_house", "4")
+    assert find(conn, "Pat Testtwin", "DEM", None, "state_senate", "009", numbers)[1] == "new"

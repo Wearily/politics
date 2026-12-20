@@ -27,11 +27,11 @@
    "candidates": [
     {
      "id": 4836,
-     "name": "Jonathan Kreiss-Tomkins<br>Zac Johnson"
+     "name": "Jonathan Kreiss-Tomkins"
     },
     {
      "id": 4837,
-     "name": "Tom Begich '<br>Julia Hnilicka"
+     "name": "Tom Begich"
     },
     {
      "id": 5085,
@@ -39,15 +39,15 @@
     },
     {
      "id": 4839,
-     "name": "Dave Bronson<br>Josh Church"
+     "name": "Dave Bronson"
     },
     {
      "id": 4841,
-     "name": "Click Bishop '<br>Greta Schuerch"
+     "name": "Click Bishop"
     },
     {
      "id": 4844,
-     "name": "Bill Walker<br>Randy Hoffbeck"
+     "name": "Bill Walker"
     }
    ],
    "polls": [
@@ -231,7 +231,7 @@
    "candidates": [
     {
      "id": 4836,
-     "name": "Jonathan Kreiss-Tomkins<br>Zac Johnson"
+     "name": "Jonathan Kreiss-Tomkins"
     },
     {
      "id": 5085,
@@ -239,11 +239,11 @@
     },
     {
      "id": 4839,
-     "name": "Dave Bronson<br>Josh Church"
+     "name": "Dave Bronson"
     },
     {
      "id": 4840,
-     "name": "Treg Taylor<br>Candice English"
+     "name": "Treg Taylor"
     }
    ],
    "polls": [
@@ -514,14 +514,19 @@
  "candidates": [
   {
    "id": 4836,
-   "name": "Jonathan Kreiss-Tomkins<br>Zac Johnson",
+   "name": "Jonathan Kreiss-Tomkins",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JKTphoto%20%28cropped%29.jpg",
    "website": "https://www.jktforak.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "Governor",
+    "state": "AK",
+    "from": 2026,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -574,14 +579,19 @@
   },
   {
    "id": 4839,
-   "name": "Dave Bronson<br>Josh Church",
+   "name": "Dave Bronson",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dave%20Bronson%20March%202022.jpg",
    "website": "https://davebronson.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "Mayor of Anchorage",
+    "state": "AK",
+    "from": 2021,
+    "to": 2024
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -604,14 +614,19 @@
   },
   {
    "id": 4840,
-   "name": "Treg Taylor<br>Candice English",
+   "name": "Treg Taylor",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
    "photo": null,
    "website": "https://tregforak.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "Attorney General",
+    "state": "AK",
+    "from": 2021,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -634,14 +649,19 @@
   },
   {
    "id": 4837,
-   "name": "Tom Begich '<br>Julia Hnilicka",
+   "name": "Tom Begich",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Begich.jpg",
    "website": null,
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "AK",
+    "from": 2017,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -663,7 +683,7 @@
   },
   {
    "id": 4841,
-   "name": "Click Bishop '<br>Greta Schuerch",
+   "name": "Click Bishop",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
@@ -721,14 +741,19 @@
   },
   {
    "id": 4843,
-   "name": "Shelley Hughes<br>Blake Gettys",
+   "name": "Shelley Hughes",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shelley%20Hughes%20by%20Heather%20Dunn.jpg",
    "website": null,
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "AK",
+    "from": 2017,
+    "to": 2025
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -750,14 +775,19 @@
   },
   {
    "id": 4844,
-   "name": "Bill Walker<br>Randy Hoffbeck",
+   "name": "Bill Walker",
    "party": null,
    "party_name": "Party not listed",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Walker%20at%20Joint%20Base%20Elmendorf-Richardson%202018%20%28cropped%29.jpg",
    "website": null,
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "Governor",
+    "state": "AK",
+    "from": 2014,
+    "to": 2018
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -837,14 +867,19 @@
   },
   {
    "id": 4847,
-   "name": "Edna DeVries<br>George Hightower",
+   "name": "Edna DeVries",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Edna%20DeVries%20%28cropped%29.jpg",
    "website": null,
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "Mayor of Matanuska-Susitna Borough",
+    "state": "AK",
+    "from": 1982,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -866,7 +901,7 @@
   },
   {
    "id": 4848,
-   "name": "Lesil McGuire<br>Elizabeth Rexford",
+   "name": "Lesil McGuire",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,

@@ -1,17 +1,22 @@
 import Link from "next/link";
-import { STATE_NAMES, longDate, race, races, seatName } from "../../../lib/data";
+import { STATE_CHAMBERS, STATE_NAMES, legislature, longDate, race, races, seatName, stateRaces } from "../../../lib/data";
 import type { Race } from "../../../lib/data";
 import { Chambers } from "../../../components/Chambers";
 import { RaceField } from "../../../components/RaceField";
 import { TopBar } from "../../../components/TopBar";
 
 export function generateStaticParams() {
-  return races().map((item) => ({ id: item.id }));
+  return [...races(), ...stateRaces()].map((item) => ({ id: item.id }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const data = race((await params).id);
   return { title: `${seatName(data)} ${data.cycle ?? 2026} · Politics` };
+}
+
+// "Michigan Legislature", for the way back from a district's race.
+function legislatureName(state: string): string {
+  try { return legislature(state).name; } catch { return `${STATE_NAMES[state]} legislature`; }
 }
 
 // One line on how the winner is decided, from the race's rules.
@@ -29,12 +34,13 @@ function method(data: Race): string {
 export default async function RacePage({ params }: { params: Promise<{ id: string }> }) {
   const data = race((await params).id);
   const national = data.office === "president";
+  const stateSeat = Boolean(data.office && STATE_CHAMBERS[data.office]);
   return (
     <main className="page wide">
       <TopBar />
       {national && <Chambers current="president" />}
       <p className="crumb">
-        {national ? null : data.office === "governor" ? <Link href="/governors">All governor races</Link> : data.office === "house"
+        {national ? null : stateSeat ? <Link href={`/legislature/${data.state.toLowerCase()}`}>{legislatureName(data.state)}</Link> : data.office === "governor" ? <Link href="/governors">All governor races</Link> : data.office === "house"
           ? (data.nonvoting ? <Link href="/house">All House races</Link> : <Link href={`/house/${data.state.toLowerCase()}`}>{STATE_NAMES[data.state]} House races</Link>)
           : <Link href="/races">All Senate races</Link>}
       </p>
@@ -55,6 +61,13 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
           as kept on Wikipedia’s pages for each party’s primaries, plus everyone registered with the Federal Election Commission for
           this race who has raised or spent at least $5,000. People the press has only guessed about are not listed.
           Someone barred from being elected again is left out.
+        </p>
+      ) : stateSeat ? (
+        <p className="soft small" style={{ marginTop: "1.5rem" }}>
+          Listed: everyone who took at least 1% of the vote in a primary or the general election for this seat, as given on
+          Wikipedia, which cites the state’s election office. Campaign money for a state office is filed with the state, not the
+          Federal Election Commission, and is not shown yet. A candidate who sits in the legislature has their votes there on
+          their own page.
         </p>
       ) : data.office === "governor" ? (
         <p className="soft small" style={{ marginTop: "1.5rem" }}>
