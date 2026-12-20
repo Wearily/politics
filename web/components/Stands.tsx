@@ -46,8 +46,13 @@ export function Stands({ stands, trial, local = [] }: { stands: Stand[]; trial: 
         <span className="dot hollow" aria-hidden="true" /> by what they say
       </p>
       {trial && <p className="soft small">Trial run: only part of the record has been read so far, so some issues are missing.</p>}
+      {groups.length > 3 && (
+        <nav className="jump" aria-label="Topics">
+          {groups.map((group) => <a key={group.id} href={`#topic-${group.id}`}>{group.name}</a>)}
+        </nav>
+      )}
       {groups.map((group) => (
-        <div className="topicblock" key={group.id}>
+        <div className="topicblock" key={group.id} id={`topic-${group.id}`}>
           <h2>{group.name}</h2>
           {group.axes.map((axis) => <Row key={axis.id} axis={axis} stand={byAxis.get(axis.id)!} />)}
         </div>

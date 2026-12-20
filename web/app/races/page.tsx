@@ -12,12 +12,13 @@ export default function Races() {
   const byState = new Map<string, typeof all>();
   for (const item of all) byState.set(item.state, [...(byState.get(item.state) ?? []), item]);
   return (
-    <main className="page">
+    <main className="page wide">
       <TopBar />
       <Chambers current="senate" />
       <h1 className="h" style={{ marginTop: "1.25rem" }}>2026 Senate races</h1>
       <p className="summary">{all.length} races. Tap a state.</p>
 
+      <div className="mapsplit">
       <ShapeMap nation name="Map of the states" shapes={mapFile("states")} describe={(feature) => {
         const state = feature.properties?.state as string;
         const here = byState.get(state);
@@ -31,6 +32,7 @@ export default function Races() {
         id: item.id, state: STATE_NAMES[item.state], special: item.special, winner: item.winner ?? null,
         line: `${item.candidates} candidates · ${longDate(item.general)}`,
       }))} />
+      </div>
     </main>
   );
 }

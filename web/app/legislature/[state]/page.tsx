@@ -20,7 +20,7 @@ export default async function LegislaturePage({ params }: { params: Promise<{ st
   const code = data.state.toLowerCase();
   const others = races().filter((item) => item.state === data.state && (item.office ?? "senate") !== "house").slice(0, 3);
   return (
-    <main className="page">
+    <main className="page wide">
       <TopBar />
       <Chambers current="legislatures" />
       <p className="crumb"><Link href="/legislatures">State legislatures</Link></p>

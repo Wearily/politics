@@ -27,13 +27,21 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
   const seat = person.seat ?? null;
   const others = lead ? race(lead.id).candidates.filter((other) => other.id !== person.id && !other.withdrew).slice(0, 8) : [];
   const stateVotes = record?.recent.some((vote) => vote.chamber !== "Senate" && vote.chamber !== "House") ?? false;
+  const hasStands = person.stands.length > 0;
+  // What is not on file is said once, in one short box, instead of an empty section each.
+  const missing = [
+    ...(lead && !hasStands ? ["Positions: none read for this candidate yet. They are worked out from votes, bills and the candidate’s own words."] : []),
+    ...(lead && !person.money ? [lead.office === "governor" ? "Money: filed with the state, not the Federal Election Commission, and not shown yet." : "Money: no reports on file."] : []),
+    ...(!record ? [seat ? "Votes: this state’s votes are not loaded yet." : person.offices.length ? "Votes: none loaded. Votes are loaded from 2013 on." : "Votes: no voting record."] : []),
+  ];
   const parts = [
-    ...(lead ? [{ id: "match", label: "Match" }, { id: "positions", label: "Positions" }, { id: "money", label: "Money" }] : []),
-    { id: "votes", label: "Votes" },
+    ...(lead && hasStands ? [{ id: "match", label: "Match" }, { id: "positions", label: "Positions" }] : []),
+    ...(lead && person.money ? [{ id: "money", label: "Money" }] : []),
+    ...(record ? [{ id: "votes", label: "Votes" }] : []),
     ...(person.sponsored ? [{ id: "bills", label: "Bills" }] : []),
   ];
   return (
-    <main className="page">
+    <main className="page wide person">
       <TopBar />
       <p className="crumb">
         {(person.races ?? []).map((item) => (
@@ -59,7 +67,6 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         {person.offices.map((office) => (
           <div key={office.title + office.state}><dt>{office.title}, {office.state}</dt><dd>{years(office)}</dd></div>
         ))}
-        {person.offices.length === 0 && <div><dt>Elected office</dt><dd>None on file</dd></div>}
         {person.role && person.offices.length === 0 && <div><dt>Known as</dt><dd>{person.role}</dd></div>}
         {(person.work?.length ?? 0) > 0 && <div><dt>Work</dt><dd>{person.work!.map((job, i) => (i ? job : job.charAt(0).toUpperCase() + job.slice(1))).join(", ")}</dd></div>}
         {person.reached && (
@@ -78,23 +85,31 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
       </dl>
       {person.photo && <p className="credit"><a href={person.photo}>Photo: {person.photo.includes("wikimedia.org") ? "Wikimedia Commons" : new URL(person.photo).hostname.replace(/^www\./, "")}</a></p>}
 
-      <SectionNav items={parts} />
+      {parts.length > 1 && <SectionNav items={parts} />}
+      {missing.length > 0 && (
+        <div className="notice missing">
+          <h3>Not on file yet</h3>
+          <ul className="soft small">{missing.map((line) => <li key={line}>{line}</li>)}</ul>
+        </div>
+      )}
 
-      {lead && (
+      {lead && hasStands && (
         <>
-          <div className="part" id="match"><YouAndThem name={person.name} raceId={lead.id} positions={person.positions as Positions} /></div>
-
+          <div className="part narrow" id="match"><YouAndThem name={person.name} raceId={lead.id} positions={person.positions as Positions} /></div>
           <div className="part" id="positions"><Stands stands={person.stands} trial={race(lead.id).positions_trial ?? false}
             local={(person.races ?? [lead]).flatMap((item) => (race(item.id).issues ?? []).map((issue) => issue.axis))} /></div>
-
-          <div className="part" id="money"><Money data={person.money} stateOffice={lead.office === "governor"} campaign={`${seatName(lead)}${lead.cycle ? ` ${lead.cycle}` : ""}`} /></div>
         </>
       )}
+
+      <div className={[lead && person.money, record, person.sponsored].filter(Boolean).length > 1 ? "pair" : "narrow"}>
+      {lead && person.money && (
+        <div className="part" id="money"><Money data={person.money} stateOffice={lead.office === "governor"} campaign={`${seatName(lead)}${lead.cycle ? ` ${lead.cycle}` : ""}`} /></div>
+      )}
+      {record && (
+      <div>
       {!lead && record && <p className="soft small" style={{ marginTop: "1rem" }}>State votes are shown as cast. They are not yet read into positions, so there is no match score here.</p>}
 
       <h2 className="sub part" id="votes">Voting record</h2>
-      {!record && <p className="soft" style={{ marginTop: "0.75rem" }}>{seat ? "This state’s votes are not loaded yet." : person.offices.length ? "No votes loaded. Votes are loaded from 2013 on." : "No voting record on file."}</p>}
-      {record && (
         <>
           <div className="stats">
             <div><b>{record.votes.toLocaleString("en-US")}</b><span>votes, {record.from.slice(0, 4)}–{record.to.slice(0, 4)}</span></div>
@@ -110,6 +125,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
             {stateVotes && !lead && "“With their party” counts votes where the member sided with most of their own party."}
           </p>
         </>
+      </div>
       )}
 
       {person.sponsored && (
@@ -127,6 +143,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           </ul>
         </section>
       )}
+      </div>
 
       {others.length > 0 && lead && (
         <nav className="others" aria-label="Others in this race">

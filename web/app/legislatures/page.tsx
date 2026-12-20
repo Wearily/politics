@@ -9,11 +9,12 @@ export const metadata = { title: "State legislatures · Politics" };
 export default function Legislatures() {
   const all = legislatures();
   return (
-    <main className="page">
+    <main className="page wide">
       <TopBar />
       <Chambers current="legislatures" />
       <h1 className="h" style={{ marginTop: "1.25rem" }}>State legislatures</h1>
       <p className="summary">{all.length} states. Who sits in each chamber, how they vote and the bills they introduce.</p>
+      <div className="mapsplit">
       <ShapeMap nation name="Map of the states" shapes={mapFile("states")} describe={(feature) => {
         const state = feature.properties?.state as string;
         const here = all.find((item) => item.state === state);
@@ -31,6 +32,7 @@ export default function Legislatures() {
           </li>
         ))}
       </ul>
+      </div>
     </main>
   );
 }

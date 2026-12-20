@@ -20,12 +20,13 @@ export default async function HouseState({ params }: { params: Promise<{ state: 
   const here = houseRaces().filter((item) => item.state === state);
   const known = new Map(here.map((item) => [item.id, item]));
   return (
-    <main className="page">
+    <main className="page wide">
       <TopBar />
       <p className="crumb"><Link href="/house">All House races</Link></p>
       <h1 className="h">{STATE_NAMES[state]} House races</h1>
       <p className="summary">{here.length} {here.length === 1 ? "district" : "districts"} · {longDate(here[0]?.general ?? null)}</p>
       <Search races={here.map((item) => item.id)} senate={[]} within={state} />
+      <div className={here.length > 1 ? "mapsplit" : undefined}>
       {here.length > 1 && (
         <ShapeMap name={`Map of ${STATE_NAMES[state]}'s districts`} shapes={mapFile(`cd/${state.toLowerCase()}`)} describe={(feature) => {
           const race = known.get(feature.properties?.race as string);
@@ -39,6 +40,7 @@ export default async function HouseState({ params }: { params: Promise<{ state: 
         id: item.id, state: districtName(item.district ?? "00"), special: item.special, winner: item.winner ?? null,
         line: `${item.candidates} ${item.candidates === 1 ? "candidate" : "candidates"}`,
       }))} />
+      </div>
       <p className="soft small">District lines: U.S. Census Bureau, districts of the 120th Congress.</p>
     </main>
   );

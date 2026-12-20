@@ -36,7 +36,7 @@ export function RaceList({ rows }: { rows: RaceRow[] }) {
   }, []);
 
   return (
-    <>
+    <div>
     {Object.keys(closest).length > 0 && <p className="soft small">“Closest to you” looks only at candidates with enough votes or statements on file to compare.</p>}
     <ul className="racelist">
       {rows.map((row) => (
@@ -51,6 +51,6 @@ export function RaceList({ rows }: { rows: RaceRow[] }) {
         </li>
       ))}
     </ul>
-    </>
+    </div>
   );
 }

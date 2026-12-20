@@ -15,8 +15,10 @@ export default function Landing() {
   return (
     <main className="page landing">
       <TopBar />
-      <h1>See where you stand, issue by issue.</h1>
-      <HomeActions />
+      <div className="hero">
+        <h1>See where you stand, issue by issue.</h1>
+        <HomeActions />
+      </div>
       <section className="homeraces">
         <h2 className="sub">Then see who is closest to you</h2>
         <Search races={house.map((item) => item.id)} senate={all.map((item) => item.id)} president={president?.id} governor={governors.map((item) => item.id)} statehouses={legislatures().map((item) => item.state.toLowerCase())} />

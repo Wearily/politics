@@ -18,13 +18,14 @@ export default function House() {
   const voting = all.filter((item) => !NON_VOTING.has(item.state));
   const delegates = ["DC", "PR", "VI", "GU", "AS", "MP"];
   return (
-    <main className="page">
+    <main className="page wide">
       <TopBar />
       <Chambers current="house" />
       <h1 className="h" style={{ marginTop: "1.25rem" }}>2026 House races</h1>
       <Search races={all.map((item) => item.id)} senate={[]} />
       <p className="summary">{voting.length} districts{all.length > voting.length && ` and ${all.length - voting.length} non-voting delegates`}. Tap a state, or zoom in.</p>
 
+      <div className="mapsplit">
       <ShapeMap nation name="Map of the states" shapes={mapFile("states")}
         insetsTitle="Non-voting"
         insets={delegates.filter((code) => byState.has(code) || code === "PR").map((code) => ({
@@ -38,7 +39,7 @@ export default function House() {
         return byState.has(state) && !NON_VOTING.has(state) ? { href: href(state), label: `${STATE_NAMES[state]}: ${count(state)}`, short: state } : null;
       }} />
 
-      <ul className="racelist">
+      <ul className="racelist two">
         {states.map((state) => (
           <li key={state}>
             <Link href={href(state)}>
@@ -48,6 +49,7 @@ export default function House() {
           </li>
         ))}
       </ul>
+      </div>
       <p className="soft small">District lines: U.S. Census Bureau, districts of the 120th Congress.</p>
     </main>
   );
