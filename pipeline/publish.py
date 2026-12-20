@@ -138,10 +138,12 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     candidates = []
     for person_id, full_name, display_name, photo, website, party, incumbency, receipts, born, withdrew, status, status_source in conn.execute(
             """
-            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency, rc.receipts, p.birth_date, rc.withdrew, rc.status, rc.status_source
+            select p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency,
+                   coalesce((select f.total_receipts from finance_summary f where f.race_id = rc.race_id and f.person_id = rc.person_id), rc.receipts),
+                   p.birth_date, rc.withdrew, rc.status, rc.status_source
             from race_candidate rc join person p on p.id = rc.person_id
             where rc.race_id = %s and (rc.is_active or rc.withdrew)
-            order by rc.receipts desc nulls last, p.last_name
+            order by 8 desc nulls last, p.last_name
             """, (race_id,)):
         candidates.append({
             "id": person_id,
@@ -221,12 +223,29 @@ def summary_excerpt(summary: str | None, title: str | None, limit: int = 260) ->
     return text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
+ROLE_ORDER = {"main_purpose": 0, "major_part": 1, "rider": 2}
+
+
+def plain_summary(kind: str | None, parts: list | None) -> dict | None:
+    """What a bill does, split into its main purpose, its other large parts and
+    what rides along with it, so a reader sees more than the title's claim.
+    `kind` says when it is a package of unrelated measures, or not policy at all."""
+    if not kind or not parts:
+        return None
+    parts = sorted(parts, key=lambda part: ROLE_ORDER[part[0]])       # stable: the reader's order within a role
+    return {"kind": kind,
+            "does": [text for role, text in parts if role != "rider"],
+            "also": [text for role, text in parts if role == "rider"]}
+
+
 def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> list[dict]:
     rows = conn.execute(
         f"""
         select rc.held_on, rc.chamber, rc.question, rc.vote_type, rc.description, rc.result, rc.yeas, rc.nays,
                rc.party_split, rc.source_url, vc.vote, vc.broke_with_party,
-               b.number, b.title, b.summary, b.source_url, b.policy_area,
+               b.number, b.title, b.summary, b.source_url, b.policy_area, b.label_kind,
+               (select json_agg(json_build_array(p.role, p.summary) order by p.position)
+                from bill_provision p where p.bill_id = b.id),
                a.kind, a.number, a.purpose, a.sponsor_name, a.sponsor_person = vc.person_id
         from vote_cast vc join roll_call rc on rc.id = vc.roll_call_id
         left join bill b on b.id = rc.bill_id
@@ -243,6 +262,8 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> li
         "bill": bill_label(number) if number else None,
         "title": title or description,
         "summary": summary_excerpt(summary, title),
+        # The AI reader's account of what the bill does, part by part, where it has been read.
+        "plain": plain_summary(kind, parts),
         "bill_source": bill_source, "area": area,
         # For an amendment vote: what the amendment itself was for.
         "amendment": {"label": f"{'S.Amdt.' if a_kind == 'SAMDT' else 'H.Amdt.'} {a_number}",
@@ -250,7 +271,7 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> li
                      else ({"label": None, "purpose": description, "sponsor": None, "own": False}
                            if vote_type == "amendment" and description and title else None),
     } for (held, chamber, question, vote_type, description, result, yeas, nays, split, source, vote, broke,
-           number, title, summary, bill_source, area, a_kind, a_number, a_purpose, a_sponsor, a_own) in rows]
+           number, title, summary, bill_source, area, kind, parts, a_kind, a_number, a_purpose, a_sponsor, a_own) in rows]
 
 
 KEEP_CAPITALS = {"AIPAC", "ACLU", "AFSCME", "NARAL", "IBEW", "USAA", "AFLAC"}
@@ -276,14 +297,17 @@ def money_summary(conn: psycopg.Connection, race_id: int, person_id: int) -> dic
     """The campaign's own totals by kind of source."""
     row = conn.execute(
         "select as_of, total_receipts, individual_small, individual_large, committees, party, candidate_self, "
-        "transfers, other, large_in_state, large_out_state from finance_summary where race_id = %s and person_id = %s",
+        "transfers, other, large_in_state, large_out_state, individual_earlier, since_year from finance_summary where race_id = %s and person_id = %s",
         (race_id, person_id)).fetchone()
     if row is None:
         return None
     keys = ("small", "large", "committees", "party", "self", "transfers", "other")
     in_state, out_state = row[9], row[10]
     return {"as_of": row[0] and row[0].isoformat(), "total": round(float(row[1])),
-            "sources": {key: round(float(value)) for key, value in zip(keys, row[2:9])},
+            "sources": {**{key: round(float(value)) for key, value in zip(keys, row[2:9])},
+                        # individuals in earlier years, which the FEC's summary does not split by size
+                        "earlier": round(float(row[11]))},
+            "since": row[12],
             "large_in_state_share": round(float(in_state / (in_state + out_state)), 3)
             if in_state is not None and in_state + out_state > 0 else None}
 

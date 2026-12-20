@@ -1727,8 +1727,10 @@
      "party": 64750,
      "self": 0,
      "transfers": 1440682,
-     "other": 3172
+     "other": 3172,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.214
    }
   },
@@ -1811,8 +1813,10 @@
      "party": 62000,
      "self": 0,
      "transfers": 1880885,
-     "other": 4067
+     "other": 4067,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.286
    }
   },
@@ -1852,8 +1856,10 @@
      "party": 0,
      "self": 25000,
      "transfers": 0,
-     "other": 437
+     "other": 437,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.219
    }
   },
@@ -1923,8 +1929,10 @@
      "party": 0,
      "self": 0,
      "transfers": 628338,
-     "other": 2743
+     "other": 2743,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.179
    }
   },
@@ -1936,7 +1944,7 @@
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shaheen%20Senate%20Portrait.jpg",
    "website": "https://jeanneshaheen.org/",
-   "raised": 176810,
+   "raised": 2495371,
    "office": {
     "title": "U.S. Senator",
     "state": "NH",
@@ -2096,7 +2104,22 @@
    "status": null,
    "status_source": null,
    "age": 79,
-   "money": null
+   "money": {
+    "as_of": null,
+    "total": 2495371,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 530125,
+     "party": 250,
+     "self": 0,
+     "transfers": 0,
+     "other": 166517,
+     "earlier": 1798479
+    },
+    "since": 2021,
+    "large_in_state_share": null
+   }
   },
   {
    "id": 435,
@@ -2126,8 +2149,10 @@
      "party": 0,
      "self": 13100,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.515
    }
   },
@@ -2159,8 +2184,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.655
    }
   }

@@ -8,6 +8,15 @@ Three questions, three files:
   who spent on their own to help or hurt the candidate
                          the independent-expenditure lines of pas2<yy>.zip
 
+A campaign's money is everything raised for that election. The FEC files by
+two-year period, so a Senate campaign spans three; the earlier ones are added
+in from the all-candidates file of each, only where that period's own list
+says the candidate was already running in this election. Those earlier
+summaries give individual donations as one figure, so the split into small
+and larger donors covers the latest period only. Money from a previous
+campaign for the same or another office is never counted: it shows on that
+race, and what was moved across appears as a transfer.
+
 This reports who gave. It does not say what a giver wanted: a PAC's category
 and the name of the group behind it are shown so a reader can judge.
 
@@ -91,6 +100,53 @@ def summary_row(row: dict) -> dict:
     as_of = row.get("Coverage_End_Date") or ""
     return {"total_receipts": total, **parts,
             "as_of": datetime.strptime(as_of, "%m/%d/%Y").date() if as_of else None}
+
+
+def earlier_summary(row: list[str]) -> dict:
+    """One candidate's totals for an earlier period, from the FEC's all-candidates
+    file. It has the same sources as the newer summary except that donations
+    from individuals come as one figure, not split into small and larger."""
+    number = lambda index: _amount(row[index])
+    total = number(5)
+    parts = {"individual_earlier": number(17), "committees": number(25), "party": number(26),
+             "candidate_self": number(11) + number(12), "transfers": number(6)}
+    parts["other"] = max(0.0, round(total - sum(parts.values()), 2))
+    return {"total_receipts": total, **parts}
+
+
+def earlier_money(election: elections.Election, people: dict[str, tuple[int, int]], refresh: bool = False):
+    """What this election's campaigns raised in the periods before the latest.
+
+    A candidate's id is reused from one run to the next, so an earlier period
+    counts only where the FEC's own list for that period says the candidate
+    was then running in THIS election (a senator up in 2026 raising in 2022),
+    never a previous campaign (someone who also ran in 2024).
+
+    Returns (totals by (race, person), flow lines, committee index, first year)."""
+    totals: dict[tuple[int, int], dict] = {}
+    lines, committees, first = [], {}, {}
+    for period in election.earlier_fec_periods:
+        yy, base = str(period)[2:], f"{sources.FEC_BULK}/{period}"
+        running = {row[0] for row in sources._zip_lines(sources.fetch(f"{base}/cn{yy}.zip", f"cn{yy}.zip", refresh))
+                   if row[3] == str(election.cycle) and row[5] == election.office.fec_office and row[0] in people}
+        if not running:
+            continue
+        best: dict[tuple[int, int], dict] = {}
+        for row in sources._zip_lines(sources.fetch(f"{base}/weball{yy}.zip", f"weball{yy}.zip", refresh)):
+            if row[0] in running:
+                found = earlier_summary(row)
+                if found["total_receipts"] > best.get(people[row[0]], {}).get("total_receipts", 0):
+                    best[people[row[0]]] = found
+        for key, found in best.items():
+            first.setdefault(key, period - 1)
+            kept = totals.setdefault(key, defaultdict(float))
+            for name, value in found.items():
+                kept[name] += value
+        lines += [row for row in sources._zip_lines(sources.fetch(f"{base}/pas2{yy}.zip", f"pas2{yy}.zip", refresh))
+                  if len(row) >= 17 and row[16] in running]
+        committees = {**committee_index(sources._zip_lines(sources.fetch(f"{base}/cm{yy}.zip", f"cm{yy}.zip", refresh))),
+                      **committees}
+    return totals, lines, committees, first
 
 
 def committee_flows(lines: list[list[str]], candidate_ids: set[str]) -> tuple[dict, dict]:
@@ -229,6 +285,16 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
             if key not in best or totals["total_receipts"] > best[key]["total_receipts"]:
                 best[key] = totals
 
+    earlier, earlier_lines, earlier_committees, first_year = earlier_money(election, people, refresh)
+    committees = {**earlier_committees, **committees}      # the newest name for a committee wins
+    flows = list(flows) + earlier_lines
+    for key, before in earlier.items():
+        if key in best:
+            for name, value in before.items():
+                best[key][name] = round(best[key].get(name, 0) + value, 2)
+        else:                                               # raised early, nothing reported since
+            best[key] = {"individual_small": 0, "individual_large": 0, "as_of": None, **before}
+
     for table in ("finance_summary", "committee_gift", "outside_spending"):
         conn.execute(f"delete from {table} where race_id in (select id from race where cycle = %s and office = %s)",
                      (cycle, office.code))
@@ -237,9 +303,11 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
             continue
         conn.execute(
             "insert into finance_summary (race_id, person_id, as_of, total_receipts, individual_small, individual_large, "
-            "committees, party, candidate_self, transfers, other) values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)",
+            "committees, party, candidate_self, transfers, other, individual_earlier, since_year) "
+            "values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)",
             (race_id, person_id, t["as_of"], t["total_receipts"], t["individual_small"], t["individual_large"],
-             t["committees"], t["party"], t["candidate_self"], t["transfers"], t["other"]))
+             t["committees"], t["party"], t["candidate_self"], t["transfers"], t["other"],
+             t.get("individual_earlier", 0), first_year.get((race_id, person_id), election.fec_period - 1)))
 
     gifts, spending = committee_flows(flows, set(people))
     unknown = {"name": "Committee not in the FEC list", "org": None, "category": "issue"}
@@ -268,6 +336,8 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
     conn.commit()
     count = lambda table: conn.execute(f"select count(*), coalesce(round(sum(amount)), 0)::bigint from {table}").fetchone()
     return {
+        "earlier_periods_added": election.earlier_fec_periods,
+        "campaigns_with_earlier_money": len(earlier),
         "candidates_with_totals": conn.execute("select count(*) from finance_summary").fetchone()[0],
         "committee_gifts": dict(zip(("rows", "dollars"), count("committee_gift"))),
         "outside_spending": dict(zip(("rows", "dollars"), count("outside_spending"))),

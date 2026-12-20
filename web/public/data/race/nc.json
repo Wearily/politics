@@ -1782,8 +1782,10 @@
      "party": 72113,
      "self": 0,
      "transfers": 29577035,
-     "other": 2507013
+     "other": 2507013,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.481
    }
   },
@@ -1831,8 +1833,10 @@
      "party": 62000,
      "self": 0,
      "transfers": 5341419,
-     "other": 285973
+     "other": 285973,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.44
    }
   },
@@ -1872,8 +1876,10 @@
      "party": 2378,
      "self": 20000,
      "transfers": 0,
-     "other": 162
+     "other": 162,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.761
    }
   },
@@ -1913,8 +1919,10 @@
      "party": 0,
      "self": 11634,
      "transfers": 0,
-     "other": 1395
+     "other": 1395,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.825
    }
   },
@@ -1954,8 +1962,10 @@
      "party": 0,
      "self": 4517,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": null
    }
   },
@@ -1995,8 +2005,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.787
    }
   },
@@ -2036,8 +2048,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 5656
+     "other": 5656,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 1.0
    }
   },
@@ -2077,7 +2091,7 @@
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Senator%20Thom%20Tillis%20Official%20Portrait.jpg",
    "website": "http://www.tillis.senate.gov",
-   "raised": 4707960,
+   "raised": 3405462,
    "office": {
     "title": "U.S. Senator",
     "state": "NC",
@@ -2267,7 +2281,22 @@
    "status": null,
    "status_source": null,
    "age": 66,
-   "money": null
+   "money": {
+    "as_of": null,
+    "total": 3405462,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 1363824,
+     "party": 0,
+     "self": 0,
+     "transfers": 61441,
+     "other": 17338,
+     "earlier": 1962859
+    },
+    "since": 2021,
+    "large_in_state_share": 0.438
+   }
   },
   {
    "id": 393,
@@ -2277,7 +2306,7 @@
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Wiley%20Nickel%2C%20118th%20Congress%20%281%29.jpg",
    "website": null,
-   "raised": 588995,
+   "raised": 2972089,
    "office": {
     "title": "U.S. Representative",
     "state": "NC",
@@ -2391,16 +2420,18 @@
    "age": 51,
    "money": {
     "as_of": "2026-03-20",
-    "total": 588995,
+    "total": 2972089,
     "sources": {
      "small": 105650,
      "large": 429214,
-     "committees": 41010,
-     "party": 0,
-     "self": 560,
+     "committees": 778083,
+     "party": 1554,
+     "self": 768578,
      "transfers": 0,
-     "other": 12561
+     "other": 21541,
+     "earlier": 867468
     },
+    "since": 2023,
     "large_in_state_share": 0.547
    }
   },
@@ -2432,8 +2463,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 3
+     "other": 3,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": null
    }
   },

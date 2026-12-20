@@ -92,7 +92,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           <VoteList title="Latest breaks from party" votes={record.breaks} empty="None on record." />
           <VoteList title="Latest votes on bills" votes={record.recent} empty="None on record." />
           <p className="soft small" style={{ marginTop: "1.5rem" }}>
-            Votes come from Voteview and the House and Senate clerks; bill summaries are the official ones from the Congressional Research Service.
+            Votes come from Voteview and the House and Senate clerks; “AI summary” is an AI reader’s part-by-part account of a bill, written from the Congressional Research Service’s official summary and listing what else is packed in; it can miss detail, so the bill is linked. Bills it has not read yet show the opening of the official summary instead.
             “With their party” counts votes where the member sided with most of their own party.
           </p>
         </>
@@ -160,7 +160,20 @@ function VoteRow({ vote }: { vote: Vote }) {
           )}
           {vote.amendment && vote.title && <p className="small"><span className="soft">To the bill: </span>{vote.title}</p>}
           {vote.type === "amendment" && !vote.amendment && <p className="small soft">What this amendment did is not on file.</p>}
-          {vote.summary
+          {vote.plain ? (
+            <div className="billsum small">
+              <p><span className="soft">What {vote.type === "amendment" ? "the whole bill" : "it"} does </span><span className="tag ai">AI summary</span></p>
+              {vote.plain.kind === "package" && <p className="soft">A package of unrelated measures in one vote, so a yes or no says little about any single part.</p>}
+              {vote.plain.kind === "not_policy" && <p className="soft">Takes no side on a policy question (a naming, a commemoration or a procedure).</p>}
+              <ul>{vote.plain.does.map((line) => <li key={line}>{line}</li>)}</ul>
+              {vote.plain.also.length > 0 && (
+                <>
+                  <p className="soft">Also in the bill, apart from its main purpose:</p>
+                  <ul>{vote.plain.also.map((line) => <li key={line}>{line}</li>)}</ul>
+                </>
+              )}
+            </div>
+          ) : vote.summary
             ? <p className="small"><span className="soft">Official summary{vote.type === "amendment" && " of the whole bill"}: </span>{vote.summary}</p>
             : <p className="small soft">No official summary for this measure.</p>}
           <p className="small">

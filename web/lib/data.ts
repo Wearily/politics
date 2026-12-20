@@ -44,6 +44,7 @@ export type Vote = {
   date: string; chamber: string; question: string; type: string; vote: "yea" | "nay"; broke_with_party: boolean;
   result: string | null; yeas: number | null; nays: number | null;
   split: Record<string, { yea: number; nay: number }> | null; source: string | null;
+  plain?: { kind: "focused" | "package" | "not_policy"; does: string[]; also: string[] } | null;
   bill: string | null; title: string | null; summary: string | null; bill_source: string | null; area: string | null;
   amendment: { label: string | null; purpose: string | null; sponsor: string | null; own: boolean } | null;
 };
@@ -97,8 +98,8 @@ export const TILES: Record<string, [number, number]> = {
 
 
 export type MoneySummary = {
-  as_of: string | null; total: number; large_in_state_share: number | null;
-  sources: { small: number; large: number; committees: number; party: number; self: number; transfers: number; other: number };
+  as_of: string | null; total: number; large_in_state_share: number | null; since?: number | null;
+  sources: { small: number; large: number; committees: number; party: number; self: number; transfers: number; other: number; earlier: number };
 };
 export type MoneyDetail = {
   summary: MoneySummary | null;

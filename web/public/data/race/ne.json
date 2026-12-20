@@ -750,8 +750,10 @@
      "party": 62000,
      "self": 7996348,
      "transfers": 2380872,
-     "other": 82804
+     "other": 82804,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.31
    }
   },
@@ -846,8 +848,10 @@
      "party": 200,
      "self": 10,
      "transfers": 220976,
-     "other": 54960
+     "other": 54960,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.175
    }
   },
@@ -887,8 +891,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.039
    }
   },
@@ -928,8 +934,10 @@
      "party": 0,
      "self": 112,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": null
    }
   },
@@ -969,8 +977,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.01
    }
   },
@@ -982,7 +992,7 @@
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Sasse%20Official%20photo%20114th%20congress.jpg",
    "website": "http://www.sasse.senate.gov",
-   "raised": 49138,
+   "raised": 962864,
    "office": {
     "title": "U.S. Senator",
     "state": "NE",
@@ -1112,7 +1122,22 @@
    "status": null,
    "status_source": null,
    "age": 54,
-   "money": null
+   "money": {
+    "as_of": null,
+    "total": 962864,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 157237,
+     "party": 0,
+     "self": 0,
+     "transfers": 480684,
+     "other": 2100,
+     "earlier": 322843
+    },
+    "since": 2021,
+    "large_in_state_share": null
+   }
   }
  ]
 }

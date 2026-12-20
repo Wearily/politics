@@ -271,3 +271,11 @@ def test_a_race_issue_shows_once_two_candidates_are_placed_on_it(conn, tmp_path)
     shown = race_issues.for_race(conn, race_id)
     assert [issue["axis"]["id"] for issue in shown] == ["race_2090_wa_dam"]
     assert shown[0]["question"]["axes"] == {"race_2090_wa_dam": 1} and shown[0]["axis"]["topic"] == "race"
+
+
+def test_a_plain_summary_puts_the_main_purpose_first_and_riders_apart():
+    from pipeline import publish
+    assert publish.plain_summary(None, [["rider", "x"]]) is None and publish.plain_summary("focused", None) is None
+    plain = publish.plain_summary("focused", [["rider", "Adds a tax break."], ["major_part", "Extends a law."],
+                                              ["main_purpose", "Imposes sanctions."]])
+    assert plain == {"kind": "focused", "does": ["Imposes sanctions.", "Extends a law."], "also": ["Adds a tax break."]}

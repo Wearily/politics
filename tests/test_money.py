@@ -62,3 +62,20 @@ def test_donors_are_counted_by_place_and_employer():
     assert place[(1, 7)] == [1150, 500]
     amount, donors = employers[(1, 7)]["ACME INC"]
     assert amount == 1400 and len(donors) == 2 and "RETIRED" not in employers[(1, 7)]
+
+
+def test_a_campaign_reaches_back_over_every_period_of_its_term():
+    from pipeline import elections
+    assert elections.load("us-senate-2026").earlier_fec_periods == [2022, 2024]
+    assert elections.load("us-house-2026").earlier_fec_periods == []
+    # 2028's own files are not out yet, so 2026 is the latest period, with none before it.
+    assert elections.load("us-president-2028").earlier_fec_periods == []
+
+
+def test_an_earlier_period_keeps_individual_donations_as_one_figure():
+    from pipeline import money
+    row = [""] * 30
+    row[5], row[6], row[11], row[12], row[17], row[25], row[26] = "1000", "100", "50", "25", "600", "150", "40"
+    found = money.earlier_summary(row)
+    assert found["individual_earlier"] == 600 and found["candidate_self"] == 75
+    assert found["other"] == 35 and "individual_small" not in found

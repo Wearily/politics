@@ -23,17 +23,18 @@ class Office:
     body: str                 # "Senate", "House": used in race names
     fec_office: str           # the FEC's letter for the office on its candidate file
     by_district: bool         # one seat per district rather than per state
+    term_years: int           # how long a campaign for it can raise money: the length of the term
     unsupported: frozenset    # stages that cannot yet read this office, with the reason in the docs
 
 
 OFFICES = {
-    "us_senate": Office("us_senate", "U.S. Senator", "Senate", "S", False, frozenset()),
+    "us_senate": Office("us_senate", "U.S. Senator", "Senate", "S", False, 6, frozenset()),
     # House results come from each state's one Wikipedia page, cut up by
     # district. Polls and the official calendar are still read for the Senate only.
-    "us_house": Office("us_house", "U.S. Representative", "House", "H", True,
+    "us_house": Office("us_house", "U.S. Representative", "House", "H", True, 2,
                        frozenset({"calendar", "polls"})),
     # One national race. State-by-state primaries, the calendar and results are not built.
-    "us_president": Office("us_president", "President", "President", "P", False,
+    "us_president": Office("us_president", "President", "President", "P", False, 4,
                            frozenset({"calendar", "wiki-results", "polls"})),
 }
 
@@ -50,6 +51,12 @@ class Election:
         """The FEC two-year period whose files hold this election's filers:
         the cycle itself, unless the file says the FEC has not opened it yet."""
         return self.spec.get("fec_period", self.cycle)
+
+    @property
+    def earlier_fec_periods(self) -> list[int]:
+        """The two-year periods before the latest one in which this election's
+        campaigns were already raising money: for a Senate seat in 2026, 2022 and 2024."""
+        return list(range(self.cycle - self.office.term_years + 2, self.fec_period, 2))
 
     @property
     def seats(self) -> set[tuple[str, str | None]]:

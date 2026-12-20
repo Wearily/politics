@@ -229,8 +229,10 @@
      "party": 62000,
      "self": 0,
      "transfers": 674319,
-     "other": 50691
+     "other": 50691,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.079
    }
   },
@@ -278,8 +280,10 @@
      "party": 0,
      "self": 1000,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.907
    }
   },
@@ -319,8 +323,10 @@
      "party": 0,
      "self": 114151,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.829
    }
   },
@@ -360,30 +366,12 @@
      "party": 0,
      "self": 5988,
      "transfers": 0,
-     "other": 24
+     "other": 24,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 1.0
    }
-  },
-  {
-   "id": 84,
-   "name": "Reid Rasner",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 2619455,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": null,
-   "ballots": [],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "age": null,
-   "money": null
   },
   {
    "id": 19,
@@ -393,7 +381,7 @@
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Cynthia%20Lummis%20U.S.%20Senator.jpg",
    "website": "http://lummis.house.gov",
-   "raised": 1493104,
+   "raised": 2718017,
    "office": {
     "title": "U.S. Senator",
     "state": "WY",
@@ -555,18 +543,40 @@
    "age": 72,
    "money": {
     "as_of": "2026-09-30",
-    "total": 1493104,
+    "total": 2718017,
     "sources": {
      "small": 82210,
      "large": 320351,
-     "committees": 697132,
+     "committees": 1227485,
      "party": 62000,
      "self": 0,
-     "transfers": 331333,
-     "other": 77
+     "transfers": 565716,
+     "other": 1077,
+     "earlier": 459177
     },
+    "since": 2021,
     "large_in_state_share": 0.0
    }
+  },
+  {
+   "id": 84,
+   "name": "Reid Rasner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 2619455,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": null
   }
  ]
 }

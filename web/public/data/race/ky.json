@@ -761,8 +761,10 @@
      "party": 62000,
      "self": 0,
      "transfers": 2947593,
-     "other": 233283
+     "other": 233283,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.467
    }
   },
@@ -846,8 +848,10 @@
      "party": 50,
      "self": 0,
      "transfers": 2364,
-     "other": 6866
+     "other": 6866,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.547
    }
   },
@@ -894,8 +898,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 806
+     "other": 806,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.662
    }
   },
@@ -966,8 +972,10 @@
      "party": 0,
      "self": 6000,
      "transfers": 0,
-     "other": 29290
+     "other": 29290,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.257
    }
   },
@@ -1014,8 +1022,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 5178
+     "other": 5178,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.557
    }
   },
@@ -1055,8 +1065,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 230000
+     "other": 230000,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.345
    }
   },
@@ -1096,8 +1108,10 @@
      "party": 0,
      "self": 10219,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.882
    }
   },
@@ -1137,8 +1151,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 666
+     "other": 666,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.745
    }
   },
@@ -1170,42 +1186,11 @@
      "party": 0,
      "self": 6751500,
      "transfers": 309691,
-     "other": 16360
+     "other": 16360,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.213
-   }
-  },
-  {
-   "id": 277,
-   "name": "Joel Willett",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 350036,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": null,
-   "ballots": [],
-   "withdrew": true,
-   "status": null,
-   "status_source": null,
-   "age": null,
-   "money": {
-    "as_of": "2025-12-31",
-    "total": 350036,
-    "sources": {
-     "small": 55811,
-     "large": 89225,
-     "committees": 5000,
-     "party": 0,
-     "self": 200000,
-     "transfers": 0,
-     "other": 0
-    },
-    "large_in_state_share": 0.475
    }
   },
   {
@@ -1216,7 +1201,7 @@
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mitch%20McConnell%202016%20official%20photo%20%281%29.jpg",
    "website": "http://www.mcconnell.senate.gov/",
-   "raised": 278697,
+   "raised": 7703989,
    "office": {
     "title": "U.S. Senator",
     "state": "KY",
@@ -1412,7 +1397,57 @@
    "status": null,
    "status_source": null,
    "age": 84,
-   "money": null
+   "money": {
+    "as_of": null,
+    "total": 7703989,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 745552,
+     "party": 0,
+     "self": 0,
+     "transfers": 559852,
+     "other": 321323,
+     "earlier": 6077262
+    },
+    "since": 2021,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 277,
+   "name": "Joel Willett",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 350036,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": {
+    "as_of": "2025-12-31",
+    "total": 350036,
+    "sources": {
+     "small": 55811,
+     "large": 89225,
+     "committees": 5000,
+     "party": 0,
+     "self": 200000,
+     "transfers": 0,
+     "other": 0,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": 0.475
+   }
   }
  ]
 }

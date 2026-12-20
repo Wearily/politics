@@ -1253,8 +1253,10 @@
      "party": 1000,
      "self": 7000,
      "transfers": 402086,
-     "other": 63164
+     "other": 63164,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.439
    }
   },
@@ -1551,8 +1553,10 @@
      "party": 825,
      "self": 373000,
      "transfers": 1055323,
-     "other": 85188
+     "other": 85188,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.35
    }
   },
@@ -1592,8 +1596,10 @@
      "party": 2500,
      "self": 40010,
      "transfers": 78396,
-     "other": 18617
+     "other": 18617,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.523
    }
   },
@@ -1633,8 +1639,10 @@
      "party": 0,
      "self": 0,
      "transfers": 0,
-     "other": 62949
+     "other": 62949,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.086
    }
   },
@@ -1674,108 +1682,11 @@
      "party": 0,
      "self": 181003,
      "transfers": 0,
-     "other": 0
+     "other": 0,
+     "earlier": 0
     },
+    "since": 2025,
     "large_in_state_share": 0.461
-   }
-  },
-  {
-   "id": 362,
-   "name": "Melisa Lopez Franzen",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 299376,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": null,
-   "ballots": [],
-   "withdrew": true,
-   "status": null,
-   "status_source": null,
-   "age": null,
-   "money": {
-    "as_of": "2025-07-15",
-    "total": 299376,
-    "sources": {
-     "small": 26345,
-     "large": 164794,
-     "committees": 5000,
-     "party": 0,
-     "self": 100000,
-     "transfers": 0,
-     "other": 3238
-    },
-    "large_in_state_share": 0.506
-   }
-  },
-  {
-   "id": 369,
-   "name": "David W Hann",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 133465,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": null,
-   "ballots": [],
-   "withdrew": true,
-   "status": null,
-   "status_source": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-09-30",
-    "total": 133465,
-    "sources": {
-     "small": 8221,
-     "large": 125065,
-     "committees": 0,
-     "party": 0,
-     "self": 0,
-     "transfers": 0,
-     "other": 179
-    },
-    "large_in_state_share": 0.74
-   }
-  },
-  {
-   "id": 370,
-   "name": "Mark York",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 74787,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": null,
-   "ballots": [],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-11-23",
-    "total": 74787,
-    "sources": {
-     "small": 7735,
-     "large": 61053,
-     "committees": 0,
-     "party": 0,
-     "self": 6000,
-     "transfers": 0,
-     "other": 0
-    },
-    "large_in_state_share": 0.339
    }
   },
   {
@@ -1786,7 +1697,7 @@
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tina%20Smith%202015.jpg",
    "website": "https://tinaforminnesota.com",
-   "raised": 48878,
+   "raised": 3008389,
    "office": {
     "title": "U.S. Senator",
     "state": "MN",
@@ -1940,7 +1851,127 @@
    "status": null,
    "status_source": null,
    "age": 68,
-   "money": null
+   "money": {
+    "as_of": null,
+    "total": 3008389,
+    "sources": {
+     "small": 0,
+     "large": 0,
+     "committees": 469249,
+     "party": 0,
+     "self": 0,
+     "transfers": 592,
+     "other": 47620,
+     "earlier": 2490928
+    },
+    "since": 2021,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 362,
+   "name": "Melisa Lopez Franzen",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 299376,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": {
+    "as_of": "2025-07-15",
+    "total": 299376,
+    "sources": {
+     "small": 26345,
+     "large": 164794,
+     "committees": 5000,
+     "party": 0,
+     "self": 100000,
+     "transfers": 0,
+     "other": 3238,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": 0.506
+   }
+  },
+  {
+   "id": 369,
+   "name": "David W Hann",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 133465,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 133465,
+    "sources": {
+     "small": 8221,
+     "large": 125065,
+     "committees": 0,
+     "party": 0,
+     "self": 0,
+     "transfers": 0,
+     "other": 179,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": 0.74
+   }
+  },
+  {
+   "id": 370,
+   "name": "Mark York",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 74787,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 74787,
+    "sources": {
+     "small": 7735,
+     "large": 61053,
+     "committees": 0,
+     "party": 0,
+     "self": 6000,
+     "transfers": 0,
+     "other": 0,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": 0.339
+   }
   }
  ]
 }

@@ -118,7 +118,9 @@ function fate(person: Candidate, early = false): string | null {
 // Share of the campaign's money that came from people giving $200 or less.
 function smallShare(person: Candidate): number | null {
   const money = person.money;
-  return money && money.total > 0 ? Math.round((money.sources.small / money.total) * 100) : null;
+  // Earlier years' donations are not split by size, so they are left out of both sides.
+  const split = money ? money.total - money.sources.earlier : 0;
+  return money && split > 0 ? Math.round((money.sources.small / split) * 100) : null;
 }
 
 function Card({ person, early }: { person: Candidate; early: boolean }) {
