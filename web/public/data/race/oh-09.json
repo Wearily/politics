@@ -6,6 +6,7 @@
  "office": "house",
  "district": "09",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -347,10 +348,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://www.legislature.ohio.gov/assets/people/josh-williams/headshots/thumbnails/medium/josh-williams-january-2023-headshot_medium.jpg",
+   "website": "https://www.ohiohouse.gov/members/josh-williams",
    "raised": 975304,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "OH",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,

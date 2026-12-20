@@ -6,6 +6,7 @@
  "office": "house",
  "district": "03",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -223,9 +224,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JohnBraun.png",
-   "website": null,
+   "website": "https://JohnBraun.src.wastateleg.org/",
    "raised": 3568995,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "WA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -234,7 +240,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 59,
    "money": {
     "as_of": "2026-11-23",
     "total": 3568995,

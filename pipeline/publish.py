@@ -12,6 +12,8 @@ from pathlib import Path
 
 import psycopg
 
+NON_VOTING = {"DC", "AS", "GU", "MP", "VI", "PR"}
+
 OUT = Path(__file__).resolve().parent.parent / "web" / "public" / "data"
 
 PARTY_NAMES = {
@@ -179,6 +181,8 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     return {
         "id": slug(state, special, district, office, cycle), "state": state, "name": name, "special": special,
         "office": OFFICE_SHORT[office], "district": district, "cycle": cycle,
+        # a delegate sits and speaks in the House but has no vote on the floor
+        "nonvoting": office == "us_house" and state in NON_VOTING,
         "dates": {"primary": primary and primary.isoformat(),
                   "primary_runoff": primary_runoff and primary_runoff.isoformat(),
                   "general": general and general.isoformat(),
@@ -438,10 +442,11 @@ def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[t
         natural = lambda member: (int(member["district"]) if member["district"].isdigit() else 9999, member["district"])
         roll_calls, first, last_day = conn.execute(
             "select count(*), min(held_on), max(held_on) from roll_call where chamber like %s", (f"{state}:%",)).fetchone()
-        data = {"state": state.upper(), "name": spec["name"], "session": spec["session"],
+        session = statehouse.session_of(state, spec)
+        data = {"state": state.upper(), "name": spec["name"], "session": session,
                 "roll_calls": roll_calls, "from": first and first.isoformat(), "to": last_day and last_day.isoformat(),
                 # False while the first download of the session is still under way
-                "complete": statehouse.complete(state, spec["session"]),
+                "complete": bool(session) and statehouse.complete(state, session),
                 "bills": conn.execute("select count(*) from bill where jurisdiction = %s", (state,)).fetchone()[0],
                 "chambers": [{"key": side, "name": spec.get(side, "Senate" if side == "upper" else "House"),
                               "members": sorted(members, key=natural)}
@@ -517,7 +522,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         for person in data["candidates"]:
             entries.setdefault(person["id"], []).append((person, data, race[0]))
         index.append({"id": data["id"], "state": data["state"], "name": data["name"],
-                      "office": data["office"], "district": data["district"],
+                      "office": data["office"], "district": data["district"], "nonvoting": data["nonvoting"],
                       "special": data["special"], "general": data["dates"]["general"],
                       "held": data["held"], "has_results": data["results"] is not None,
                       "candidates": len(data["candidates"]),

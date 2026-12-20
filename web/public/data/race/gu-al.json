@@ -1,0 +1,123 @@
+{
+ "id": "gu-al",
+ "state": "GU",
+ "name": "Guam delegate 2026",
+ "special": false,
+ "office": "house",
+ "district": "00",
+ "cycle": 2026,
+ "nonvoting": true,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 12357,
+   "name": "Alicia Limtiaco",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alicia%20Limtiaco%20120th%20Congress%20portrait%20%28cropped%29.jpg",
+   "website": "https://aliciaforcongress.com",
+   "raised": 49831,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 15792,
+    "share": 0.5102,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 12326,
+   "name": "James Moylan",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Moylan%2C%20official%20portrait%20%28119th%20Congress%29%20%28cropped%29.jpg",
+   "website": null,
+   "raised": 269951,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "GU",
+    "from": 2023,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 15110,
+    "share": 0.4882,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 64,
+   "money": null
+  },
+  {
+   "id": 12356,
+   "name": "Mary Camacho Torres",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 144035,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 3288,
+    "share": 0.3974,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -6,6 +6,7 @@
  "office": "house",
  "district": "19",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -183,9 +184,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%2805-12-25%29%20NYS%20Senator%20Peter%20Oberacker%20%283x4%29.jpg",
-   "website": null,
+   "website": "https://www.nysenate.gov/senators-committees",
    "raised": 1453585,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "NY",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -203,7 +209,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 63,
    "money": {
     "as_of": "2026-11-23",
     "total": 1453585,

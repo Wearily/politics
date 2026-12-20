@@ -138,7 +138,9 @@ def test_a_busy_wikipedia_falls_back_to_the_saved_page_and_says_so(tmp_path, mon
 
 def test_house_file_has_every_seat():
     house = elections.load("us-house-2026")
-    assert len(house.seats) == 435
+    delegates = {"DC", "AS", "GU", "MP", "VI"}
+    assert len([seat for seat in house.seats if seat[0] not in delegates]) == 435
+    assert {seat[0] for seat in house.seats if seat[0] in delegates} == delegates
     assert ("WY", "00") in house.seats and ("TX", "38") in house.seats
 
 

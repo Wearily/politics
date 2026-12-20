@@ -6,6 +6,7 @@
  "office": "house",
  "district": "22",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -226,10 +227,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://assembly.state.ny.us/write/upload/member_files/126/headshot/126.jpg?hst=1660074773",
+   "website": "https://assembly.state.ny.us/mem/John-Lemondes",
    "raised": 41022,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NY",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -238,7 +244,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 61,
    "money": {
     "as_of": "2026-09-30",
     "total": 41022,

@@ -27,7 +27,8 @@ type District = { race: string; d: string; x: number; y: number; short: string; 
 type View = { k: number; x: number; y: number };
 const HOME: View = { k: 1, x: 0, y: 0 };
 
-export function ZoomFrame({ width, height, name, children, detail }: { width: number; height: number; name: string; children: ReactNode; detail?: Detail }) {
+// `fixed` is drawn over the map and does not move with it; it is hidden while zoomed in.
+export function ZoomFrame({ width, height, name, children, detail, fixed }: { width: number; height: number; name: string; children: ReactNode; detail?: Detail; fixed?: ReactNode }) {
   const [districts, setDistricts] = useState<Record<string, District[]>>({});
   const [flying, setFlying] = useState(false);
   const asked = useRef(new Set<string>());
@@ -192,6 +193,7 @@ export function ZoomFrame({ width, height, name, children, detail }: { width: nu
             </g>
           ))}
         </g>
+        {!zoomed && fixed}
       </svg>
       {tip && <span className="maptip" style={{ left: tip.x, top: tip.y }}>{tip.text}</span>}
       <div className="mapbar">

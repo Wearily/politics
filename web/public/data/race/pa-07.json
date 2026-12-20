@@ -6,6 +6,7 @@
  "office": "house",
  "district": "07",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -373,9 +374,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://www.palegis.us/senate/members/bio/2095/sen-pinsley",
    "raised": 179912,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "PA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,

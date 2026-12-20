@@ -6,6 +6,7 @@
  "office": "senate",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-09-08",
   "primary_runoff": null,
@@ -2133,9 +2134,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://gc.nh.gov/house/members/member.aspx?pid=10761",
    "raised": 100112,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NH",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -2169,9 +2175,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://gc.nh.gov/senate/members/webpages/district07.aspx",
    "raised": 48503,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "NH",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -2180,7 +2191,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 63,
    "money": {
     "as_of": "2026-01-25",
     "total": 48503,

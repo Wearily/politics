@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-06-16",
   "primary_runoff": null,
@@ -580,7 +581,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyndi%20Munson%20%28cropped%29.jpg",
    "website": "https://www.cyndimunson.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "OK",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -598,7 +604,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 41,
    "money": null
   },
   {

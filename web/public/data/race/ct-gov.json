@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -623,7 +624,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryan%20Fazio%2C%202026%20%28cropped%29.jpg",
    "website": "https://ryanfazio.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "CT",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -650,9 +656,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh%20Elliott%20%28politician%29%20%28cropped%29.jpg",
-   "website": null,
+   "website": "https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27088%27&dist_name=088%20-%Elliott,%Josh",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "CT",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

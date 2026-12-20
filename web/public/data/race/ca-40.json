@@ -6,6 +6,7 @@
  "office": "house",
  "district": "40",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -882,14 +883,19 @@
   },
   {
    "id": 1843,
-   "name": "Paula Williams Swift",
+   "name": "Paula Swift",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
    "photo": null,
    "website": null,
    "raised": 14546,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "CA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,

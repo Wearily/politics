@@ -5,7 +5,7 @@ import path from "node:path";
 
 export type RaceSummary = {
   id: string; state: string; name: string; special: boolean; general: string | null;
-  office?: Chamber; district?: string | null;
+  office?: Chamber; district?: string | null; nonvoting?: boolean;
   held: boolean; has_results: boolean; candidates: number;
   winner?: { name: string; party: string | null; party_name: string } | null;
 };
@@ -34,7 +34,7 @@ export type Race = {
   positions_trial?: boolean;
   polls: Record<string, ContestPolls>;
   id: string; state: string; name: string; special: boolean;
-  office?: Chamber; district?: string | null; cycle?: number;
+  office?: Chamber; district?: string | null; cycle?: number; nonvoting?: boolean;
   dates: { primary: string | null; primary_runoff: string | null; general: string | null; general_runoff: string | null };
   rules: { primary_type: string; primary_method: string; general_method: string; verified: boolean };
   held: boolean; results: null; candidates: Candidate[];
@@ -57,7 +57,7 @@ export type Member = {
   votes: number; with_party: number | null;
 };
 export type Legislature = {
-  state: string; name: string; session: string; roll_calls: number; bills: number; complete?: boolean; from: string | null; to: string | null;
+  state: string; name: string; session: string | null; roll_calls: number; bills: number; complete?: boolean; from: string | null; to: string | null;
   chambers: { key: "upper" | "lower"; name: string; members: Member[] }[];
 };
 export type LegislatureSummary = { state: string; name: string; members: number; roll_calls: number };
@@ -88,7 +88,7 @@ export const legislatures = (): LegislatureSummary[] => { try { return read("leg
 export const legislature = (state: string): Legislature => read(`legislature/${state.toLowerCase()}.json`);
 
 export { initials, longDate, money, years } from "./format";
-export { STATE_NAMES, districtName, seatName } from "./places";
+export { NON_VOTING, STATE_NAMES, districtName, seatName } from "./places";
 import type { FeatureCollection } from "geojson";
 
 // A map file written by tools/build_maps.py.

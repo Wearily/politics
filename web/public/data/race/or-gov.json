@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -329,7 +330,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Christine%20Drazan%20in%20August%202022%20%28cropped%29.jpg",
    "website": "https://www.christinefororegon.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "OR",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -386,9 +392,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ed%20Diehl%20by%20Gage%20Skidmore.jpg",
-   "website": null,
+   "website": "https://www.oregonlegislature.gov/diehl",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "OR",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

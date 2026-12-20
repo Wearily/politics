@@ -6,8 +6,9 @@
  "office": "house",
  "district": "01",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-09-08",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -253,9 +254,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://gc.nh.gov/house/members/member.aspx?pid=7267",
    "raised": 487963,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NH",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -473,9 +479,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://gc.nh.gov/house/members/member.aspx?pid=10004",
    "raised": 54567,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NH",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

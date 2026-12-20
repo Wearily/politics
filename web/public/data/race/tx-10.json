@@ -6,8 +6,9 @@
  "office": "house",
  "district": "10",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-03-03",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -765,10 +766,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://senate.texas.gov/members/d14/img/SE_headshot_2020.jpg",
+   "website": "https://senate.texas.gov/member.php?d=14",
    "raised": 111141,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "TX",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,

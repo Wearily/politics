@@ -35,10 +35,11 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
       {national && <Chambers current="president" />}
       <p className="crumb">
         {national ? null : data.office === "governor" ? <Link href="/governors">All governor races</Link> : data.office === "house"
-          ? <Link href={`/house/${data.state.toLowerCase()}`}>{STATE_NAMES[data.state]} House races</Link>
+          ? (data.nonvoting ? <Link href="/house">All House races</Link> : <Link href={`/house/${data.state.toLowerCase()}`}>{STATE_NAMES[data.state]} House races</Link>)
           : <Link href="/races">All Senate races</Link>}
       </p>
       <h1 className="h">{seatName(data)}{national && ` ${data.cycle}`}{data.special && " (special election)"}</h1>
+      {data.nonvoting && <p className="soft small">A non-voting seat: the delegate sits on committees and speaks in the House, but has no vote when the full House passes a bill.</p>}
       <dl className="facts">
         <div><dt>General election</dt><dd>{longDate(data.dates.general)}</dd></div>
         {data.dates.primary && <div><dt>Primary</dt><dd>{longDate(data.dates.primary)}</dd></div>}

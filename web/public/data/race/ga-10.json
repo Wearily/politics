@@ -6,8 +6,9 @@
  "office": "house",
  "district": "10",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-05-19",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -31,9 +32,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official%20headshot%20of%20Houston%20Gaines.jpg",
-   "website": null,
+   "website": "https://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4955&Session=27",
    "raised": 2930381,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "GA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -51,7 +57,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 31,
    "money": {
     "as_of": "2026-11-23",
     "total": 2930381,

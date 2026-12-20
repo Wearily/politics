@@ -6,6 +6,7 @@
  "office": "house",
  "district": "04",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -377,14 +378,19 @@
   },
   {
    "id": 4031,
-   "name": "Matthew Boehnke",
+   "name": "Matt Boehnke",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://leg.wa.gov/memberphoto/29094.jpg",
+   "website": "https://houserepublicans.wa.gov/Matt-Boehnke/",
    "raised": 222630,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "WA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,

@@ -6,8 +6,9 @@
  "office": "house",
  "district": "00",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-08-18",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -296,10 +297,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://wyoleg.gov/LegislatorSummary/Photos/68th-BitemanBo.jpg",
+   "website": "https://www.wyoleg.gov/Legislators/2018/H/2044",
    "raised": 122427,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "WY",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -316,7 +322,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 48,
    "money": {
     "as_of": "2026-10-14",
     "total": 122427,

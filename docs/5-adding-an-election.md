@@ -242,8 +242,12 @@ money is not loaded: each state publishes it differently.
     python -m pipeline statehouse --state mi [--refresh] [--members-only]
     python -m pipeline publish
 
-`data/legislatures.yaml` lists the states covered, the session to read and
-what each chamber is called. Members come from the Open States people file,
+`data/legislatures.yaml` lists all fifty states and what each calls its
+chambers. `--state all --members-only` loads everyone sitting now from the
+free people files. Votes are loaded a state at a time: the session is the one
+named in the file, or else the state's newest, asked of Open States once.
+A member already in a race is matched by Wikipedia article, or by name and
+party within the state, and never to a sitting member of Congress. Members come from the Open States people file,
 bills, sponsors and roll calls from the Open States API (cached page by page;
 `--refresh` asks again only for the newest page onward). The API key is set
 as a network secret on the environment, not in this code. The free key allows

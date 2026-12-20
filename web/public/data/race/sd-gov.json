@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-06-02",
   "primary_runoff": null,
@@ -702,9 +703,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1635&Session=2019",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "SD",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

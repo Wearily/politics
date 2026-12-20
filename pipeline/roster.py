@@ -24,6 +24,7 @@ from .names import ParsedName, match_key, name_tokens, parse_fec_name
 # The FEC's own threshold for counting as a candidate is $5,000 raised or spent.
 ACTIVE_THRESHOLD = 5000
 
+NON_VOTING = {"DC", "AS", "GU", "MP", "VI", "PR"}
 STATE_NAMES = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
     "CT": "Connecticut", "DE": "Delaware", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho",
@@ -35,6 +36,9 @@ STATE_NAMES = {
     "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas",
     "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia",
     "WI": "Wisconsin", "WY": "Wyoming",
+    # not states: each sends a delegate to the House who cannot vote on the floor
+    "DC": "District of Columbia", "AS": "American Samoa", "GU": "Guam", "MP": "Northern Mariana Islands",
+    "VI": "U.S. Virgin Islands", "PR": "Puerto Rico",
 }
 
 LEGISLATOR_ID_SCHEMES = ("bioguide", "wikidata", "govtrack", "icpsr", "lis", "votesmart", "ballotpedia")
@@ -169,6 +173,8 @@ def race_name(state: str, district: str | None, body: str, cycle: int, special: 
     if body == "President":
         return f"President {cycle}"
     seat = "" if district in (None, "00") else f" district {int(district)}"
+    if state in NON_VOTING and body == "House":
+        return f"{STATE_NAMES[state]} delegate {cycle}"
     return f"{STATE_NAMES[state]} {body}{seat} {cycle}" + (" (special)" if special else "")
 
 

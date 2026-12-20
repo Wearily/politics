@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-06-30",
   "primary_runoff": null,
@@ -499,9 +500,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Colorado%20Senator%20Barbara%20Kirkmeyer%20in%202023%20%28cropped%29.jpg",
-   "website": null,
+   "website": "https://leg.colorado.gov/legislators/barbara-kirkmeyer",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "CO",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -518,7 +524,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 68,
    "money": null
   },
   {
@@ -528,9 +534,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Bottoms%20by%20Gage%20Skidmore.jpg",
-   "website": null,
+   "website": "https://leg.colorado.gov/legislators/scott-bottoms",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "CO",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

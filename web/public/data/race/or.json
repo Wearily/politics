@@ -6,6 +6,7 @@
  "office": "senate",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -228,7 +229,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Brock%20Smith.jpg",
    "website": "https://www.davidbrocksmithfororegon.com/",
    "raised": 356606,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "OR",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -246,7 +252,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 64,
    "money": {
     "as_of": "2026-11-23",
     "total": 356606,

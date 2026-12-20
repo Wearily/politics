@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-08-11",
   "primary_runoff": null,
@@ -773,7 +774,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lisa%20Demuth%2C%202026%20%283x4%29.jpg",
    "website": "https://lisaformn.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "MN",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -791,7 +797,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 59,
    "money": null
   },
   {

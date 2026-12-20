@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -1310,9 +1311,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/WI%20State%20Representative%20Francesca%20Hong%20during%20Democratic%20Primary%20debate%20on%20July%2028%2C%202026%20%28cropped%29.jpg",
-   "website": null,
+   "website": "https://docs.legis.wisconsin.gov/2021/legislators/assembly/2261",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "WI",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -1329,7 +1335,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 38,
    "money": null
   },
   {
@@ -1339,9 +1345,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Senator%20Kelda%20Roys%20at%20Black%20Advocacy%20Day%202.26.26%2C%20Madison%2C%20WI.jpg",
-   "website": null,
+   "website": "https://docs.legis.wisconsin.gov/2021/legislators/senate/2252",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "WI",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -1358,7 +1369,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 47,
    "money": null
   },
   {

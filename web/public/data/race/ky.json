@@ -6,6 +6,7 @@
  "office": "senate",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -992,7 +993,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Pamela%20Stevenson%20%28cropped%29.jpg",
    "website": "https://pamforag.com/",
    "raised": 311392,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "KY",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {
     "rights_trans": {

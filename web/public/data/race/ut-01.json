@@ -6,6 +6,7 @@
  "office": "house",
  "district": "01",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -173,10 +174,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://le.utah.gov/images/legislator/BLOUIN.jpg",
+   "website": "https://le.utah.gov/asp/billsintro/SenResults.asp?Listbox2=BLOUIN",
    "raised": 708561,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "UT",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -193,7 +199,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 37,
    "money": {
     "as_of": "2026-09-30",
     "total": 708561,
@@ -305,10 +311,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://le.utah.gov/images/legislator/RIEBEK.jpg",
+   "website": "https://disclosures.utah.gov/Search/PublicSearch/FolderDetails/1414459",
    "raised": 125124,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "UT",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,

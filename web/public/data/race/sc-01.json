@@ -6,8 +6,9 @@
  "office": "house",
  "district": "01",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-06-09",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -166,10 +167,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://scstatehouse.gov/images/members/1724999793.jpg",
+   "website": "https://scstatehouse.gov/member.php?code=1724999793",
    "raised": 956631,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "SC",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -187,7 +193,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 56,
    "money": {
     "as_of": "2026-09-30",
     "total": 956631,

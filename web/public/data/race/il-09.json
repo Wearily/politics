@@ -6,8 +6,9 @@
  "office": "house",
  "district": "09",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-03-17",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -119,10 +120,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://cdn.ilga.gov/assets/img/members/{A4F70929-881C-4003-B10A-D1A775D3D94B}.jpg",
+   "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2724",
    "raised": 2785400,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "IL",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -295,10 +301,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://cdn.ilga.gov/assets/img/members/{A6CE6A23-9F62-4C37-B297-4E48D79A3CE1}.jpg",
+   "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3227",
    "raised": 1057339,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "IL",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

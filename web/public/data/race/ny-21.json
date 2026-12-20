@@ -6,6 +6,7 @@
  "office": "house",
  "district": "21",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -120,10 +121,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://assembly.state.ny.us/write/upload/member_files/118/headshot/118.jpg?hst=1660074686",
+   "website": "https://assembly.state.ny.us/mem/?sh=email",
    "raised": 1348637,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NY",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -140,7 +146,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 58,
    "money": {
     "as_of": "2026-09-30",
     "total": 1348637,

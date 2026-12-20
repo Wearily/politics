@@ -6,8 +6,9 @@
  "office": "house",
  "district": "04",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-03-10",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -256,9 +257,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Jeffrey%20Hulum%20III%20%28cropped%29.jpg",
-   "website": null,
+   "website": "https://billstatus.ls.state.ms.us/members/house/hulum.xml",
    "raised": 68003,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "MS",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -276,7 +282,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 50,
    "money": {
     "as_of": "2026-11-23",
     "total": 68003,

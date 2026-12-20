@@ -6,6 +6,7 @@
  "office": "house",
  "district": "03",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -119,10 +120,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://www.palegis.us/resources/images/members/300/1767.jpg",
+   "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=1767",
    "raised": 1112839,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "PA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -139,7 +145,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 52,
    "money": {
     "as_of": "2026-09-30",
     "total": 1112839,
@@ -243,10 +249,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://www.palegis.us/resources/images/members/300/1759.jpg",
+   "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1759",
    "raised": 313921,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "PA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -255,7 +266,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 42,
    "money": {
     "as_of": "2026-09-30",
     "total": 313921,

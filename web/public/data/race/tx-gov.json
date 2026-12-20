@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-03-03",
   "primary_runoff": null,
@@ -1928,7 +1929,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gina%20Hinojosa%20in%20February%202026%20%28cropped%29.png",
    "website": "https://ginafortexas.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "TX",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -1946,7 +1952,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 53,
    "money": null
   },
   {

@@ -6,8 +6,9 @@
  "office": "house",
  "district": "02",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-03-17",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -124,10 +125,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://cdn.ilga.gov/assets/img/members/{05AD9CBA-EA20-489D-9C33-3F39DC1F9B0C}.jpg",
+   "website": "https://ilga.gov/senate/Senator.asp?GA=101&MemberID=2729",
    "raised": 1324876,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "IL",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -144,7 +150,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 41,
    "money": {
     "as_of": "2026-09-30",
     "total": 1324876,
@@ -212,10 +218,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://cdn.ilga.gov/assets/img/members/{CFF4C1DD-FC97-428B-9D19-A520A543F4AC}.jpg",
+   "website": "https://ilga.gov/senate/Senator.asp?GA=103&MemberID=3209",
    "raised": 146131,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "IL",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -232,7 +243,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 41,
    "money": {
     "as_of": "2026-03-31",
     "total": 146131,

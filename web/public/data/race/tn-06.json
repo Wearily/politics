@@ -6,8 +6,9 @@
  "office": "house",
  "district": "06",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-08-06",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -31,9 +32,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Johnny%20Garrett%20120th%20%28cropped%29.jpg",
-   "website": null,
+   "website": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H45",
    "raised": 3234878,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "TN",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -51,7 +57,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 48,
    "money": {
     "as_of": "2026-11-23",
     "total": 3234878,

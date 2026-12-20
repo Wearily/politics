@@ -6,8 +6,9 @@
  "office": "house",
  "district": "07",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-03-17",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -31,9 +32,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/LaShawn%20Ford%20at%20Make%20Healthcare%20Work%20for%20All%20of%20Us%20Rally%20%28cropped%29.jpg",
-   "website": null,
+   "website": "https://ilga.gov/house/Rep.asp?GA=101&MemberID=2567",
    "raised": 903020,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "IL",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -51,7 +57,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 54,
    "money": {
     "as_of": "2026-11-23",
     "total": 903020,

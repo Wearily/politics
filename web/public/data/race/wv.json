@@ -6,6 +6,7 @@
  "office": "senate",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-05-12",
   "primary_runoff": null,
@@ -362,10 +363,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://www.wvlegislature.gov/images/members/2025/senate/willis_tom.jpg",
+   "website": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Willis",
    "raised": 641739,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "WV",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

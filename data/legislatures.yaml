@@ -3,11 +3,209 @@
 #   python -m pipeline statehouse --state mi [--refresh]
 # `session` is the Open States name of the session to read. `upper` and
 # `lower` are what the state calls its chambers.
+# A state with no `session` has its members only: its votes are loaded once a
+# session is named here (the name Open States gives it). `photo_hosts` lists
+# places besides .gov and .us sites whose portraits are official ones.
+al:
+  name: Alabama Legislature
+  upper: Senate
+  lower: House of Representatives
+ak:
+  name: Alaska Legislature
+  upper: Senate
+  lower: House of Representatives
+az:
+  name: Arizona Legislature
+  upper: Senate
+  lower: House of Representatives
+ar:
+  name: Arkansas General Assembly
+  upper: Senate
+  lower: House of Representatives
+ca:
+  name: California Legislature
+  upper: Senate
+  lower: Assembly
+co:
+  name: Colorado General Assembly
+  upper: Senate
+  lower: House of Representatives
+ct:
+  name: Connecticut General Assembly
+  upper: Senate
+  lower: House of Representatives
+de:
+  name: Delaware General Assembly
+  upper: Senate
+  lower: House of Representatives
+fl:
+  name: Florida Legislature
+  upper: Senate
+  lower: House of Representatives
+ga:
+  name: Georgia General Assembly
+  upper: Senate
+  lower: House of Representatives
+hi:
+  name: Hawaii Legislature
+  upper: Senate
+  lower: House of Representatives
+id:
+  name: Idaho Legislature
+  upper: Senate
+  lower: House of Representatives
+il:
+  name: Illinois General Assembly
+  upper: Senate
+  lower: House of Representatives
+in:
+  name: Indiana General Assembly
+  upper: Senate
+  lower: House of Representatives
+ia:
+  name: Iowa General Assembly
+  upper: Senate
+  lower: House of Representatives
+ks:
+  name: Kansas Legislature
+  upper: Senate
+  lower: House of Representatives
+ky:
+  name: Kentucky General Assembly
+  upper: Senate
+  lower: House of Representatives
+la:
+  name: Louisiana Legislature
+  upper: Senate
+  lower: House of Representatives
+me:
+  name: Maine Legislature
+  upper: Senate
+  lower: House of Representatives
+md:
+  name: Maryland General Assembly
+  upper: Senate
+  lower: House of Delegates
+ma:
+  name: Massachusetts General Court
+  upper: Senate
+  lower: House of Representatives
 mi:
   name: Michigan Legislature
   session: "2025-2026"
   upper: Senate
   lower: House of Representatives
-  # Besides .gov sites, the places whose portraits are the members' official ones:
-  # the four caucus sites (the House Republicans' pictures sit on their file host).
+  # the four caucus sites (the House Republicans' pictures sit on their file host)
   photo_hosts: [senatedems.com, www.misenategop.com, housedems.com, dtj5wlj7ond0z.cloudfront.net]
+mn:
+  name: Minnesota Legislature
+  upper: Senate
+  lower: House of Representatives
+  photo_hosts: [www.senate.mn]
+ms:
+  name: Mississippi Legislature
+  upper: Senate
+  lower: House of Representatives
+mo:
+  name: Missouri General Assembly
+  upper: Senate
+  lower: House of Representatives
+mt:
+  name: Montana Legislature
+  upper: Senate
+  lower: House of Representatives
+ne:
+  name: Nebraska Legislature
+  upper: Legislature
+nv:
+  name: Nevada Legislature
+  upper: Senate
+  lower: Assembly
+nh:
+  name: New Hampshire General Court
+  upper: Senate
+  lower: House of Representatives
+nj:
+  name: New Jersey Legislature
+  upper: Senate
+  lower: General Assembly
+nm:
+  name: New Mexico Legislature
+  upper: Senate
+  lower: House of Representatives
+ny:
+  name: New York Legislature
+  upper: Senate
+  lower: Assembly
+nc:
+  name: North Carolina General Assembly
+  upper: Senate
+  lower: House of Representatives
+nd:
+  name: North Dakota Legislative Assembly
+  upper: Senate
+  lower: House of Representatives
+oh:
+  name: Ohio General Assembly
+  upper: Senate
+  lower: House of Representatives
+ok:
+  name: Oklahoma Legislature
+  upper: Senate
+  lower: House of Representatives
+or:
+  name: Oregon Legislative Assembly
+  upper: Senate
+  lower: House of Representatives
+pa:
+  name: Pennsylvania General Assembly
+  upper: Senate
+  lower: House of Representatives
+ri:
+  name: Rhode Island General Assembly
+  upper: Senate
+  lower: House of Representatives
+sc:
+  name: South Carolina General Assembly
+  upper: Senate
+  lower: House of Representatives
+sd:
+  name: South Dakota Legislature
+  upper: Senate
+  lower: House of Representatives
+tn:
+  name: Tennessee General Assembly
+  upper: Senate
+  lower: House of Representatives
+tx:
+  name: Texas Legislature
+  upper: Senate
+  lower: House of Representatives
+ut:
+  name: Utah Legislature
+  upper: Senate
+  lower: House of Representatives
+vt:
+  name: Vermont General Assembly
+  upper: Senate
+  lower: House of Representatives
+va:
+  name: Virginia General Assembly
+  upper: Senate
+  lower: House of Delegates
+wa:
+  name: Washington Legislature
+  upper: Senate
+  lower: House of Representatives
+wv:
+  name: West Virginia Legislature
+  upper: Senate
+  lower: House of Delegates
+wi:
+  name: Wisconsin Legislature
+  upper: Senate
+  lower: Assembly
+wy:
+  name: Wyoming Legislature
+  upper: Senate
+  lower: House of Representatives

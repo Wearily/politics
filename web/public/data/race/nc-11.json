@@ -6,8 +6,9 @@
  "office": "house",
  "district": "11",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-03-03",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -76,9 +77,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Jennifer%20Balkcom.jpg",
-   "website": null,
+   "website": "https://www.ncleg.gov/Members/Biography/H/820",
    "raised": 524753,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NC",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

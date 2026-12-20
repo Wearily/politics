@@ -93,10 +93,10 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           <div className="part" id="money"><Money data={person.money} stateOffice={lead.office === "governor"} campaign={`${seatName(lead)}${lead.cycle ? ` ${lead.cycle}` : ""}`} /></div>
         </>
       )}
-      {!lead && <p className="soft small" style={{ marginTop: "1rem" }}>State votes are shown as cast. They are not yet read into positions, so there is no match score here.</p>}
+      {!lead && record && <p className="soft small" style={{ marginTop: "1rem" }}>State votes are shown as cast. They are not yet read into positions, so there is no match score here.</p>}
 
       <h2 className="sub part" id="votes">Voting record</h2>
-      {!record && <p className="soft" style={{ marginTop: "0.75rem" }}>{seat ? "No recorded votes loaded for this session." : person.offices.length ? "No votes loaded. Votes are loaded from 2013 on." : "No voting record on file."}</p>}
+      {!record && <p className="soft" style={{ marginTop: "0.75rem" }}>{seat ? "This state’s votes are not loaded yet." : person.offices.length ? "No votes loaded. Votes are loaded from 2013 on." : "No voting record on file."}</p>}
       {record && (
         <>
           <div className="stats">

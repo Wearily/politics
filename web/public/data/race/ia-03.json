@@ -6,8 +6,9 @@
  "office": "house",
  "district": "03",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-06-02",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -31,9 +32,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Sarah%20Trone%20Garriott%2C%20120th%20Congress%20portrait%20%28cropped%29.jpg",
-   "website": null,
+   "website": "https://mailchi.mp/legis/trone-garriott",
    "raised": 8599248,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "IA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -300,10 +306,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27026",
+   "website": "https://eepurl.com/gXUjrH",
    "raised": 607944,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "IA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -312,7 +323,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 52,
    "money": {
     "as_of": "2026-09-30",
     "total": 607944,

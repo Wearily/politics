@@ -155,7 +155,12 @@ def main() -> None:
                 result["donors"] = money.load_donors(conn, elections.load(args.election))
         elif args.command == "statehouse":
             db.migrate(conn)
-            result = statehouse.run(conn, args.state, refresh=args.refresh, members_only=args.members_only)
+            states = sorted(statehouse.known()) if args.state == "all" else [args.state]
+            result = {state: statehouse.run(conn, state, refresh=args.refresh, members_only=args.members_only)
+                      for state in states}
+            result = result[args.state] if args.state != "all" else {
+                "states": len(result), "members": sum(r["members"] for r in result.values()),
+                "already_on_file": {state: r["already_on_file"] for state, r in result.items() if r["already_on_file"]}}
         elif args.command == "polls":
             result = polls.run(conn)
         elif args.command == "websites":

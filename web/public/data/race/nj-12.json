@@ -6,8 +6,9 @@
  "office": "house",
  "district": "12",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-06-02",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -253,9 +254,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://www.assemblydems.com/169/Verlina-Reynolds-Jackson---District-15",
    "raised": 364558,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NJ",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -272,7 +278,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 55,
    "money": {
     "as_of": "2026-09-30",
     "total": 364558,

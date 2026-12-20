@@ -1,4 +1,7 @@
-# All 435 U.S. House seats, 2026.
+# All 435 U.S. House seats, 2026, and the five non-voting delegates elected
+# that year (the District of Columbia, American Samoa, Guam, the Northern
+# Mariana Islands and the U.S. Virgin Islands). Puerto Rico's resident
+# commissioner serves four years and is next elected in 2028.
 #
 # NOT YET VERIFIED. Seat counts are the 2020 apportionment. Each state's rules
 # are the ones in the Senate file where the state has a Senate race, and
@@ -451,3 +454,10 @@ races:
   - {state: WI, district: "07"}
   - {state: WI, district: "08"}
   - {state: WY, district: "00"}
+  # Non-voting delegates. Guam and the Virgin Islands hold party primaries; American Samoa
+  # and the Northern Marianas put everyone on the November ballot. Not verified.
+  - {state: DC, district: "00"}
+  - {state: AS, district: "00"}
+  - {state: GU, district: "00"}
+  - {state: MP, district: "00"}
+  - {state: VI, district: "00"}

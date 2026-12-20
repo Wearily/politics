@@ -6,8 +6,9 @@
  "office": "house",
  "district": "14",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-03-17",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -374,10 +375,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://cdn.ilga.gov/assets/img/members/{AFBDE3F1-DE4D-419A-A7AB-D27678B015BE}.jpg",
+   "website": "https://ilga.gov/house/Rep.asp?GA=103&MemberID=3223",
    "raised": 22725,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "IL",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,

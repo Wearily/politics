@@ -6,6 +6,7 @@
  "office": "senate",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-06-02",
   "primary_runoff": null,
@@ -1342,7 +1343,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Joshua%20Turek.jpg",
    "website": "https://turek4iowa.com/",
    "raised": 29215914,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "IA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {
     "econ_regulation": {
@@ -1729,7 +1735,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Zach%20Wahls%20Iowa%20Legislature%20Portait.jpg",
    "website": "http://www.zachwahls.com/",
    "raised": 3949258,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "IA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

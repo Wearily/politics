@@ -6,6 +6,7 @@
  "office": "house",
  "district": "01",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -297,10 +298,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "http://www.capitol.hawaii.gov/MemberFiles/RepSenPhotos/keohokalole.jpg",
+   "website": "https://capitol.hawaii.gov/memberpage.aspx?member=jkeohokalole&year=2019",
    "raised": 1142928,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "HI",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -317,7 +323,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 43,
    "money": {
     "as_of": "2026-09-30",
     "total": 1142928,

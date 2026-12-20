@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-06-09",
   "primary_runoff": null,
@@ -1677,10 +1678,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
+   "photo": "https://scstatehouse.gov/images/members/0943181705.jpg",
    "website": "https://johnsonforsc.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "SC",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -1698,7 +1704,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 41,
    "money": null
   },
   {

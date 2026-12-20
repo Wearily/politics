@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-03-03",
   "primary_runoff": null,
@@ -152,7 +153,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep%20Fredrick%20J%20Love%20%28cropped%29.jpg",
    "website": "https://www.fredloveforarkansas.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "AR",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

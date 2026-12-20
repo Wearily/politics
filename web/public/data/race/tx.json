@@ -6,6 +6,7 @@
  "office": "senate",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-03-03",
   "primary_runoff": "2026-05-26",
@@ -4813,7 +4814,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Senator-elect%20James%20Talarico%20meets%20Senator%20John%20Cornyn%20%28cropped%29.jpg",
    "website": "https://jamestalarico.com",
    "raised": 173348832,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "TX",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {
     "econ_regulation": {

@@ -10,11 +10,16 @@ import { ZoomFrame } from "./ZoomFrame";
 export type Shape = { href: string | null; label: string; short: string };
 
 const WIDTH = 640;
+// A column of boxes in the Atlantic, off the Carolinas.
+const INSET_X = 598, INSET_Y = 222, INSET_W = 36, INSET_H = 20, INSET_STEP = 25;
 
 // `districts` (the nation's map only): race id -> name of each district, for
 // states that open into their districts in place.
-export function ShapeMap({ shapes, describe, nation = false, name, districts }:
-  { shapes: FeatureCollection; describe: (feature: Feature) => Shape | null; nation?: boolean; name: string; districts?: Record<string, string> }) {
+// `insets`: places too small or too far away to draw, shown as labeled boxes
+// beside the map (the District of Columbia and the territories).
+export function ShapeMap({ shapes, describe, nation = false, name, districts, insets, insetsTitle }:
+  { shapes: FeatureCollection; describe: (feature: Feature) => Shape | null; nation?: boolean; name: string;
+    districts?: Record<string, string>; insets?: Shape[]; insetsTitle?: string }) {
   const height = nation ? 400 : 480;
   const projection = (nation ? geoAlbersUsa() : geoMercator()).fitSize([WIDTH, height], shapes);
   const draw = geoPath(projection);
@@ -42,7 +47,22 @@ export function ShapeMap({ shapes, describe, nation = false, name, districts }:
     states: items.filter((item) => opens(item.state)).map((item) => ({ code: item.state!, bounds: item.bounds })),
   } : undefined;
   return (
-    <ZoomFrame width={WIDTH} height={height} name={name} detail={detail}>
+    <ZoomFrame width={WIDTH} height={height} name={name} detail={detail} fixed={insets && insets.length > 0 && (
+      <g className="insets">
+        {insetsTitle && <text className="insetstitle" x={INSET_X + INSET_W / 2} y={INSET_Y - 9} textAnchor="middle">{insetsTitle}</text>}
+        {insets.map((item, index) => {
+          const box = (
+            <>
+              <rect x={INSET_X} y={INSET_Y + index * INSET_STEP} width={INSET_W} height={INSET_H} rx={4} />
+              <text x={INSET_X + INSET_W / 2} y={INSET_Y + index * INSET_STEP + INSET_H / 2} textAnchor="middle" dominantBaseline="central">{item.short}</text>
+            </>
+          );
+          return item.href === null
+            ? <g key={item.short} className="off" data-tip={item.label}>{box}</g>
+            : <Link key={item.short} href={item.href} aria-label={item.label} draggable={false}>{box}</Link>;
+        })}
+      </g>
+    )}>
       {items.filter((item) => item.href === null).map((item) => (
         <g key={item.short} className="off" data-tip={item.label}>
           <path d={item.d} />

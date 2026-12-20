@@ -6,8 +6,9 @@
  "office": "house",
  "district": "05",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-06-09",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -31,9 +32,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Wes%20Climer%20120th%20%28cropped%29.jpg",
-   "website": null,
+   "website": "https://scstatehouse.gov/member.php?code=0356818139",
    "raised": 1220264,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "SC",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -50,7 +56,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 44,
    "money": {
     "as_of": "2026-11-23",
     "total": 1220264,

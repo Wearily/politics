@@ -6,6 +6,7 @@
  "office": "house",
  "district": "05",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -31,9 +32,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Adrian%20Boafo%20Feb2023.jpg",
-   "website": null,
+   "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/boafo01",
    "raised": 2018603,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "MD",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -51,7 +57,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 32,
    "money": {
     "as_of": "2026-11-23",
     "total": 2018603,
@@ -280,10 +286,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "http://mgaleg.maryland.gov/2019RS/images/ellis01.jpg",
+   "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ellis01",
    "raised": 227421,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "MD",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -300,7 +311,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 65,
    "money": {
     "as_of": "2026-09-30",
     "total": 227421,
@@ -412,10 +423,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://mgaleg.maryland.gov/2025RS/images/williams01.jpg",
+   "website": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/williams01",
    "raised": 154102,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "MD",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -432,7 +448,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 49,
    "money": {
     "as_of": "2026-09-30",
     "total": 154102,

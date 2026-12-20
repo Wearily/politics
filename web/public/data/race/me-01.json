@@ -6,8 +6,9 @@
  "office": "house",
  "district": "01",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-06-09",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -382,14 +383,19 @@
   },
   {
    "id": 2757,
-   "name": "Tiffany Danielle Roberts",
+   "name": "Tiffany Roberts",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://legislature.maine.gov/house/house/Repository/MemberProfiles/524ac892-9d68-4268-8883-b94a2e993161_Roberts.jpg",
+   "website": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1385",
    "raised": 20051,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "ME",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,

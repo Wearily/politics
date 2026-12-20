@@ -6,6 +6,7 @@
  "office": "house",
  "district": "02",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -214,9 +215,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Senator%20Awa%20Visits%20Marine%20Corps%20Base%20Hawaii%20%288%29%20%28cropped%29.jpg",
-   "website": null,
+   "website": "https://www.capitol.hawaii.gov/legislature/memberpage.aspx?member=225",
    "raised": 131429,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "HI",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -234,7 +240,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 40,
    "money": {
     "as_of": "2026-11-23",
     "total": 131429,

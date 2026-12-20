@@ -428,6 +428,11 @@ nav.chips a:hover { border-color: var(--ink); }
 .shapemap .districts path { fill: var(--ink); stroke: color-mix(in srgb, var(--paper) 45%, var(--ink)); stroke-width: 0.75; }
 .shapemap .districts .outline { fill: none; stroke: var(--paper); stroke-width: calc(2px / var(--k, 1)); pointer-events: none; }
 .shapemap .districts a:hover path, .shapemap .districts a:focus-visible path { fill: var(--accent); }
+.shapemap .insets rect { fill: var(--ink); stroke: var(--paper); stroke-width: 1; transition: fill 0.1s; }
+.shapemap .insets a:hover rect, .shapemap .insets a:focus-visible rect { fill: var(--accent); }
+.shapemap .insets .off rect { fill: color-mix(in srgb, var(--ink) 14%, var(--paper)); }
+.shapemap .insets text { font-size: 10px; }
+.shapemap .insets .insetstitle { fill: var(--soft); font-size: 7.5px; font-weight: 500; }
 .maphint { margin: 0.4rem 0 0; text-align: center; }
 .shapemap .off path { fill: color-mix(in srgb, var(--ink) 14%, var(--paper)); }
 .shapemap .off text { fill: var(--soft); }

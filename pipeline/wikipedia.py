@@ -37,7 +37,9 @@ def page_title(state: str, special: bool, cycle: int = 2026, office: str = "us_s
 
 def house_page_title(state: str, seats: int, cycle: int = 2026) -> str:
     """House races share one page per state."""
-    return f"{cycle} United States House of Representatives election{'s' if seats > 1 else ''} in {roster.STATE_NAMES[state]}"
+    place = {"DC": "the District of Columbia", "VI": "the United States Virgin Islands",
+             "MP": "the Northern Mariana Islands"}.get(state, roster.STATE_NAMES[state])
+    return f"{cycle} United States House of Representatives election{'s' if seats > 1 else ''} in {place}"
 
 
 def district_sections(wikitext: str) -> dict[str, str]:

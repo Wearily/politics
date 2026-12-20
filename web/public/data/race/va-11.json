@@ -6,8 +6,9 @@
  "office": "house",
  "district": "11",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-08-04",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -481,10 +482,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://apps.senate.virginia.gov/Senator/images/member_photos/Pekarsky36",
+   "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S124",
    "raised": 399216,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "VA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -493,7 +499,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 47,
    "money": {
     "as_of": "2026-11-23",
     "total": 399216,

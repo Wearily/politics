@@ -6,8 +6,9 @@
  "office": "house",
  "district": "04",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-06-02",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -419,10 +420,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=6282",
+   "website": "https://iowahouserepublicans.nationbuilder.com/admin/sites/2/pages/30/preview?browser_id=default&logged_in=0&theme_id=5cf7e407c294800185b6c2c2",
    "raised": 65881,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "IA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -431,7 +437,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 42,
    "money": {
     "as_of": "2026-05-11",
     "total": 65881,

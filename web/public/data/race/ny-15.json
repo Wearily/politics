@@ -6,6 +6,7 @@
  "office": "house",
  "district": "15",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -456,14 +457,19 @@
   },
   {
    "id": 3244,
-   "name": "Amanda N Septimo",
+   "name": "Amanda Septimo",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://assembly.state.ny.us/write/upload/member_files/084/headshot/084.jpg?hst=1660074086",
+   "website": "https://assembly.state.ny.us/mem/Amanda-Septimo",
    "raised": 11380,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NY",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -472,7 +478,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 35,
    "money": {
     "as_of": "2025-12-31",
     "total": 11380,

@@ -6,6 +6,7 @@
  "office": "house",
  "district": "01",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -303,10 +304,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Senators/Images/Buck.Carrie.387.jpg",
+   "website": "https://www.leg.state.nv.us/App/Legislator/A/api/81st2021/Legislator?id=387",
    "raised": 2791624,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "NV",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -324,7 +330,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 55,
    "money": {
     "as_of": "2026-11-23",
     "total": 2791624,
@@ -561,9 +567,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/29",
    "raised": 9412,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NV",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,

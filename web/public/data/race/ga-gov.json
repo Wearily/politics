@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -1895,9 +1896,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Member%20of%20the%20Georgia%20House%20of%20Representatives%20Derrick%20L.%20Jackson.jpg",
-   "website": null,
+   "website": "https://www.legis.ga.gov/members/house",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "GA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -1914,7 +1920,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 60,
    "money": null
   },
   {

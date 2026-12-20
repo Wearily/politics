@@ -45,17 +45,23 @@ def candidates(wikitext: str) -> dict[str, dict]:
 
 def run(conn: psycopg.Connection, election: elections.Election, refresh: bool = False) -> dict:
     office = election.office
-    if office.fec_office:
-        return {"skipped": "this office's roster comes from FEC registrations"}
+    # Where the roster comes from FEC registrations, only a race nobody has registered
+    # for is filled from its ballot (a territory's delegate, say).
+    only_empty = bool(office.fec_office)
     legislators = {member["id"]["wikipedia"]: member for member in sources.legislators()
                    if member["id"].get("wikipedia")}
     numbers = roster.load_numbers()
     report = {"races": 0, "candidates": 0, "already_on_file": [], "pages_missing": [], "races_without_ballots": []}
     for race_id, state, special, district in conn.execute(
-            "select id, state, is_special, district from race where cycle = %s and office = %s order by state",
-            (election.cycle, office.code)).fetchall():
+            "select id, state, is_special, district from race r where cycle = %s and office = %s "
+            "and (not %s or not exists (select 1 from race_candidate rc where rc.race_id = r.id "
+            "                           and rc.fec_candidate_id is not null)) order by state",
+            (election.cycle, office.code, only_empty)).fetchall():
         address = publish.slug(state, special, district, office.code, election.cycle)
-        title = wikipedia.page_title(state, special, election.cycle, office.code)
+        if district is not None and district != "00":
+            continue                 # a district shares its state's page; only whole-state seats are read here
+        title = (wikipedia.house_page_title(state, 1, election.cycle) if district == "00"
+                 else wikipedia.page_title(state, special, election.cycle, office.code))
         try:
             text = wikipedia.fetch(title, refresh)
         except requests.RequestException:

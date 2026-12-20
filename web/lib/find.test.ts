@@ -52,3 +52,8 @@ test("governor races have their own names and come up for a state", () => {
   const hits = find("texas", { house: new Set(), senate: new Set(), governor: new Set(["tx-gov"]) }, null, null);
   assert.deepEqual(hits.map((hit) => hit.href), ["/race/tx-gov"]);
 });
+
+test("a delegate's race is named as one", () => {
+  assert.equal(raceTitle("gu-al"), "Guam Delegate (non-voting)");
+  assert.equal(raceTitle("wy-al"), "Wyoming At-large");
+});

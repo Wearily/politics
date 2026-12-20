@@ -6,6 +6,7 @@
  "office": "house",
  "district": "05",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -303,10 +304,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://www.senate.mo.gov/WebPhotos/SenatorPortraits/Brattin31.jpg",
+   "website": "https://www.house.mo.gov/MemberDetails.aspx?district=55",
    "raised": 466109,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "MO",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -324,7 +330,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 46,
    "money": {
     "as_of": "2026-11-23",
     "total": 466109,

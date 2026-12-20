@@ -6,6 +6,7 @@
  "office": "governor",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-06-02",
   "primary_runoff": null,
@@ -1207,9 +1208,14 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/EddieAndrews.jpg",
-   "website": null,
+   "website": "https://iowahouserepublicans.nationbuilder.com/reps",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "IA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -1226,7 +1232,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 60,
    "money": null
   }
  ]

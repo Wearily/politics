@@ -34,6 +34,7 @@ import requests
 import yaml
 
 from . import field, roster, sources
+from .names import name_tokens
 from .votes import broke_with_party
 
 PEOPLE = "https://data.openstates.org/people/current/{state}.csv"
@@ -65,7 +66,11 @@ def chamber_name(chamber: str, config: dict | None = None) -> str:
         return "Senate" if chamber == "us_senate" else "House"
     state, _, side = chamber.partition(":")
     spec = (config if config is not None else known()).get(state, {})
-    place = spec.get("name", state.upper()).replace(" Legislature", "").replace(" General Assembly", "")
+    place = re.sub(r" (Legislature|General Assembly|General Court|Legislative Assembly)$", "", spec.get("name", state.upper()))
+    if spec.get(side) == "General Assembly":          # New Jersey's lower house
+        return f"{place} General Assembly"
+    if side == "upper" and spec.get("upper") == "Legislature":      # Nebraska has one chamber
+        return f"{place} Legislature"
     return f"{place} {spec.get(side, 'Senate' if side == 'upper' else 'House')}"
 
 
@@ -81,7 +86,7 @@ def official_photo(url: str, hosts: list[str]) -> str | None:
     """A portrait only from the legislature or a caucus: the people file also
     links pictures from news sites and other places that are not ours to show."""
     host = urlparse(url.strip()).netloc.lower()
-    return url.strip() if host and (host.endswith(".gov") or host in hosts) else None
+    return url.strip() if host and (host.endswith((".gov", ".us")) or host in hosts) else None
 
 
 def members(state: str, refresh: bool = False) -> list[dict]:
@@ -94,7 +99,8 @@ def members(state: str, refresh: bool = False) -> list[dict]:
         rows.append({
             "key": row["id"], "name": " ".join(row["name"].split()),
             "first": row["given_name"].strip(), "last": row["family_name"].strip(),
-            "party": PARTIES.get(row["current_party"], "OTH"),
+            # where a member runs on several parties' lines, the first is their own
+            "party": PARTIES.get(row["current_party"].split("/")[0], "OTH"),
             "district": row["current_district"].strip(), "chamber": row["current_chamber"],
             "born": row["birth_date"] if re.fullmatch(r"\d{4}-\d\d-\d\d", row["birth_date"] or "") else None,
             "photo": official_photo(row["image"], hosts), "any_photo": row["image"].strip() or None,
@@ -117,13 +123,23 @@ def find_member(conn: psycopg.Connection, member: dict, state: str, numbers: dic
         if row:
             person_id, how = row[0], "same Wikipedia article"
     if person_id is None:
-        # Someone in one of this state's races under the same name.
+        # Someone in one of this state's races under the same name and party, who is not
+        # sitting in Congress: a member of Congress cannot also hold a state seat, and two
+        # people in one state do share names (Robert Garcia, Mike Johnson).
         same = {row[0] for row in conn.execute(
-            "select distinct p.id, p.first_name, p.last_name from person p join race_candidate rc on rc.person_id = p.id "
-            "join race r on r.id = rc.race_id where r.state = %s and p.last_name ilike %s",
-            (state.upper(), member["last"])) if field.same_person(member["name"], row[1] or "", row[2])}
+            """
+            select distinct p.id, p.first_name, p.last_name from person p
+            join race_candidate rc on rc.person_id = p.id join race r on r.id = rc.race_id
+            where r.state = %s and p.last_name ilike %s
+              and (case when rc.party_code = 'DFL' then 'DEM' else rc.party_code end) = %s
+              and not exists (select 1 from office_term t where t.person_id = p.id
+                              and t.office in ('us_senate', 'us_house') and coalesce(t.end_date, 'infinity') > current_date)
+              and not exists (select 1 from person_external_id x where x.person_id = p.id and x.scheme = 'open_states')
+            """, (state.upper(), member["last"], "DEM" if member["party"] == "DFL" else member["party"]))
+            if field.same_person(member["name"], row[1] or "", row[2])
+            and name_tokens(member["first"]) & name_tokens(row[1] or "")}
         if len(same) == 1:
-            person_id, how = same.pop(), "same name in a race in this state"
+            person_id, how = same.pop(), "same name and party in a race in this state"
     if person_id is None:
         return field.find_person(conn, field.Listed(member["key"], member["name"], "declared", member["party"], None, ""),
                                  {}, 0, numbers, scheme="open_states", by_name=False)
@@ -132,10 +148,11 @@ def find_member(conn: psycopg.Connection, member: dict, state: str, numbers: dic
     return person_id, how
 
 
-def load_members(conn: psycopg.Connection, state: str, session: str, refresh: bool = False) -> dict:
+def load_members(conn: psycopg.Connection, state: str, session: str | None, refresh: bool = False) -> dict:
     """Everyone sitting now. Returns Open States id -> (person id, party, chamber)."""
     numbers = roster.load_numbers()
-    start = date(int(session[:4]), 1, 1)
+    today = date.today()
+    start = date(int(session[:4]) if session and session[:4].isdigit() else today.year - (today.year + 1) % 2, 1, 1)
     seated, matched = {}, []
     for member in members(state, refresh):
         person_id, how = find_member(conn, member, state, numbers)
@@ -152,12 +169,17 @@ def load_members(conn: psycopg.Connection, state: str, session: str, refresh: bo
                          "on conflict (scheme, value) do nothing", (person_id, member["article"]))
         office = OFFICES[member["chamber"]]
         # The people file says who sits now, not since when, so the term is dated from the session.
-        conn.execute(
-            "insert into office_term (person_id, office, state, district, party, start_date, source, is_current) "
-            "values (%s, %s, %s, %s, %s, %s, 'open_states', true) on conflict (person_id, office, start_date) "
-            "do update set district = excluded.district, party = excluded.party, state = excluded.state, "
-            "is_current = true, end_date = null",
-            (person_id, office, state.upper(), member["district"], member["party"], start))
+        held = conn.execute(
+            "update office_term set district = %s, party = %s, state = %s, end_date = null where person_id = %s "
+            "and office = %s and source = 'open_states' and is_current",
+            (member["district"], member["party"], state.upper(), person_id, office)).rowcount
+        if not held:
+            conn.execute(
+                "insert into office_term (person_id, office, state, district, party, start_date, source, is_current) "
+                "values (%s, %s, %s, %s, %s, %s, 'open_states', true) on conflict (person_id, office, start_date) "
+                "do update set district = excluded.district, party = excluded.party, state = excluded.state, "
+                "is_current = true, end_date = null, source = 'open_states'",
+                (person_id, office, state.upper(), member["district"], member["party"], start))
         seated[member["key"]] = (person_id, member["party"], member["chamber"])
     # Whoever the file no longer lists has left the seat.
     conn.execute(
@@ -201,6 +223,34 @@ def api_page(state: str, session: str, page: int, since: str | None) -> dict:
     response.raise_for_status()
     time.sleep(PAUSE)
     return response.json()
+
+
+def session_of(state: str, spec: dict, ask: bool = False) -> str | None:
+    """The session to read: the one named in the settings file, else the
+    state's newest regular session that has begun, asked of Open States once
+    and remembered."""
+    if spec.get("session"):
+        return spec["session"]
+    note = sources.CACHE / "openstates" / state / "session.txt"
+    if note.exists():
+        return note.read_text().strip() or None
+    if not ask:
+        return None
+    response = requests.get(f"{API}/jurisdictions/{state}", params={"include": "legislative_sessions"},
+                            timeout=120, headers=sources.HEADERS)
+    if response.status_code == 429:
+        raise OutOfRequests()
+    response.raise_for_status()
+    time.sleep(PAUSE)
+    today = date.today().isoformat()
+    begun = [item for item in response.json().get("legislative_sessions", [])
+             if item.get("classification") == "primary" and (item.get("start_date") or "9") <= today]
+    if not begun:
+        return None
+    newest = max(begun, key=lambda item: item["start_date"])["identifier"]
+    note.parent.mkdir(parents=True, exist_ok=True)
+    note.write_text(newest + "\n")
+    return newest
 
 
 class OutOfRequests(Exception):
@@ -337,14 +387,18 @@ def run(conn: psycopg.Connection, state: str, refresh: bool = False, members_onl
         raise SystemExit(f"{state} is not in data/legislatures.yaml")
     run_id = conn.execute("insert into pipeline_run (stage, election) values ('statehouse', %s) returning id",
                           (f"legislature-{state}",)).fetchone()[0]
-    loaded = load_members(conn, state, spec["session"], refresh)
+    try:
+        session = session_of(state, spec, ask=not members_only)
+    except OutOfRequests:
+        session = None
+    loaded = load_members(conn, state, session, refresh)
     conn.commit()
-    report = {"state": state, "session": spec["session"], "members": len(loaded["seated"]),
+    report = {"state": state, "session": session, "members": len(loaded["seated"]),
               "already_on_file": loaded["matched"], "bills": 0, "roll_calls": 0, "votes": 0,
               "sponsorships": 0, "votes_by_people_not_seated_now": 0}
-    if not members_only:
-        for bill in session_bills(state, spec["session"], refresh):
-            result = load_bill(conn, state, spec["session"], bill, loaded["seated"])
+    if not members_only and session:
+        for bill in session_bills(state, session, refresh):
+            result = load_bill(conn, state, session, bill, loaded["seated"])
             report["bills"] += 1
             report["roll_calls"] += result["roll_calls"]
             report["votes"] += result["votes"]
@@ -353,7 +407,7 @@ def run(conn: psycopg.Connection, state: str, refresh: bool = False, members_onl
             if report["bills"] % 200 == 0:
                 conn.commit()
     report["download"] = dict(LAST_DOWNLOAD)
-    report["whole_session_held"] = complete(state, spec["session"])
+    report["whole_session_held"] = bool(session) and complete(state, session)
     conn.execute("update pipeline_run set finished_at = now(), summary = %s where id = %s",
                  (json.dumps(report), run_id))
     conn.commit()

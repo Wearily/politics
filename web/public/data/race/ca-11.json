@@ -6,6 +6,7 @@
  "office": "house",
  "district": "11",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -31,9 +32,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Wiener%20Official%20Biography%20Portrait.jpg",
-   "website": null,
+   "website": "https://sd11.senate.ca.gov/",
    "raised": 6161149,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "CA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -51,7 +57,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 56,
    "money": {
     "as_of": "2026-11-23",
     "total": 6161149,

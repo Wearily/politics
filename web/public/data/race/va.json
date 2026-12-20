@@ -6,6 +6,7 @@
  "office": "senate",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-08-04",
   "primary_runoff": null,
@@ -517,10 +518,15 @@
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://apps.senate.virginia.gov/Senator/images/member_photos/Reeves28",
+   "website": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S88",
    "raised": 106324,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "VA",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": null,
@@ -529,7 +535,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 60,
    "money": {
     "as_of": "2026-09-30",
     "total": 106324,

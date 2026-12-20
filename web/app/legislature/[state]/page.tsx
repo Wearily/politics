@@ -26,9 +26,12 @@ export default async function LegislaturePage({ params }: { params: Promise<{ st
       <p className="crumb"><Link href="/legislatures">State legislatures</Link></p>
       <h1 className="h">{data.name}</h1>
       <p className="summary">
-        {data.session} session · {data.bills.toLocaleString("en-US")} bills · {data.roll_calls.toLocaleString("en-US")} recorded votes
+        {data.chambers.reduce((sum, chamber) => sum + chamber.members.length, 0)} members
+        {data.session && data.roll_calls > 0 && ` · ${data.session} session · ${data.bills.toLocaleString("en-US")} bills · ${data.roll_calls.toLocaleString("en-US")} recorded votes`}
       </p>
-      {data.complete === false && <p className="soft small">Still loading: not every bill and vote of the session is in yet.</p>}
+      {data.roll_calls === 0
+        ? <p className="soft small">Members only so far. Votes and bills are being added one state at a time.</p>
+        : data.complete === false && <p className="soft small">Still loading: not every bill and vote of the session is in yet.</p>}
       <nav className="chips" aria-label="On this page">
         {data.chambers.map((chamber) => <a key={chamber.key} href={`#${chamber.key}`}>{chamber.name}</a>)}
         {others.map((item) => <Link key={item.id} href={`/race/${item.id}`}>{item.name}</Link>)}

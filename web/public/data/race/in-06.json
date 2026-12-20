@@ -6,6 +6,7 @@
  "office": "house",
  "district": "06",
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": null,
   "primary_runoff": null,
@@ -329,9 +330,14 @@
    "party_name": "Democrat",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://www.indianahousedemocrats.org/members/david-boyd",
    "raised": 6293,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "IN",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

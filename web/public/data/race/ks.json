@@ -6,6 +6,7 @@
  "office": "senate",
  "district": null,
  "cycle": 2026,
+ "nonvoting": false,
  "dates": {
   "primary": "2026-08-04",
   "primary_runoff": null,
@@ -1211,10 +1212,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": null,
-   "website": null,
+   "photo": "https://www.kslegislature.gov/static/li_pics/sen_schmidt_patrick_1.jpg",
+   "website": "https://www.kslegislature.gov/li/b2025_26/members/sen_schmidt_patrick_1/",
    "raised": 256046,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "KS",
+    "from": null,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {
     "repro_legality": {
