@@ -103,6 +103,12 @@ def main() -> None:
     statehouse_cmd.add_argument("--refresh", action="store_true")
     statehouse_cmd.add_argument("--members-only", action="store_true")
     commands.add_parser("websites").add_argument("--limit", type=int, default=None)
+    sheet_cmd = commands.add_parser("worksheet")
+    sheet_cmd.add_argument("action", choices=["export", "check", "save"])
+    sheet_cmd.add_argument("files", nargs="*")
+    sheet_cmd.add_argument("--dir", default="worksheets")
+    sheet_cmd.add_argument("--parts", type=int, default=12)
+    sheet_cmd.add_argument("--size", type=int, default=60)
     commands.add_parser("publish").add_argument("--cycle", type=int, default=2026)
     review_cmd = commands.add_parser("review")
     review_cmd.add_argument("action", choices=("list", "approve", "reject"))
@@ -176,6 +182,16 @@ def main() -> None:
             result = backtest.run(conn)
         elif args.command == "publish":
             result = publish.run(conn, cycle=args.cycle)
+        elif args.command == "worksheet":
+            from pathlib import Path
+            from . import worksheets
+            files = [Path(name) for name in args.files]
+            if args.action == "export":
+                result = worksheets.export(conn, Path(args.dir), args.parts, args.size)
+            elif args.action == "check":
+                result = worksheets.check(conn, files)
+            else:
+                result = worksheets.save(conn, files)
         elif args.command == "review":
             if args.action == "list":
                 result = review.list_open(conn, args.kind)
