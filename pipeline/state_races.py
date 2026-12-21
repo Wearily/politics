@@ -22,7 +22,7 @@ from .names import name_tokens
 
 OFFICES = {"state_senate": "upper", "state_house": "lower"}      # office -> the chamber, as legislatures.yaml has it
 
-_DISTRICT = re.compile(r"(?:(?:State )?(?:Senate|House|Assembly) )?District (\d+)|(\d+)(?:st|nd|rd|th) [Dd]istrict", re.I)
+_DISTRICT = re.compile(r"(?:(?:State )?(?:Senate|House|Assembly) )?District (\d+[AB]?)|(\d+)(?:st|nd|rd|th) [Dd]istrict", re.I)
 
 
 def page_title(state: str, office: str, cycle: int, pages: dict | None = None) -> str:
@@ -34,8 +34,11 @@ def page_title(state: str, office: str, cycle: int, pages: dict | None = None) -
 
 
 def district_number(district: str) -> str:
-    """'007' -> '7', as the legislature and Open States write it."""
-    return str(int(district)) if district.isdigit() else district
+    """'007' -> '7' and '001a' -> '1A', as the legislature and Open States write them."""
+    if district.isdigit():
+        return str(int(district))
+    split = re.fullmatch(r"0*(\d+)([a-z])", district)
+    return split.group(1) + split.group(2).upper() if split else district
 
 
 def campaign_site_lists(wikitext: str) -> dict[str, str]:
@@ -65,6 +68,7 @@ def sections(wikitext: str) -> dict[str, str]:
     "=== District 7 ===" under "Results by district"). A district listed
     under a heading about a special election is another election and is left
     out. Each part ends with the campaign sites the page lists for it."""
+    wikitext = wikipedia.results_wikitable(wikipedia.election_tables(wikitext))
     headings = [(m.start(), m.end(), len(m.group(1)), wikipedia.plain(m.group(2)))
                 for m in re.finditer(r"^(==+)\s*(.*?)\s*=+\s*$", wikitext, re.M)]
     parts: dict[str, str] = {}
@@ -98,6 +102,7 @@ def inline_districts(wikitext: str, headings: list[tuple[int, int, str]]) -> dic
     a special election is not read."""
     found: dict[str, list[str]] = {}
     current = None
+    only_one = False                    # the list says this district had one candidate
     for start, name, body in wikipedia._templates(wikitext):
         if not name.startswith("election box inline"):
             current = None
@@ -110,13 +115,17 @@ def inline_districts(wikitext: str, headings: list[tuple[int, int, str]]) -> dic
             number = re.fullmatch(r"(?:District )?(\d+)", wikipedia.plain(wikipedia._fields(body).get("race", "")), re.I)
             skipped = any(word in heading.lower() for heading in path.values() for word in ("primary", "special"))
             current = None if skipped or not number else district_code(number.group(1))
+            only_one = wikipedia._fields(body).get("candidates", "").strip() == "1"
             if current in found:                       # listed twice: neither copy is trusted
                 found[current] = []
                 current = None
             elif current:
                 found[current] = []
         elif current and "candidate" in name:
-            bold = wikipedia._fields(body).get("candidate", "").startswith("'''")
+            fields = wikipedia._fields(body)
+            bold = fields.get("candidate", "").startswith("'''")
+            if not wikipedia.plain(fields.get("votes", "")) and not only_one:
+                continue                # no count, and not a lone candidate: nothing is known yet
             found[current].append("{{Election box %scandidate with party link%s}}" % ("winning " if bold else "", body))
     return {code: "\n== General election ==\n{{Election box begin | title=General election}}\n" + "\n".join(lines)
             + "\n{{Election box end}}\n" for code, lines in found.items() if lines}
@@ -134,7 +143,7 @@ def classify(box: wikipedia.Box) -> tuple[str, str | None] | None:
     runoff = "runoff" in title
     if any(word in title for word in ("by county", "convention", "caucus", "poll")):
         return None
-    for word, code in wikipedia.MAJOR.items():
+    for word, code in (wikipedia.MAJOR | {"dfl": "DEM"}).items():      # Minnesota's Democratic-Farmer-Labor
         if word in title and "primary" in title:
             return ("primary_runoff" if runoff else "primary"), code
     if "general election" in title:

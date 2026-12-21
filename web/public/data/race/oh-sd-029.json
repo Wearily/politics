@@ -1,0 +1,94 @@
+{
+ "id": "oh-sd-029",
+ "state": "OH",
+ "name": "Ohio State Senate district 29 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "029",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-05",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 10170,
+   "name": "Jane Timken",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://www.legislature.ohio.gov/assets/people/jane-m-timken/headshots/thumbnails/medium/jane-m-timken-march-2025-headshot_medium.jpg",
+   "website": "https://www.janetimkenforohio.com/",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "OH",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 26068,
+    "share": 1.0,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 60,
+   "money": null
+  },
+  {
+   "id": 14253,
+   "name": "Thomas West",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/State%20Rep%20Thomas%20West%20%28cropped%29.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 22087,
+    "share": 1.0,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

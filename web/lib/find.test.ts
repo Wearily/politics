@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { seatName } from "./places.ts";
 import { districtKey, sittingFor, cityHits, districtAsked, find, looksLikeAddress, raceTitle, shapeAt, statesMatching, zipIn } from "./find.ts";
+import { stateDistrict } from "./places.ts";
 
 const known = { house: new Set(["mi-07", "mi-08", "wy-al"]), senate: new Set(["mi", "fl-special"]) };
 const places = { zips: { "48823": "mi-07" }, cities: [["Lansing", "MI", "mi-07", 100], ["Lansing", "KS", "ks-02", 30], ["Lansingburgh", "NY", "ny-20", 5]] as [string, string, string, number][] };
@@ -88,4 +89,10 @@ test("a state legislature's district race is named by chamber and district", () 
   assert.equal(seatName({ state: "MI", office: "house", district: "07" }), "Michigan 7th District");
   assert.equal(seatName({ state: "MI" }), "Michigan Senate");
   assert.equal(seatName({ state: "MI", office: "state-senate", district: "021" }), raceTitle("mi-sd-021"));
+});
+
+test("state districts are written the way the legislature writes them", () => {
+  assert.equal(stateDistrict("007"), "7");
+  assert.equal(stateDistrict("001a"), "1A");
+  assert.equal(stateDistrict("first-essex"), "First Essex");
 });

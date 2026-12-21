@@ -1,0 +1,94 @@
+{
+ "id": "mn-hd-17b",
+ "state": "MN",
+ "name": "Minnesota State House district 17b 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "17b",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-11",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 8193,
+   "name": "Bobbie Harder",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://www.house.mn.gov/hinfo/memberimgls94/17B.gif?v=112221",
+   "website": "https://www.house.mn.gov/members/profile/15601",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "MN",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 14782,
+    "share": 0.669,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 14305,
+   "name": "Ben Wieman",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 7299,
+    "share": 0.3303,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

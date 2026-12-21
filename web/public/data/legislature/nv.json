@@ -32,7 +32,7 @@
      "party_name": "Democrat",
      "district": "2",
      "photo": "http://leg.state.nv.us/Session/81st2021/legislators/Assembly/Images/Flores.Edgar.273.jpg",
-     "race": null,
+     "race": "nv-sd-002",
      "votes": 0,
      "with_party": null
     },
@@ -104,7 +104,7 @@
      "party_name": "Democrat",
      "district": "8",
      "photo": "http://leg.state.nv.us/Session/80th2019/legislators/Senators/Images/DonderoLoop.Marilyn.92.jpg",
-     "race": null,
+     "race": "nv-sd-008",
      "votes": 0,
      "with_party": null
     },
@@ -116,7 +116,7 @@
      "party_name": "Democrat",
      "district": "9",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Senators/Images/Scheible.Melanie.358.jpg",
-     "race": null,
+     "race": "nv-sd-009",
      "votes": 0,
      "with_party": null
     },
@@ -128,7 +128,7 @@
      "party_name": "Democrat",
      "district": "10",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Senators/Images/Doate.Fabian.350.jpg",
-     "race": null,
+     "race": "nv-sd-010",
      "votes": 0,
      "with_party": null
     },
@@ -152,7 +152,7 @@
      "party_name": "Democrat",
      "district": "12",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Senators/Images/Pazina.Julie.391.jpg",
-     "race": null,
+     "race": "nv-sd-012",
      "votes": 0,
      "with_party": null
     },
@@ -164,7 +164,7 @@
      "party_name": "Democrat",
      "district": "13",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Senators/Images/Daly.Skip.155.jpg",
-     "race": null,
+     "race": "nv-sd-013",
      "votes": 0,
      "with_party": null
     },
@@ -176,7 +176,7 @@
      "party_name": "Republican",
      "district": "14",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Senators/Images/Hansen.Ira.157.jpg",
-     "race": null,
+     "race": "nv-sd-014",
      "votes": 0,
      "with_party": null
     },
@@ -200,7 +200,7 @@
      "party_name": "Republican",
      "district": "16",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Senators/Images/Krasner.Lisa.327.jpg",
-     "race": null,
+     "race": "nv-sd-016",
      "votes": 0,
      "with_party": null
     },
@@ -212,7 +212,7 @@
      "party_name": "Republican",
      "district": "17",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Senators/Images/Titus.Robin.281.jpg",
-     "race": null,
+     "race": "nv-sd-017",
      "votes": 0,
      "with_party": null
     },
@@ -248,7 +248,7 @@
      "party_name": "Republican",
      "district": "20",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Assembly/Images/Gallant.Danielle.397.jpg",
-     "race": null,
+     "race": "nv-sd-020",
      "votes": 0,
      "with_party": null
     },
@@ -260,12 +260,167 @@
      "party_name": "Democrat",
      "district": "21",
      "photo": "http://leg.state.nv.us/Session/80th2019/legislators/Senators/Images/Ohrenschall.James.67.jpg",
-     "race": null,
+     "race": "nv-sd-021",
      "votes": 0,
      "with_party": null
     }
    ],
-   "races": []
+   "races": [
+    {
+     "id": "nv-sd-002",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Edgar Flores",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "2",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-008",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Marilyn Dondero Loop",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "8",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-009",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Melanie Scheible",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "9",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-010",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Fabian Do\u00f1ate",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "10",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-012",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Julie Pazina",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "12",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-013",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Skip Daly",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "13",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-014",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Ira Hansen",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "14",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-016",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Lisa Krasner",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "16",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-017",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Robin Titus",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "17",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-020",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Danielle Gallant",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "20",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-sd-021",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "James Ohrenschall",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "21",
+     "cycle": 2026
+    }
+   ]
   },
   {
    "key": "lower",
@@ -278,8 +433,8 @@
      "party": "DEM",
      "party_name": "Democrat",
      "district": "1",
-     "photo": null,
-     "race": null,
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexis%20Esparza%20%282026%29.jpg",
+     "race": "nv-hd-001",
      "votes": 0,
      "with_party": null
     },
@@ -291,7 +446,7 @@
      "party_name": "Democrat",
      "district": "2",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-002",
      "votes": 0,
      "with_party": null
     },
@@ -303,7 +458,7 @@
      "party_name": "Democrat",
      "district": "3",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Torres.Selena.359.jpg",
-     "race": null,
+     "race": "nv-hd-003",
      "votes": 0,
      "with_party": null
     },
@@ -315,7 +470,7 @@
      "party_name": "Democrat",
      "district": "4",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-004",
      "votes": 0,
      "with_party": null
     },
@@ -327,7 +482,7 @@
      "party_name": "Democrat",
      "district": "5",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Miller.Brittney.304.jpg",
-     "race": null,
+     "race": "nv-hd-005",
      "votes": 0,
      "with_party": null
     },
@@ -339,7 +494,7 @@
      "party_name": "Democrat",
      "district": "6",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Jackson.Jovan.422.jpg",
-     "race": null,
+     "race": "nv-hd-006",
      "votes": 0,
      "with_party": null
     },
@@ -351,7 +506,7 @@
      "party_name": "Democrat",
      "district": "7",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-007",
      "votes": 0,
      "with_party": null
     },
@@ -363,7 +518,7 @@
      "party_name": "Democrat",
      "district": "8",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Assembly/Images/Nguyen.Duy.392.jpg",
-     "race": null,
+     "race": "nv-hd-008",
      "votes": 0,
      "with_party": null
     },
@@ -375,7 +530,7 @@
      "party_name": "Democrat",
      "district": "9",
      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryan%20Hampton%20July%202026.jpg",
-     "race": null,
+     "race": "nv-hd-009",
      "votes": 0,
      "with_party": null
     },
@@ -387,7 +542,7 @@
      "party_name": "Democrat",
      "district": "10",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-010",
      "votes": 0,
      "with_party": null
     },
@@ -399,7 +554,7 @@
      "party_name": "Democrat",
      "district": "11",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Moore.Cinthia.412.jpg",
-     "race": null,
+     "race": "nv-hd-011",
      "votes": 0,
      "with_party": null
     },
@@ -411,7 +566,7 @@
      "party_name": "Democrat",
      "district": "12",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Assembly/Images/Carter.Max.393.jpg",
-     "race": null,
+     "race": "nv-hd-012",
      "votes": 0,
      "with_party": null
     },
@@ -423,7 +578,7 @@
      "party_name": "Democrat",
      "district": "13",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-013",
      "votes": 0,
      "with_party": null
     },
@@ -435,7 +590,7 @@
      "party_name": "Democrat",
      "district": "14",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Assembly/Images/Mosca.Erica.395.jpg",
-     "race": null,
+     "race": "nv-hd-014",
      "votes": 0,
      "with_party": null
     },
@@ -447,7 +602,7 @@
      "party_name": "Democrat",
      "district": "15",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-015",
      "votes": 0,
      "with_party": null
     },
@@ -459,7 +614,7 @@
      "party_name": "Democrat",
      "district": "16",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Gonzlez.Cecelia.378.jpg",
-     "race": null,
+     "race": "nv-hd-016",
      "votes": 0,
      "with_party": null
     },
@@ -471,7 +626,7 @@
      "party_name": "Democrat",
      "district": "17",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Hunt.Linda.420.jpg",
-     "race": null,
+     "race": "nv-hd-017",
      "votes": 0,
      "with_party": null
     },
@@ -483,7 +638,7 @@
      "party_name": "Democrat",
      "district": "18",
      "photo": "http://leg.state.nv.us/Session/81st2021/legislators/Assembly/Images/Considine.Venicia.380.jpg",
-     "race": null,
+     "race": "nv-hd-018",
      "votes": 0,
      "with_party": null
     },
@@ -495,7 +650,7 @@
      "party_name": "Republican",
      "district": "19",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-019",
      "votes": 0,
      "with_party": null
     },
@@ -507,7 +662,7 @@
      "party_name": "Democrat",
      "district": "20",
      "photo": "http://www.leg.state.nv.us/Session/36th2025Special/legislators/Assembly/Images/Orentlicher.David.377.jpg",
-     "race": null,
+     "race": "nv-hd-020",
      "votes": 0,
      "with_party": null
     },
@@ -519,7 +674,7 @@
      "party_name": "Democrat",
      "district": "21",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Marzola.Elaine.376.jpg",
-     "race": null,
+     "race": "nv-hd-021",
      "votes": 0,
      "with_party": null
     },
@@ -531,7 +686,7 @@
      "party_name": "Democrat",
      "district": "22",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-022",
      "votes": 0,
      "with_party": null
     },
@@ -543,7 +698,7 @@
      "party_name": "Republican",
      "district": "23",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-023",
      "votes": 0,
      "with_party": null
     },
@@ -555,7 +710,7 @@
      "party_name": "Democrat",
      "district": "24",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Roth.Erica.413.jpg",
-     "race": null,
+     "race": "nv-hd-024",
      "votes": 0,
      "with_party": null
     },
@@ -567,7 +722,7 @@
      "party_name": "Democrat",
      "district": "25",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Assembly/Images/LaRueHatch.Selena.398.jpg",
-     "race": null,
+     "race": "nv-hd-025",
      "votes": 0,
      "with_party": null
     },
@@ -579,7 +734,7 @@
      "party_name": "Republican",
      "district": "26",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Assembly/Images/DeLong.Rich.399.jpg",
-     "race": null,
+     "race": "nv-hd-026",
      "votes": 0,
      "with_party": null
     },
@@ -591,7 +746,7 @@
      "party_name": "Democrat",
      "district": "27",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Goulding.Heather.416.jpg",
-     "race": null,
+     "race": "nv-hd-027",
      "votes": 0,
      "with_party": null
     },
@@ -603,7 +758,7 @@
      "party_name": "Democrat",
      "district": "28",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Assembly/Images/DSilva.Reuben.401.jpg",
-     "race": null,
+     "race": "nv-hd-028",
      "votes": 0,
      "with_party": null
     },
@@ -615,7 +770,7 @@
      "party_name": "Democrat",
      "district": "29",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-029",
      "votes": 0,
      "with_party": null
     },
@@ -627,7 +782,7 @@
      "party_name": "Democrat",
      "district": "30",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Anderson.Natha.375.jpg",
-     "race": null,
+     "race": "nv-hd-030",
      "votes": 0,
      "with_party": null
     },
@@ -639,7 +794,7 @@
      "party_name": "Republican",
      "district": "31",
      "photo": "http://www.leg.state.nv.us/Session/36th2025Special/legislators/Assembly/Images/Dickman.Jill.277.jpg",
-     "race": null,
+     "race": "nv-hd-031",
      "votes": 0,
      "with_party": null
     },
@@ -651,7 +806,7 @@
      "party_name": "Republican",
      "district": "32",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Hansen.Alexis.366.jpg",
-     "race": null,
+     "race": "nv-hd-032",
      "votes": 0,
      "with_party": null
     },
@@ -663,7 +818,7 @@
      "party_name": "Republican",
      "district": "33",
      "photo": "http://leg.state.nv.us/Session/82nd2023/legislators/Assembly/Images/Gurr.Bert.402.jpg",
-     "race": null,
+     "race": "nv-hd-033",
      "votes": 0,
      "with_party": null
     },
@@ -675,7 +830,7 @@
      "party_name": "Democrat",
      "district": "34",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-034",
      "votes": 0,
      "with_party": null
     },
@@ -687,7 +842,7 @@
      "party_name": "Democrat",
      "district": "35",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-035",
      "votes": 0,
      "with_party": null
     },
@@ -699,7 +854,7 @@
      "party_name": "Republican",
      "district": "36",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/Hafen.Gregory.371.jpg",
-     "race": null,
+     "race": "nv-hd-036",
      "votes": 0,
      "with_party": null
     },
@@ -711,7 +866,7 @@
      "party_name": "Democrat",
      "district": "37",
      "photo": "http://www.leg.state.nv.us/Session/36th2025Special/legislators/Assembly/Images/Backus.Shea.368.jpg",
-     "race": null,
+     "race": "nv-hd-037",
      "votes": 0,
      "with_party": null
     },
@@ -723,7 +878,7 @@
      "party_name": "Republican",
      "district": "38",
      "photo": "http://www.leg.state.nv.us/Session/36th2025Special/legislators/Assembly/Images/Koenig.Gregory.403.jpg",
-     "race": null,
+     "race": "nv-hd-038",
      "votes": 0,
      "with_party": null
     },
@@ -735,7 +890,7 @@
      "party_name": "Republican",
      "district": "39",
      "photo": "http://www.leg.state.nv.us/Session/36th2025Special/legislators/Assembly/Images/Osborn.Blayne.427.jpg",
-     "race": null,
+     "race": "nv-hd-039",
      "votes": 0,
      "with_party": null
     },
@@ -747,7 +902,7 @@
      "party_name": "Republican",
      "district": "40",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-040",
      "votes": 0,
      "with_party": null
     },
@@ -759,7 +914,7 @@
      "party_name": "Democrat",
      "district": "41",
      "photo": null,
-     "race": null,
+     "race": "nv-hd-041",
      "votes": 0,
      "with_party": null
     },
@@ -771,12 +926,601 @@
      "party_name": "Democrat",
      "district": "42",
      "photo": "http://leg.state.nv.us/Session/83rd2025/legislators/Assembly/Images/BrownMay.Tracy.353.jpg",
-     "race": null,
+     "race": "nv-hd-042",
      "votes": 0,
      "with_party": null
     }
    ],
-   "races": []
+   "races": [
+    {
+     "id": "nv-hd-001",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 5,
+     "winner": {
+      "name": "Alexis Esparza",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "1",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-002",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Kamilah Bywaters",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "2",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-003",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Selena Torres-Fossett",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "3",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-004",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Eileen Eady",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "4",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-005",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Brittney Miller",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "5",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-006",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Jovan Jackson",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "6",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-007",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "C.H. Miller",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "7",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-008",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 4,
+     "winner": {
+      "name": "Duy Nguyen",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "8",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-009",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 4,
+     "winner": {
+      "name": "Ryan Hampton",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "9",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-010",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Venise Karris",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "10",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-011",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Cinthia Moore",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "11",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-012",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Max Carter",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "12",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-013",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Dan Andrews",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "13",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-014",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Erica Mosca",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "14",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-015",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Miguel D\u00e1vila",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "15",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-016",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Cecelia Gonz\u00e1lez",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "16",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-017",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Linda Hunt",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "17",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-018",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Venicia Considine",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "18",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-019",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Jason Patchett",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "19",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-020",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "David Orentlicher",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "20",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-021",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Elaine Marzola",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "21",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-022",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 4,
+     "winner": {
+      "name": "Shenea Booth",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "22",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-023",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Denise Fanning",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "23",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-024",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Erica Roth",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "24",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-025",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Selena La Rue Hatch",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "25",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-026",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Rich DeLong",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "26",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-027",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Heather Goulding",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "27",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-028",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Reuben D'Silva",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "28",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-029",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 4,
+     "winner": {
+      "name": "Alex Pereszlenyi",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "29",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-030",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Natha Anderson",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "30",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-031",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Jill Dickman",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "31",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-032",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Alexis Hansen",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "32",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-033",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Bert Gurr",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "33",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-034",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 3,
+     "winner": {
+      "name": "Hanadi Nadeem",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "34",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-035",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Joe Spica",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "35",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-036",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Greg Hafen",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "36",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-037",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 2,
+     "winner": {
+      "name": "Shea Backus",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "37",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-038",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Gregory Koenig",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "38",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-039",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 5,
+     "winner": {
+      "name": "Blayne Osborn",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "39",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-040",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 5,
+     "winner": {
+      "name": "Julie Butler",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "40",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-041",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 5,
+     "winner": {
+      "name": "Vinny Spotleson",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "41",
+     "cycle": 2026
+    },
+    {
+     "id": "nv-hd-042",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 4,
+     "winner": {
+      "name": "Tracy Brown-May",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
+     "district": "42",
+     "cycle": 2026
+    }
+   ]
   }
  ]
 }

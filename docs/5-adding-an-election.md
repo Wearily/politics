@@ -286,7 +286,13 @@ district when it is loaded.
   its "District N" headings at whatever depth (`state_races.sections`). A
   table is placed by its own title first ("Republican primary results"), then
   by the heading it is under; a district listed under a "Special election"
-  heading is another election and is not read. Everyone with at least 1% in a
+  heading is another election and is not read. Lettered districts (Minnesota's
+  House, "1A") are listed as strings and stored lower-case (`mn-hd-1a`).
+  Tables that are not election boxes are rewritten into them first: Nevada's
+  `{{Election table}}` wikitables, and Minnesota's one-table Senate list
+  (`wikipedia.election_tables`, `wikipedia.results_wikitable`). A winner row
+  with its votes left blank counts as an unopposed win only when it is the
+  table's only candidate. Everyone with at least 1% in a
   primary or the general is on the roster. The FEC stages, the FEC calendar,
   money and polls are marked unsupported; primary dates are the state's dates
   for Congress.

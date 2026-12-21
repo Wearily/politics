@@ -1,0 +1,94 @@
+{
+ "id": "pa-hd-117",
+ "state": "PA",
+ "name": "Pennsylvania State House district 117 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "117",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 10573,
+   "name": "Jamie Walsh",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://repwalsh.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "PA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 134,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 16617,
+    "share": 0.6686,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 14492,
+   "name": "Jeremy Benscoter",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 8237,
+    "share": 0.3314,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

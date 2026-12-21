@@ -1,0 +1,94 @@
+{
+ "id": "pa-hd-059",
+ "state": "PA",
+ "name": "Pennsylvania State House district 59 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "059",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 10629,
+   "name": "Leslie Rossi",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://www.palegis.us/resources/images/members/300/1927.jpg",
+   "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1927",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "PA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 121,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 16515,
+    "share": 0.6149,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 14537,
+   "name": "Jordan Omlor",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 10341,
+    "share": 0.3851,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

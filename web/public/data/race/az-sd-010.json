@@ -1,0 +1,94 @@
+{
+ "id": "az-sd-010",
+ "state": "AZ",
+ "name": "Arizona State Senate district 10 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "010",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-07-21",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5616,
+   "name": "Dave Farnsworth",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://www.azleg.gov/alisImages/MemberPhotos/56leg/Senate/FARNSWORTH.jpg",
+   "website": "https://www.azleg.gov/senate-member/?legislature=56&legislator=2123",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "AZ",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 24189,
+    "share": 1.0,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 75,
+   "money": null
+  },
+  {
+   "id": 14109,
+   "name": "Blair Moses",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.blairforarizona.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14577,
+    "share": 1.0,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

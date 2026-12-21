@@ -83,9 +83,9 @@ function ContestView({ contest }: { contest: Contest }) {
               <span className={`party p-${(line.party ?? "").toLowerCase()}`}>{line.name}</span>
               {line.outcome && OUTCOME[line.outcome] && <span className="tag">{OUTCOME[line.outcome]}</span>}
             </span>
-            <span className="tallynum">{percent(line.share)}</span>
-            <span className="tallyvotes soft small">{line.votes.toLocaleString("en-US")}</span>
-            <span className="bar2"><i style={{ width: `${top ? (line.votes / top) * 100 : 0}%` }} /></span>
+            <span className="tallynum">{contest.total_votes > 0 ? percent(line.share) : ""}</span>
+            <span className="tallyvotes soft small">{contest.total_votes > 0 ? line.votes.toLocaleString("en-US") : "Unopposed, no count given"}</span>
+            <span className="bar2"><i style={{ width: `${top ? (line.votes / top) * 100 : contest.total_votes > 0 ? 0 : 100}%` }} /></span>
           </li>
         ))}
       </ul>

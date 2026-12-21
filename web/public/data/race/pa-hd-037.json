@@ -1,0 +1,94 @@
+{
+ "id": "pa-hd-037",
+ "state": "PA",
+ "name": "Pennsylvania State House district 37 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "037",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 10663,
+   "name": "Mindy Fee",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://www.palegis.us/resources/images/members/300/1625.jpg",
+   "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/House_bio.cfm?id=1625",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "PA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 79,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 19357,
+    "share": 0.6207,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 61,
+   "money": null
+  },
+  {
+   "id": 14520,
+   "name": "Chad William Gleissl",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 11828,
+    "share": 0.3793,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

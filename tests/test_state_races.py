@@ -220,18 +220,22 @@ BREAKDOWN = """
 | votes      =10,000
 }}{{Election box inline incumbent | race = [[Xx Senate, District 4|4]] | incumbent = [[Old Member]] }}
 {{Election box inline candidate with party link no change | party = Xx Republican Party | candidate = '''Jo Red''' | votes = }}
+{{Election box inline incumbent | race = [[Xx Senate, District 6|6]] | incumbent = [[Al One]] | candidates = 1 }}
+{{Election box inline candidate with party link no change | party = Xx Republican Party | candidate = '''[[Al One]]''' | votes = }}
 {{Election box inline end}}
 """
 
 
 def test_a_district_breakdown_list_is_read_as_general_elections():
     parts = state_races.sections(BREAKDOWN)
-    assert sorted(parts) == ["002", "004"]                    # the special election's list is not read
+    assert sorted(parts) == ["002", "006"]                    # the special election's list is not read
     general = contests(parts["002"])[("general", None)]
     assert [(line.name, line.party, line.votes, line.winner, line.article) for line in general.lines] == [
         ("Ann Holder", "Xx Democratic Party", 30000, True, "Ann Holder"), ("Lee Rival", "Xx Republican Party", 10000, False, None)]
     assert ballot_roster.candidates(parts["002"], state_races.classify)["Lee Rival"]["party"] == "REP"
-    assert contests(parts["004"]) == {}                       # no votes counted yet: nothing to load
+    # district 4 has a bold name but no count and no word that it was unopposed: nothing is known yet
+    (alone,) = contests(parts["006"])[("general", None)].lines          # "candidates = 1": an unopposed win
+    assert (alone.name, alone.votes, alone.winner) == ("Al One", 0, True)
     # a district with a heading of its own is read from there, not from the list
     both = state_races.sections("== District 2 ==\n{{Election box begin | title=General election}}\n{{Election box end}}\n" + BREAKDOWN)
     assert "District breakdown" not in both["002"] and "Lee Rival" not in both["002"]
@@ -247,3 +251,112 @@ def test_a_table_titled_with_its_district_is_the_general_whatever_its_heading():
     from pipeline import wikipedia
     box = wikipedia.Box(["Endorsements"], "2026 Florida House of Representatives election, 42nd District", None)
     assert state_races.classify(box) == ("general", None)
+
+
+def test_lettered_districts_are_cut_out_and_dfl_primaries_are_read():
+    from pipeline import wikipedia
+    page = """=== District 4A ===
+==== Primary ====
+{{Election box begin no change |title=District 4A DFL primary}}
+{{Election box winning candidate with party link no change |party=Minnesota Democratic-Farmer-Labor Party |candidate=Erika Yoney |votes=2,855}}
+{{Election box candidate with party link no change |party=Minnesota Democratic-Farmer-Labor Party |candidate=Shelly Carlson |votes=1,491}}
+{{Election box end}}
+"""
+    parts = state_races.sections(page)
+    assert list(parts) == ["4a"] and state_races.district_number("4a") == "4A"
+    (box,) = wikipedia.parse_boxes(parts["4a"])
+    assert state_races.classify(box) == ("primary", "DEM") and wikipedia.party_code(box.lines[0].party) == "DEM"
+
+
+def test_a_plain_election_table_is_read_as_an_election_box():
+    from pipeline import wikipedia
+    page = """==District 9==
+=== General election ===
+{{Election table|title=General election results - Nevada Senate District 9<ref name="x" />}}
+|-
+! colspan="2" style="text-align:left;" | Party
+!Candidate
+!Votes
+! %
+|-
+| style="background-color:#3333ff;" |
+| style="text-align:left;" | '''Democratic'''
+| style="text-align:left;" | '''[[Melanie Scheible]]'''
+| '''29,362'''
+| '''62.52'''
+|-
+| style="background-color:#ff3333;" |
+| style="text-align:left;" | Republican
+| style="text-align:left;" | Maria Thompson
+| 17,605
+| 37.48
+|-
+! colspan="2" style="text-align:left;" | Total
+!
+! 46,967
+! style="text-align:center;" colspan="2"| 100
+|}
+"""
+    (box,) = wikipedia.parse_boxes(state_races.sections(page)["009"])
+    assert [(l.name, l.party, l.votes, l.winner, l.article) for l in box.lines] == [
+        ("Melanie Scheible", "Democratic", 29362, True, "Melanie Scheible"), ("Maria Thompson", "Republican", 17605, False, None)]
+
+
+def test_a_one_table_district_list_gives_each_district_its_own_general_election():
+    from pipeline import wikipedia
+    page = """== District results ==
+{| class="wikitable"
+|-
+! rowspan="2" | District
+! colspan="3" | Incumbent
+! colspan="4" | Candidates
+! rowspan="2" | Winner party
+|-
+| rowspan="2" | 1
+| rowspan="2" | {{sortname|Mark|Johnson|Mark Johnson (Minnesota politician)}}
+| rowspan="2" {{Party shading/Republican}} | Republican
+| rowspan="2" | [[2016 Minnesota Senate election|2016]]
+| '''{{sortname|Mark|Johnson|Mark Johnson (Minnesota politician)}}'''
+|{{Party shading/Republican}} |'''Republican'''
+| '''24,014'''
+| '''68.01%'''
+| rowspan="2" {{Party shading/Republican}} | Republican
+|-
+| Bjorn Solberg
+|{{Party shading/DFL}} |DFL
+| 11,278
+| 31.94%
+|-
+| 26
+| {{sortname|Jeremy|Miller|dab=politician}}
+|{{Party shading/Republican}} |Republican
+| [[2010 Minnesota Senate election|2010]]
+| [[Cherie Johnson (politician)|'''Cherie Johnson''']]
+|{{Party shading/Republican}} |'''Republican'''
+| '''20,629'''
+| '''51.36'''
+|{{Party shading/Republican}} |Republican
+|-
+| 61
+| {{sortname|Scott|Dibble|dab=politician}}
+|{{Party shading/DFL}} |DFL
+| [[2002 Minnesota Senate election|2002]]
+| '''{{sortname|Scott|Dibble|dab=politician}}'''
+|{{Party shading/DFL}} |'''DFL'''
+| '''43,594'''
+| '''98.90%'''
+|{{Party shading/DFL}} |DFL
+|-
+|colspan="9"|*Races where the margin is under 0.5%.
+|}
+"""
+    from pipeline import wikipedia
+    parts = state_races.sections(page)
+    assert sorted(parts) == ["001", "026", "061"]
+    assert [(l.name, l.winner) for l in wikipedia.parse_boxes(parts["026"])[0].lines] == [("Cherie Johnson", True)]
+    (one,) = wikipedia.parse_boxes(parts["001"])
+    assert [(l.name, l.party, l.votes, l.winner, l.article) for l in one.lines] == [
+        ("Mark Johnson", "Republican", 24014, True, "Mark Johnson (Minnesota politician)"), ("Bjorn Solberg", "DFL", 11278, False, None)]
+    (two,) = wikipedia.parse_boxes(parts["061"])
+    assert [(l.name, l.article, l.winner) for l in two.lines] == [("Scott Dibble", "Scott Dibble (politician)", True)]
+    assert wikipedia.party_code("DFL") == "DEM"

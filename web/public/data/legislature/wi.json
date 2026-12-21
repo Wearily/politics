@@ -781,7 +781,7 @@
      "party": "DEM",
      "party_name": "Democrat",
      "district": "11",
-     "photo": null,
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Representative%20Sequanna%20Taylor%20at%20Black%20Advocacy%20Day%20at%20the%20Capitol%2C%20Madison%2C%20WI%20022626.jpg",
      "race": "wi-hd-011",
      "votes": 0,
      "with_party": null
@@ -974,7 +974,7 @@
      "party_name": "Republican",
      "district": "27",
      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Representative%20Brill.jpg",
-     "race": null,
+     "race": "wi-hd-027",
      "votes": 0,
      "with_party": null
     },
@@ -1646,7 +1646,7 @@
      "party_name": "Republican",
      "district": "83",
      "photo": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2537.jpg",
-     "race": null,
+     "race": "wi-hd-083",
      "votes": 0,
      "with_party": null
     },
@@ -1658,7 +1658,7 @@
      "party_name": "Republican",
      "district": "84",
      "photo": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2556.jpg",
-     "race": null,
+     "race": "wi-hd-084",
      "votes": 0,
      "with_party": null
     },
@@ -1814,7 +1814,7 @@
      "party_name": "Republican",
      "district": "97",
      "photo": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2463.jpg",
-     "race": null,
+     "race": "wi-hd-097",
      "votes": 0,
      "with_party": null
     },
@@ -1838,7 +1838,7 @@
      "party_name": "Republican",
      "district": "99",
      "photo": "https://docs.legis.wisconsin.gov/2023/legislators/assembly/2460.jpg",
-     "race": null,
+     "race": "wi-hd-099",
      "votes": 0,
      "with_party": null
     }
@@ -2004,7 +2004,11 @@
      "general": "2026-11-03",
      "held": true,
      "candidates": 2,
-     "winner": null,
+     "winner": {
+      "name": "Russell Goodwin",
+      "party": "DEM",
+      "party_name": "Democrat"
+     },
      "district": "12",
      "cycle": 2026
     },
@@ -2202,6 +2206,20 @@
       "party_name": "Democrat"
      },
      "district": "26",
+     "cycle": 2026
+    },
+    {
+     "id": "wi-hd-027",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Lindee Brill",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "27",
      "cycle": 2026
     },
     {
@@ -2975,6 +2993,34 @@
      "cycle": 2026
     },
     {
+     "id": "wi-hd-083",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Dave Maxey",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "83",
+     "cycle": 2026
+    },
+    {
+     "id": "wi-hd-084",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Chuck Wichgers",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "84",
+     "cycle": 2026
+    },
+    {
      "id": "wi-hd-085",
      "special": false,
      "general": "2026-11-03",
@@ -3143,6 +3189,20 @@
      "cycle": 2026
     },
     {
+     "id": "wi-hd-097",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Cindi Duchow",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "97",
+     "cycle": 2026
+    },
+    {
      "id": "wi-hd-098",
      "special": false,
      "general": "2026-11-03",
@@ -3154,6 +3214,20 @@
       "party_name": "Republican"
      },
      "district": "98",
+     "cycle": 2026
+    },
+    {
+     "id": "wi-hd-099",
+     "special": false,
+     "general": "2026-11-03",
+     "held": true,
+     "candidates": 1,
+     "winner": {
+      "name": "Barbara Dittrich",
+      "party": "REP",
+      "party_name": "Republican"
+     },
+     "district": "99",
      "cycle": 2026
     }
    ]

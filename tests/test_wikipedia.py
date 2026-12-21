@@ -116,3 +116,23 @@ def test_an_unopposed_candidate_joins_the_ballot_roster():
 {{Election box end}}
 """
     assert ballot_roster.candidates(page)["Gallop Franklin"]["article"] == "Gallop Franklin"
+
+
+def test_a_winning_row_with_blank_votes_is_an_unopposed_win():
+    page = """== General election ==
+{{Election box begin no change|title=District 27 general election}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Lindee Brill]] (incumbent)|votes=|percentage=100.0%}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box end}}
+"""
+    (box,) = wikipedia.parse_boxes(page)
+    assert [(l.name, l.votes, l.winner) for l in box.lines] == [("Lindee Brill", 0, True)]
+
+
+def test_a_winning_row_with_blank_votes_beside_rivals_is_not_taken_as_unopposed():
+    page = """{{Election box begin no change|title=General election}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Ann Lee]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Bo Kim|votes=|percentage=}}
+{{Election box end}}
+"""
+    assert wikipedia.parse_boxes(page) == []

@@ -1,0 +1,94 @@
+{
+ "id": "az-sd-007",
+ "state": "AZ",
+ "name": "Arizona State Senate district 7 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "007",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-07-21",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5689,
+   "name": "Wendy Rogers",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://www.azleg.gov/alisImages/MemberPhotos/57leg/Senate/ROGERS.jpg",
+   "website": "https://wendyrogers.org/",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "AZ",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 30032,
+    "share": 1.0,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 72,
+   "money": null
+  },
+  {
+   "id": 14139,
+   "name": "Michiel \"Mike\" Montiel",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.itsallmike.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 14211,
+    "share": 1.0,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

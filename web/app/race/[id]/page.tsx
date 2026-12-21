@@ -57,6 +57,10 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
         : data.rules.check === "differs" ? (data.rules.check_basis === "count" ? " (Under review: the count does not fit this rule.)" : " (Under review: the FEC’s election calendar does not match this rule.)")
         : " (Rule not yet checked.)")}</p>
 
+      {stateSeat && data.held
+        && !data.candidates.some((person) => person.ballots?.some((ballot) => ballot.startsWith("general:"))) && (
+        <p className="soft small">Only the primaries are loaded for this seat. Our source does not have the general election count yet.</p>
+      )}
       <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} polls={data.polls} />
       {national ? (
         <p className="soft small" style={{ marginTop: "1.5rem" }}>

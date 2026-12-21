@@ -24,3 +24,8 @@ states:
   NC: {districts: 50, primary_method: majority_runoff, primary_runoff_threshold: 0.3}
   TX: {districts: [1, 2, 3, 4, 5, 9, 11, 13, 18, 19, 21, 22, 24, 26, 28, 31], primary_method: majority_runoff, primary_runoff_threshold: 0.5}
   FL: {districts: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40]}
+  MN: {districts: 67}
+  NV: {districts: [2, 8, 9, 10, 12, 13, 14, 16, 17, 20, 21]}
+  # Primaries only: the page has no general election tables.
+  OH: {districts: [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33]}
+  AZ: {districts: 30}

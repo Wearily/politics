@@ -178,7 +178,18 @@ def parse_boxes(wikitext: str) -> list[Box]:
     headings = [(m.start(), len(m.group(1)), plain(m.group(2)))
                 for m in re.finditer(r"^(==+)\s*(.*?)\s*=+\s*$", wikitext, re.M)]
     boxes, box = [], None
-    for start, name, body in _templates(wikitext):
+    templates = list(_templates(wikitext))
+    rows_in_box: dict[int, int] = {}          # candidate rows per table, to tell a lone winner from a table missing its counts
+    owner = None
+    for index, (_, name, _) in enumerate(templates):
+        if name.startswith("election box begin"):
+            owner = index
+        elif owner is not None and "candidate" in name:
+            rows_in_box[owner] = rows_in_box.get(owner, 0) + 1
+    owner = None
+    for index, (start, name, body) in enumerate(templates):
+        if name.startswith("election box begin"):
+            owner = index
         values = _fields(body)
         if name.startswith("election box begin"):
             path: dict[int, str] = {}
@@ -194,7 +205,9 @@ def parse_boxes(wikitext: str) -> list[Box]:
             box = None if name.startswith("election box end") else box
         elif "candidate" in name or "write-in" in name:
             votes = _number(values.get("votes", ""))
-            unopposed = "unopposed" in name or "unopposed" in values.get("votes", "").lower()
+            # A table's only row, a "winning candidate" whose votes are left blank (Wisconsin), is an unopposed win.
+            unopposed = "unopposed" in name or "unopposed" in values.get("votes", "").lower() \
+                or ("winning" in name and not values.get("votes", "").strip() and rows_in_box.get(owner) == 1)
             if votes is None and not unopposed:
                 continue
             votes = votes or 0
@@ -215,6 +228,74 @@ def parse_boxes(wikitext: str) -> list[Box]:
                                       link and link.group(1).strip(),
                                       bool(re.search(r"\(\s*incumbent\b", values.get("candidate", ""), re.I))))
     return [b for b in boxes if b.lines]
+
+
+_CELL_ATTRIBUTES = re.compile(r"^\s*(?:(?:style|colspan|rowspan|align|class)\s*=\s*(?:\"[^\"]*\"|[^\s|]+)\s*|\{\{[^{}]*\}\}\s*)+\|(?!\|)")
+
+
+def table_cells(row: str) -> list[str]:
+    """The cells of one wikitable row written one per line, without their attributes."""
+    return [_CELL_ATTRIBUTES.sub("", cell).strip() for cell in re.split(r"\n\|", "\n" + row.strip()) if cell.strip()]
+
+
+def sortname(text: str) -> str:
+    """{{sortname|Mark|Johnson|Mark Johnson (Minnesota politician)}} as a link: the name,
+    and the article it names, or "First Last (dab)" for `dab=politician`."""
+    def link(match: re.Match) -> str:
+        args = [a.strip() for a in match.group(1).split("|")]
+        positional = [a for a in args if "=" not in a]
+        dab = next((a.split("=", 1)[1] for a in args if a.startswith("dab=")), None)
+        name = " ".join(positional[:2]).strip()
+        article = positional[2] if len(positional) > 2 else (f"{name} ({dab})" if dab else name)
+        return f"[[{article}|{name}]]"
+    return re.sub(r"\{\{\s*sortname\s*\|([^{}]*)\}\}", link, text, flags=re.I)
+
+
+def results_wikitable(wikitext: str) -> str:
+    """Minnesota's Senate page reports every district in one wikitable: the
+    district, the incumbent (4 cells), then the candidates, each with party,
+    votes and share, and the winning party; further candidates follow on
+    rows of their own. Each district is appended as its own "District N"
+    section holding an ordinary election box (the winner is in bold)."""
+    start = re.search(r"^\{\|[^\n]*\n(?:(?!^\|\}).)*?!\s*rowspan=\"2\"\s*\|\s*District.*?^\|\}", wikitext, re.M | re.S)
+    if not start:
+        return wikitext
+    districts: dict[str, list[str]] = {}
+    current = None
+    for row in start.group(0).split("\n|-")[1:]:
+        cells = table_cells(sortname(row))
+        if cells and cells[0].isdigit() and len(cells) >= 8:
+            current, cells = cells[0], cells[4:8]
+            districts[current] = []
+        if current is None or len(cells) < 4 or not _number(cells[2]):
+            continue
+        name, party, votes = cells[0], cells[1], cells[2]
+        winner = "'''" in name                  # bold, even inside the link: [[Name|'''Name''']]
+        districts[current].append("{{Election box %scandidate with party link | party=%s | candidate=%s | votes=%s}}"
+                                  % ("winning " if winner else "", plain(party), name, votes))
+    return wikitext + "".join(
+        "\n== District %s ==\n{{Election box begin | title=District %s general election}}\n%s\n{{Election box end}}\n"
+        % (number, number, "\n".join(lines)) for number, lines in districts.items() if lines)
+
+
+def election_tables(wikitext: str) -> str:
+    """Nevada writes a contest as `{{Election table|title=...}}` followed by a
+    plain wikitable: party colour, party, candidate, votes, share. Each is
+    rewritten as the election box the rest of the code reads; the winner is
+    the candidate in bold. Rows without a candidate (the total) are dropped."""
+    def table(match: re.Match) -> str:
+        title = _fields(match.group(1)).get("title", "")
+        lines = ["{{Election box begin | title=%s}}" % title]
+        for row in match.group(2).split("\n|-"):
+            cells = [_CELL_ATTRIBUTES.sub("", cell).strip() for cell in re.split(r"\n\|", "\n" + row.strip()) if cell.strip()]
+            if len(cells) < 4 or row.lstrip().startswith("!"):
+                continue
+            party, candidate, votes = cells[-4], cells[-3], cells[-2]
+            winner = "'''" in candidate
+            lines.append("{{Election box %scandidate with party link | party=%s | candidate=%s | votes=%s}}"
+                         % ("winning " if winner else "", plain(party), candidate, votes))
+        return "\n".join(lines) + "\n{{Election box end}}\n"
+    return re.sub(r"\{\{\s*Election table\s*(\|.*?)\}\}\s*\n(.*?)\n\|\}", table, wikitext, flags=re.S | re.I)
 
 
 def classify(box: Box) -> tuple[str, str | None] | None:
@@ -360,7 +441,7 @@ def wikidata_ids(articles: list[str], pause: float = 1, waits: tuple = (5, 20, 6
 
 def party_code(text: str | None) -> str | None:
     text = (text or "").lower()
-    return next((code for word, code in MAJOR.items() if word in text), None)
+    return next((code for word, code in (MAJOR | {"dfl": "DEM"}).items() if word in text), None)
 
 
 def _initials(name: str) -> set[str]:

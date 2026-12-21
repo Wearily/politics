@@ -416,8 +416,11 @@ def sponsored(conn: psycopg.Connection, person_id: int) -> dict | None:
 
 
 def district_number(district: str | None) -> str | None:
-    """'007' -> '7': a state district as the legislature writes it."""
-    return str(int(district)) if district and district.isdigit() else district
+    """'007' -> '7', '001a' -> '1A': a state district as the legislature writes it."""
+    if district and district.isdigit():
+        return str(int(district))
+    split = re.fullmatch(r"0*(\d+)([a-z])", district or "")
+    return split.group(1) + split.group(2).upper() if split else district
 
 
 def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[tuple]],

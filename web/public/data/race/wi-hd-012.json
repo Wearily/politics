@@ -18,8 +18,8 @@
   "primary_method": "plurality",
   "general_method": "plurality",
   "verified": false,
-  "check": "agrees",
-  "check_basis": "calendar"
+  "check": null,
+  "check_basis": null
  },
  "held": true,
  "results": null,
@@ -45,14 +45,15 @@
    "votes_on_record": 0,
    "positions": {},
    "reached": {
-    "stage": "primary",
-    "party": "DEM",
-    "votes": 3746,
-    "share": 0.5389,
-    "outcome": "advanced"
+    "stage": "general",
+    "party": null,
+    "votes": 0,
+    "share": null,
+    "outcome": "won"
    },
    "ballots": [
-    "primary:DEM"
+    "primary:DEM",
+    "general:"
    ],
    "withdrew": false,
    "status": null,
