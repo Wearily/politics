@@ -1,0 +1,97 @@
+{
+ "id": "md-sd-001",
+ "state": "MD",
+ "name": "Maryland State Senate district 1 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "001",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-06-23",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "seats": 1,
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 7941,
+   "name": "Mike McKay",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://mgaleg.maryland.gov/2023RS/images/mckay02.jpg",
+   "website": "https://mikemckaymd.com/",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "MD",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 30691,
+    "share": 0.6795,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 57,
+   "money": null
+  },
+  {
+   "id": 15316,
+   "name": "Ashley Emerick",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://ashleyemerickforsenate.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 14419,
+    "share": 0.3192,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

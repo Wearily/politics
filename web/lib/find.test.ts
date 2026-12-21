@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { seatName } from "./places.ts";
+import { seatName, noVotes, photoCredit } from "./places.ts";
 import { districtKey, sittingFor, cityHits, districtAsked, find, looksLikeAddress, raceTitle, shapeAt, statesMatching, zipIn } from "./find.ts";
 import { stateDistrict } from "./places.ts";
 
@@ -104,4 +104,16 @@ test("a district with separate positions says which", () => {
 
 test("Nebraska has a Legislature, not a State Senate", () => {
   assert.equal(raceTitle("ne-sd-002"), "Nebraska Legislature District 2");
+});
+
+test("someone with no votes on file is told apart by office", () => {
+  assert.equal(noVotes({ title: "State Representative", to: null }), "Votes in the legislature not loaded yet");
+  assert.equal(noVotes({ title: "U.S. Representative", to: 2011 }), "No votes loaded (served before 2013)");
+  assert.equal(noVotes({ title: "Governor", to: null }), "No voting record");
+  assert.equal(noVotes(null), "No voting record");
+});
+
+test("a photo is credited to the site it comes from", () => {
+  assert.equal(photoCredit("https://commons.wikimedia.org/x.jpg"), "Wikimedia Commons");
+  assert.equal(photoCredit("http://www.capitol.tn.gov/a/b.jpg"), "capitol.tn.gov");
 });

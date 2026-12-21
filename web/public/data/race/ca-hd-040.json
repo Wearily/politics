@@ -1,0 +1,155 @@
+{
+ "id": "ca-hd-040",
+ "state": "CA",
+ "name": "California State House district 40 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "040",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-06-02",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "seats": 1,
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "count"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5785,
+   "name": "Pilar Schiavo",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_40.jpg",
+   "website": "https://pilar4ca.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "CA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 115234,
+    "share": 0.6102,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 51,
+   "money": null
+  },
+  {
+   "id": 14638,
+   "name": "Rickey Hayes II",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://rickeyhayesforassembly.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 73622,
+    "share": 0.3898,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 14639,
+   "name": "Elizabeth Ahlers",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 18694,
+    "share": 0.1396,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 14640,
+   "name": "Andreas Farmakalidis",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 10855,
+    "share": 0.0811,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

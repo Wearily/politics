@@ -1,0 +1,95 @@
+{
+ "id": "al-hd-070",
+ "state": "AL",
+ "name": "Alabama State House district 70 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "070",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": null,
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "seats": 1,
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5351,
+   "name": "Chris England",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://www.legislature.state.al.us/pdf/house/members/England_70.png",
+   "website": "https://votechrisengland.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "AL",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 9985,
+    "share": 0.8142,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 50,
+   "money": null
+  },
+  {
+   "id": 15685,
+   "name": "Ian Chwatuk",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.ianforalstaterep.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 2272,
+    "share": 0.1853,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

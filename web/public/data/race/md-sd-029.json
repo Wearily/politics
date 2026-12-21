@@ -1,0 +1,97 @@
+{
+ "id": "md-sd-029",
+ "state": "MD",
+ "name": "Maryland State Senate district 29 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "029",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-06-23",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "seats": 1,
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 7872,
+   "name": "Jack Bailey",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "http://mgaleg.maryland.gov/2019RS/images/bailey01.jpg",
+   "website": "https://senatorbailey.com/",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "MD",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 27655,
+    "share": 0.5444,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 61,
+   "money": null
+  },
+  {
+   "id": 15294,
+   "name": "Chuck Borges",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Chuck%20Borges%20headshot%20%28cropped%29.jpg",
+   "website": "https://chuck4md.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 23103,
+    "share": 0.4548,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

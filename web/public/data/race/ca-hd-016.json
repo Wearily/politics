@@ -1,0 +1,126 @@
+{
+ "id": "ca-hd-016",
+ "state": "CA",
+ "name": "California State House district 16 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "016",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-06-02",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "seats": 1,
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "count"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5786,
+   "name": "Rebecca Bauer-Kahan",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_16.jpg",
+   "website": "https://www.rebeccabauerkahan.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "CA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 150293,
+    "share": 0.6905,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 48,
+   "money": null
+  },
+  {
+   "id": 14736,
+   "name": "Joseph Rubay",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.rubay4assembly.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 67359,
+    "share": 0.3095,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 14737,
+   "name": "Chirag Kathrani",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 5791,
+    "share": 0.0376,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

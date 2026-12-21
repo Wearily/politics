@@ -1,0 +1,97 @@
+{
+ "id": "ca-hd-062",
+ "state": "CA",
+ "name": "California State House district 62 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "062",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-06-02",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "seats": 1,
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "count"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5752,
+   "name": "Jos\u00e9 Solache",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://www.lynwoodca.gov/ImageRepository/Document?documentID=302",
+   "website": "https://solacheforassembly.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "CA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 92274,
+    "share": 0.7806,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 14672,
+   "name": "Paul Irving Jones",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://jonesforassembly.weebly.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 25934,
+    "share": 0.2194,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

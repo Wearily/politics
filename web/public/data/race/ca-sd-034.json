@@ -1,0 +1,97 @@
+{
+ "id": "ca-sd-034",
+ "state": "CA",
+ "name": "California State Senate district 34 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "034",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-06-02",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "seats": 1,
+ "rules": {
+  "primary_type": "top_two",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": null,
+  "check_basis": null
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 5699,
+   "name": "Avelino Valencia",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_68.jpg",
+   "website": "https://www.avelinovalencia.com/",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "CA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 169494,
+    "share": 0.7066,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 38,
+   "money": null
+  },
+  {
+   "id": 15575,
+   "name": "Rhonda Shader",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhonda%20Shader%20Portrait%20%28cropped%29.jpg",
+   "website": "https://shaderforsenate.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 70389,
+    "share": 0.2934,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { candidate, initials, legislature, legislatures, longDate, money, races, race, seatName, stateRaces, years, STATE_NAMES } from "../../../lib/data";
+import { noVotes, photoCredit } from "../../../lib/places";
 import { VoteList } from "../../../components/Votes";
 import { SectionNav } from "../../../components/SectionNav";
 import { Money } from "../../../components/Money";
@@ -32,7 +33,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
   const missing = [
     ...(lead && !hasStands ? ["Positions: none read for this candidate yet. They are worked out from votes, bills and the candidate’s own words."] : []),
     ...(lead && !person.money ? [lead.office === "governor" ? "Money: filed with the state, not the Federal Election Commission, and not shown yet." : "Money: no reports on file."] : []),
-    ...(!record ? [seat ? "Votes: this state’s votes are not loaded yet." : person.offices.length ? "Votes: none loaded. Votes are loaded from 2013 on." : "Votes: no voting record."] : []),
+    ...(!record ? [seat ? "Votes: this state’s votes are not loaded yet." : `${noVotes(person.offices[0] ?? null)}.`] : []),
   ];
   const parts = [
     ...(lead && hasStands ? [{ id: "match", label: "Match" }, { id: "positions", label: "Positions" }] : []),
@@ -83,7 +84,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         {lead && lead.office !== "governor" && <div><dt>Raised for this race</dt><dd>{money(person.raised)}</dd></div>}
         {person.website && <div><dt>Website</dt><dd><a href={person.website}>{new URL(person.website).hostname.replace(/^www\./, "")}</a></dd></div>}
       </dl>
-      {person.photo && <p className="credit"><a href={person.photo}>Photo: {person.photo.includes("wikimedia.org") ? "Wikimedia Commons" : new URL(person.photo).hostname.replace(/^www\./, "")}</a></p>}
+      {person.photo && <p className="credit"><a href={person.photo}>Photo: {photoCredit(person.photo)}</a></p>}
 
       {parts.length > 1 && <SectionNav items={parts} />}
       {missing.length > 0 && (

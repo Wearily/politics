@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Info } from "lucide-react";
 import { money, years } from "../lib/format";
 import type { Candidate, ContestPolls } from "../lib/data";
+import { noVotes, photoCredit } from "../lib/places";
 import { Polls } from "./Polls";
 import { RaceIssues } from "./RaceIssues";
 import { MatchIntro, MatchLine, useRaceMatch } from "./RaceMatches";
@@ -164,12 +165,12 @@ function Card({ person, early, matched }: { person: Candidate; early: boolean; m
           {office ? `${office.title}, ${office.state}, ${years(office)}` : person.role ?? "No elected office on file"}
         </p>
         <p className="soft small">
-          {person.votes_on_record > 0 ? `${person.votes_on_record.toLocaleString("en-US")} votes on record` : office ? "No votes loaded (served before 2013)" : "No voting record"}
+          {person.votes_on_record > 0 ? `${person.votes_on_record.toLocaleString("en-US")} votes on record` : noVotes(office)}
           {person.status && person.raised == null ? " · Not registered with the FEC yet" : person.raised != null || person.money ? ` · Raised ${money(person.raised)}` : ""}
           {smallShare(person) !== null && ` · ${smallShare(person)}% from small donors`}
         </p>
         <MatchLine state={matched} personId={person.id} />
-        {person.photo && <p className="credit"><a href={person.photo}>Photo: Wikimedia Commons</a></p>}
+        {person.photo && <p className="credit"><a href={person.photo}>Photo: {photoCredit(person.photo)}</a></p>}
       </div>
     </li>
   );

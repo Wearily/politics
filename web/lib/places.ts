@@ -29,3 +29,13 @@ export const chamberName = (state: string, office: string) => (state === "NE" ? 
 export const seatName = (seat: { state: string; office?: string; district?: string | null }) =>
   seat.office && STATE_CHAMBERS[seat.office] ? `${STATE_NAMES[seat.state]} ${chamberName(seat.state, seat.office)}${seat.district ? ` District ${stateDistrict(seat.district)}` : ""}` :
   seat.office === "president" ? "President" : seat.office === "governor" ? `${STATE_NAMES[seat.state]} Governor` : seat.office === "house" && NON_VOTING.has(seat.state) ? `${STATE_NAMES[seat.state]} Delegate` : seat.office === "house" && seat.district ? `${STATE_NAMES[seat.state]} ${districtName(seat.district)}` : `${STATE_NAMES[seat.state]} Senate`;
+
+// Who a photo comes from: Wikimedia Commons, or the site that shows it ("mgaleg.maryland.gov").
+export const photoCredit = (photo: string) =>
+  photo.includes("wikimedia.org") ? "Wikimedia Commons" : photo.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
+// Why someone has no votes to show. Votes in Congress are on file from 2013; a
+// state's are added one state at a time; a governor or a mayor casts none.
+export const noVotes = (office: { title: string; to: number | null } | null) =>
+  /^State (Senator|Representative)$/.test(office?.title ?? "") ? "Votes in the legislature not loaded yet"
+  : !/^U\.S\. (Senator|Representative)$/.test(office?.title ?? "") ? "No voting record"
+  : office!.to !== null && office!.to <= 2013 ? "No votes loaded (served before 2013)" : "No votes loaded";

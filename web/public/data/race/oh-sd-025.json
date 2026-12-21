@@ -13,6 +13,7 @@
   "general": "2026-11-03",
   "general_runoff": null
  },
+ "seats": 1,
  "rules": {
   "primary_type": "partisan",
   "primary_method": "plurality",
@@ -45,14 +46,45 @@
    "votes_on_record": 0,
    "positions": {},
    "reached": {
-    "stage": "primary",
-    "party": "DEM",
-    "votes": 16103,
-    "share": 0.5614,
-    "outcome": "advanced"
+    "stage": "general",
+    "party": null,
+    "votes": 93490,
+    "share": 0.7266,
+    "outcome": "won"
    },
    "ballots": [
-    "primary:DEM"
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 14251,
+   "name": "Don Roberts",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.donrobertsforohio.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 35086,
+    "share": 0.2727,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
    ],
    "withdrew": false,
    "status": null,
@@ -82,35 +114,6 @@
    },
    "ballots": [
     "primary:DEM"
-   ],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": null
-  },
-  {
-   "id": 14251,
-   "name": "Don Roberts",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": "https://www.donrobertsforohio.com/",
-   "raised": null,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": {
-    "stage": "primary",
-    "party": "REP",
-    "votes": 8142,
-    "share": 1.0,
-    "outcome": "advanced"
-   },
-   "ballots": [
-    "primary:REP"
    ],
    "withdrew": false,
    "status": null,
