@@ -8,7 +8,7 @@
  "cycle": 2026,
  "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-07-21",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -17,13 +17,15 @@
   "primary_type": "partisan",
   "primary_method": "plurality",
   "general_method": "plurality",
-  "verified": false
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar"
  },
  "held": true,
  "results": null,
  "polls": {
   "primary:REP": {
-   "held": null,
+   "held": "2026-07-21",
    "candidates": [
     {
      "id": 1600,

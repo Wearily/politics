@@ -9,15 +9,17 @@
  "nonvoting": false,
  "dates": {
   "primary": "2026-05-19",
-  "primary_runoff": null,
+  "primary_runoff": "2026-06-16",
   "general": "2026-11-03",
-  "general_runoff": null
+  "general_runoff": "2026-12-01"
  },
  "rules": {
   "primary_type": "partisan",
   "primary_method": "majority_runoff",
   "general_method": "majority_runoff",
-  "verified": false
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar and count"
  },
  "held": true,
  "results": null,
@@ -795,7 +797,7 @@
    }
   },
   "primary_runoff:REP": {
-   "held": null,
+   "held": "2026-06-16",
    "candidates": [
     {
      "id": 4889,
@@ -940,7 +942,7 @@
    "average_independent": null,
    "trend": [
     {
-     "date": "2026-05-25",
+     "date": "2026-05-26",
      "values": {
       "4888": 48.0,
       "4889": 45.3
@@ -948,7 +950,7 @@
      "polls": 3
     },
     {
-     "date": "2026-06-01",
+     "date": "2026-06-02",
      "values": {
       "4888": 46.8,
       "4889": 45.2
@@ -956,7 +958,7 @@
      "polls": 4
     },
     {
-     "date": "2026-06-08",
+     "date": "2026-06-09",
      "values": {
       "4888": 45.2,
       "4889": 46.8
@@ -964,7 +966,7 @@
      "polls": 4
     },
     {
-     "date": "2026-06-15",
+     "date": "2026-06-16",
      "values": {
       "4888": 44.7,
       "4889": 49.7

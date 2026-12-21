@@ -192,12 +192,19 @@ races:
   - {state: KY, district: "04"}
   - {state: KY, district: "05"}
   - {state: KY, district: "06"}
-  - {state: LA, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
-  - {state: LA, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
-  - {state: LA, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
-  - {state: LA, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
-  - {state: LA, district: "05", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
-  - {state: LA, district: "06", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  # Louisiana's House seats went back to the open system for 2026 (see the note on
+  # LA in us-senate-2026.yaml): everyone on one ballot on November 3, and a runoff
+  # on December 12 where nobody had a majority. The FEC calendar lists that runoff
+  # and two districts held one, so general_method is majority_runoff. The primary
+  # fields are still the closed-primary ones and are WRONG for these seats: no
+  # party primary was held for the House. There is no way to write "no primary"
+  # yet; the automatic rule check keeps flagging these six until there is.
+  - {state: LA, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "05", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "06", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
   - {state: ME, district: "01", primary_method: ranked_choice, general_method: ranked_choice}
   - {state: ME, district: "02", primary_method: ranked_choice, general_method: ranked_choice}
   - {state: MD, district: "01"}
@@ -458,6 +465,7 @@ races:
   # and the Northern Marianas put everyone on the November ballot. Not verified.
   - {state: DC, district: "00"}
   - {state: AS, district: "00"}
-  - {state: GU, district: "00"}
+  # The FEC calendar lists a general runoff on November 17 for both of these delegates.
+  - {state: GU, district: "00", general_method: majority_runoff}
   - {state: MP, district: "00"}
-  - {state: VI, district: "00"}
+  - {state: VI, district: "00", general_method: majority_runoff}

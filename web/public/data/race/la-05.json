@@ -8,16 +8,18 @@
  "cycle": 2026,
  "nonvoting": false,
  "dates": {
-  "primary": "2026-05-16",
+  "primary": "2026-08-07",
   "primary_runoff": null,
   "general": "2026-11-03",
-  "general_runoff": null
+  "general_runoff": "2026-12-12"
  },
  "rules": {
   "primary_type": "partisan",
   "primary_method": "majority_runoff",
-  "general_method": "plurality",
-  "verified": false
+  "general_method": "majority_runoff",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar and count"
  },
  "held": true,
  "results": null,

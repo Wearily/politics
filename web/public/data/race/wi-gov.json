@@ -8,7 +8,7 @@
  "cycle": 2026,
  "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-08-11",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -17,13 +17,15 @@
   "primary_type": "partisan",
   "primary_method": "plurality",
   "general_method": "plurality",
-  "verified": false
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar and count"
  },
  "held": true,
  "results": null,
  "polls": {
   "primary:DEM": {
-   "held": null,
+   "held": "2026-08-11",
    "candidates": [
     {
      "id": 5069,
@@ -437,7 +439,7 @@
    },
    "trend": [
     {
-     "date": "2026-08-06",
+     "date": "2026-08-11",
      "values": {
       "5069": 17.3,
       "5070": 40.7
@@ -462,7 +464,7 @@
    }
   },
   "primary:REP": {
-   "held": null,
+   "held": "2026-08-11",
    "candidates": [
     {
      "id": 894,
@@ -577,36 +579,14 @@
     }
    ],
    "trackers": [],
-   "average": {
-    "polls": 1,
-    "from": "2026-07-16",
-    "to": "2026-07-16",
-    "values": {
-     "5076": 2.0,
-     "894": 67.0
-    }
-   },
-   "average_independent": {
-    "polls": 1,
-    "from": "2026-07-16",
-    "to": "2026-07-16",
-    "values": {
-     "5076": 2.0,
-     "894": 67.0
-    }
-   },
+   "average": null,
+   "average_independent": null,
    "trend": [],
    "result": {
     "894": 95.3,
     "5076": 4.6
    },
-   "miss": {
-    "winner": 894,
-    "runner_up": 5076,
-    "polled_margin": 65.0,
-    "actual_margin": 90.7,
-    "difference": 25.7
-   }
+   "miss": null
   },
   "general:": {
    "held": "2026-11-03",

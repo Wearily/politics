@@ -8,7 +8,7 @@
  "cycle": 2026,
  "nonvoting": false,
  "dates": {
-  "primary": null,
+  "primary": "2026-08-18",
   "primary_runoff": null,
   "general": "2026-11-03",
   "general_runoff": null
@@ -17,13 +17,15 @@
   "primary_type": "partisan",
   "primary_method": "plurality",
   "general_method": "plurality",
-  "verified": false
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar and count"
  },
  "held": true,
  "results": null,
  "polls": {
   "primary:DEM": {
-   "held": null,
+   "held": "2026-08-18",
    "candidates": [
     {
      "id": 4882,
@@ -152,39 +154,17 @@
     }
    ],
    "trackers": [],
-   "average": {
-    "polls": 2,
-    "from": "2026-07-11",
-    "to": "2026-07-26",
-    "values": {
-     "4882": 44.5,
-     "4883": 7.5
-    }
-   },
-   "average_independent": {
-    "polls": 1,
-    "from": "2026-07-26",
-    "to": "2026-07-26",
-    "values": {
-     "4882": 47.0,
-     "4883": 4.0
-    }
-   },
+   "average": null,
+   "average_independent": null,
    "trend": [],
    "result": {
     "4882": 61.0,
     "4883": 15.1
    },
-   "miss": {
-    "winner": 4882,
-    "runner_up": 4883,
-    "polled_margin": 37.0,
-    "actual_margin": 45.8,
-    "difference": 8.8
-   }
+   "miss": null
   },
   "primary:REP": {
-   "held": null,
+   "held": "2026-08-18",
    "candidates": [
     {
      "id": 960,
@@ -934,25 +914,25 @@
     }
    ],
    "average": {
-    "polls": 4,
-    "from": "2026-07-23",
+    "polls": 2,
+    "from": "2026-07-29",
     "to": "2026-07-29",
     "values": {
-     "960": 44.2,
-     "4877": 16.5,
-     "4878": 9.8,
-     "4879": 9.2
+     "960": 48.0,
+     "4877": 23.0,
+     "4878": 11.0,
+     "4879": 5.0
     }
    },
    "average_independent": {
-    "polls": 2,
-    "from": "2026-07-26",
+    "polls": 1,
+    "from": "2026-07-29",
     "to": "2026-07-29",
     "values": {
-     "960": 47.5,
-     "4877": 24.0,
-     "4878": 7.0,
-     "4879": 7.0
+     "960": 46.0,
+     "4877": 30.0,
+     "4878": 10.0,
+     "4879": 6.0
     }
    },
    "trend": [
@@ -1050,9 +1030,9 @@
    "miss": {
     "winner": 960,
     "runner_up": 4877,
-    "polled_margin": 27.7,
+    "polled_margin": 25.0,
     "actual_margin": 22.6,
-    "difference": -5.1
+    "difference": -2.4
    }
   },
   "general:": {

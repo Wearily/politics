@@ -196,7 +196,10 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
                   "general": general and general.isoformat(),
                   "general_runoff": general_runoff and general_runoff.isoformat()},
         "rules": {"primary_type": primary_type, "primary_method": primary_method,
-                  "general_method": general_method, "verified": verified},
+                  "general_method": general_method, "verified": verified,
+                  # the automatic cross-check: weaker than a person reading the state's own rules
+                  **dict(zip(("check", "check_basis"), conn.execute(
+                      "select rules_check, rules_check_basis from race where id = %s", (race_id,)).fetchone()))},
         # A race is "held" once its last scheduled date has passed. Results are a separate feed.
         "held": bool(general and (general_runoff or general) < today),
         "results": None,

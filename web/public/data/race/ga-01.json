@@ -9,15 +9,17 @@
  "nonvoting": false,
  "dates": {
   "primary": "2026-05-19",
-  "primary_runoff": null,
+  "primary_runoff": "2026-06-16",
   "general": "2026-11-03",
-  "general_runoff": null
+  "general_runoff": "2026-12-01"
  },
  "rules": {
   "primary_type": "partisan",
   "primary_method": "majority_runoff",
   "general_method": "majority_runoff",
-  "verified": false
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar and count"
  },
  "held": true,
  "results": null,

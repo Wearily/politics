@@ -36,7 +36,7 @@ export type Race = {
   id: string; state: string; name: string; special: boolean;
   office?: Chamber; district?: string | null; cycle?: number; nonvoting?: boolean;
   dates: { primary: string | null; primary_runoff: string | null; general: string | null; general_runoff: string | null };
-  rules: { primary_type: string; primary_method: string; general_method: string; verified: boolean };
+  rules: { primary_type: string; primary_method: string; general_method: string; verified: boolean; check?: "agrees" | "differs" | null; check_basis?: string | null };
   held: boolean; results: null; candidates: Candidate[];
   issues?: import("./quiz").RaceIssue[];
 };

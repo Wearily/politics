@@ -18,25 +18,30 @@ def event(code, date, state="ZZ", district=None, party=None):
 
 # --- reading the calendar ---
 
-def test_only_regular_statewide_events_set_dates():
+def test_only_regular_events_set_dates():
     events = [event("P", "2026-06-02"), event("R", "2026-06-23", district=" "), event("G", "2026-11-03", district="00"),
               event("SP", "2026-03-10", district="07"),        # a special election in one district
-              event("P", "2026-08-04", district="07"),         # one district's own date: kept, not the state's
               event("P", "2026-05-01", party="LIB"),           # one party's event
               event("C", "2026-04-11")]                        # a convention
     assert election_calendar.regular_dates(events) == {"P": "2026-06-02", "R": "2026-06-23", "G": "2026-11-03"}
 
 
-def test_a_state_with_one_seat_takes_dates_written_for_its_district():
-    events = [event("P", "2026-08-18", district="01"), event("G", "2026-11-03", district="00")]
-    assert election_calendar.regular_dates(events) == {"G": "2026-11-03"}
-    assert election_calendar.regular_dates(events, only_seat=True) == {"P": "2026-08-18", "G": "2026-11-03"}
-
-
-def test_a_district_event_belongs_to_that_district_only():
+def test_an_event_belongs_to_its_own_district_only():
     events = [event("P", "2026-06-02"), event("SP", "2026-03-10", district="7")]
     assert len(election_calendar.events_for(events, "07", only_seat=False)) == 2
     assert len(election_calendar.events_for(events, "03", only_seat=False)) == 1
+    assert len(election_calendar.events_for(events, "00", only_seat=True)) == 2
+
+
+def test_a_district_that_votes_on_its_own_day_takes_its_own_dates():
+    """Alabama in 2026: some districts held their primary in May, the redrawn ones in August."""
+    events = [event("P", "2026-05-19", district="05"), event("PR", "2026-06-16", district="05"),
+              event("P", "2026-08-11", district="07"), event("R", "2026-06-16"), event("G", "2026-11-03")]
+    fifth = election_calendar.regular_dates(election_calendar.events_for(events, "05", only_seat=False))
+    seventh = election_calendar.regular_dates(election_calendar.events_for(events, "07", only_seat=False))
+    assert fifth == {"P": "2026-05-19", "R": "2026-06-16", "G": "2026-11-03"}
+    # The statewide runoff came before the seventh's primary, so it is not the seventh's runoff.
+    assert seventh == {"P": "2026-08-11", "G": "2026-11-03"}
 
 
 class Reply:

@@ -27,6 +27,7 @@ COPIED = "same day as the state's primary for Congress"
 # The FEC's codes for the regular events of a two-year cycle. Anything else
 # (special elections, conventions) is kept as an event and sets no date.
 REGULAR = {"P": "primary", "R": "primary_runoff", "G": "general", "GR": "general_runoff"}
+SAME_AS = {"PR": "R"}          # the FEC writes a primary runoff both ways
 
 # When the FEC refuses a request because the shared key is busy and there is
 # no saved copy to fall back on, wait and ask again a few times. The total
@@ -138,22 +139,25 @@ def events_for(events: list[dict], district: str | None, only_seat: bool) -> lis
             if event_district(event) is None or only_seat or event_district(event) == district]
 
 
-def regular_dates(events: list[dict], only_seat: bool = False) -> dict[str, str]:
-    """The dates of a race's regular events: {"P": ..., "R": ..., "G": ..., "GR": ...}.
+def regular_dates(events: list[dict]) -> dict[str, str]:
+    """The dates of a race's regular events, from the events that belong to
+    it (see events_for): {"P": ..., "R": ..., "G": ..., "GR": ...}.
 
-    Special elections and conventions are not regular. Nor is an event for one
-    party (it is kept, not applied) or, in a state with several districts, an
-    event the FEC wrote for one district: that is a special election or a
-    one-off, not the day the state votes. The earliest listing wins when the
-    calendar repeats a code."""
+    Special elections and conventions have codes of their own and set no
+    date. Nor does an event for one party: it is kept, not applied. A regular
+    event the FEC wrote for the race's own district (a state that redrew some
+    districts late and votes in them on another day) comes before the
+    statewide one. A runoff listed on or before the day of the vote it would
+    follow belongs to another district's timetable and is dropped."""
     dates: dict[str, str] = {}
-    for event in sorted(events, key=lambda e: e["election_date"] or ""):
-        code = event["election_type_id"]
-        if code not in REGULAR or event["election_party"] is not None or not event["election_date"]:
-            continue
-        if event_district(event) is not None and not only_seat:
-            continue
-        dates.setdefault(code, event["election_date"])
+    own_district_first = sorted(events, key=lambda e: (event_district(e) is None, e["election_date"] or ""))
+    for event in own_district_first:
+        code = SAME_AS.get(event["election_type_id"], event["election_type_id"])
+        if code in REGULAR and event["election_party"] is None and event["election_date"]:
+            dates.setdefault(code, event["election_date"])
+    for runoff, first in (("R", "P"), ("GR", "G")):
+        if runoff in dates and first in dates and dates[runoff] <= dates[first]:
+            del dates[runoff]
     return dates
 
 
@@ -193,7 +197,7 @@ def load_office(conn: psycopg.Connection, cycle: int, office: elections.Office, 
                  event["election_type_full"] or event["election_type_id"],
                  event["election_date"], event["election_party"], event["election_notes"], SOURCE))
 
-        dates = regular_dates(listed, only_seat)
+        dates = regular_dates(listed)
         for code, stage in REGULAR.items():
             # A runoff contest exists only once one was held; the date waits on the race until then.
             if code in dates:
@@ -210,16 +214,16 @@ def load_office(conn: psycopg.Connection, cycle: int, office: elections.Office, 
             mismatches[label] = problems
 
     return {"events": len(events), "races": len(races), "states_with_dates": len(states_dated),
-            "contests_dated": contests_dated, "rule_mismatches": _by_state(mismatches)}
+            "contests_dated": contests_dated, "rule_mismatches": _by_state(mismatches, {state: sum(race["state"] == state for race in races)
+                                                              for state in states_dated | {m[:2] for m in mismatches}})}
 
 
-def _by_state(mismatches: dict[str, list[str]]) -> dict[str, list[str]]:
-    """Fold a state's districts into one line when they all say the same thing."""
+def _by_state(mismatches: dict[str, list[str]], races_in_state: dict[str, int]) -> dict[str, list[str]]:
+    """Report a state once when all its races say the same thing, and name the districts otherwise."""
     grouped: dict[tuple, list[str]] = {}
     for label, problems in mismatches.items():
         grouped.setdefault((label[:2], tuple(problems)), []).append(label)
-    states = [state for state, _ in grouped]
-    return {(state if states.count(state) == 1 else ", ".join(labels)): list(problems)
+    return {(state if len(labels) == races_in_state[state] else ", ".join(labels)): list(problems)
             for (state, problems), labels in grouped.items()}
 
 

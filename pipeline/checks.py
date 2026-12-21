@@ -287,7 +287,7 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None) ->
     unverified = one("select count(*) from race where cycle = %s and office = %s and not rules_verified", where)
     if unverified:
         warnings.append(f"{unverified} races have election rules nobody has checked against the state "
-                        f"({rules['agrees']} of all races fit the calendar and the count, "
+                        f"({rules['agrees']} of all races fit the FEC calendar and what has been counted, "
                         f"{len(rules['differs'])} do not, {rules['nothing_to_compare']} had nothing to compare)")
     waiting = one("select count(*) from review_item where status = 'open' and kind = 'identity_match'")
     if waiting:
