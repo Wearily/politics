@@ -38,3 +38,5 @@ states:
   # Two elections in each district, for Position 1 and Position 2. Most have no general election count on the page yet.
   WA: {districts: 49, positions: 2, primary_type: top_two}
   KY: {districts: 100}
+  AL: {districts: 105, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  MT: {districts: 100}
