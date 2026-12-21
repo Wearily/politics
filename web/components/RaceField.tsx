@@ -49,9 +49,12 @@ function groupsFor(candidates: Candidate[], byParty: boolean): Group[] {
 }
 
 export function RaceField(props: { raceId: string; candidates: Candidate[]; byParty: boolean; polls: Record<string, ContestPolls> }) {
-  const [chosen, setChosen] = useState("all");
-  const [tab, setTab] = useState("results");
   const groups = groupsFor(props.candidates, props.byParty);
+  // Open on the latest round: the general election (or its runoff) once that ballot is known,
+  // and everyone while the race is still in its primaries.
+  const latest = groups.find((item) => item.id.startsWith("general_runoff:")) ?? groups.find((item) => item.id.startsWith("general:"));
+  const [chosen, setChosen] = useState(latest?.id ?? "all");
+  const [tab, setTab] = useState("results");
   const group = groups.find((item) => item.id === chosen) ?? EVERYONE;
   const matched = useRaceMatch(props.raceId);
   // With quiz answers saved, the people closest to you come first; otherwise the order the race file gives.
