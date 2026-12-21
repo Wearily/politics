@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { candidate, initials, legislature, legislatures, longDate, money, races, race, seatName, years, STATE_NAMES } from "../../../lib/data";
+import { candidate, initials, legislature, legislatures, longDate, money, races, race, seatName, stateRaces, years, STATE_NAMES } from "../../../lib/data";
 import { VoteList } from "../../../components/Votes";
 import { SectionNav } from "../../../components/SectionNav";
 import { Money } from "../../../components/Money";
@@ -9,7 +9,7 @@ import type { Positions } from "../../../lib/match";
 import { TopBar } from "../../../components/TopBar";
 
 export function generateStaticParams() {
-  const ids = new Set(races().flatMap((item) => race(item.id).candidates.map((person) => String(person.id))));
+  const ids = new Set([...races(), ...stateRaces()].flatMap((item) => race(item.id).candidates.map((person) => String(person.id))));
   for (const item of legislatures()) for (const chamber of legislature(item.state).chambers) for (const member of chamber.members) ids.add(String(member.id));
   return [...ids].map((id) => ({ id }));
 }

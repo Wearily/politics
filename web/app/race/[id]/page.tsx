@@ -53,8 +53,8 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
         {data.dates.general_runoff && <div><dt>General runoff, if needed</dt><dd>{longDate(data.dates.general_runoff)}</dd></div>}
       </dl>
       <p className="soft small">{method(data)}{!data.rules.verified && (
-        data.rules.check === "agrees" ? (data.rules.check_basis === "calendar and count" ? " (Matches the FEC’s election calendar and how the count went.)" : " (Matches the FEC’s election calendar.)")
-        : data.rules.check === "differs" ? " (Under review: the FEC’s election calendar does not match this rule.)"
+        data.rules.check === "agrees" ? (data.rules.check_basis === "calendar and count" ? " (Matches the FEC’s election calendar and how the count went.)" : data.rules.check_basis === "count" ? " (Fits how the count went.)" : " (Matches the FEC’s election calendar.)")
+        : data.rules.check === "differs" ? (data.rules.check_basis === "count" ? " (Under review: the count does not fit this rule.)" : " (Under review: the FEC’s election calendar does not match this rule.)")
         : " (Rule not yet checked.)")}</p>
 
       <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} polls={data.polls} />

@@ -60,16 +60,19 @@ const OUTCOME: Record<string, string> = { won: "Won", advanced: "Advanced" };
 function ContestView({ contest }: { contest: Contest }) {
   const top = contest.candidates[0]?.votes ?? 0;
   const final = contest.status === "final";
+  // Every vote is in, yet no source or outlet names a winner.
+  const unsettled = contest.status === "counting" && (contest.expected_share_counted ?? 0) >= 1 && contest.projections.length === 0;
   const sentence = label(contest);
   return (
     <div className="contest">
       {contest.simulated && <p className="simulated">Simulated count for testing. These are not real results.</p>}
       <p className="resultline">
-        <span className={`status s-${contest.status}`}>{STATUS[contest.status]}</span>
+        <span className={`status s-${contest.status}`}>{unsettled ? "No winner named" : STATUS[contest.status]}</span>
         <span className="soft small">
           {sentence.charAt(0).toUpperCase() + sentence.slice(1)}
-          {!final && contest.expected_share_counted !== null && ` · ${Math.round(contest.expected_share_counted * 100)}% of expected vote in`}
-          {!final && ` · updated ${clock(contest.updated)}`}
+          {unsettled && " · all votes reported, but our source does not name a winner"}
+          {!final && !unsettled && contest.expected_share_counted !== null && ` · ${Math.round(contest.expected_share_counted * 100)}% of expected vote in`}
+          {!final && !unsettled && ` · updated ${clock(contest.updated)}`}
         </span>
       </p>
       {contest.rounds > 1 && <p className="soft small">Ranked-choice count, round {contest.round} of {contest.rounds}{final ? "" : " so far"}.</p>}
@@ -91,7 +94,7 @@ function ContestView({ contest }: { contest: Contest }) {
           Source: {contest.sources.map((url) => <a key={url} href={url}>{new URL(url).hostname.replace(/^(www|en)\./, "")}</a>)}
         </p>
       )}
-      {(!final || contest.projections.length > 0) && (
+      {((!final && !unsettled) || contest.projections.length > 0) && (
         <>
           <h3 className="listhead">Who has projected a winner</h3>
           {contest.projections.length === 0

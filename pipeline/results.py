@@ -89,7 +89,7 @@ def race_results(conn: psycopg.Connection, race_id: int, as_of: datetime) -> dic
             "candidates": sorted(
                 ({"id": person_id, "name": names.get(person_id, "Other candidates"), "party": parties.get(person_id),
                   "outcome": outcomes.get(person_id),
-                  "votes": votes, "share": round(votes / total_votes, 4) if total_votes else 0.0}
+                  "votes": votes, "share": round(votes / total_votes, 6) if total_votes else 0.0}
                  for person_id, votes in totals.items()),
                 key=lambda c: -c["votes"]),
             "projections": projections,

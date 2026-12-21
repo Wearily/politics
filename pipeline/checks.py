@@ -161,7 +161,8 @@ def check_rules(conn: psycopg.Connection, cycle: int, office: str) -> dict:
     from . import election_calendar
     # Runoff contests appear with the results, after the calendar stage; give them their scheduled date.
     election_calendar.date_runoff_contests(conn, cycle)
-    calendar = election_calendar.listed_events(conn, cycle)
+    # The FEC schedules federal elections only; it says nothing about a state legislature's.
+    calendar = {} if office.startswith("state_") else election_calendar.listed_events(conn, cycle)
     counted: dict[int, list[dict]] = {}
     for race_id, stage, party, advanced in conn.execute(
             """
