@@ -1,0 +1,96 @@
+{
+ "id": "ga-hd-044",
+ "state": "GA",
+ "name": "Georgia State House district 44 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "044",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "majority_runoff",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 13036,
+   "name": "Danielle Bell",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://danielleforgeorgia.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 14543,
+    "share": 0.5202,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 6371,
+   "name": "Don Parsons",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://www.legis.ga.gov/api/images/default-source/portraits/parsons-don-184.jpg",
+   "website": "https://www.donparsons.org/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "GA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 13415,
+    "share": 0.4798,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 79,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "id": "tx-hd-047",
+ "state": "TX",
+ "name": "Texas State House district 47 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "047",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-03-03",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 13795,
+   "name": "Pooja Sethi",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.poojafortexas.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 57714,
+    "share": 0.6338,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 13797,
+   "name": "Jennifer Mushtaler",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.drjenfortexas.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 33352,
+    "share": 0.3662,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 13796,
+   "name": "Joseph Kopser",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 6653,
+    "share": 0.2392,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

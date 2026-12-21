@@ -1,0 +1,149 @@
+{
+ "id": "ga-hd-047",
+ "state": "GA",
+ "name": "Georgia State House district 47 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "047",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "majority_runoff",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 13030,
+   "name": "Jack Miller",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://jackmillerforgeorgia.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 13678,
+    "share": 0.5385,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 13033,
+   "name": "Lindsay Defranco",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.lindsayforga.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 11723,
+    "share": 0.4615,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 13031,
+   "name": "Brian Cochran",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1945,
+    "share": 0.3741,
+    "outcome": "advanced"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 13032,
+   "name": "Phoebe Eckhardt",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 693,
+    "share": 0.1333,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

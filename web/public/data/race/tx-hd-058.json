@@ -1,0 +1,124 @@
+{
+ "id": "tx-hd-058",
+ "state": "TX",
+ "name": "Texas State House district 58 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "058",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-03-03",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 11304,
+   "name": "Helen Kerwin",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://www.house.texas.gov/images/members/4575.jpg?v=1",
+   "website": "https://www.helenkerwin.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "TX",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 49275,
+    "share": 0.6775,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 79,
+   "money": null
+  },
+  {
+   "id": 13529,
+   "name": "Chris Oldham",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.oldham4texas.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 23454,
+    "share": 0.3225,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 13528,
+   "name": "Mary Louise Wells",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 7112,
+    "share": 0.3393,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

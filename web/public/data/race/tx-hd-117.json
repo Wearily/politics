@@ -1,0 +1,124 @@
+{
+ "id": "tx-hd-117",
+ "state": "TX",
+ "name": "Texas State House district 117 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "117",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-03-03",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 11362,
+   "name": "Philip Cortez",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://house.texas.gov/images/members/2365.jpg?v=2",
+   "website": "https://philipcortez.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "TX",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 44893,
+    "share": 0.693,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 48,
+   "money": null
+  },
+  {
+   "id": 13627,
+   "name": "Ben Mostyn",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://mostynfortexas.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 19892,
+    "share": 0.307,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 13626,
+   "name": "Robert Miahara",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 4302,
+    "share": 0.2724,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "tx-hd-032",
+ "state": "TX",
+ "name": "Texas State House district 32 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "032",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-03-03",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 11391,
+   "name": "Todd Hunter",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://house.texas.gov/images/members/3365.jpg?v=1",
+   "website": "https://www.electtoddhunter.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "TX",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 40075,
+    "share": 0.6035,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 73,
+   "money": null
+  },
+  {
+   "id": 13769,
+   "name": "Gabriel Lazano Marroquin",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 26330,
+    "share": 0.3965,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

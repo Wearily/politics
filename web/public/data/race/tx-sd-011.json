@@ -1,0 +1,124 @@
+{
+ "id": "tx-sd-011",
+ "state": "TX",
+ "name": "Texas State Senate district 11 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "011",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-03-03",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 11287,
+   "name": "Dennis Paul",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://house.texas.gov/images/members/3090.jpg?v=1",
+   "website": "https://house.texas.gov/members/3090",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "TX",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 175281,
+    "share": 0.5148,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 65,
+   "money": null
+  },
+  {
+   "id": 13995,
+   "name": "Shannon Dicely",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 165183,
+    "share": 0.4852,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  },
+  {
+   "id": 13996,
+   "name": "Cameron Rollwitz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 15705,
+    "share": 0.2525,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

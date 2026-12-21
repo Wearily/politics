@@ -1,0 +1,94 @@
+{
+ "id": "wi-hd-042",
+ "state": "WI",
+ "name": "Wisconsin State House district 42 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "042",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-11",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 12043,
+   "name": "Maureen McCarville",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": null,
+   "website": "https://www.mccarville4assembly.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "WI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 19180,
+    "share": 0.6197,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 68,
+   "money": null
+  },
+  {
+   "id": 13817,
+   "name": "Keith F. Miller",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.keithmillerforassembly.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 11772,
+    "share": 0.3803,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

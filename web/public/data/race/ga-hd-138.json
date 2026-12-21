@@ -1,0 +1,96 @@
+{
+ "id": "ga-hd-138",
+ "state": "GA",
+ "name": "Georgia State House district 138 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "138",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "majority_runoff",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 6533,
+   "name": "Vance Smith",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-vance-215.jpg",
+   "website": "https://www.votevancesmith.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "GA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 17205,
+    "share": 0.6757,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 74,
+   "money": null
+  },
+  {
+   "id": 13136,
+   "name": "Cyndie Hutchings",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.hutchings4house.org/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 8259,
+    "share": 0.3243,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

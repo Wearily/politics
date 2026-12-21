@@ -1,0 +1,94 @@
+{
+ "id": "fl-sd-026",
+ "state": "FL",
+ "name": "Florida State Senate district 26 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "026",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-18",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 6190,
+   "name": "David Silvers",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://myfloridahouse.gov//FileStores/Web/Imaging/Member/4627.jpg",
+   "website": "https://myfloridahouse.gov/Sections/Representatives/details.aspx?MemberId=4627&LegislativeTermId=90",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "FL",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 135408,
+    "share": 0.5806,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 47,
+   "money": null
+  },
+  {
+   "id": 13957,
+   "name": "Rick Roth",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official%20legislative%20portrait%20of%20State%20Representative%20Rick%20Roth.jpg",
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 97826,
+    "share": 0.4194,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

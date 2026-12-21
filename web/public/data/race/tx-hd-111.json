@@ -1,0 +1,65 @@
+{
+ "id": "tx-hd-111",
+ "state": "TX",
+ "name": "Texas State House district 111 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "111",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-03-03",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "majority_runoff",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "differs",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 11405,
+   "name": "Yvonne Davis",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": null,
+   "website": "https://house.texas.gov/members/2625",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "TX",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 52018,
+    "share": 1.0,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 71,
+   "money": null
+  }
+ ]
+}

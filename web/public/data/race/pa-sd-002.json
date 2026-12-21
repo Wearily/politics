@@ -1,0 +1,65 @@
+{
+ "id": "pa-sd-002",
+ "state": "PA",
+ "name": "Pennsylvania State Senate district 2 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "002",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 10522,
+   "name": "Tina Tartaglione",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://www.palegis.us/resources/images/members/300/277.jpg",
+   "website": "https://www.legis.state.pa.us/cfdocs/legis/home/member_information/Senate_bio.cfm?id=277",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "PA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 13,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 39355,
+    "share": 1.0,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 66,
+   "money": null
+  }
+ ]
+}

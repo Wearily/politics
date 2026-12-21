@@ -1,0 +1,94 @@
+{
+ "id": "wi-sd-031",
+ "state": "WI",
+ "name": "Wisconsin State Senate district 31 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "031",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-11",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 12011,
+   "name": "Jeff Smith",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://docs.legis.wisconsin.gov/2023/legislators/senate/2433.jpg",
+   "website": "https://docs.legis.wisconsin.gov/2019/legislators/senate/1944",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "WI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 48231,
+    "share": 0.5844,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 71,
+   "money": null
+  },
+  {
+   "id": 12932,
+   "name": "Michele Magadance Skinner",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 34302,
+    "share": 0.4156,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

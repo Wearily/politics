@@ -1,0 +1,94 @@
+{
+ "id": "wi-hd-062",
+ "state": "WI",
+ "name": "Wisconsin State House district 62 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "062",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-11",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 11972,
+   "name": "Angelina Cruz",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": null,
+   "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2893",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "WI",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 13444,
+    "share": 0.6645,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 47,
+   "money": null
+  },
+  {
+   "id": 13915,
+   "name": "Mike Bellagio",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 6789,
+    "share": 0.3355,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

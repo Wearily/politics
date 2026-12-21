@@ -1,0 +1,94 @@
+{
+ "id": "pa-sd-046",
+ "state": "PA",
+ "name": "Pennsylvania State Senate district 46 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "046",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 10509,
+   "name": "Camera Bartolotta",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://www.palegis.us/resources/images/members/300/1698.jpg",
+   "website": "https://cameraforsenate.com/",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "PA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 18,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 50400,
+    "share": 0.5599,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 63,
+   "money": null
+  },
+  {
+   "id": 12913,
+   "name": "Jodie Borello",
+   "party": null,
+   "party_name": "Party not listed",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 39621,
+    "share": 0.4401,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "pa-sd-038",
+ "state": "PA",
+ "name": "Pennsylvania State Senate district 38 2026",
+ "special": false,
+ "office": "state-senate",
+ "district": "038",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-05-19",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 10631,
+   "name": "Lindsey Williams",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://www.palegis.us/resources/images/members/300/1803.jpg",
+   "website": "https://lindseyforpa.com/",
+   "raised": null,
+   "office": {
+    "title": "State Senator",
+    "state": "PA",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 15,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 74356,
+    "share": 0.6377,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 43,
+   "money": null
+  },
+  {
+   "id": 12915,
+   "name": "Thomas West",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://westforpa.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 42251,
+    "share": 0.3623,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}
