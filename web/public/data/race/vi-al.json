@@ -25,7 +25,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 12361,
@@ -121,8 +121,8 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": true,
-   "photo": null,
-   "website": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Stacey%20E.%20Plaskett%20%28VI%29.jpg",
+   "website": "https://plaskett.house.gov/",
    "raised": 712670,
    "office": {
     "title": "U.S. Representative",
@@ -130,8 +130,93 @@
     "from": 2015,
     "to": null
    },
-   "votes_on_record": 0,
-   "positions": {},
+   "votes_on_record": 910,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.5,
+      0.427
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.408,
+      0.692
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.5,
+      0.586
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.787,
+      0.329
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.249
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.71,
+      0.495
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.5,
+      0.625
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.27,
+      0.417
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.5,
+      0.408
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.5,
+      0.428
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -0.623,
+      0.364
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.26
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.76,
+      0.36
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.693,
+      0.377
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": true,

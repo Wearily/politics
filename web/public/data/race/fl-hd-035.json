@@ -1,0 +1,94 @@
+{
+ "id": "fl-hd-035",
+ "state": "FL",
+ "name": "Florida State House district 35 2026",
+ "special": false,
+ "office": "state-house",
+ "district": "035",
+ "cycle": 2026,
+ "nonvoting": false,
+ "dates": {
+  "primary": "2026-08-18",
+  "primary_runoff": null,
+  "general": "2026-11-03",
+  "general_runoff": null
+ },
+ "rules": {
+  "primary_type": "partisan",
+  "primary_method": "plurality",
+  "general_method": "plurality",
+  "verified": false,
+  "check": "agrees",
+  "check_basis": "calendar"
+ },
+ "held": true,
+ "results": null,
+ "polls": {},
+ "issues": [],
+ "positions_trial": false,
+ "candidates": [
+  {
+   "id": 6197,
+   "name": "Eric Gray",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric%20Gray.jpg",
+   "website": "https://ericgrayforflorida.com/",
+   "raised": null,
+   "office": {
+    "title": "State Representative",
+    "state": "FL",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 41052,
+    "share": 0.5611,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 51,
+   "money": null
+  },
+  {
+   "id": 14098,
+   "name": "Erika Booth",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": true,
+   "photo": null,
+   "website": "https://erikaboothfl.com/",
+   "raised": null,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 32117,
+    "share": 0.4389,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": null
+  }
+ ]
+}

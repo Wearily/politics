@@ -25,7 +25,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 12347,
@@ -210,12 +210,12 @@
   },
   {
    "id": 12323,
-   "name": "Eleanor Norton",
+   "name": "Eleanor Holmes Norton",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": true,
-   "photo": null,
-   "website": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Eleanorholmesnorton.jpg",
+   "website": "https://norton.house.gov/",
    "raised": 53775,
    "office": {
     "title": "U.S. Representative",
@@ -223,8 +223,165 @@
     "from": 1991,
     "to": null
    },
-   "votes_on_record": 0,
-   "positions": {},
+   "votes_on_record": 910,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.627,
+      0.839
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.455,
+      0.999
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.555,
+      0.971
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      0.0,
+      0.292
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.5,
+      0.288
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.334
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.02,
+      0.297
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.5,
+      0.298
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -1.0,
+      0.374
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.589,
+      0.722
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.5,
+      0.502
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.668,
+      0.573
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.5,
+      0.625
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -1.0,
+      0.255
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.27,
+      0.417
+     ]
+    },
+    "imm_legal_levels": {
+     "record": [
+      0.5,
+      0.354
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.407,
+      0.596
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      0.292,
+      0.605
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.5,
+      0.428
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.292,
+      0.637
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -0.65,
+      0.546
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.734,
+      0.377
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.26
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.666,
+      0.502
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -1.0,
+      0.313
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.245
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": true,

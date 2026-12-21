@@ -25,16 +25,16 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 12328,
-   "name": "Aumua Amata Radewagen",
+   "name": "Amata Coleman Radewagen",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": true,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Aumua%20Amata%20Radewagen%20congressional%20photo%20%28cropped%29.jpg",
-   "website": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JBA%20celebrates%20AAPIHM%20170524-F-AG923-0135.jpg",
+   "website": "https://radewagen.house.gov/",
    "raised": 73316,
    "office": {
     "title": "U.S. Representative",
@@ -42,8 +42,27 @@
     "from": 2015,
     "to": null
    },
-   "votes_on_record": 0,
-   "positions": {},
+   "votes_on_record": 910,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.285,
+      0.832
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.589,
+      0.611
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.719,
+      0.488
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,

@@ -44,8 +44,17 @@
    },
    "votes_on_record": 0,
    "positions": {},
-   "reached": null,
-   "ballots": [],
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 19717,
+    "share": 1.0,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
    "withdrew": false,
    "status": null,
    "status_source": null,

@@ -470,7 +470,7 @@
   }
  },
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 4973,
@@ -487,8 +487,63 @@
     "from": 2025,
     "to": null
    },
-   "votes_on_record": 0,
-   "positions": {},
+   "votes_on_record": 1159,
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.259,
+      0.621
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.5,
+      0.294
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      -0.5,
+      0.318
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.583
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.5,
+      0.26
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      -0.543,
+      0.319
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.857,
+      0.375
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.5,
+      0.269
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      -0.097,
+      0.274
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
