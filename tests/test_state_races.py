@@ -235,3 +235,15 @@ def test_a_district_breakdown_list_is_read_as_general_elections():
     # a district with a heading of its own is read from there, not from the list
     both = state_races.sections("== District 2 ==\n{{Election box begin | title=General election}}\n{{Election box end}}\n" + BREAKDOWN)
     assert "District breakdown" not in both["002"] and "Lee Rival" not in both["002"]
+
+
+def test_a_general_table_under_a_candidates_heading_is_the_general_election():
+    from pipeline import wikipedia
+    box = wikipedia.Box(["Candidates"], "2026 Florida House of Representatives election, 2nd District", None)
+    assert state_races.classify(box) == ("general", None)
+
+
+def test_a_table_titled_with_its_district_is_the_general_whatever_its_heading():
+    from pipeline import wikipedia
+    box = wikipedia.Box(["Endorsements"], "2026 Florida House of Representatives election, 42nd District", None)
+    assert state_races.classify(box) == ("general", None)

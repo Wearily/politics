@@ -27,11 +27,11 @@ def candidates(wikitext: str, sort=wikipedia.classify) -> dict[str, dict]:
     spelled: dict[frozenset, str] = {}
     for box in wikipedia.parse_boxes(wikitext):
         contest = sort(box)
-        if contest is None or not box.total:
-            continue
+        if contest is None or not (box.total or any(line.winner for line in box.lines)):
+            continue                         # an unopposed candidate has no votes but is still on the ballot
         stage, party = contest
         for line in box.lines:
-            share = line.votes / box.total
+            share = line.votes / box.total if box.total else 1.0
             if share < MIN_SHARE and not line.winner:
                 continue
             # One person under two spellings ("Aaron Guckian", "Aaron C. Guckian") is one line on the roster.

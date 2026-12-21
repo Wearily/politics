@@ -84,3 +84,35 @@ def test_ballot_names_that_differ_from_filed_names():
 def test_campaign_sites_listed_at_the_foot_of_the_page():
     page = "== External links ==\n'''Official campaign websites'''\n* [https://www.kenpaxton.com/ Ken Paxton (R)]\n* [https://jamestalarico.com/ James Talarico (D)]\n{{nav}}"
     assert wikipedia.campaign_sites(page) == [("Ken Paxton", "https://www.kenpaxton.com/"), ("James Talarico", "https://jamestalarico.com/")]
+
+
+def test_a_linked_article_beats_a_spelling_difference():
+    people = [(1, "Beth Llewellyn", "McLaughlin", "DEM", {"Beth Llewellyn McLaughlin"}), (2, "Vince", "Perez", "DEM", {"Vince Perez"})]
+    lines = [wikipedia.Line("Beth Llwellyn McLaughlin", "", 5, True, "Beth_Llewellyn_McLaughlin"),
+             wikipedia.Line("Vincent Perez", "", 4, False, "Vince_Perez")]
+    assert wikipedia.match_people(lines, people) == {"Beth Llwellyn McLaughlin": 1, "Vincent Perez": 2}
+
+
+def test_unopposed_candidates_without_votes_win_and_nowrap_is_unwrapped():
+    page = """== General election ==
+{{Election box begin no change| title=General election}}
+{{Election box candidate unopposed with party link
+ |party = Republican Party (US)
+ |candidate = {{nowrap|[[Jason Shoaf]] (incumbent)}}
+ |votes = 
+}}
+{{Election box end}}
+"""
+    (box,) = wikipedia.parse_boxes(page)
+    assert [(l.name, l.votes, l.winner, l.article) for l in box.lines] == [("Jason Shoaf", 0, True, "Jason Shoaf")]
+    assert wikipedia.plain("{{nowrap|[[Ann Lee]] (incumbent)}}") == "Ann Lee"
+
+
+def test_an_unopposed_candidate_joins_the_ballot_roster():
+    from pipeline import ballot_roster
+    page = """== General election ==
+{{Election box begin no change| title=General election}}
+{{Election box candidate unopposed with party link |party = Democratic Party (US) |candidate = [[Gallop Franklin]] (incumbent) |votes = }}
+{{Election box end}}
+"""
+    assert ballot_roster.candidates(page)["Gallop Franklin"]["article"] == "Gallop Franklin"

@@ -142,11 +142,13 @@ def classify(box: wikipedia.Box) -> tuple[str, str | None] | None:
     by_heading = wikipedia.classify(box)
     if by_heading:
         return by_heading
+    if re.search(r"election, \d+(?:st|nd|rd|th) district$", title.strip()):
+        return ("general_runoff" if runoff else "general"), None       # "2026 ... election, 42nd District", wherever it sits
     if title.replace("results", "").strip() in NONPARTISAN_PRIMARIES:
         return "primary", None
     if "primary" in title:
         return None                                  # a minor party's primary
-    if box.headings and box.headings[0].lower() not in ("results", "election results"):
+    if box.headings and box.headings[0].lower() not in ("results", "election results", "candidates"):
         return None                                  # under a heading that names no contest this project tracks
     return ("general_runoff" if runoff else "general"), None
 

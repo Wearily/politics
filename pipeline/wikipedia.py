@@ -126,6 +126,7 @@ def plain(text: str) -> str:
     text = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", text, flags=re.S)
     text = re.split(r"<br\s*/?>", text)[0]             # a ticket: keep the name at its head, not the running mate
     text = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", text)
+    text = re.sub(r"\{\{\s*nowrap\s*\|([^{}]*)\}\}", r"\1", text, flags=re.I)   # {{nowrap|[[Name]]}} is just the name
     text = re.sub(r"\{\{[^{}]*\}\}", "", text)
     text = re.sub(r"\([^)]*\)", "", text)              # (incumbent), (withdrew), (write-in)
     return re.sub(r"\s+", " ", text.replace("'''", "").replace("''", "")).strip(" '†‡*")
@@ -193,21 +194,24 @@ def parse_boxes(wikitext: str) -> list[Box]:
             box = None if name.startswith("election box end") else box
         elif "candidate" in name or "write-in" in name:
             votes = _number(values.get("votes", ""))
-            if votes is None:
+            unopposed = "unopposed" in name or "unopposed" in values.get("votes", "").lower()
+            if votes is None and not unopposed:
                 continue
+            votes = votes or 0
             # A ticket lists the running mate after the candidate: keep the first name.
             ticket = re.match(r"\{\{\s*(?:ubl|unbulleted list|plainlist|plain list)\s*\|(.*)\}\}\s*$",
                               values.get("candidate", ""), re.I | re.S)
             if ticket:
                 first = re.match(r"\s*\*?\s*((?:\[\[[^\]]*\]\]|[^|\[\n])*)", ticket.group(1))
                 values["candidate"] = first.group(1) if first else ""
-            values["candidate"] = re.split(r"<br\s*/?>|\s/\s", values.get("candidate", ""))[0]
+            values["candidate"] = re.sub(r"\{\{\s*nowrap\s*\|([^{}]*)\}\}", r"\1", values.get("candidate", ""), flags=re.I)
+            values["candidate"] = re.split(r"<br\s*/?>|\s/\s", values["candidate"])[0]
             person = plain(values.get("candidate", ""))
             if "write-in" in name or not person or person.lower() in ("write-in", "write-ins", "other", "others", "scattering"):
                 box.other_votes += votes
             else:
                 link = re.search(r"\[\[([^\]|#]+)", values.get("candidate", ""))
-                box.lines.append(Line(person, plain(values.get("party", "")), votes, "winning" in name,
+                box.lines.append(Line(person, plain(values.get("party", "")), votes, "winning" in name or unopposed,
                                       link and link.group(1).strip(),
                                       bool(re.search(r"\(\s*incumbent\b", values.get("candidate", ""), re.I))))
     return [b for b in boxes if b.lines]
@@ -363,15 +367,29 @@ def _initials(name: str) -> set[str]:
     return {word[0].lower() for word in re.sub(r"[^\w ]", " ", name).split() if len(word) == 1}
 
 
+def _article_key(article: str | None) -> str | None:
+    text = " ".join((article or "").replace("_", " ").split())
+    return text[:1].upper() + text[1:] if text else None
+
+
 def match_people(lines: list[Line], people: list[tuple], party: str | None = None) -> dict[str, int]:
     """Table name -> person id. `people` are (id, first name, last name, party)
     for everyone registered in the race. A name is matched when exactly one
     person fits it and that person fits no other name in the table. Someone
     who goes by a name they did not file under ("Buddy Carter", filed as Earl)
     is matched on last name and party when both are the only one in the race."""
-    people = [tuple(person) + (None,) * (4 - len(person)) for person in people]
     fits: dict[str, list[int]] = {}
+    people = [tuple(person) + (None,) * (5 - len(person)) for person in people]
+    by_article: dict[str, list[tuple]] = {}
+    for person in people:
+        for article in person[4] or ():
+            by_article.setdefault(_article_key(article), []).append(person)
     for line in lines:
+        # The article a table links is the surest sign of who a line is: spelling and nicknames do not matter.
+        linked = by_article.get(_article_key(line.article)) if line.article else None
+        if linked and len({p[0] for p in linked}) == 1:
+            fits[line.name] = [linked[0][0]]
+            continue
         found = [p for p in people if same_person(line.name, p[1], p[2])]
         if len(found) > 1 and _initials(line.name):          # "Dan S. Sullivan" is not "Daniel J Sullivan"
             agreeing = [p for p in found if not _initials(p[1]) or _initials(p[1]) & _initials(line.name)]
@@ -456,7 +474,9 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
             continue
         people = conn.execute(
             "select p.id, coalesce(p.first_name, ''), p.last_name, "
-            "case when rc.party_code = 'DFL' then 'DEM' else rc.party_code end from race_candidate rc "
+            "case when rc.party_code = 'DFL' then 'DEM' else rc.party_code end, "
+            "(select array_agg(x.value) from person_external_id x where x.person_id = p.id and x.scheme = 'wikipedia') "
+            "from race_candidate rc "
             "join person p on p.id = rc.person_id where rc.race_id = %s", (race_id,)).fetchall()
         sites = campaign_sites(text)
         site_of = match_people([Line(name, "", 0, False) for name, _ in sites], people)
@@ -467,7 +487,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
                     (url, site_of[name])).rowcount
         # People pictured in the page's summary box: a photo for anyone who has none, and their article.
         pictured = infobox_photos(text)
-        shown = match_people([Line(name, "", 0, False) for name, _, _ in pictured], people)
+        shown = match_people([Line(name, "", 0, False, article) for name, _, article in pictured], people)
         for name, file, article in pictured:
             if name in shown:
                 report["photos_from_race_page"] += conn.execute(
