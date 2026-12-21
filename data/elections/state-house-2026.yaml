@@ -17,3 +17,8 @@ defaults:
 # verified: true only after the rules are checked against the state's election office.
 states:
   MI: {districts: 110}
+  WI: {districts: 99, page: "2026 Wisconsin State Assembly election"}
+  GA: {districts: 180, primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  NC: {districts: 120, primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  OH: {districts: 99}
+  TX: {districts: 150, primary_method: majority_runoff, primary_runoff_threshold: 0.5}

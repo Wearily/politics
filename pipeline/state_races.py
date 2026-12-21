@@ -81,10 +81,45 @@ def sections(wikitext: str) -> dict[str, str]:
                         wikitext[body:end], flags=re.M)
         code = district_code(found.group(1) or found.group(2))
         parts[code] = parts.get(code, "") + raised
+    for code, table in inline_districts(wikitext, [(start, level, text) for start, _, level, text in headings]).items():
+        parts.setdefault(code, table)
     for code, bullets in campaign_site_lists(wikitext).items():
         if code in parts:
             parts[code] += "\n== External links ==\n" + bullets
     return parts
+
+
+def inline_districts(wikitext: str, headings: list[tuple[int, int, str]]) -> dict[str, str]:
+    """Districts a page reports in one "district breakdown" list rather than
+    under a heading each (Pennsylvania): `{{Election box inline incumbent
+    | race = [[...|7]]}}` and the candidates after it. Each becomes that
+    district's general election table, written as an ordinary election box;
+    the winner is the name in bold. A list under a heading about a primary or
+    a special election is not read."""
+    found: dict[str, list[str]] = {}
+    current = None
+    for start, name, body in wikipedia._templates(wikitext):
+        if not name.startswith("election box inline"):
+            current = None
+        elif name.startswith("election box inline incumbent"):
+            path: dict[int, str] = {}
+            for position, level, text in headings:
+                if position > start:
+                    break
+                path = {k: v for k, v in path.items() if k < level} | {level: text}
+            number = re.fullmatch(r"(?:District )?(\d+)", wikipedia.plain(wikipedia._fields(body).get("race", "")), re.I)
+            skipped = any(word in heading.lower() for heading in path.values() for word in ("primary", "special"))
+            current = None if skipped or not number else district_code(number.group(1))
+            if current in found:                       # listed twice: neither copy is trusted
+                found[current] = []
+                current = None
+            elif current:
+                found[current] = []
+        elif current and "candidate" in name:
+            bold = wikipedia._fields(body).get("candidate", "").startswith("'''")
+            found[current].append("{{Election box %scandidate with party link%s}}" % ("winning " if bold else "", body))
+    return {code: "\n== General election ==\n{{Election box begin | title=General election}}\n" + "\n".join(lines)
+            + "\n{{Election box end}}\n" for code, lines in found.items() if lines}
 
 
 NONPARTISAN_PRIMARIES = ("primary", "primary election", "nonpartisan primary", "blanket primary",

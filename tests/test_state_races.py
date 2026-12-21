@@ -194,3 +194,44 @@ def test_a_name_alone_never_merges(conn):
     seat_member(conn, "Pat Testtwin", "DEM", "state_house", "3")
     seat_member(conn, "Pat Testtwin", "DEM", "state_house", "4")
     assert find(conn, "Pat Testtwin", "DEM", None, "state_senate", "009", numbers)[1] == "new"
+
+
+BREAKDOWN = """
+== Special elections ==
+{{Election box inline begin no change}}
+{{Election box inline incumbent | race = [[Xx Senate, District 9|9]] | incumbent = None }}
+{{Election box inline candidate with party link no change | party = Xx Democratic Party | candidate = '''Sam Special''' | votes = 10 }}
+{{Election box inline end}}
+== General election ==
+=== District breakdown ===
+{{Election box inline begin no change | type=District }}
+{{Election box inline incumbent
+| race       = [[Xx Senate, District 2|2]]<ref>a source</ref>
+| incumbent  = [[Ann Holder]]
+| status     = Reelected
+}}
+{{Election box inline candidate with party link no change
+| party      = Xx Democratic Party
+| candidate  = '''[[Ann Holder]]'''
+| votes      =30,000
+}}{{Election box inline candidate with party link no change
+| party      = Xx Republican Party
+| candidate  = Lee Rival
+| votes      =10,000
+}}{{Election box inline incumbent | race = [[Xx Senate, District 4|4]] | incumbent = [[Old Member]] }}
+{{Election box inline candidate with party link no change | party = Xx Republican Party | candidate = '''Jo Red''' | votes = }}
+{{Election box inline end}}
+"""
+
+
+def test_a_district_breakdown_list_is_read_as_general_elections():
+    parts = state_races.sections(BREAKDOWN)
+    assert sorted(parts) == ["002", "004"]                    # the special election's list is not read
+    general = contests(parts["002"])[("general", None)]
+    assert [(line.name, line.party, line.votes, line.winner, line.article) for line in general.lines] == [
+        ("Ann Holder", "Xx Democratic Party", 30000, True, "Ann Holder"), ("Lee Rival", "Xx Republican Party", 10000, False, None)]
+    assert ballot_roster.candidates(parts["002"], state_races.classify)["Lee Rival"]["party"] == "REP"
+    assert contests(parts["004"]) == {}                       # no votes counted yet: nothing to load
+    # a district with a heading of its own is read from there, not from the list
+    both = state_races.sections("== District 2 ==\n{{Election box begin | title=General election}}\n{{Election box end}}\n" + BREAKDOWN)
+    assert "District breakdown" not in both["002"] and "Lee Rival" not in both["002"]
