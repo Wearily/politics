@@ -57,6 +57,7 @@ export default async function LegislaturePage({ params }: { params: Promise<{ st
             <div className="seatbar" aria-hidden="true">
               {parties.map(([party, count]) => <span key={party} className={`p-${party.toLowerCase()}`} style={{ flexGrow: count.seats }} />)}
             </div>
+            <Elections races={chamber.races ?? []} />
             <ul className="members">
               {chamber.members.map((member) => <MemberCard key={member.id} member={member} races={chamber.races ?? []} />)}
             </ul>
@@ -67,6 +68,36 @@ export default async function LegislaturePage({ params }: { params: Promise<{ st
         Members and votes come from Open States, which reads the legislature’s own journals. “With party” counts votes where the member sided with most of their own party.
       </p>
     </main>
+  );
+}
+
+// Every district's election in one list, so a seat can be found without knowing who holds it.
+function Elections({ races }: { races: SeatRace[] }) {
+  if (!races.length) return null;
+  const cycle = Math.max(...races.map((item) => item.cycle));
+  const listed = races.filter((item) => item.cycle === cycle);
+  return (
+    <details className="districts">
+      <summary>{cycle} elections · {listed.length} {listed.length === 1 ? "race" : "races"}</summary>
+      <ul>
+        {listed.map((item) => {
+          const position = item.id.match(/-p(\d)(?:-special)?$/)?.[1];
+          const winners = item.winners ?? (item.winner ? [item.winner] : []);
+          return (
+            <li key={item.id}>
+              <Link href={`/race/${item.id}`} prefetch={false}>
+                <span className="racename">District {item.district}{position && `, Position ${position}`}{item.special && " (special)"}</span>
+                {winners.length
+                  ? <span className="small">Won by {winners.map((person, index) => (
+                      <span key={person.name}>{index > 0 && ", "}<span className={`party p-${(person.party ?? "").toLowerCase()}`}>{person.name}</span></span>
+                    ))}</span>
+                  : <span className="soft small">{item.candidates} {item.candidates === 1 ? "candidate" : "candidates"}</span>}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </details>
   );
 }
 
