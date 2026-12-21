@@ -52,7 +52,7 @@
     },
     "econ_regulation": {
      "record": [
-      0.452,
+      0.329,
       1.0
      ]
     },
@@ -64,8 +64,14 @@
     },
     "econ_trade": {
      "record": [
-      0.0,
-      0.307
+      0.109,
+      0.478
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.267
      ]
     },
     "energy_clean": {
@@ -82,14 +88,14 @@
     },
     "energy_fossil": {
      "record": [
-      -0.588,
-      0.987
+      -0.574,
+      0.994
      ]
     },
     "foreign_engagement": {
      "record": [
-      0.5,
-      0.254
+      0.382,
+      0.426
      ]
     },
     "foreign_israel": {
@@ -122,6 +128,12 @@
       0.632
      ]
     },
+    "imm_asylum": {
+     "record": [
+      -0.5,
+      0.399
+     ]
+    },
     "imm_enforcement": {
      "record": [
       0.5,
@@ -152,10 +164,22 @@
       0.775
      ]
     },
+    "safety_housing": {
+     "record": [
+      0.0,
+      0.477
+     ]
+    },
     "tech_privacy": {
      "record": [
+      -0.147,
+      0.57
+     ]
+    },
+    "tech_speech": {
+     "record": [
       -0.5,
-      0.36
+      0.462
      ]
     }
    },
@@ -283,20 +307,20 @@
    "positions": {
     "econ_labor": {
      "record": [
-      0.25,
-      0.263
+      0.354,
+      0.406
      ]
     },
     "econ_regulation": {
      "record": [
-      0.27,
+      0.098,
       1.0
      ]
     },
     "econ_spending": {
      "record": [
-      0.117,
-      0.62
+      0.243,
+      0.764
      ]
     },
     "econ_top_tax": {
@@ -332,19 +356,31 @@
     "foreign_china": {
      "record": [
       0.0,
-      0.393
+      0.701
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.5,
+      0.399
      ]
     },
     "foreign_israel": {
      "record": [
-      0.521,
-      0.65
+      0.514,
+      0.793
      ]
     },
     "foreign_ukraine": {
      "record": [
       -0.5,
       0.295
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      -0.059,
+      0.679
      ]
     },
     "guns_carry": {
@@ -367,14 +403,14 @@
     },
     "justice_policing": {
      "record": [
-      -0.007,
-      0.607
+      -0.19,
+      0.773
      ]
     },
     "justice_sentencing": {
      "record": [
-      0.5,
-      0.612
+      0.261,
+      0.711
      ]
     },
     "rights_dei": {

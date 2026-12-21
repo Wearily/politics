@@ -52,7 +52,7 @@
     },
     "econ_regulation": {
      "record": [
-      0.019,
+      -0.021,
       1.0
      ]
     },
@@ -70,14 +70,20 @@
     },
     "econ_trade": {
      "record": [
-      0.0,
-      0.507
+      -0.154,
+      0.64
      ]
     },
     "edu_college": {
      "record": [
       -0.25,
       0.409
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      0.25,
+      0.31
      ]
     },
     "energy_clean": {
@@ -94,26 +100,38 @@
     },
     "energy_fossil": {
      "record": [
-      0.157,
-      0.963
+      0.169,
+      0.978
      ]
     },
     "foreign_china": {
      "record": [
       0.0,
-      0.655
+      0.83
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.455,
+      0.623
      ]
     },
     "foreign_israel": {
      "record": [
-      -0.323,
-      0.509
+      0.026,
+      0.709
      ]
     },
     "foreign_ukraine": {
      "record": [
       -0.715,
       0.645
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      -0.25,
+      0.571
      ]
     },
     "gov_voting": {
@@ -137,7 +155,7 @@
     "imm_asylum": {
      "record": [
       0.25,
-      0.247
+      0.39
      ]
     },
     "imm_enforcement": {
@@ -154,8 +172,8 @@
     },
     "justice_policing": {
      "record": [
-      -0.33,
-      0.811
+      -0.353,
+      0.854
      ]
     },
     "justice_sentencing": {
@@ -176,10 +194,22 @@
       0.222
      ]
     },
+    "safety_housing": {
+     "record": [
+      0.081,
+      0.538
+     ]
+    },
     "tech_privacy": {
      "record": [
-      0.018,
-      0.562
+      -0.06,
+      0.776
+     ]
+    },
+    "tech_speech": {
+     "record": [
+      -0.5,
+      0.462
      ]
     }
    },
