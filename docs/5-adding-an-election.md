@@ -276,6 +276,11 @@ every state it lists (`data/elections/state-senate-2026.yaml`,
 
 `districts` is a count (1 to N) or a list where only some seats were up.
 Anything else on the line is that state's rule for all its districts. `page`
+`seats` is how many members a district elects at once, when that is more than
+one: `seats: 2` for all of them, or `seats: {default: 3, "1A": 1}`. `positions: 2`
+is for a state that holds separate elections inside each district
+(Washington's Position 1 and Position 2): each gets a race of its own
+(`/race/wa-hd-012-p1`). `page`
 is needed only when Wikipedia's page is not called "<year> <chamber's name in
 `data/legislatures.yaml`> election". The file is expanded into one race per
 district when it is loaded.
@@ -290,7 +295,11 @@ district when it is loaded.
   House, "1A") are listed as strings and stored lower-case (`mn-hd-1a`).
   Tables that are not election boxes are rewritten into them first: Nevada's
   `{{Election table}}` wikitables, and Minnesota's one-table Senate list
-  (`wikipedia.election_tables`, `wikipedia.results_wikitable`). A winner row
+  (`wikipedia.election_tables`, `wikipedia.results_wikitable`), as are one box
+  holding both parties' primaries (`split_by_party`) and a top-two primary
+  stacked on its general (`open_primaries`). A district with no general
+  election table takes the count from its summary box (`with_summary_count`).
+  A winner row
   with its votes left blank counts as an unopposed win only when it is the
   table's only candidate. Everyone with at least 1% in a
   primary or the general is on the roster. The FEC stages, the FEC calendar,
@@ -310,11 +319,10 @@ district when it is loaded.
   `races.json`; `legislature/<st>.json` lists them per chamber (`races`) and
   gives each sitting member the `race` for their seat.
 
-Not built: state campaign money, special elections for a state seat, and
-districts that elect more than one member (the tables would load, but the
-page assumes one winner). A state whose page has no "District N" headings,
-or puts its results in plain tables rather than election boxes, loads nothing
-and is reported under `pages_missing` or `races_without_ballots`.
+Not built: state campaign money, and special elections for a state seat. A state
+whose page has no "District N" headings, or puts its results in plain tables
+rather than election boxes, loads nothing and is reported under
+`pages_missing` or `races_without_ballots`.
 
 ## Photos
 

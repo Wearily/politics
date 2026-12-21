@@ -195,6 +195,8 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
                   "primary_runoff": primary_runoff and primary_runoff.isoformat(),
                   "general": general and general.isoformat(),
                   "general_runoff": general_runoff and general_runoff.isoformat()},
+        # how many are elected at once: more than one in some state legislative districts
+        "seats": conn.execute("select seats from race where id = %s", (race_id,)).fetchone()[0],
         "rules": {"primary_type": primary_type, "primary_method": primary_method,
                   "general_method": general_method, "verified": verified,
                   # the automatic cross-check: weaker than a person reading the state's own rules
@@ -417,10 +419,21 @@ def sponsored(conn: psycopg.Connection, person_id: int) -> dict | None:
 
 def district_number(district: str | None) -> str | None:
     """'007' -> '7', '001a' -> '1A': a state district as the legislature writes it."""
+    district = re.sub(r"-p\d$", "", district or "") or None          # both of a district's positions are its seats
     if district and district.isdigit():
         return str(int(district))
     split = re.fullmatch(r"0*(\d+)([a-z])", district or "")
     return split.group(1) + split.group(2).upper() if split else district
+
+
+def race_for_seat(races: list[dict], person_id: int) -> str | None:
+    """The election a member's card links to: the newest for their district.
+    Where a district holds one for each of its positions, the one the member
+    stood in; with none of them theirs, there is no telling which is their seat."""
+    newest = [race for race in races if race["cycle"] == races[-1]["cycle"] and race["special"] == races[-1]["special"]]
+    if len(newest) == 1:
+        return newest[0]["id"]
+    return next((race["id"] for race in newest if person_id in race["people"]), None)
 
 
 def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[tuple]],
@@ -449,10 +462,10 @@ def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[t
         if not rows:
             continue
         # The newest race for each district: the one a member's card links to.
-        seat_race: dict[tuple[str, str], str] = {}
+        seat_race: dict[tuple[str, str], list[dict]] = {}
         for side in ("upper", "lower"):
             for item in sorted(state_races.get((state.upper(), side), []), key=lambda r: (r["cycle"], not r["special"])):
-                seat_race[(side, item["district"])] = item["id"]
+                seat_race.setdefault((side, item["district"]), []).append(item)
         chambers = {"upper": [], "lower": []}
         for person_id, name, party, office, district, photo, website, born, last, votes, counted, breaks in rows:
             side = "upper" if office == "state_senate" else "lower"
@@ -460,7 +473,7 @@ def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[t
                 "id": person_id, "name": name, "sort": last, "party": party,
                 "party_name": PARTY_NAMES.get(party, party or "Party not listed"), "district": district, "photo": photo,
                 # the election for this seat, where the site has one
-                "race": seat_race.get((side, district)),
+                "race": race_for_seat(seat_race.get((side, district), []), person_id),
                 "votes": votes, "with_party": round(1 - breaks / counted, 3) if counted else None})
             if person_id not in entries:
                 person = {"id": person_id, "name": name, "party": party,
@@ -481,7 +494,8 @@ def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[t
                 "bills": conn.execute("select count(*) from bill where jurisdiction = %s", (state,)).fetchone()[0],
                 "chambers": [{"key": side, "name": spec.get(side, "Senate" if side == "upper" else "House"),
                               "members": sorted(members, key=natural),
-                              "races": sorted(state_races.get((state.upper(), side), []), key=natural)}
+                              "races": [{k: v for k, v in race.items() if k != "people"}
+                                        for race in sorted(state_races.get((state.upper(), side), []), key=natural)]}
                              for side, members in chambers.items() if members]}
         (folder / f"{state}.json").write_text(json.dumps(data, indent=1) + "\n")
         index.append({"state": state.upper(), "name": spec["name"], "members": len(rows), "roll_calls": roll_calls})
@@ -554,16 +568,20 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         (OUT / "race" / f"{data['id']}.json").write_text(json.dumps(data, indent=1) + "\n")
         for person in data["candidates"]:
             entries.setdefault(person["id"], []).append((person, data, race[0]))
+        winners = [{"name": c["name"], "party": c["party"], "party_name": c["party_name"]}
+                   for c in data["candidates"] if (c["reached"] or {}).get("outcome") == "won"]
         summary = {"id": data["id"], "state": data["state"], "name": data["name"],
                    "office": data["office"], "district": data["district"], "nonvoting": data["nonvoting"],
                    "special": data["special"], "general": data["dates"]["general"],
                    "held": data["held"], "has_results": data["results"] is not None,
                    "candidates": len(data["candidates"]),
-                   "winner": next(({"name": c["name"], "party": c["party"], "party_name": c["party_name"]}
-                                   for c in data["candidates"] if (c["reached"] or {}).get("outcome") == "won"), None)}
+                   # a district that elects several has winners, never one of them alone
+                   "winner": next(iter(winners), None) if data["seats"] == 1 else None,
+                   **({"winners": winners} if data["seats"] > 1 else {})}
         if race[10] in STATE_OFFICES:
             state_races.setdefault((data["state"], STATE_OFFICES[race[10]]), []).append(
-                {**{k: summary[k] for k in ("id", "special", "general", "held", "candidates", "winner")},
+                {**{k: summary[k] for k in ("id", "special", "general", "held", "candidates", "winner", "winners") if k in summary},
+                 "people": {person["id"] for person in data["candidates"]},
                  "district": district_number(data["district"]), "cycle": data["cycle"]})
         else:
             index.append(summary)

@@ -13,6 +13,7 @@ results data and fills the candidacy table in a later step.
 """
 
 import json
+import re
 from collections import defaultdict
 from dataclasses import dataclass, field
 
@@ -174,6 +175,10 @@ def race_name(state: str, district: str | None, body: str, cycle: int, special: 
         return f"President {cycle}"
     # a state legislature's district can have a name rather than a number ("1st-suffolk")
     seat = "" if district in (None, "00") else f" district {int(district) if district.isdigit() else district}"
+    if position := re.fullmatch(r"(\d+)-p(\d)", district or ""):         # Washington: two elections in one district
+        seat = f" district {int(position.group(1))} position {position.group(2)}"
+    if state == "NE" and body == "State Senate":                          # one chamber, called the Legislature
+        body = "Legislature"
     if state in NON_VOTING and body == "House":
         return f"{STATE_NAMES[state]} delegate {cycle}"
     return f"{STATE_NAMES[state]} {body}{seat} {cycle}" + (" (special)" if special else "")
@@ -191,18 +196,19 @@ def upsert_races(conn: psycopg.Connection, race_file: dict, body: str = "Senate"
         race_id = conn.execute(
             """
             insert into race (cycle, office, state, district, seat_class, is_special, name, primary_type,
-                              primary_method, primary_runoff_threshold, general_method, rules_verified)
-            values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+                              primary_method, primary_runoff_threshold, general_method, rules_verified, seats)
+            values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
             on conflict (cycle, office, state, district, is_special) do update set
                 seat_class = excluded.seat_class, name = excluded.name,
                 primary_type = excluded.primary_type, primary_method = excluded.primary_method,
                 primary_runoff_threshold = excluded.primary_runoff_threshold,
-                general_method = excluded.general_method, rules_verified = excluded.rules_verified
+                general_method = excluded.general_method, rules_verified = excluded.rules_verified,
+                seats = excluded.seats
             returning id
             """,
             (race_file["cycle"], race_file["office"], state, district, rules.get("seat_class"), rules["special"],
              name, rules["primary_type"], rules["primary_method"],
-             rules.get("primary_runoff_threshold"), rules["general_method"], bool(rules.get("verified"))),
+             rules.get("primary_runoff_threshold"), rules["general_method"], bool(rules.get("verified")), rules.get("seats", 1)),
         ).fetchone()[0]
         race_ids[(state, district)] = race_id
 

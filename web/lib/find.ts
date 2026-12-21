@@ -1,6 +1,6 @@
 // Turns what someone typed into places on the site. Pure functions, so they
 // can be tested without a browser.
-import { NON_VOTING, STATE_NAMES, districtName, stateDistrict } from "./places.ts";
+import { NON_VOTING, STATE_NAMES, chamberName, districtName, stateDistrict } from "./places.ts";
 
 export type Hit = { href: string; title: string; note?: string };
 export type Places = { zips: Record<string, string>; cities: [string, string, string, number][] };
@@ -17,7 +17,7 @@ export function raceTitle(id: string): string {
   if ((seat === "sd" || seat === "hd") && rest.length) {
     const special = rest[rest.length - 1] === "special";
     const district = (special ? rest.slice(0, -1) : rest).join("-");
-    return `${STATE_NAMES[state.toUpperCase()] ?? state.toUpperCase()} State ${seat === "sd" ? "Senate" : "House"} District ${stateDistrict(district)}${special ? " (special)" : ""}`;
+    return `${STATE_NAMES[state.toUpperCase()] ?? state.toUpperCase()} ${chamberName(state.toUpperCase(), seat === "sd" ? "state-senate" : "state-house")} District ${stateDistrict(district)}${special ? " (special)" : ""}`;
   }
   if (state === "president") return `President ${seat}`;
   if (state === "legislature") return `${STATE_NAMES[seat.toUpperCase()] ?? seat.toUpperCase()} Legislature`;

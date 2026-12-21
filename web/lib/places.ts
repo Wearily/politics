@@ -19,10 +19,13 @@ const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : ["
 export const districtName = (district: string) => (district === "00" ? "At-large" : `${ordinal(Number(district))} District`);
 // A state legislature's district as people say it: "007" -> "7", "1st-suffolk" -> "1st Suffolk".
 export const stateDistrict = (district: string) =>
+  /^\d+-p\d$/.test(district) ? `${Number(district.split("-p")[0])}, Position ${district.split("-p")[1]}` :
   /^\d+[a-z]?$/.test(district) ? district.replace(/^0+(?=\d)/, "").toUpperCase() : district.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
 // The two chambers of a state legislature, as an office on a race.
 export const STATE_CHAMBERS: Record<string, string> = { "state-senate": "State Senate", "state-house": "State House" };
+// "State Senate", but Nebraska's one chamber is just the Legislature.
+export const chamberName = (state: string, office: string) => (state === "NE" ? "Legislature" : STATE_CHAMBERS[office]);
 // "Michigan Senate", "Michigan 7th District", "Wyoming At-large", "Michigan State Senate District 21".
 export const seatName = (seat: { state: string; office?: string; district?: string | null }) =>
-  seat.office && STATE_CHAMBERS[seat.office] ? `${STATE_NAMES[seat.state]} ${STATE_CHAMBERS[seat.office]}${seat.district ? ` District ${stateDistrict(seat.district)}` : ""}` :
+  seat.office && STATE_CHAMBERS[seat.office] ? `${STATE_NAMES[seat.state]} ${chamberName(seat.state, seat.office)}${seat.district ? ` District ${stateDistrict(seat.district)}` : ""}` :
   seat.office === "president" ? "President" : seat.office === "governor" ? `${STATE_NAMES[seat.state]} Governor` : seat.office === "house" && NON_VOTING.has(seat.state) ? `${STATE_NAMES[seat.state]} Delegate` : seat.office === "house" && seat.district ? `${STATE_NAMES[seat.state]} ${districtName(seat.district)}` : `${STATE_NAMES[seat.state]} Senate`;

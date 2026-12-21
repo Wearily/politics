@@ -96,3 +96,12 @@ test("state districts are written the way the legislature writes them", () => {
   assert.equal(stateDistrict("001a"), "1A");
   assert.equal(stateDistrict("first-essex"), "First Essex");
 });
+
+test("a district with separate positions says which", () => {
+  assert.equal(stateDistrict("001-p2"), "1, Position 2");
+  assert.equal(raceTitle("wa-hd-012-p1"), "Washington State House District 12, Position 1");
+});
+
+test("Nebraska has a Legislature, not a State Senate", () => {
+  assert.equal(raceTitle("ne-sd-002"), "Nebraska Legislature District 2");
+});

@@ -1,8 +1,8 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { Axis } from "../lib/quiz";
-import type { Stand, StandEvidence } from "../lib/data";
-import { StandItem as Item } from "./StandItem";
+import type { Stand } from "../lib/data";
+import { Basis } from "./Basis";
 import { IssueIcon } from "./IssueIcon";
 
 // Where a candidate stands, issue by issue: what their votes and bills show,
@@ -20,7 +20,7 @@ const anchor = (axis: Axis, value: number) => axis.anchors[Math.round((value + 1
 const left = (value: number) => `${((value + 1) / 2) * 100}%`;
 const lower = (text: string) => text.charAt(0).toLowerCase() + text.slice(1);
 
-export function Stands({ stands, trial, local = [] }: { stands: Stand[]; trial: boolean; local?: Axis[] }) {
+export function Stands({ person, stands, trial, local = [] }: { person: number; stands: Stand[]; trial: boolean; local?: Axis[] }) {
   const national = bank();
   // Issues that belong to one of this person's races sit in their own group, first.
   const topics = local.length ? [{ id: "race", name: "In their race" }, ...national.topics] : national.topics;
@@ -54,14 +54,14 @@ export function Stands({ stands, trial, local = [] }: { stands: Stand[]; trial: 
       {groups.map((group) => (
         <div className="topicblock" key={group.id} id={`topic-${group.id}`}>
           <h2>{group.name}</h2>
-          {group.axes.map((axis) => <Row key={axis.id} axis={axis} stand={byAxis.get(axis.id)!} />)}
+          {group.axes.map((axis) => <Row key={axis.id} person={person} axis={axis} stand={byAxis.get(axis.id)!} />)}
         </div>
       ))}
     </section>
   );
 }
 
-function Row({ axis, stand }: { axis: Axis; stand: Stand }) {
+function Row({ person, axis, stand }: { person: number; axis: Axis; stand: Stand }) {
   const { record, stated } = stand;
   const gap = record && stated && Math.abs(record.value - stated.value) >= GAP
     && Math.min(record.confidence, stated.confidence) >= GAP_CONFIDENCE;
@@ -80,14 +80,10 @@ function Row({ axis, stand }: { axis: Axis; stand: Stand }) {
         {record && <span className="mark" style={{ left: left(record.value) }} />}
       </div>
       <div className="poles"><span>{axis.a}</span><span>{axis.b}</span></div>
-      <details className="basis">
-        <summary>
-          {[record && `${record.count} ${record.count === 1 ? "vote or bill" : "votes and bills"}`,
-            stated && `${stated.count} ${reported ? "reported" : "own"} ${stated.count === 1 ? "statement" : "statements"}`].filter(Boolean).join(" · ")}
-        </summary>
-        <ul>{stand.evidence.map((item, index) => <Item key={index} item={item} />)}</ul>
-        {record && record.count > stand.evidence.filter((item) => item.kind === "record").length && <p className="soft small">Newest shown.</p>}
-      </details>
+      <Basis person={person} axis={axis.id}
+        summary={[record && `${record.count} ${record.count === 1 ? "vote or bill" : "votes and bills"}`,
+          stated && `${stated.count} ${reported ? "reported" : "own"} ${stated.count === 1 ? "statement" : "statements"}`].filter(Boolean).join(" · ")}
+        more={Boolean(record && record.count > stand.evidence.filter((item) => item.kind === "record").length)} />
     </div>
   );
 }

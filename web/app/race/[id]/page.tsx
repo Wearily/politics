@@ -22,6 +22,8 @@ function legislatureName(state: string): string {
 // One line on how the winner is decided, from the race's rules.
 function method(data: Race): string {
   const { primary_type, primary_method, general_method } = data.rules;
+  const seats = data.seats ?? 1;
+  if (seats > 1) return `This district elects ${seats} members at once. Each party can nominate up to ${seats}, each voter can pick up to ${seats}, and the ${seats} with the most votes win.`;
   if (general_method === "electoral_college") return "Each party picks a nominee through state primaries and caucuses; the Electoral College decides the general election.";
   if (primary_type === "top_four") return "All candidates run in one primary; the top four advance to a ranked-choice general.";
   if (primary_type === "top_two") return "All candidates run in one primary; the top two advance to the general.";
@@ -61,6 +63,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
         && !data.candidates.some((person) => person.ballots?.some((ballot) => ballot.startsWith("general:"))) && (
         <p className="soft small">Only the primaries are loaded for this seat. Our source does not have the general election count yet.</p>
       )}
+      {(data.seats ?? 1) > 1 && <p className="soft small">Percentages are shares of all votes cast, and most people cast more than one, so a winner’s share can look low.</p>}
       <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} polls={data.polls} />
       {national ? (
         <p className="soft small" style={{ marginTop: "1.5rem" }}>

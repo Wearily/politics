@@ -26,6 +26,13 @@ states:
   FL: {districts: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40]}
   MN: {districts: 67}
   NV: {districts: [2, 8, 9, 10, 12, 13, 14, 16, 17, 20, 21]}
-  # Primaries only: the page has no general election tables.
+  # The general election count comes from each district's summary box.
   OH: {districts: [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33]}
   AZ: {districts: 30}
+  KY: {districts: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38]}
+  MD: {districts: 47}
+  WA: {districts: [6, 7, 8, 13, 15, 21, 26, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 42, 43, 44, 45, 46, 47, 48], page: "2026 Washington State Senate election", primary_type: top_two}
+  IA: {districts: [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49]}
+  UT: {districts: [1, 5, 6, 7, 9, 11, 12, 13, 14, 18, 19, 20, 21, 23, 28]}
+  # One chamber, whose ballots name no party; the parties shown are the ones Wikipedia gives.
+  NE: {districts: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 41, 42, 44, 46, 48], page: "2026 Nebraska Legislature election", primary_type: top_two}

@@ -96,7 +96,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
       {lead && hasStands && (
         <>
           <div className="part narrow" id="match"><YouAndThem name={person.name} raceId={lead.id} positions={person.positions as Positions} /></div>
-          <div className="part" id="positions"><Stands stands={person.stands} trial={race(lead.id).positions_trial ?? false}
+          <div className="part" id="positions"><Stands person={person.id} stands={person.stands} trial={race(lead.id).positions_trial ?? false}
             local={(person.races ?? [lead]).flatMap((item) => (race(item.id).issues ?? []).map((issue) => issue.axis))} /></div>
         </>
       )}

@@ -110,7 +110,9 @@ def expand_states(spec: dict) -> list[str]:
 
     Each state becomes one race per district, and anything else on its line
     (primary_type, verified, ...) is that state's rule for all of them. The
-    page titles are kept under `pages`. Returns what is wrong with the block."""
+    page titles are kept under `pages`. Where a district elects several members
+    at once, `seats` says how many: one number for every district, or a list by
+    district, as in {default: 2, "26A": 1}. Returns what is wrong with the block."""
     states = spec.get("states")
     if states is None:
         return []
@@ -127,7 +129,19 @@ def expand_states(spec: dict) -> list[str]:
             continue
         if entry.get("page"):
             pages[state] = entry.pop("page")
-        races += [{"state": state, "district": district_code(district), **entry} for district in districts]
+        seats = entry.pop("seats", 1)
+        by_district = {str(k): v for k, v in seats.items()} if isinstance(seats, dict) else {"default": seats}
+        strangers = set(by_district) - {"default"} - {str(district) for district in districts}
+        if strangers:
+            problems.append(f"{state}: seats given for districts not listed: {', '.join(sorted(strangers))}")
+        positions = entry.pop("positions", None)            # Washington: each district fills this many seats, each its own election
+        if positions:
+            races += [{"state": state, "district": f"{district_code(district)}-p{number}", **entry}
+                      for district in districts for number in range(1, positions + 1)]
+            continue
+        for district in districts:
+            count = by_district.get(str(district), by_district.get("default", 1))
+            races.append({"state": state, "district": district_code(district), **({"seats": count} if count != 1 else {}), **entry})
     spec["races"], spec["pages"] = races, pages
     return problems
 
@@ -162,6 +176,9 @@ def check_spec(spec: dict) -> list[str]:
         if seat in seen:
             problems.append(f"{label}: listed twice")
         seen.add(seat)
+        seats = rules.get("seats", 1)
+        if not isinstance(seats, int) or isinstance(seats, bool) or seats < 1:
+            problems.append(f"{label}: seats must be a whole number, 1 or more")
         if rules.get("primary_type") not in PRIMARY_TYPES:
             problems.append(f"{label}: primary_type must be one of {sorted(PRIMARY_TYPES)}")
         for field in ("primary_method", "general_method"):

@@ -263,3 +263,10 @@ def test_the_rule_check_is_recorded_on_the_race_and_never_verifies_it(conn):
     # A governor is compared with the calendar of the state's races for Congress.
     assert checks.check_rules(conn, 2030, "governor")["agrees"] == 1
     assert conn.execute("select rules_check_basis from race where id = %s", (governor,)).fetchone()[0] == "calendar"
+
+
+def test_a_district_with_several_seats_nominates_that_many():
+    two = {**PLURALITY, "seats": 2}
+    assert compare_rules(two, None, [{"stage": "primary", "party": "REP", "advanced": [0.3, 0.29]},
+                                     {"stage": "general", "party": None, "advanced": [0.27, 0.26]}]) == (None, None, None)
+    assert compare_rules(two, None, [{"stage": "primary", "party": "REP", "advanced": [0.3, 0.29, 0.2]}])[0] == "differs"

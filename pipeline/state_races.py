@@ -22,7 +22,7 @@ from .names import name_tokens
 
 OFFICES = {"state_senate": "upper", "state_house": "lower"}      # office -> the chamber, as legislatures.yaml has it
 
-_DISTRICT = re.compile(r"(?:(?:State )?(?:Senate|House|Assembly) )?District (\d+[AB]?)|(\d+)(?:st|nd|rd|th) [Dd]istrict", re.I)
+_DISTRICT = re.compile(r"(?:(?:State )?(?:Senate|House|Assembly) )?District (\d+[A-D]?)|(\d+)(?:st|nd|rd|th) [Dd]istrict", re.I)
 
 
 def page_title(state: str, office: str, cycle: int, pages: dict | None = None) -> str:
@@ -35,6 +35,7 @@ def page_title(state: str, office: str, cycle: int, pages: dict | None = None) -
 
 def district_number(district: str) -> str:
     """'007' -> '7' and '001a' -> '1A', as the legislature and Open States write them."""
+    district = re.sub(r"-p\d$", "", district)          # both of a district's positions are its seats
     if district.isdigit():
         return str(int(district))
     split = re.fullmatch(r"0*(\d+)([a-z])", district)
@@ -68,7 +69,7 @@ def sections(wikitext: str) -> dict[str, str]:
     "=== District 7 ===" under "Results by district"). A district listed
     under a heading about a special election is another election and is left
     out. Each part ends with the campaign sites the page lists for it."""
-    wikitext = wikipedia.results_wikitable(wikipedia.election_tables(wikitext))
+    wikitext = split_by_party(open_primaries(wikipedia.results_wikitable(wikipedia.election_tables(wikitext))))
     headings = [(m.start(), m.end(), len(m.group(1)), wikipedia.plain(m.group(2)))
                 for m in re.finditer(r"^(==+)\s*(.*?)\s*=+\s*$", wikitext, re.M)]
     parts: dict[str, str] = {}
@@ -84,13 +85,112 @@ def sections(wikitext: str) -> dict[str, str]:
                         lambda m: m.group(1)[level - 1:] + m.group(2) + m.group(3)[level - 1:],
                         wikitext[body:end], flags=re.M)
         code = district_code(found.group(1) or found.group(2))
-        parts[code] = parts.get(code, "") + raised
+        # Washington: "=== Position 1 ===" and "=== Position 2 ===" are two elections in one district.
+        positions = re.split(r"^==\s*Position (\d)\s*==\s*$", raised, flags=re.M)
+        for number, text in zip(positions[1::2], positions[2::2]):
+            parts[f"{code}-p{number}"] = re.sub(r"^=(==.*==)=\s*$", r"\1", text, flags=re.M)
+        if len(positions) == 1:
+            parts[code] = parts.get(code, "") + raised
     for code, table in inline_districts(wikitext, [(start, level, text) for start, _, level, text in headings]).items():
         parts.setdefault(code, table)
+    for code, part in parts.items():
+        parts[code] = with_summary_count(part)
     for code, bullets in campaign_site_lists(wikitext).items():
         if code in parts:
             parts[code] += "\n== External links ==\n" + bullets
     return parts
+
+
+def open_primaries(wikitext: str) -> str:
+    """California and Washington stack a district's top-two primary and its
+    general election in one box: `{{Election box open primary begin}}`, the
+    primary's lines, `{{Election box open primary general election}}`, the
+    general's. They become two boxes. Where the primary's lines do not mark
+    who went on, those named in the general did."""
+    def split(match: re.Match) -> str:
+        primary, divider, general = re.split(r"(\{\{\s*Election box open primary general election[^{}]*\}\})", match.group(0), maxsplit=1, flags=re.I) \
+            if re.search(r"open primary general election", match.group(0), re.I) else (match.group(0), "", "")
+        rest = primary
+        depth, end = 0, 0
+        for token in re.finditer(r"\{\{|\}\}", rest):           # past the opening template, notes and all
+            depth += 1 if token.group(0) == "{{" else -1
+            if depth == 0:
+                end = token.end()
+                break
+        lines = rest[end:]
+        if general and "winning candidate" not in lines.lower():
+            went_on = {_who(fields) for _, name, text in wikipedia._templates(general)
+                       if "candidate" in name for fields in [wikipedia._fields(text)]} - {""}
+            for start, name, text in reversed(list(wikipedia._templates(lines))):
+                if name.startswith("election box candidate") and _who(wikipedia._fields(text)) in went_on:
+                    lines = lines[:start] + re.sub(r"(?i)election box candidate", "Election box winning candidate", lines[start:], count=1)
+        if not general:
+            return "{{Election box begin | title=Primary election}}" + lines
+        return ("{{Election box begin | title=Primary election}}" + lines
+                + "\n{{Election box end}}\n{{Election box begin | title=General election}}" + general)
+    return re.sub(r"\{\{\s*Election box open primary begin.*?\{\{\s*Election box end\s*\}\}", split, wikitext, flags=re.S | re.I)
+
+
+def _who(fields: dict[str, str]) -> str:
+    """The name on one line of a table, for telling two lines of one page apart."""
+    return " ".join(wikipedia.plain(fields.get("candidate", "")).lower().split())
+
+
+_PARTY_ROW = re.compile(r"^!\s*colspan[^|\n]*\|(?!\|)(.*primary.*)$", re.I | re.M)
+
+
+def split_by_party(wikitext: str) -> str:
+    """Arizona's House page puts both parties' primaries in one election box,
+    each under a full-width row ("Republican Party primary results"). Each
+    becomes a box of its own, titled with that row."""
+    def split(box: re.Match) -> str:
+        return _PARTY_ROW.sub(lambda row: "{{Election box end}}\n{{Election box begin no change | title = "
+                                          + wikipedia.plain(row.group(1)) + "}}", box.group(0))
+    return re.sub(r"\{\{\s*Election box begin.*?\{\{\s*Election box end\s*\}\}", split, wikitext, flags=re.S | re.I)
+
+
+def with_summary_count(part: str) -> str:
+    """A district with no general election table, but whose summary box gives
+    the count (Arizona): `| popular_vote1 = '''73,920'''`, the winners in
+    bold. It is added as an ordinary general election table. The summary box
+    names only the leading candidates, so what its percentages leave over is
+    counted as votes for others."""
+    if any((classify(box) or ("",))[0] == "general" for box in wikipedia.parse_boxes(part)):
+        return part
+    start = re.search(r"\{\{\s*Infobox election\b", part, re.I)
+    if not start:
+        return part
+    depth, end = 0, None
+    for token in re.finditer(r"\{\{|\}\}", part[start.start():]):
+        depth += 1 if token.group(0) == "{{" else -1
+        if depth == 0:
+            end = start.start() + token.start()
+            break
+    if end is None:
+        return part
+    values = wikipedia._fields(part[start.start() + 2:end])
+    if "primary" in values.get("election_name", "").lower():
+        return part
+    rows, counted, totals = [], 0, []
+    for number in range(1, 10):
+        name = values.get(f"nominee{number}") or values.get(f"candidate{number}")
+        raw = values.get(f"popular_vote{number}", "")
+        votes = wikipedia._number(raw)
+        if not name or not votes:
+            continue
+        share = re.search(r"\d+(?:\.\d+)?", wikipedia.plain(values.get(f"percentage{number}", "")))
+        if share and float(share.group(0)) > 0:
+            totals.append((votes, votes / float(share.group(0)) * 100))
+        counted += votes
+        rows.append("{{Election box %scandidate with party link | party = %s | candidate = %s | votes = %d}}"
+                    % ("winning " if "'''" in raw else "", values.get(f"party{number}", ""), name, votes))
+    if not rows or not totals:
+        return part
+    others = round(max(totals)[1]) - counted          # the largest count gives the least rounding
+    if others > counted * 0.001:
+        rows.append("{{Election box write-in with party link | votes = %d}}" % others)
+    return (part + "\n== General election ==\n{{Election box begin | title=General election}}\n" + "\n".join(rows)
+            + "\n{{Election box end}}\n")
 
 
 def inline_districts(wikitext: str, headings: list[tuple[int, int, str]]) -> dict[str, str]:

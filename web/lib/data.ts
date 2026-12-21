@@ -37,6 +37,7 @@ export type Race = {
   office?: Chamber; district?: string | null; cycle?: number; nonvoting?: boolean;
   dates: { primary: string | null; primary_runoff: string | null; general: string | null; general_runoff: string | null };
   rules: { primary_type: string; primary_method: string; general_method: string; verified: boolean; check?: "agrees" | "differs" | null; check_basis?: string | null };
+  seats?: number;            // how many are elected at once, where it is more than one
   held: boolean; results: null; candidates: Candidate[];
   issues?: import("./quiz").RaceIssue[];
 };
@@ -61,6 +62,7 @@ export type Member = {
 export type SeatRace = {
   id: string; district: string; cycle: number; special: boolean; general: string | null; held: boolean; candidates: number;
   winner?: RaceSummary["winner"];
+  winners?: NonNullable<RaceSummary["winner"]>[];      // in place of `winner`, where a district elects several
 };
 export type Legislature = {
   state: string; name: string; session: string | null; roll_calls: number; bills: number; complete?: boolean; from: string | null; to: string | null;

@@ -517,6 +517,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
     rows = conn.execute(
         "select id, state, is_special, district from race where cycle = %s and office = %s order by state, district",
         (cycle, office)).fetchall()
+    members = dict(conn.execute("select id, seats from race").fetchall())      # how many each race elects
     seats: dict[str, int] = {}
     for _, state, _, _ in rows:
         seats[state] = seats.get(state, 0) + 1
@@ -637,11 +638,13 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
             if decided:
                 conn.execute("update contest set status = 'final' where id = %s", (contest_id,))
             last_stage = stage in ("general", "general_runoff")
+            # As many winners as seats: they won. More than that: they went on to a runoff.
+            elected = last_stage and 0 < sum(line.winner for line in box.lines) <= members[race_id]
             for line in box.lines:
                 person_id = matched.get(line.name)
                 if person_id is None:
                     continue
-                outcome = ("won" if last_stage and len([l for l in box.lines if l.winner]) == 1 else "advanced") \
+                outcome = ("won" if elected else "advanced") \
                     if line.winner else ("lost" if decided else None)
                 conn.execute(
                     "insert into candidacy (contest_id, person_id, party_code, ballot_name, votes, vote_share, outcome) "

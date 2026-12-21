@@ -58,6 +58,8 @@ def test_addresses_and_names():
     assert district_number("007") == "7" and district_number("1st-suffolk") == "1st-suffolk"
     assert roster.race_name("MI", "021", "State Senate", 2026, False) == "Michigan State Senate district 21 2026"
     assert roster.race_name("MI", "077", "State House", 2026, False) == "Michigan State House district 77 2026"
+    assert roster.race_name("WA", "012-p1", "State House", 2026, False) == "Washington State House district 12 position 1 2026"
+    assert roster.race_name("NE", "002", "State Senate", 2026, False) == "Nebraska Legislature district 2 2026"
     assert roster.race_name("MI", "07", "House", 2026, False) == "Michigan House district 7 2026"
 
 
@@ -360,3 +362,76 @@ def test_a_one_table_district_list_gives_each_district_its_own_general_election(
     (two,) = wikipedia.parse_boxes(parts["061"])
     assert [(l.name, l.article, l.winner) for l in two.lines] == [("Scott Dibble", "Scott Dibble (politician)", True)]
     assert wikipedia.party_code("DFL") == "DEM"
+
+
+def test_a_district_can_elect_several_members():
+    one = spec({"MD": {"districts": ["1A", 2], "seats": {"default": 3, "1A": 1}}, "AZ": {"districts": 1, "seats": 2}}, "state_house")
+    assert elections.expand_states(one) == [] and elections.check_spec(one) == []
+    assert [race.get("seats", 1) for race in one["races"]] == [1, 3, 2]
+    assert elections.expand_states(spec({"MD": {"districts": 2, "seats": {"9": 1}}})) == ["MD: seats given for districts not listed: 9"]
+    assert "MD-001: seats must be a whole number, 1 or more" in elections.check_spec(
+        {**spec({}), "races": [{"state": "MD", "district": "001", "seats": 0}]})
+
+
+def test_positions_are_elections_of_their_own():
+    one = spec({"WA": {"districts": 2, "positions": 2, "primary_type": "top_two"}}, "state_house")
+    assert elections.expand_states(one) == [] and elections.check_spec(one) == []
+    assert [race["district"] for race in one["races"]] == ["001-p1", "001-p2", "002-p1", "002-p2"]
+    assert district_number("001-p2") == state_races.district_number("001-p2") == "1"
+
+
+LINE = "{{Election box %scandidate with party link no change|party=%s|candidate=%s|votes=%s}}\n"
+OPEN = ("== District 1 ==\n=== Position 1 ===\n==== Results ====\n"
+        "{{Election box open primary begin no change|title=Seat one<ref>{{cite web|url=https://x.example}}</ref>}}\n"
+        + LINE % ("", "Washington Democratic Party", "[[Ann Holder]] (incumbent)", "50") + LINE % ("", "Washington Republican Party", "Bo Other", "30")
+        + LINE % ("", "Washington Republican Party", "Cy Third", "20")
+        + "{{Election box open primary general election no change}}\n"
+        + LINE % ("winning ", "Washington Democratic Party", "[[Ann Holder]] (incumbent)", "120") + LINE % ("", "Washington Republican Party", "Bo Other", "80")
+        + "{{Election box end}}\n=== Position 2 ===\n==== Results ====\n{{Election box open primary begin no change|title=Seat two}}\n"
+        + LINE % ("winning ", "Washington Democratic Party", "Di Fourth", "70")
+        + "{{Election box open primary general election no change}}\n" + LINE % ("", "Washington Democratic Party", "Di Fourth", "")
+        + "{{Election box end}}\n")
+
+
+def told(part):
+    return {state_races.classify(box): [(line.name, line.votes, line.winner) for line in box.lines] for box in wikipedia.parse_boxes(part)}
+
+
+def test_an_open_primary_box_is_a_primary_and_a_general():
+    parts = state_races.sections(OPEN)
+    assert sorted(parts) == ["001-p1", "001-p2"]
+    # the primary marks nobody, so the two named in the general went on
+    assert told(parts["001-p1"]) == {("primary", None): [("Ann Holder", 50, True), ("Bo Other", 30, True), ("Cy Third", 20, False)],
+                                     ("general", None): [("Ann Holder", 120, True), ("Bo Other", 80, False)]}
+    # a general with no count yet is not a result
+    assert told(parts["001-p2"]) == {("primary", None): [("Di Fourth", 70, True)]}
+
+
+def test_two_parties_in_one_box_are_two_primaries():
+    page = ("== District 1 ==\n{{Election box begin no change\n| title = Primary election results\n}}\n|-\n"
+            "!colspan=\"5\"|[[Arizona Republican Party|Republican Party]] primary results\n|-\n"
+            + LINE % ("winning ", "Arizona Republican Party", "Ann Red", "9") + LINE % ("winning ", "Arizona Republican Party", "Bo Red", "8")
+            + "|-\n!colspan=\"5\"|[[Arizona Democratic Party|Democratic Party]] primary results\n|-\n"
+            + LINE % ("winning ", "Arizona Democratic Party", "Cy Blue", "7") + "{{Election box end}}\n")
+    assert told(state_races.sections(page)["001"]) == {("primary", "REP"): [("Ann Red", 9, True), ("Bo Red", 8, True)],
+                                                       ("primary", "DEM"): [("Cy Blue", 7, True)]}
+
+
+def test_a_summary_box_stands_in_for_a_missing_general_table():
+    box = ("{{Infobox election\n| election_name = 2026 1st district Senate election\n| image1 = {{CSS image crop|Image=x.jpg}}\n"
+           "| nominee1 = [[Ann Red]]\n| party1 = Arizona Republican Party\n| popular_vote1 = '''600'''\n| percentage1 = '''60.0%'''\n"
+           "| nominee2 = Cy Blue\n| party2 = Arizona Democratic Party\n| popular_vote2 = 300\n| percentage2 = 30.0%\n}}\n")
+    part = state_races.sections("== District 1 ==\n" + box)["001"]
+    assert told(part) == {("general", None): [("Ann Red", 600, True), ("Cy Blue", 300, False)]}
+    assert wikipedia.parse_boxes(part)[0].total == 1000          # the tenth the box leaves out went to others
+    # a real table wins over the summary
+    table = "=== General election ===\n{{Election box begin|title=General election}}\n" + LINE % ("winning ", "R", "Ann Red", "601") + "{{Election box end}}\n"
+    assert told(state_races.sections("== District 1 ==\n" + box + table)["001"]) == {("general", None): [("Ann Red", 601, True)]}
+
+
+def test_a_members_card_links_the_position_they_stood_in():
+    from pipeline.publish import race_for_seat
+    one, two = ({"id": f"wa-hd-001-p{n}", "cycle": 2026, "special": False, "people": {n}} for n in (1, 2))
+    assert race_for_seat([one, two], 2) == "wa-hd-001-p2"
+    assert race_for_seat([one, two], 9) is None             # neither: no telling which seat is theirs
+    assert race_for_seat([one], 9) == "wa-hd-001-p1" and race_for_seat([], 9) is None

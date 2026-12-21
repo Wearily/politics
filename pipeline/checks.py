@@ -71,12 +71,16 @@ def compare_rules(rules: dict, calendar: set[str] | None, contests: list[dict]) 
     `contests`: each contest with a finished count, as
     {"stage", "party", "advanced": [share of each candidate who went on or won]}.
 
-    `rules`: primary_type, primary_method, primary_runoff_threshold, general_method.
+    `rules`: primary_type, primary_method, primary_runoff_threshold, general_method,
+    and seats, the number elected at once (1 when left out). With several seats
+    each party may nominate that many, and a share of the vote says nothing
+    about a majority, so only the number who went on is compared.
 
     Returns (check, basis, note): 'agrees' or 'differs', what it rests on
     ('calendar', 'count', 'calendar and count'), and a sentence or two saying
     what was compared. All three are None when there was nothing to compare."""
     differs, agrees, untested = [], [], []
+    seats = rules.get("seats") or 1
     calendar = calendar or set()
     primary_runoff = rules["primary_method"] == "majority_runoff"
     general_runoff = rules["general_method"] == "majority_runoff"
@@ -96,12 +100,12 @@ def compare_rules(rules: dict, calendar: set[str] | None, contests: list[dict]) 
         stage, party, advanced = contest["stage"], contest["party"], contest["advanced"]
         name = f"the {party} primary" if party else "the primary"
         if stage == "primary":
-            allowed = MAY_ADVANCE.get(rules["primary_type"], 2 if primary_runoff else 1)
+            allowed = MAY_ADVANCE.get(rules["primary_type"], seats if seats > 1 else 2 if primary_runoff else 1)
             if len(advanced) > allowed:
                 differs.append(("count", f"{len(advanced)} candidates went on from {name}, but the rules allow {allowed}"))
             elif rules["primary_type"] in MAY_ADVANCE and len(advanced) == allowed:
                 agrees.append(("count", f"{allowed} candidates went on from {name}"))
-            if rules["primary_type"] != "partisan" or len(advanced) != 1 or ("primary_runoff", party) in held:
+            if seats > 1 or rules["primary_type"] != "partisan" or len(advanced) != 1 or ("primary_runoff", party) in held:
                 continue
             # One nominee and no runoff: what share was enough?
             share = advanced[0]
@@ -125,7 +129,7 @@ def compare_rules(rules: dict, calendar: set[str] | None, contests: list[dict]) 
             else:
                 differs.append(("count", "a general runoff was held, but the rules say "
                                          f"{rules['general_method'].replace('_', ' ')}"))
-        elif stage == "general" and len(advanced) == 1 and ("general_runoff", None) not in held:
+        elif stage == "general" and seats == 1 and len(advanced) == 1 and ("general_runoff", None) not in held:
             share = advanced[0]
             if general_runoff and share < 0.5:
                 problem = f"the general was led with {share:.0%} and no runoff is on record"
@@ -176,11 +180,11 @@ def check_rules(conn: psycopg.Connection, cycle: int, office: str) -> dict:
         counted.setdefault(race_id, []).append(
             {"stage": stage, "party": party, "advanced": [float(share) for share in advanced]})
     report = {"agrees": 0, "differs": {}, "nothing_to_compare": 0}
-    for race_id, name, primary_type, primary_method, threshold, general_method in conn.execute(
-            "select id, name, primary_type, primary_method, primary_runoff_threshold, general_method from race "
+    for race_id, name, primary_type, primary_method, threshold, general_method, seats in conn.execute(
+            "select id, name, primary_type, primary_method, primary_runoff_threshold, general_method, seats from race "
             "where cycle = %s and office = %s order by name", (cycle, office)).fetchall():
         rules = {"primary_type": primary_type, "primary_method": primary_method,
-                 "primary_runoff_threshold": threshold, "general_method": general_method}
+                 "primary_runoff_threshold": threshold, "general_method": general_method, "seats": seats}
         check, basis, note = compare_rules(rules, calendar.get(race_id), counted.get(race_id, []))
         conn.execute("update race set rules_check = %s, rules_check_basis = %s, rules_check_note = %s where id = %s",
                      (check, basis, note, race_id))
