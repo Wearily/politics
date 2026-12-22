@@ -1,3 +1,4 @@
+import { at } from "../lib/base";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { Axis } from "../lib/quiz";
@@ -45,7 +46,7 @@ export function Stands({ person, stands, trial, local = [] }: { person: number; 
         <span className="dot" aria-hidden="true" /> by votes and bills
         <span className="dot hollow" aria-hidden="true" /> by what they say
       </p>
-      {trial && <p className="soft small">Trial run: only part of the record has been read so far, so some issues are missing.</p>}
+      {trial && <p className="soft small">Trial run: only part of the record has been read so far, so some issues are missing. <a href={at("/how/#them")}>How we decide</a></p>}
       {groups.length > 3 && (
         <nav className="jump" aria-label="Topics">
           {groups.map((group) => <a key={group.id} href={`#topic-${group.id}`}>{group.name}</a>)}

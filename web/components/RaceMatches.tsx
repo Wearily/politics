@@ -67,6 +67,7 @@ export function MatchIntro({ state, raceId }: { state: State; raceId: string }) 
       Closest to you first. Tap a score to see it by topic.
       {state.trial && " Trial run: positions come from a sample of votes and statements, not yet checked by a person."}
       {" "}<Link href={`/quiz?race=${raceId}`}>Sharpen for this race</Link>
+      {" · "}<a href={at("/how/#match")}>How matching works</a>
     </p>
   );
 }

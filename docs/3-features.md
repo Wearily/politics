@@ -355,6 +355,11 @@ pollster track records, and any forecast, which this site will not make.
   else matches. "Michigan House 77" opens that seat on its map. Chamber lists
   can be searched, filtered by party and ordered by how often a member votes
   with their party.
+- **How this works** (`web/app/how`, `web/components/TryMatch.tsx`,
+  `web/lib/method.ts`). Where positions and matches come from, what is missing,
+  the sources and what happens to a visitor's data, linked from the foot of
+  every page. Its counts are read from the published data; the weights it quotes are
+  checked against the scoring code by `lib/method.test.ts`.
 - **State legislative district maps** (`web/components/SeatMap.tsx`,
   `web/lib/seats.ts`). Each chamber on `/legislature/<state>` has its map;
   tapping a district shows who holds it and its election. A race for a state
