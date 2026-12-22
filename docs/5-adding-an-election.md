@@ -134,8 +134,11 @@ District maps and the place list behind the search are built separately,
 because they change only when lines are redrawn:
 
     python tools/build_maps.py            # needs `npm install` in web/ and `pip install shapely`
+    python tools/build_maps.py --only legislatures --refresh    # state legislative districts alone
 
-For another Congress, change `LINES` and `DISTRICT_FIELD` at the top of that file.
+For another Congress, change `LINES` and `DISTRICT_FIELD` at the top of that
+file; for state legislatures, `SEATS`. `npm test` in `web/` fails if a member or
+an election has a district its map does not.
 
 ### A field before the FEC's list
 

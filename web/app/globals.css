@@ -581,3 +581,13 @@ nav.chips a:hover { border-color: var(--ink); }
   .share { grid-template-columns: 22rem 1fr; gap: 2rem; padding: 1.5rem; }
   .mapside { display: grid; grid-template-columns: 26rem 1fr; gap: 2.5rem; align-items: center; }
 }
+
+/* A chamber's map and the district picked on it */
+.seatmap { scroll-margin-top: 1rem; }
+.shapemap a[aria-current] path { fill: var(--accent); }
+.seatpanel { margin-top: 1rem; padding: 1rem; background: var(--card); border: 1.5px solid var(--line); border-radius: 0.75rem; scroll-margin: 1rem; }
+.seatpanel h3 { font: 500 1.3rem/1.2 var(--serif); margin-bottom: 0.6rem; }
+.seatpanel .members { grid-template-columns: 1fr; }
+.seatpanel > p.small { margin-top: 0.6rem; }
+.listhead { font: 600 1rem var(--sans); margin: 1.25rem 0 0.6rem; }
+.members li[id] { scroll-margin-top: 1rem; }

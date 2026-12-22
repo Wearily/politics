@@ -1,7 +1,10 @@
 import Link from "next/link";
-import { initials, legislature, legislatures, races } from "../../../lib/data";
+import { initials, legislature, legislatures, mapFile, races } from "../../../lib/data";
 import type { Member, SeatRace } from "../../../lib/data";
 import { Chambers } from "../../../components/Chambers";
+import { SeatMap } from "../../../components/SeatMap";
+import { ShapeMap } from "../../../components/ShapeMap";
+import { seatAnchor, seatGroups } from "../../../lib/seats";
 import { TopBar } from "../../../components/TopBar";
 
 export function generateStaticParams() {
@@ -57,19 +60,67 @@ export default async function LegislaturePage({ params }: { params: Promise<{ st
             <div className="seatbar" aria-hidden="true">
               {parties.map(([party, count]) => <span key={party} className={`p-${party.toLowerCase()}`} style={{ flexGrow: count.seats }} />)}
             </div>
-            <Elections races={chamber.races ?? []} />
+            <ChamberMap state={data.state} chamber={chamber} />
+            <h3 className="listhead">All members</h3>
             <ul className="members">
-              {chamber.members.map((member) => <MemberCard key={member.id} member={member} races={chamber.races ?? []} />)}
+              {chamber.members.map((member, index) => (
+                <MemberCard key={member.id} member={member} races={chamber.races ?? []}
+                  anchor={chamber.members.findIndex((other) => seatAnchor(data.state, chamber.key, other.district) === seatAnchor(data.state, chamber.key, member.district)) === index
+                    ? seatAnchor(data.state, chamber.key, member.district) : undefined} />
+              ))}
             </ul>
           </section>
         );
       })}
       <p className="soft small" style={{ marginTop: "1.5rem" }}>
         Members and votes come from Open States, which reads the legislature’s own journals. “With party” counts votes where the member sided with most of their own party.
+        {" "}District lines: U.S. Census Bureau, 2026. Where lines were redrawn, a current member may have been elected under older ones.
       </p>
     </main>
   );
 }
+
+type Chamber = ReturnType<typeof legislature>["chambers"][number];
+const names = (people: { name: string }[]) => people.map((person) => person.name).join(", ");
+
+function ChamberMap({ state, chamber }: { state: string; chamber: Chamber }) {
+  const shapes = mapFile(`sld/${state.toLowerCase()}-${chamber.key}`);
+  const races = chamber.races ?? [];
+  const cycle = Math.max(...races.map((item) => item.cycle));
+  const { groups, undrawn } = seatGroups(state, chamber.key, shapes.features.map((feature) => feature.properties?.district as string),
+    chamber.members, races.filter((item) => item.cycle === cycle));
+  const named = new Map(groups.map((group) => [group.anchor, group]));
+  const title = (district: string) => (/^\d/.test(district) && !district.includes(" ") ? `District ${district}` : district);
+  return (
+    <SeatMap
+      seats={groups.map((group) => ({
+        anchor: group.anchor, name: title(group.district),
+        members: group.members.map(({ id, name, party, party_name, photo }) => ({ id, name, party, party_name, photo, initials: initials(name) })),
+        elections: group.races.map((item) => ({
+          id: item.id, label: `${item.cycle} ${item.special ? "special election" : "election"}${position(item.id)}`,
+          winners: (item.winners ?? (item.winner ? [item.winner] : [])).map(({ name, party }) => ({ name, party })),
+        })),
+      }))}
+      below={(
+        <>
+          <Elections races={races} />
+          {undrawn.length > 0 && (
+            <details className="districts">
+              <summary>{undrawn.length} districts not on the map</summary>
+              <p className="soft small">They overlap other districts or have no lines of their own: {undrawn.join(", ")}. Their members are in the list below.</p>
+            </details>
+          )}
+        </>
+      )}>
+      <ShapeMap name={`Map of ${chamber.name} districts`} shapes={shapes} describe={(feature) => {
+        const group = named.get(seatAnchor(state, chamber.key, feature.properties?.district as string))!;
+        return { href: `#${group.anchor}`, short: group.district, label: `${title(group.district)}${group.members.length ? `: ${names(group.members)}` : ""}` };
+      }} />
+    </SeatMap>
+  );
+}
+
+const position = (id: string) => { const found = id.match(/-p(\d)(?:-special)?$/); return found ? `, Position ${found[1]}` : ""; };
 
 // Every district's election in one list, so a seat can be found without knowing who holds it.
 function Elections({ races }: { races: SeatRace[] }) {
@@ -81,12 +132,11 @@ function Elections({ races }: { races: SeatRace[] }) {
       <summary>{cycle} elections · {listed.length} {listed.length === 1 ? "race" : "races"}</summary>
       <ul>
         {listed.map((item) => {
-          const position = item.id.match(/-p(\d)(?:-special)?$/)?.[1];
           const winners = item.winners ?? (item.winner ? [item.winner] : []);
           return (
             <li key={item.id}>
               <Link href={`/race/${item.id}`} prefetch={false}>
-                <span className="racename">District {item.district}{position && `, Position ${position}`}{item.special && " (special)"}</span>
+                <span className="racename">District {item.district}{position(item.id)}{item.special && " (special)"}</span>
                 {winners.length
                   ? <span className="small">Won by {winners.map((person, index) => (
                       <span key={person.name}>{index > 0 && ", "}<span className={`party p-${(person.party ?? "").toLowerCase()}`}>{person.name}</span></span>
@@ -103,9 +153,9 @@ function Elections({ races }: { races: SeatRace[] }) {
 
 const raceYear = (id: string, races: SeatRace[]) => races.find((item) => item.id === id)?.cycle ?? "";
 
-function MemberCard({ member, races }: { member: Member; races: SeatRace[] }) {
+function MemberCard({ member, races, anchor }: { member: Member; races: SeatRace[]; anchor?: string }) {
   return (
-    <li>
+    <li id={anchor}>
       <Link href={`/candidate/${member.id}`}>
         {member.photo
           ? <img className="face" src={member.photo} alt="" loading="lazy" width={48} height={48} />

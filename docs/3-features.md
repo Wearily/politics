@@ -347,6 +347,13 @@ pollster track records, and any forecast, which this site will not make.
   say so. A street address is the only thing that leaves the device: it goes
   to the Census Bureau's address service for a point, and the district is
   worked out in the browser from the same lines.
+- **State legislative district maps** (`web/components/SeatMap.tsx`,
+  `web/lib/seats.ts`). Each chamber on `/legislature/<state>` has its map;
+  tapping a district shows who holds it and its election. A race for a state
+  seat links to its place on the map. Lines are the Census Bureau's for 2026,
+  so a member now sitting may have been elected under older ones; the page
+  says so. New Hampshire's 39 overlapping House districts and Maine's tribal
+  seats are not in the Census file and are listed instead.
 - **Scheduled refresh** (`.github/workflows/refresh.yml`), started by hand
   until it has run cleanly once.
 - **Issue grid with reasons** (`web/components/RaceIssues.tsx`). The Issues

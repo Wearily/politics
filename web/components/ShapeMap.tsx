@@ -10,6 +10,7 @@ import { ZoomFrame } from "./ZoomFrame";
 export type Shape = { href: string | null; label: string; short: string };
 
 const WIDTH = 640;
+const round = (n: number) => Math.round(n * 100) / 100;
 // A column of boxes in the Atlantic, off the Carolinas.
 const INSET_X = 598, INSET_Y = 222, INSET_W = 36, INSET_H = 20, INSET_STEP = 25;
 
@@ -22,7 +23,7 @@ export function ShapeMap({ shapes, describe, nation = false, name, districts, in
     districts?: Record<string, string>; insets?: Shape[]; insetsTitle?: string }) {
   const height = nation ? 400 : 480;
   const projection = (nation ? geoAlbersUsa() : geoMercator()).fitSize([WIDTH, height], shapes);
-  const draw = geoPath(projection);
+  const draw = geoPath(projection).digits(2);
   const items = shapes.features.flatMap((feature) => {
     const shape = describe(feature);
     const d = draw(feature);
@@ -69,14 +70,20 @@ export function ShapeMap({ shapes, describe, nation = false, name, districts, in
           {item.roomy && <text x={item.x} y={item.y} textAnchor="middle" dominantBaseline="central">{item.short}</text>}
         </g>
       ))}
-      {items.filter((item) => item.href !== null).map((item) => (
-        <Link key={item.href + item.short} href={item.href!} aria-label={item.label} draggable={false} data-state={detail && opens(item.state) ? item.state : undefined}>
-          <path d={item.d} id={detail && opens(item.state) ? `shape-${item.state}` : undefined} />
-          {item.roomy
-            ? <text x={item.x} y={item.y} textAnchor="middle" dominantBaseline="central">{item.short}</text>
-            : Number.isFinite(item.x) && <text x={item.x} y={item.y} textAnchor="middle" dominantBaseline="central" data-k={item.need} style={{ display: "none" }}>{item.short}</text>}
-        </Link>
-      ))}
+      {items.filter((item) => item.href !== null).map((item) => {
+        const inside = (
+          <>
+            <path d={item.d} id={detail && opens(item.state) ? `shape-${item.state}` : undefined} />
+            {item.roomy
+              ? <text x={round(item.x)} y={round(item.y)} textAnchor="middle" dominantBaseline="central">{item.short}</text>
+              : Number.isFinite(item.x) && <text x={round(item.x)} y={round(item.y)} textAnchor="middle" dominantBaseline="central" data-k={item.need} style={{ display: "none" }}>{item.short}</text>}
+          </>
+        );
+        // A place on this same page is a plain link, so the page can answer the tap itself.
+        return item.href!.startsWith("#")
+          ? <a key={item.href} href={item.href!} aria-label={item.label} draggable={false}>{inside}</a>
+          : <Link key={item.href + item.short} href={item.href!} aria-label={item.label} draggable={false} data-state={detail && opens(item.state) ? item.state : undefined}>{inside}</Link>;
+      })}
     </ZoomFrame>
   );
 }

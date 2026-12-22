@@ -3,6 +3,8 @@ import { STATE_CHAMBERS, STATE_NAMES, legislature, longDate, race, races, seatNa
 import type { Race } from "../../../lib/data";
 import { Chambers } from "../../../components/Chambers";
 import { RaceField } from "../../../components/RaceField";
+import { at } from "../../../lib/base";
+import { seatAnchor } from "../../../lib/seats";
 import { TopBar } from "../../../components/TopBar";
 
 export function generateStaticParams() {
@@ -17,6 +19,17 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 // "Michigan Legislature", for the way back from a district's race.
 function legislatureName(state: string): string {
   try { return legislature(state).name; } catch { return `${STATE_NAMES[state]} legislature`; }
+}
+
+// The district on its chamber's map.
+function onMap(data: Race): string | null {
+  try {
+    for (const chamber of legislature(data.state).chambers) {
+      const seat = chamber.races?.find((item) => item.id === data.id);
+      if (seat) return `/legislature/${data.state.toLowerCase()}/#${seatAnchor(data.state, chamber.key, seat.district)}`;
+    }
+  } catch { /* no legislature on file for this state */ }
+  return null;
 }
 
 // One line on how the winner is decided, from the race's rules.
@@ -37,6 +50,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
   const data = race((await params).id);
   const national = data.office === "president";
   const stateSeat = Boolean(data.office && STATE_CHAMBERS[data.office]);
+  const map = stateSeat ? onMap(data) : null;
   return (
     <main className="page wide">
       <TopBar />
@@ -45,6 +59,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
         {national ? null : stateSeat ? <Link href={`/legislature/${data.state.toLowerCase()}`}>{legislatureName(data.state)}</Link> : data.office === "governor" ? <Link href="/governors">All governor races</Link> : data.office === "house"
           ? (data.nonvoting ? <Link href="/house">All House races</Link> : <Link href={`/house/${data.state.toLowerCase()}`}>{STATE_NAMES[data.state]} House races</Link>)
           : <Link href="/races">All Senate races</Link>}
+        {map && <> · <a href={at(map)}>District map</a></>}
       </p>
       <h1 className="h">{seatName(data)}{national && ` ${data.cycle}`}{data.special && " (special election)"}</h1>
       {data.nonvoting && <p className="soft small">A non-voting seat: the delegate sits on committees and speaks in the House, but has no vote when the full House passes a bill.</p>}
