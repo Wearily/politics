@@ -149,7 +149,7 @@ export default function QuizPage() {
       bank={bank}
       profile={profile}
       important={saved.important}
-      answered={saved.answers.length}
+      answers={saved.answers}
       known={known}
       more={nextQuestion(profile, bank) !== null}
       onDeeper={() => update((old) => ({ ...old, view: "quiz" }))}

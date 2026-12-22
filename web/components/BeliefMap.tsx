@@ -93,6 +93,7 @@ export function BeliefMap({ bank, profile }: { bank: Bank; profile: Profile }) {
         Left, right, up and down mean nothing by themselves.
       </p>
       {file?.trial && <p className="soft small">Trial run: candidates’ positions come from a sample of votes and have not been checked by a person.</p>}
+      <div className="mapside">
       <svg viewBox={`0 0 ${SIZE} ${SIZE}`} role="img" aria-label={`A map of you and ${drawn.others.length} candidates by agreement`}>
         {[...drawn.others.keys()].sort((i, j) => nearest.indexOf(i) - nearest.indexOf(j)).map((index) => {
           const entry = drawn.others[index];
@@ -110,6 +111,8 @@ export function BeliefMap({ bank, profile }: { bank: Bank; profile: Profile }) {
         <circle className="you" cx={meX} cy={meY} r={7} />
         <text className="youlabel" x={meX} y={meY - 11} textAnchor="middle">You</text>
       </svg>
+      <div>
+      <h3>Closest to you</h3>
       <ol className="nearest">
         {nearest.map((index) => {
           const { person, away } = drawn.others[index];
@@ -122,6 +125,8 @@ export function BeliefMap({ bank, profile }: { bank: Bank; profile: Profile }) {
         })}
       </ol>
       <p className="soft small">The numbered dots are the five closest to you. {drawn.others.length} candidates are drawn; more appear as their records are worked out.</p>
+      </div>
+      </div>
     </section>
   );
 }

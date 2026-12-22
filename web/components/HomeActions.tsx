@@ -16,7 +16,7 @@ export function HomeActions() {
     return (
       <>
         <p className="lede">Welcome back. Your {answered} answers are saved on this device.</p>
-        <Link className="primary" href="/quiz">Your profile</Link>
+        <Link className="primary" href="/quiz">Your results</Link>
       </>
     );
   }

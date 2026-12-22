@@ -1,7 +1,11 @@
-import Link from "next/link";
+import { useState } from "react";
 import { axisEstimate } from "../../lib/quiz";
-import type { Axis, Bank, Profile } from "../../lib/quiz";
+import type { Answer, Axis, Bank, Profile } from "../../lib/quiz";
+import { byImportance, topicViews } from "../../lib/results";
+import type { Side, TopicView } from "../../lib/results";
 import { BeliefMap } from "../../components/BeliefMap";
+import { IssueIcon } from "../../components/IssueIcon";
+import { ShareResults } from "../../components/ShareResults";
 import { TopBar } from "../../components/TopBar";
 
 // How sure an estimate has to be before it is drawn as settled.
@@ -9,91 +13,93 @@ const CLEAR = 0.7;
 const ANY = 0.05;
 
 export function ProfileView(props: {
-  bank: Bank; profile: Profile; important: string[]; answered: number; known: number; more: boolean;
+  bank: Bank; profile: Profile; important: string[]; answers: [string, Answer][]; known: number; more: boolean;
   onDeeper: () => void; onRestart: () => void;
 }) {
-  const { bank, profile, important } = props;
-  // Topics the person picked come first; otherwise the bank's order.
-  const topics = [...bank.topics].sort((x, y) => Number(important.includes(y.id)) - Number(important.includes(x.id)));
+  const { bank, profile, important, answers } = props;
+  const [sharing, setSharing] = useState(false);
+  const views = topicViews(bank, answers);
   return (
-    <main className="page">
+    <main className="page wide results">
       <TopBar />
-      <h1 className="h" style={{ marginTop: "1.5rem" }}>Your profile</h1>
+      <h1 className="h" style={{ marginTop: "1.5rem" }}>Your results</h1>
       <p className="summary">
-        {props.answered} answers. {props.known} of {bank.axes.length} positions estimated.
+        {answers.length} answers. {props.known} of {bank.axes.length} issues filled in. <a href="#closest">See the candidates closest to you</a>
       </p>
-      {props.more && (
-        <div className="actions">
-          <button className="primary" onClick={props.onDeeper}>
-            {props.known < bank.axes.length ? "Go deeper to fill in the rest" : "Keep sharpening"}
+      <div className="sharebuttons">
+        <button className="primary" aria-expanded={sharing} onClick={() => setSharing(!sharing)}>{sharing ? "Close summary" : "Share your results"}</button>
+        {props.more && (
+          <button className="secondary" onClick={props.onDeeper}>
+            {props.known < bank.axes.length ? "Answer more to fill in the rest" : "Keep sharpening"}
           </button>
-        </div>
-      )}
-      <Headlines bank={bank} profile={profile} />
-
-      <div className="key">
-        <span><i /> From a direct answer</span>
-        <span><i className="rough" /> Rough, from a broad answer</span>
+        )}
       </div>
+      {sharing && <ShareResults views={views} important={important} />}
 
-      {topics.map((topic) => (
-        <section className="topicblock" id={`topic-${topic.id}`} key={topic.id}>
-          <h2>{topic.name}{important.includes(topic.id) && <span>Matters most to you</span>}</h2>
-          {bank.axes.filter((axis) => axis.topic === topic.id).map((axis) => (
-            <AxisRow key={axis.id} axis={axis} profile={profile} />
-          ))}
-        </section>
-      ))}
+      <div className="topicgrid">
+        {byImportance(bank.topics, important).map((topic) => (
+          <TopicCard key={topic.id} id={topic.id} name={topic.name} view={views.find((view) => view.id === topic.id)}
+            axes={bank.axes.filter((axis) => axis.topic === topic.id)} profile={profile} matters={important.includes(topic.id)} />
+        ))}
+      </div>
+      <Firmest bank={bank} profile={profile} answers={answers} />
 
-      <BeliefMap bank={bank} profile={profile} />
+      <div id="closest"><BeliefMap bank={bank} profile={profile} /></div>
       <p className="soft small">Your answers are stored only on this device.</p>
       <div className="quizfoot"><button className="textlink" onClick={() => { if (confirm("Erase your answers and start again?")) props.onRestart(); }}>Start over</button></div>
     </main>
   );
 }
 
-// The short version of the profile: the positions the person holds most
-// firmly and the ones where they sit in the middle, in the same wording used
-// for candidates. Only direct answers count; nothing here is a label.
-const FIRM = 0.75;
-const MIDDLE = 0.2;
-const SHOWN = 5;
+const SAID: Record<Side, string> = {
+  much: "Much closer to your view", somewhat: "Somewhat closer to your view", between: "You are in between", neither: "Neither one fits you",
+  not_sure: "You were not sure", dont_care: "Doesn’t matter to you",
+};
 
-function Headlines({ bank, profile }: { bank: Bank; profile: Profile }) {
-  const settled = bank.axes
-    .map((axis) => ({ axis, estimate: axisEstimate(profile, axis.id) }))
-    .filter(({ estimate }) => !estimate.ignored && estimate.certainty >= CLEAR);
-  const firm = settled.filter(({ estimate }) => Math.abs(estimate.mean) >= FIRM)
-    .sort((x, y) => Math.abs(y.estimate.mean) - Math.abs(x.estimate.mean)).slice(0, SHOWN);
-  const middle = settled.filter(({ estimate }) => Math.abs(estimate.mean) <= MIDDLE).slice(0, SHOWN);
-  if (!firm.length && !middle.length) return null;
-  const topicOf = (axis: Axis) => bank.topics.find((topic) => topic.id === axis.topic);
-  const anchorOf = (axis: Axis, mean: number) => axis.anchors[Math.round((Math.max(-1, Math.min(1, mean)) + 1) * 2)];
+// One topic: the statement picked, with the finer issues folded underneath.
+function TopicCard({ id, name, view, axes, profile, matters }: {
+  id: string; name: string; view: TopicView | undefined; axes: Axis[]; profile: Profile; matters: boolean;
+}) {
+  const known = axes.filter((axis) => axisEstimate(profile, axis.id).certainty > ANY).length;
   return (
-    <section className="headlines">
-      {firm.length > 0 && (
-        <>
-          <h2>Where you stand most firmly</h2>
-          <ul>
-            {firm.map(({ axis, estimate }) => (
-              <li key={axis.id}>
-                <a href={`#topic-${axis.topic}`}>{topicOf(axis)?.name}</a>
-                {anchorOf(axis, estimate.mean)}
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
-      {middle.length > 0 && (
-        <>
-          <h2>Where you are in the middle</h2>
-          <ul>
-            {middle.map(({ axis }) => (
-              <li key={axis.id}><a href={`#topic-${axis.topic}`}>{topicOf(axis)?.name}</a>{axis.name}</li>
-            ))}
-          </ul>
-        </>
-      )}
+    <section className="topiccard" id={`topic-${id}`}>
+      <h2><IssueIcon axis={axes[0].id} /> {name}{matters && <span className="tag">Matters most</span>}</h2>
+      {view && <p className="small soft">{SAID[view.side]}</p>}
+      {view?.text && <p className="said">{view.text}</p>}
+      {view && !view.text && <ul className="both">{view.both.map((text) => <li key={text}>{text}</li>)}</ul>}
+      <details>
+        <summary>{known} of {axes.length} {axes.length === 1 ? "issue" : "issues"} filled in</summary>
+        <div className="key">
+          <span><i /> Direct answer</span>
+          <span><i className="rough" /> Rough, from a broad answer</span>
+        </div>
+        <div className="axes">{axes.map((axis) => <AxisRow key={axis.id} axis={axis} profile={profile} />)}</div>
+      </details>
+    </section>
+  );
+}
+
+// The specific positions held most firmly, once questions past the broad
+// ones have asked about them. Nothing here is a label.
+const FIRM = 0.75;
+const SHOWN = 6;
+
+function Firmest({ bank, profile, answers }: { bank: Bank; profile: Profile; answers: [string, Answer][] }) {
+  const given = new Set(answers.map(([id]) => id));
+  const asked = new Set(bank.questions.filter((question) => !question.core && given.has(question.id)).flatMap((question) => Object.keys(question.axes)));
+  const firm = bank.axes.filter((axis) => asked.has(axis.id))
+    .map((axis) => ({ axis, estimate: axisEstimate(profile, axis.id) }))
+    .filter(({ estimate }) => !estimate.ignored && estimate.certainty >= CLEAR && Math.abs(estimate.mean) >= FIRM)
+    .sort((x, y) => Math.abs(y.estimate.mean) - Math.abs(x.estimate.mean)).slice(0, SHOWN);
+  if (!firm.length) return null;
+  return (
+    <section>
+      <h2 className="sub">Where you stand most firmly</h2>
+      <ul className="firmest">
+        {firm.map(({ axis, estimate }) => (
+          <li key={axis.id}><span>{axis.name}</span>{axis.anchors[Math.round((estimate.mean + 1) * 2)]}</li>
+        ))}
+      </ul>
     </section>
   );
 }
