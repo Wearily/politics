@@ -216,6 +216,7 @@ class Box:
     cited: str | None               # the first link the table gives as its source
     lines: list[Line] = field(default_factory=list)
     other_votes: int = 0            # write-ins and lines with no name
+    stated_total: int | None = None # what the table itself says was cast
 
     @property
     def total(self) -> int:
@@ -275,6 +276,32 @@ def _number(text: str) -> int | None:
     return int(digits) if digits else None
 
 
+def one_line_each(lines: list[Line]) -> list[Line]:
+    """New York and Connecticut let several parties nominate one person, and
+    the table then has a row for each party and often one more for the total.
+    Give each person one row: their total where it is printed, else the sum."""
+    def words(line: Line) -> list[str]:
+        return re.sub(r"[^\w ]", "", re.sub(r",? (jr|sr|ii|iii|iv)\.?$", "", line.name.lower())).split() or [line.name]
+
+    def same(a: Line, b: Line) -> bool:
+        x, y = words(a), words(b)
+        return x == y or (x[0] == y[0] and x[-1] == y[-1])
+
+    groups: list[list[Line]] = []
+    for line in lines:
+        group = next((g for g in groups if same(g[0], line)), None)
+        groups.append([line]) if group is None else group.append(line)
+    merged = []
+    for group in groups:
+        totals = [line for line in group if re.search(r"\btotal\b", line.party, re.I)]
+        parts = [line for line in group if line not in totals] or totals
+        lead = max(parts, key=lambda line: line.votes)
+        merged.append(Line(lead.name, lead.party, totals[-1].votes if totals else sum(line.votes for line in parts),
+                           any(line.winner for line in group), next((line.article for line in group if line.article), None),
+                           any(line.incumbent for line in group)))
+    return merged
+
+
 def parse_boxes(wikitext: str) -> list[Box]:
     headings = [(m.start(), len(m.group(1)), plain(m.group(2)))
                 for m in re.finditer(r"^(==+)\s*(.*?)\s*=+\s*$", wikitext, re.M)]
@@ -304,6 +331,8 @@ def parse_boxes(wikitext: str) -> list[Box]:
             boxes.append(box)
         elif box is None or name.startswith("election box end"):
             box = None if name.startswith("election box end") else box
+        elif name.startswith("election box total"):
+            box.stated_total = _number(values.get("votes", ""))
         elif "candidate" in name or "write-in" in name:
             votes = _number(values.get("votes", ""))
             # A table's only row, a "winning candidate" whose votes are left blank (Wisconsin), is an unopposed win.
@@ -328,6 +357,8 @@ def parse_boxes(wikitext: str) -> list[Box]:
                 box.lines.append(Line(person, plain(values.get("party", "")), votes, "winning" in name or unopposed,
                                       link and link.group(1).strip(),
                                       bool(re.search(r"\(\s*incumbent\b", values.get("candidate", ""), re.I))))
+    for box in boxes:
+        box.lines = one_line_each(box.lines)
     return [b for b in boxes if b.lines]
 
 
@@ -604,7 +635,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
     sort = state_races.classify if state_office else classify
     now = datetime.now(timezone.utc)
     report = {"races_with_results": 0, "contests_loaded": 0, "pages_missing": [], "tables_not_placed": [],
-              "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0, "articles_linked": 0,
+              "unmatched_with_5_percent": [], "does_not_add_up": [], "candidates_placed": 0, "campaign_sites": 0, "articles_linked": 0,
               "withdrawn": 0, "withdrawn_not_matched": 0, "photos_from_race_page": 0}
     articles: dict[int, str] = {}
     rows = conn.execute(
@@ -712,6 +743,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
                 votes[person_id] = votes.get(person_id, 0) + line.votes
                 if person_id is None and box.total and line.votes / box.total >= 0.05:
                     report["unmatched_with_5_percent"].append(f"{race_slug} {stage} {party or ''}: {line.name}")
+            if box.stated_total and box.total and abs(box.total - box.stated_total) > 0.01 * box.stated_total:
+                report["does_not_add_up"].append(f"{race_slug} {stage} {party or ''}: rows {box.total}, table says {box.stated_total}")
             source = page_url(title)
             latest = dict(conn.execute(
                 "select distinct on (person_id) person_id, votes from result_snapshot "
@@ -744,8 +777,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
                     "values (%s, %s, %s, %s, %s, %s, %s) on conflict (contest_id, person_id) do update set "
                     "ballot_name = excluded.ballot_name, votes = excluded.votes, vote_share = excluded.vote_share, "
                     "outcome = excluded.outcome",
-                    (contest_id, person_id, party, line.name, line.votes,
-                     round(line.votes / box.total, 4) if box.total else None, outcome))
+                    (contest_id, person_id, party, line.name, votes[person_id],
+                     round(votes[person_id] / box.total, 4) if box.total else None, outcome))
                 report["candidates_placed"] += 1
                 if line.article:
                     articles[person_id] = line.article.replace("_", " ")

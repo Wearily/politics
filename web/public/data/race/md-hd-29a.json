@@ -75,8 +75,17 @@
    "office": null,
    "votes_on_record": 0,
    "positions": {},
-   "reached": null,
-   "ballots": [],
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 6324,
+    "share": 0.3506,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
    "withdrew": false,
    "status": null,
    "status_source": null,

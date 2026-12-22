@@ -88,6 +88,8 @@ export default function HowPage() {
             <li><b>What they did comes first.</b> What they say is used where the record is thin. When the two are far apart, their page says so.</li>
             <li><b>A no is not the opposite of a yes.</b> People vote no for many reasons, so it moves them only {NO_REACH === 0.5 ? "half as far" : `${NO_REACH} as far`}.</li>
             <li><b>Mixed packages don’t count.</b> When one vote covers unrelated things, we show it but take no position from it.</li>
+            <li><b>Bills change on the way.</b> When parts were added after the summary was written, we say which, and a no on that vote moves nobody. Congress also reuses bill numbers, so a vote is judged by what the bill was that day.</li>
+            <li><b>The reasons are their own.</b> For the most contested votes we list what each side argued, in the words of members who spoke in the debate.</li>
             <li><b>Newer counts more.</b> A vote loses half its weight every {WORDS[RECORD_HALVES]} years, a statement every {WORDS[STATED_HALVES]}.</li>
             <li><b>AI reads the bills, twice.</b> It sees the title and official summary, not who voted for it. The second time the ends of each scale are swapped, and a reading is used only if both agree.</li>
           </ul>

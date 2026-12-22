@@ -3,6 +3,8 @@
 Everyday use, then everything for one election in order, safely repeatable:
 
     python -m pipeline update [--dry]        bring every election up to date: what is due, and nothing else
+    python -m pipeline vote-context          bills changed before their vote, and the debates (GovInfo)
+    python -m pipeline reasons ...           why members voted as they did: worklist, packet, add, apply
     python -m pipeline coverage              how much is on file for each office
     python -m pipeline correct ID field=value --source URL [--race mi]          enter a fact by hand
     python -m pipeline add-candidate --race mi-07 --name "..." --source URL     add someone no source lists
@@ -71,6 +73,11 @@ def main() -> None:
     update_cmd.add_argument("--election", help="comma-separated election files")
     update_cmd.add_argument("--force", action="store_true", help="whether due or not")
     commands.add_parser("coverage")
+    commands.add_parser("vote-context")
+    reasons_cmd = commands.add_parser("reasons")
+    reasons_cmd.add_argument("action", choices=["brief", "worklist", "packet", "check", "add", "apply"])
+    reasons_cmd.add_argument("what", nargs="?", help="a vote's key for packet, a file for add")
+    reasons_cmd.add_argument("--limit", type=int, default=40)
     correct_cmd = commands.add_parser("correct")
     correct_cmd.add_argument("id", type=int)
     correct_cmd.add_argument("values", nargs="+", metavar="field=value")
@@ -163,6 +170,19 @@ def main() -> None:
             db.migrate(conn)
             result = corrections.correct(conn, args.id, args.values, args.source, args.race, args.note) \
                 if args.command == "correct" else corrections.add_candidate(conn, args.race, args.name, args.party, args.source)
+        elif args.command == "vote-context":
+            from . import vote_context
+            from . import reused_bills
+            result = vote_context.run(conn) | reused_bills.run(conn)
+        elif args.command == "reasons":
+            from pathlib import Path
+            from . import vote_reasons
+            if args.action in ("brief", "packet"):
+                print(vote_reasons.BRIEF if args.action == "brief" else vote_reasons.packet(conn, args.what))
+                return
+            result = vote_reasons.worklist(conn, args.limit) if args.action == "worklist" else \
+                vote_reasons.check(conn, Path(args.what)) if args.action == "check" else \
+                vote_reasons.add(conn, Path(args.what)) if args.action == "add" else vote_reasons.apply(conn)
         elif args.command == "status":
             result = runner.status(conn, elections.load(args.election))
         elif args.command == "check":

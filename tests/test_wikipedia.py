@@ -136,3 +136,27 @@ def test_a_winning_row_with_blank_votes_beside_rivals_is_not_taken_as_unopposed(
 {{Election box end}}
 """
     assert wikipedia.parse_boxes(page) == []
+
+
+FUSION = """
+{{Election box begin | title = 2026 New York's 14th congressional district election}}
+{{Election box candidate with party link | party = Democratic Party (United States) | candidate = ''Alexandria Ocasio-Cortez'' | votes = 96,000 }}
+{{Election box candidate with party link | party = Working Families Party | candidate = ''Alexandria Ocasio-Cortez'' | votes = 16,318 }}
+{{Election box winning candidate | party = Total | candidate = [[Alexandria Ocasio-Cortez]] (incumbent) | votes = 112,318 }}
+{{Election box candidate with party link | party = Republican Party (United States) | candidate = Diamant Hysenaj | votes = 30,582 }}
+{{Election box total | votes = 142,900 }}
+{{Election box end}}
+"""
+
+
+def test_a_total_row_is_not_added_to_the_party_rows():
+    (box,) = wikipedia.parse_boxes(FUSION)
+    assert [(l.name, l.votes, l.winner, l.incumbent) for l in box.lines] == [
+        ("Alexandria Ocasio-Cortez", 112318, True, True), ("Diamant Hysenaj", 30582, False, False)]
+    assert box.lines[0].party.startswith("Democratic") and box.lines[0].article == "Alexandria Ocasio-Cortez"
+    assert box.total == box.stated_total == 142900
+
+
+def test_party_rows_without_a_total_are_added_up():
+    (box,) = wikipedia.parse_boxes(FUSION.replace("| party = Total |", "| party = Independent Party |").replace("112,318", "1,137"))
+    assert box.lines[0].votes == 96000 + 16318 + 1137

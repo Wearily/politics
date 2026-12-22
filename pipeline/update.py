@@ -26,7 +26,7 @@ FILE = sources.ROOT / "data" / "sources.yaml"
 SITE_FILE = publish.OUT / "sources.json"
 SETTLED_AFTER = timedelta(days=60)
 # These load the same rows whichever election they run for, so one run serves all.
-SHARED = {"load-taxonomy", "race-issues", "identity", "enrich", "enrich-linked", "votes", "committees", "bills", "readings",
+SHARED = {"load-taxonomy", "race-issues", "identity", "enrich", "enrich-linked", "votes", "committees", "bills", "vote-context", "reused-bills", "vote-reasons", "readings",
           "score-record", "stated", "same-person", "corrections"}
 BY_CYCLE = {"calendar"}
 OUTSIDE = {"statehouse", "offices-held"}         # not part of any one election's run

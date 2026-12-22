@@ -158,12 +158,12 @@ def fec_candidates(cycle: int, office: str = "S", refresh: bool = False, period:
     return candidates
 
 
-def legislators(refresh: bool = False) -> list[dict]:
+def legislators(refresh: bool = False, current_only: bool = False) -> list[dict]:
     """Every current and former member of Congress, from the
     unitedstates/congress-legislators project."""
     loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
     people = []
-    for name in ("legislators-current.yaml", "legislators-historical.yaml"):
+    for name in ("legislators-current.yaml", "legislators-historical.yaml")[:1 if current_only else 2]:
         path = fetch(f"{LEGISLATORS}/{name}", name, refresh)
         people.extend(yaml.load(path.read_text(), Loader=loader))
     return people

@@ -712,3 +712,14 @@ main { min-height: 100vh; min-height: 100svh; }
 html:not([data-quiz]) .wait-pair > *, html:not([data-quiz]) .wait-match > * { display: none; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+/* What a vote was really about, and what each side said. */
+.votehint { display: block; margin-top: 0.1rem; }
+.why { display: grid; gap: 0.6rem; }
+.why p { margin: 0; }
+.sides { display: grid; gap: 0.75rem 1.5rem; }
+@media (min-width: 40rem) { .sides { grid-template-columns: 1fr 1fr; } }
+.sides h4 { margin: 0 0 0.3rem; font-size: 0.875rem; }
+.sides ul, .othervotes { margin: 0; padding: 0 0 0 1.1rem; list-style: disc; }
+.votes .sides li, .votes .othervotes li, .votes .billsum li { display: list-item; border: 0; padding: 0; margin: 0 0 0.5rem; }
+.sides blockquote { margin: 0.25rem 0 0; padding-left: 0.7rem; border-left: 2px solid var(--line); }

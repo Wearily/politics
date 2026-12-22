@@ -29,95 +29,6 @@
  "positions_trial": true,
  "candidates": [
   {
-   "id": 3138,
-   "name": "Chris Gallant",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Task%20Force%20Mustang%20increases%20equal%20opportunity%20leadership%20overseas%20%28group%20photo%29%20%28Gallant%29.jpg",
-   "website": "https://gallantny.com/",
-   "raised": 1884240,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": {
-    "stage": "general",
-    "party": null,
-    "votes": 151945,
-    "share": 0.3274,
-    "outcome": "lost"
-   },
-   "ballots": [
-    "primary:DEM",
-    "general:"
-   ],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-11-23",
-    "total": 1884240,
-    "sources": {
-     "small": 567983,
-     "large": 1233041,
-     "committees": 48600,
-     "party": 0,
-     "self": 3500,
-     "transfers": 5862,
-     "other": 25255,
-     "earlier": 0
-    },
-    "since": 2025,
-    "large_in_state_share": null
-   }
-  },
-  {
-   "id": 3136,
-   "name": "Lukas Ventouras",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 128283,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": {
-    "stage": "primary",
-    "party": "DEM",
-    "votes": 7349,
-    "share": 0.3698,
-    "outcome": "lost"
-   },
-   "ballots": [
-    "primary:DEM"
-   ],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-06-30",
-    "total": 128283,
-    "sources": {
-     "small": 34806,
-     "large": 86727,
-     "committees": 250,
-     "party": 0,
-     "self": 6500,
-     "transfers": 0,
-     "other": 0,
-     "earlier": 0
-    },
-    "since": 2025,
-    "large_in_state_share": null
-   }
-  },
-  {
    "id": 1058,
    "name": "Nick LaLota",
    "party": "REP",
@@ -154,8 +65,8 @@
     },
     "econ_trade": {
      "record": [
-      -0.113,
-      0.751
+      0.0,
+      0.659
      ]
     },
     "edu_college": {
@@ -239,7 +150,7 @@
     "guns_purchase": {
      "record": [
       0.5,
-      0.632
+      0.486
      ]
     },
     "imm_asylum": {
@@ -263,7 +174,7 @@
     "justice_policing": {
      "record": [
       -0.5,
-      0.826
+      0.763
      ]
     },
     "justice_sentencing": {
@@ -280,8 +191,8 @@
     },
     "rights_trans": {
      "record": [
-      0.64,
-      0.927
+      0.651,
+      0.912
      ]
     },
     "safety_housing": {
@@ -303,8 +214,16 @@
      ]
     }
    },
-   "reached": null,
-   "ballots": [],
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 155973,
+    "share": 0.5063,
+    "outcome": "won"
+   },
+   "ballots": [
+    "general:"
+   ],
    "withdrew": false,
    "status": null,
    "status_source": null,
@@ -321,6 +240,95 @@
      "self": 0,
      "transfers": 1685800,
      "other": 244857,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3138,
+   "name": "Chris Gallant",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Task%20Force%20Mustang%20increases%20equal%20opportunity%20leadership%20overseas%20%28group%20photo%29%20%28Gallant%29.jpg",
+   "website": "https://gallantny.com/",
+   "raised": 1884240,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 151945,
+    "share": 0.4932,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 1884240,
+    "sources": {
+     "small": 567983,
+     "large": 1233041,
+     "committees": 48600,
+     "party": 0,
+     "self": 3500,
+     "transfers": 5862,
+     "other": 25255,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3136,
+   "name": "Lukas Ventouras",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 128283,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 7349,
+    "share": 0.3698,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-06-30",
+    "total": 128283,
+    "sources": {
+     "small": 34806,
+     "large": 86727,
+     "committees": 250,
+     "party": 0,
+     "self": 6500,
+     "transfers": 0,
+     "other": 0,
      "earlier": 0
     },
     "since": 2025,

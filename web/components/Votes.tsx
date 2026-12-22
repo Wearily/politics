@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { at } from "../lib/base";
 import { longDate } from "../lib/format";
-import type { Vote } from "../lib/data";
+import type { Vote, VoteReason, VoteReasons } from "../lib/data";
 import { Lines } from "./Wait";
 
 const PARTY_PLURAL: Record<string, string> = { DEM: "Democrats", REP: "Republicans", IND: "Independents" };
@@ -12,7 +12,7 @@ const SHOWN = 5;
 
 // The page ships the first few votes; the rest are read from the person's data file when asked for,
 // so a long record does not weigh down every page.
-export function VoteList({ title, votes, total, person, list, empty }: { title: string; votes: Vote[]; total: number; person: number; list: "breaks" | "recent"; empty: string }) {
+export function VoteList({ title, votes, total, person, list, empty }: { title: string; votes: Vote[]; total: number; person: number; list: "explained" | "breaks" | "recent"; empty: string }) {
   const [rest, setRest] = useState<Vote[] | null>(null);
   const [failed, setFailed] = useState(false);
   const load = () => {
@@ -38,15 +38,63 @@ export function VoteList({ title, votes, total, person, list, empty }: { title: 
   );
 }
 
+const ANSWER = { yea: "yes", nay: "no" };
+
+function Side({ title, reasons }: { title: string; reasons: VoteReason[] }) {
+  return (
+    <div>
+      <h4>{title}</h4>
+      {reasons.length === 0 && <p className="soft">Nobody who voted this way spoke in the debate on file.</p>}
+      <ul>
+        {reasons.map((reason) => (
+          <li key={reason.point}>
+            {reason.point}
+            {reason.quotes.map((quote) => (
+              <blockquote key={quote.text}>“{quote.text}” <a href={quote.url}>{quote.name}</a> <span className="soft">{quote.party}-{quote.state}</span></blockquote>
+            ))}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+// What the two sides said, read from the vote's own file once the row is opened.
+function Reasons({ file }: { file: string }) {
+  const [reasons, setReasons] = useState<VoteReasons | null>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let left = false;
+    fetch(at(`/data/votes/${file}.json`)).then((r) => r.json())
+      .then((found) => left || setReasons(found)).catch(() => left || setFailed(true));
+    return () => { left = true; };
+  }, [file]);
+  if (failed) return <p className="small soft">Could not load the debate. Try again in a moment.</p>;
+  if (!reasons) return <Lines rows={4} />;
+  return (
+    <div className="why small">
+      <p>{reasons.about} <span className="tag ai">AI summary</span></p>
+      <div className="sides">
+        <Side title="Reasons given for yes" reasons={reasons.yes} />
+        <Side title="Reasons given for no" reasons={reasons.no} />
+      </div>
+      <p className="soft">Arguments members made in the debate, not proof of why any one person voted. {reasons.debate[0] && <a href={reasons.debate[0]}>Full debate</a>}</p>
+    </div>
+  );
+}
+
 function VoteRow({ vote }: { vote: Vote }) {
   const yes = vote.vote === "yea";
+  const [opened, setOpened] = useState(false);
+  const hint = vote.headline ?? (vote.changed ? "Changed before this vote" : null);
   return (
     <li>
-      <details>
+      <details onToggle={(event) => event.currentTarget.open && setOpened(true)}>
         <summary>
           <span className={`mark2 ${yes ? "yes" : "no"}`} aria-hidden="true">{yes ? "✓" : "✕"}</span>
           <span>
             <span className="votetitle">{vote.amendment?.purpose ?? vote.title ?? vote.question}</span>
+            {hint && <span className="small votehint">{hint}</span>}
             <span className="soft small votemeta">
               Voted {yes ? "yes" : "no"} · {longDate(vote.date)}
               {vote.broke_with_party && <span className="tag">Broke with party</span>}
@@ -65,6 +113,34 @@ function VoteRow({ vote }: { vote: Vote }) {
           )}
           {vote.amendment && vote.title && <p className="small"><span className="soft">To the bill: </span>{vote.title}</p>}
           {vote.type === "amendment" && !vote.amendment && <p className="small soft">What this amendment did is not on file.</p>}
+          {vote.file && opened && <Reasons file={vote.file} />}
+          {vote.others && (
+            <div className="small">
+              <p className="soft">Their other votes on this</p>
+              <ul className="othervotes">
+                {vote.others.map((other) => (
+                  <li key={other.date + other.bill + other.type}>
+                    <b>{ANSWER[other.vote]}</b> {longDate(other.date)}, {other.type === "cloture" ? "to end debate on" : "to pass"} {other.bill}
+                    {other.title && other.title !== vote.title && ` (${other.title})`}
+                    {other.yeas !== null && other.nays !== null && <span className="soft"> {other.yeas}–{other.nays}</span>}
+                    {other.source && <> <a href={other.source}>Roll call</a></>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {vote.changed && (
+            <div className="small billsum">
+              <p><b>The bill changed before this vote.</b> The summary below describes an earlier version.{vote.changed.replaced && " Most of its sections are new or renamed."}</p>
+              {vote.changed.added.length > 0 && (
+                <>
+                  <p className="soft">Section headings not in that version:</p>
+                  <ul>{vote.changed.added.map((line) => <li key={line}>{line}</li>)}{vote.changed.more > 0 && <li className="soft">and {vote.changed.more} more</li>}</ul>
+                </>
+              )}
+              <p><a href={vote.changed.text}>Text voted on</a></p>
+            </div>
+          )}
           {vote.plain ? (
             <div className="billsum small">
               <p><span className="soft">What {vote.type === "amendment" ? "the whole bill" : "it"} does </span><span className="tag ai">AI summary</span></p>
@@ -93,6 +169,7 @@ function VoteRow({ vote }: { vote: Vote }) {
           )}
           <p className="small links">
             {vote.source && <a href={vote.source}>Roll call</a>}
+            {vote.spoke && <a href={vote.spoke}>They spoke in this debate</a>}
             {vote.bill_source && <a href={vote.bill_source}>Bill</a>}
           </p>
         </div>

@@ -51,7 +51,13 @@ export type Vote = {
   plain?: { kind: "focused" | "package" | "not_policy"; does: string[]; also: string[]; partial?: boolean } | null;
   bill: string | null; title: string | null; summary: string | null; bill_source: string | null; area: string | null;
   amendment: { label: string | null; purpose: string | null; sponsor: string | null; own: boolean } | null;
+  changed?: { added: string[]; more: number; replaced: boolean; text: string };      // sections added after the summary was written
+  others?: { date: string; chamber: string; type: string; bill: string; title: string | null; vote: "yea" | "nay"; yeas: number | null; nays: number | null; source: string | null }[];
+  headline?: string; file?: string;      // the debate has been read: /data/votes/<file>.json
+  spoke?: string;                        // where this person spoke in the debate
 };
+export type VoteReason = { point: string; quotes: { text: string; url: string; id: number | null; name: string; party: string; state: string }[] };
+export type VoteReasons = { about: string; yes: VoteReason[]; no: VoteReason[]; debate: string[] };
 export type Office = { title: string; state: string; from: number | null; to: number | null };
 // A seat in a state legislature.
 export type Seat = { state: string; chamber: "upper" | "lower"; chamber_name: string; district: string; party: string | null };
@@ -80,7 +86,7 @@ export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_n
   offices: Office[];
   committees?: { name: string; url: string | null; role: string | null }[];
   work?: string[]; role?: string | null;
-  record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; breaks: Vote[]; recent: Vote[] };
+  record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; explained?: Vote[]; breaks: Vote[]; recent: Vote[] };
   positions: unknown;
   stands: Stand[];
 };

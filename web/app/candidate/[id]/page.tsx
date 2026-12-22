@@ -1,7 +1,9 @@
 import Link from "../../../components/Go";
 import { Face } from "../../../components/Face";
 import { candidate, legislature, legislatures, longDate, money, races, race, seatName, stateRaces, years, STATE_NAMES } from "../../../lib/data";
+import { iconFile } from "../../../lib/icon";
 import { noVotes, photoCredit } from "../../../lib/places";
+import { TabIcon } from "../../../components/TabIcon";
 import { VoteList } from "../../../components/Votes";
 import { SectionNav } from "../../../components/SectionNav";
 import { Money } from "../../../components/Money";
@@ -52,6 +54,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         {seat && <Link href={`/legislature/${seat.state.toLowerCase()}`}>{STATE_NAMES[seat.state]} Legislature</Link>}
       </p>
       {person.photo?.includes("commons.wikimedia.org") && <link rel="preconnect" href="https://thumb.wikimedia.org" />}
+      {person.photo && <TabIcon photo={iconFile(person.photo)!} />}
       <header className="who">
         <Face photo={person.photo} name={person.name} size={96} big />
         <div>
@@ -127,6 +130,9 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
             {record.with_party !== null && <div><b>{percent(record.with_party)}</b><span>with most of their party</span></div>}
             <div><b>{percent(record.missed)}</b><span>missed</span></div>
           </div>
+          {(record.explained?.length ?? 0) > 0 && (
+            <VoteList title="Contested votes, explained" votes={record.explained!.slice(0, 5)} total={record.explained!.length} person={person.id} list="explained" empty="" />
+          )}
           <VoteList title="Latest breaks from party" votes={record.breaks.slice(0, 5)} total={record.breaks.length} person={person.id} list="breaks" empty="None on record." />
           <VoteList title="Latest votes on bills" votes={record.recent.slice(0, 5)} total={record.recent.length} person={person.id} list="recent" empty="None on record." />
           <p className="soft small" style={{ marginTop: "1.5rem" }}>

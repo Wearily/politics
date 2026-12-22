@@ -25,7 +25,7 @@ from typing import Callable
 import psycopg
 
 from . import (ballot_roster, bills, checks, committees, corrections, db, election_calendar, elections, enrich, field, judgments, label_bills, money, polls,
-               publish, race_issues, roster, same_person, score_record, taxonomy, votes, wikipedia)
+               publish, race_issues, roster, same_person, score_record, taxonomy, vote_context, vote_reasons, votes, wikipedia)
 
 
 @dataclass(frozen=True)
@@ -68,6 +68,12 @@ STAGES = [
           lambda conn, e, o: committees.run(conn, refresh=o.refresh), downloads=True, optional=True),
     Stage("bills", "titles, official summaries and sponsors of the bills voted on",
           lambda conn, e, o: bills.run(conn, since_congress=o.since_congress, refresh=o.refresh), downloads=True),
+    Stage("vote-context", "bills changed since their summary was written, and the debate before each vote",
+          lambda conn, e, o: vote_context.run(conn, since_congress=o.since_congress), downloads=True, optional=True),
+    Stage("reused-bills", "votes held when the bill was still another bill",
+          lambda conn, e, o: reused_bills.run(conn, since_congress=o.since_congress), optional=True),
+    Stage("vote-reasons", "replay saved readings of why members voted as they did",
+          lambda conn, e, o: vote_reasons.apply(conn)),
     Stage("readings", "replay saved readings of bills; read new ones only with --label",
           lambda conn, e, o: _readings(conn, o)),
     Stage("score-record", "votes and sponsorships on read bills -> record positions",

@@ -27,9 +27,15 @@ BROKE_WITH_PARTY_BONUS = 1.5          # a vote against one's own party says more
 
 
 def vote_evidence(vote: str, value: float, role: str, vote_type: str,
-                  broke_with_party: bool | None) -> tuple[float, float, str] | None:
+                  broke_with_party: bool | None, change: dict | None = None) -> tuple[float, float, str] | None:
     """(value, weight, reading) for one vote on one labeled provision, or
-    None when the vote says nothing (absent, present, unscored vote type)."""
+    None when the vote says nothing (absent, present, unscored vote type).
+
+    `change` is set when the bill gained sections after the summary its labels
+    were read from (vote_context.py). A no may then be about what was added,
+    so it is not counted; a yes is, unless the whole text was replaced."""
+    if change and (vote == "nay" or change.get("replaced")):
+        return None
     if vote not in ("yea", "nay") or vote_type not in VOTE_TYPE_WEIGHT:
         return None
     weight = ROLE_WEIGHT[role] * VOTE_TYPE_WEIGHT[vote_type] * ACTION_WEIGHT[vote]
@@ -80,19 +86,22 @@ def run(conn: psycopg.Connection, today: date | None = None,
     rows = []
     votes = conn.execute(
         """
-        select v.person_id, rc.id, rc.bill_id, v.vote, rc.vote_type, v.broke_with_party, rc.held_on
+        select v.person_id, rc.id, rc.bill_id, v.vote, rc.vote_type, v.broke_with_party, rc.held_on, rc.text_change
         from vote_cast v join roll_call rc on rc.id = v.roll_call_id
         where rc.bill_id = any(%s) and (%s::bigint[] is null or v.person_id = any(%s))
+          -- the labels describe what the bill became, not what it was then (reused_bills.py)
+          and not coalesce((rc.as_voted->>'different')::boolean, false)
         """, (bill_ids, people, people)).fetchall()
-    for person_id, roll_call_id, bill_id, vote, vote_type, broke, held_on in votes:
+    for person_id, roll_call_id, bill_id, vote, vote_type, broke, held_on, change in votes:
         for role, axis_id, value, confidence in by_bill[bill_id]:
-            scored = vote_evidence(vote, value, role, vote_type, broke)
+            scored = vote_evidence(vote, value, role, vote_type, broke, change)
             if scored:
                 rows.append((person_id, axis_id, "vote", roll_call_id, None, scored[0], scored[2],
                              confidence, scored[1], held_on))
     sponsors = conn.execute(
         "select s.person_id, s.bill_id, s.role, b.introduced_on from bill_sponsor s "
         "join bill b on b.id = s.bill_id where s.bill_id = any(%s) and b.introduced_on is not null "
+        "and not coalesce((b.as_introduced->>'different')::boolean, false) "
         "and (%s::bigint[] is null or s.person_id = any(%s))",
         (bill_ids, people, people)).fetchall()
     for person_id, bill_id, sponsor_role, introduced_on in sponsors:

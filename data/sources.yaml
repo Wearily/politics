@@ -42,10 +42,10 @@
   url: https://github.com/unitedstates/congress-legislators
   stages: {committees: 7}
 - id: govinfo
-  what: Bills and their official summaries
+  what: Bills, their official summaries and the debates before votes
   name: GovInfo
   url: https://www.govinfo.gov
-  stages: {bills: 2}
+  stages: {bills: 2, vote-context: 2}
 - id: open-states-people
   what: State legislators
   name: Open States

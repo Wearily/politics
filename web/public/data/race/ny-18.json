@@ -20,7 +20,7 @@
   "general_method": "plurality",
   "verified": false,
   "check": "agrees",
-  "check_basis": "calendar and count"
+  "check_basis": "calendar"
  },
  "held": true,
  "results": null,
@@ -53,7 +53,7 @@
     },
     "econ_regulation": {
      "record": [
-      -0.132,
+      -0.152,
       1.0
      ]
     },
@@ -71,8 +71,8 @@
     },
     "econ_trade": {
      "record": [
-      -0.154,
-      0.64
+      0.0,
+      0.507
      ]
     },
     "edu_college": {
@@ -141,12 +141,6 @@
       0.507
      ]
     },
-    "guns_purchase": {
-     "record": [
-      -0.25,
-      0.327
-     ]
-    },
     "imm_asylum": {
      "record": [
       0.25,
@@ -155,8 +149,8 @@
     },
     "imm_enforcement": {
      "record": [
-      0.154,
-      0.99
+      0.187,
+      0.986
      ]
     },
     "imm_status": {
@@ -173,8 +167,8 @@
     },
     "justice_policing": {
      "record": [
-      -0.351,
-      0.962
+      -0.327,
+      0.94
      ]
     },
     "justice_sentencing": {
@@ -185,8 +179,8 @@
     },
     "rights_trans": {
      "record": [
-      -0.283,
-      0.674
+      -0.287,
+      0.635
      ]
     },
     "safety_family": {
@@ -209,8 +203,8 @@
     },
     "tech_speech": {
      "record": [
-      -0.119,
-      0.444
+      -0.5,
+      0.251
      ]
     }
    },
@@ -218,7 +212,7 @@
     "stage": "general",
     "party": null,
     "votes": 174407,
-    "share": 0.3163,
+    "share": 0.6325,
     "outcome": "won"
    },
    "ballots": [
@@ -248,7 +242,7 @@
   },
   {
    "id": 3258,
-   "name": "Jackie Mary Auringer",
+   "name": "Jacqueline Auringer",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
@@ -258,8 +252,16 @@
    "office": null,
    "votes_on_record": 0,
    "positions": {},
-   "reached": null,
-   "ballots": [],
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 101151,
+    "share": 0.3668,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
    "withdrew": false,
    "status": null,
    "status_source": null,

@@ -45,6 +45,19 @@ Three are started by hand, because they are slow or need a person: state votes
 **A new election** is one file in `data/elections/`: see
 [5-adding-an-election.md](5-adding-an-election.md). `update` picks it up by itself.
 
+## What a vote was about
+
+- `python -m pipeline vote-context` finds bills whose text changed after the
+  official summary was written, bills whose number was later used for another
+  bill, and the debate before each vote. It is part of every update.
+- Positions leave out a no on a bill that had gained parts, and any vote or
+  sponsorship from when the bill was still another bill.
+- The reasons on each side are read from the debate and saved in
+  `data/judgments/vote_reasons`. `python -m pipeline reasons worklist` lists
+  contested votes with none yet; `reasons brief` and `reasons packet KEY` give
+  a reader what they need; `reasons add FILE` saves only records whose quotes
+  are word for word in the Record, by a member who voted that way.
+
 ## Add or fix one fact
 
 ```bash

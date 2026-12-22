@@ -8,6 +8,7 @@ results, positions) is left out, and the page says it is missing.
 import json
 import re
 import shutil
+from functools import lru_cache
 from pathlib import Path
 
 import psycopg
@@ -94,7 +95,7 @@ def stands(conn: psycopg.Connection, person_id: int) -> list[dict]:
         """
         select * from (
           select e.axis_id, e.kind, e.source_type, e.value, e.dated,
-                 coalesce(b.title, vb.title, rc.description) as title,
+                 coalesce(b.title, rc.as_voted->>'title', vb.title, rc.description) as title,
                  coalesce(b.number, vb.number) as number,
                  coalesce(rc.source_url, b.source_url) as url,
                  vc.vote, e.quote, d.url as page, d.kind as page_kind,
@@ -271,28 +272,121 @@ def plain_summary(kind: str | None, parts: list | None, partial: bool = False) -
             "also": [text for role, text in parts if role == "rider"]}
 
 
-def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> list[dict]:
+KEY_VOTES = 12                # votes with the debate read, listed first on a person's page
+SAME_BILL = 5
+ADDED_SHOWN = 6
+
+
+def vote_file(chamber: str, congress: str, session: int | None, number: int | None) -> str:
+    """The name of an explained vote's own file: h119-2-280."""
+    return f"{'h' if chamber == 'us_house' else 's'}{congress}-{session}-{number}"
+
+
+def explained_votes(conn: psycopg.Connection) -> int:
+    """One file per vote whose debate has been read. The words are the
+    members' own; fetched only when a reader opens the vote."""
+    folder = OUT / "votes"
+    shutil.rmtree(folder, ignore_errors=True)
+    folder.mkdir(parents=True)
+    count = 0
+    for chamber, congress, session, number, reading, debates in conn.execute(
+            """
+            select rc.chamber, rc.session, rc.clerk_session, rc.clerk_number, r.reading,
+                   (select coalesce(json_agg(d.url order by jsonb_array_length(d.speakers) desc), '[]') from floor_debate d where d.roll_call_id = rc.id)
+            from vote_reason r join roll_call rc on rc.id = r.roll_call_id
+            """):
+        (folder / f"{vote_file(chamber, congress, session, number)}.json").write_text(
+            json.dumps({**{k: reading[k] for k in ("about", "yes", "no")}, "debate": debates[:1]}, ensure_ascii=False) + "\n")
+        count += 1
+    return count
+
+
+def changed_since(change: dict | None) -> dict | None:
+    """What the summary of a bill leaves out: sections added after it was written."""
+    if not change or not (change["added"] or change["replaced"]):
+        return None
+    return {"added": change["added"][:ADDED_SHOWN], "more": max(change["added_total"] - ADDED_SHOWN, 0),
+            "replaced": change["replaced"], "text": change["text_url"]}
+
+
+@lru_cache(maxsize=1)
+def related_votes(conn: psycopg.Connection) -> dict[int, list[dict]]:
+    """For each final vote in Congress, the other votes on the same bill, on
+    another version of it under the same title, or on one a reading says was
+    offered alongside it. The same for everybody, so worked out once."""
+    others: dict[int, list[dict]] = {}
+    for vote_id, other_id, held, chamber, vote_type, bill, title, yeas, nays, source in conn.execute(
+            """
+            with v as (
+              select rc.id, rc.bill_id, rc.number, rc.held_on, rc.chamber, rc.vote_type, rc.yeas, rc.nays, rc.source_url,
+                     b.session, b.number as bill, lower(b.title) as named, coalesce(rc.as_voted->>'title', b.title) as title,
+                     rc.as_voted->>'title' as then_named, coalesce((rc.as_voted->>'different')::boolean, false) as different
+              from roll_call rc join bill b on b.id = rc.bill_id
+              where b.jurisdiction = 'us' and rc.vote_type in ('passage', 'cloture')),
+            pairs as (
+              select a.id, o.id as other from v a join v o on o.bill_id = a.bill_id
+              union select a.id, o.id from v a join v o on o.session = a.session and o.named = a.named
+              union select a.id, o.id from v a join vote_reason r on r.roll_call_id = a.id
+                cross join jsonb_array_elements_text(coalesce(r.reading->'see_also', '[]')) s(key)
+                join v o on s.key = 'us/' || o.session || '/' || o.bill)
+            select a.id, o.id, o.held_on, o.chamber, o.vote_type, o.bill, o.title, o.yeas, o.nays, o.source_url
+            from pairs p join v a on a.id = p.id join v o on o.id = p.other
+            where a.id <> o.id
+              -- a number used for two bills is not two votes on one
+              and (not a.different and not o.different or a.then_named = o.then_named)
+            order by o.held_on desc, o.number desc
+            """):
+        others.setdefault(vote_id, []).append({
+            "id": other_id, "date": held.isoformat(), "chamber": "Senate" if chamber == "us_senate" else "House", "type": vote_type,
+            "bill": bill_label(bill), "title": title, "yeas": yeas, "nays": nays, "source": source})
+    return others
+
+
+def same_bill(conn: psycopg.Connection, person_id: int, vote_ids: list[int]) -> dict[int, list[dict]]:
+    """How this person voted the other times (related_votes)."""
+    related = related_votes(conn)
+    wanted = {other["id"] for vote_id in vote_ids for other in related.get(vote_id, [])}
+    if not wanted:
+        return {}
+    cast = dict(conn.execute("select roll_call_id, vote from vote_cast where person_id = %s and roll_call_id = any(%s) "
+                             "and vote in ('yea', 'nay')", (person_id, list(wanted))))
+    found = {vote_id: [{**{k: v for k, v in other.items() if k != "id"}, "vote": cast[other["id"]]}
+                       for other in related.get(vote_id, []) if other["id"] in cast][:SAME_BILL] for vote_id in vote_ids}
+    return {vote_id: others for vote_id, others in found.items() if others}
+
+
+def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool = False, explained: bool = False) -> list[dict]:
     from .statehouse import chamber_name, known
     legislatures = known()
     rows = conn.execute(
         f"""
         select rc.held_on, rc.chamber, rc.question, rc.vote_type, rc.description, rc.result, rc.yeas, rc.nays,
                rc.party_split, rc.source_url, vc.vote, vc.broke_with_party,
-               b.number, b.title, b.summary, b.source_url, b.policy_area,
-               coalesce(b.label_kind, b.plain_reading->>'kind'),
-               coalesce((select json_agg(json_build_array(p.role, p.summary) order by p.position)
+               b.number, coalesce(rc.as_voted->>'title', b.title),
+               case when rc.as_voted is null or rc.as_voted->>'different' = 'false' then b.summary else rc.as_voted->>'summary' end,
+               b.source_url, case when rc.as_voted->>'different' = 'true' then null else b.policy_area end,
+               case when rc.as_voted->>'different' = 'true' then null else coalesce(b.label_kind, b.plain_reading->>'kind') end,
+               case when rc.as_voted->>'different' = 'true' then null else coalesce((select json_agg(json_build_array(p.role, p.summary) order by p.position)
                          from bill_provision p where p.bill_id = b.id),
                         (select json_agg(json_build_array(part->>'role', part->>'summary'))
-                         from jsonb_array_elements(b.plain_reading->'provisions') part)),
+                         from jsonb_array_elements(b.plain_reading->'provisions') part)) end,
                coalesce((b.plain_reading->>'cut_short')::boolean, false),
-               a.kind, a.number, a.purpose, a.sponsor_name, a.sponsor_person = vc.person_id
+               a.kind, a.number, a.purpose, a.sponsor_name, a.sponsor_person = vc.person_id,
+               rc.id, rc.session, rc.clerk_session, rc.clerk_number, rc.text_change, r.reading->>'headline',
+               (select d.url from floor_debate d where d.roll_call_id = rc.id and exists (
+                    select 1 from person_external_id x where x.person_id = vc.person_id and x.scheme = 'bioguide'
+                      and d.speakers @> jsonb_build_array(jsonb_build_object('bioguide', x.value)))
+                order by jsonb_array_length(d.speakers) desc limit 1)
         from vote_cast vc join roll_call rc on rc.id = vc.roll_call_id
         left join bill b on b.id = rc.bill_id
         left join amendment a on a.id = rc.amendment_id
+        left join vote_reason r on r.roll_call_id = rc.id
         where vc.person_id = %s and vc.vote in ('yea', 'nay') and rc.vote_type = any(%s)
           {"and vc.broke_with_party" if only_breaks else ""}
+          {"and r.roll_call_id is not null" if explained else ""}
         order by rc.held_on desc, rc.number desc limit %s
-        """, (person_id, list(VOTE_TYPES), VOTES_SHOWN)).fetchall()
+        """, (person_id, list(VOTE_TYPES), KEY_VOTES if explained else VOTES_SHOWN)).fetchall()
+    others = same_bill(conn, person_id, [row[25] for row in rows])
     return [{
         "date": held.isoformat(), "chamber": chamber_name(chamber, legislatures),
         "question": question, "type": vote_type, "vote": vote, "broke_with_party": bool(broke),
@@ -309,8 +403,14 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool) -> li
                       "purpose": a_purpose, "sponsor": a_sponsor, "own": bool(a_own)} if a_number
                      else ({"label": None, "purpose": description, "sponsor": None, "own": False}
                            if vote_type == "amendment" and description and title else None),
+        # Only where there is something to say, to keep the files small.
+        **({"changed": change} if (change := changed_since(text_change)) else {}),
+        **({"others": others[vote_id]} if vote_id in others and vote_type != "amendment" else {}),
+        **({"headline": headline, "file": vote_file(chamber, congress, session, clerk)} if headline else {}),
+        **({"spoke": spoke} if spoke else {}),
     } for (held, chamber, question, vote_type, description, result, yeas, nays, split, source, vote, broke,
-           number, title, summary, bill_source, area, kind, parts, partial, a_kind, a_number, a_purpose, a_sponsor, a_own) in rows]
+           number, title, summary, bill_source, area, kind, parts, partial, a_kind, a_number, a_purpose, a_sponsor, a_own,
+           vote_id, congress, session, clerk, text_change, headline, spoke) in rows]
 
 
 KEEP_CAPITALS = {"AIPAC", "ACLU", "AFSCME", "NARAL", "IBEW", "USAA", "AFLAC"}
@@ -542,6 +642,7 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict | None, to
         record = {"votes": total, "from": first.isoformat(), "to": last.isoformat(),
                   "with_party": round(1 - breaks / counted, 3) if counted else None,
                   "missed": round(absent / total, 3),
+                  "explained": vote_rows(conn, person_id, explained=True),
                   "breaks": vote_rows(conn, person_id, only_breaks=True),
                   "recent": vote_rows(conn, person_id, only_breaks=False)}
     return {**{k: person[k] for k in ("id", "name", "party", "party_name", "incumbent", "photo", "website", "raised", "reached", "age")},
@@ -620,6 +721,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
     (OUT / "people.json").write_text(json.dumps({
         "trial": any(race_trial.values()),
         "people": sorted(people_on_map, key=lambda person: person["id"])}, separators=(",", ":")) + "\n")      # browsers read this one
+    explained_votes(conn)
     legislatures = legislature_files(conn, today, entries, state_races)
     # Members whose page comes from their seat are found by that seat: "legislature-mi-lower-77".
     held: dict[int, list[tuple]] = {}             # person id -> the offices they hold today

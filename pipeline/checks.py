@@ -288,6 +288,21 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None) ->
     for name, note in rules["differs"].items():
         warnings.append(f"{name}: the written rules do not fit the calendar or the count. {note}")
 
+    # A person's own result and the count shown for the race are two copies of
+    # one number. New York's party lines once made them disagree.
+    differ = conn.execute(
+        """
+        with latest as (
+          select distinct on (contest_id, person_id) contest_id, person_id, votes
+          from result_snapshot where person_id is not null order by contest_id, person_id, reported_at desc)
+        select r.name, p.full_name, cd.votes, l.votes
+        from candidacy cd join latest l using (contest_id, person_id) join contest c on c.id = cd.contest_id
+        join race r on r.id = c.race_id join person p on p.id = cd.person_id
+        where r.cycle = %s and r.office = %s and cd.votes is not null and cd.votes <> l.votes
+        """, where).fetchall()
+    for race, person, own, shown in differ[:10]:
+        errors.append(f"{race}: {person} has {own:,} votes on their page and {shown:,} on the race page")
+
     # Things a person should know about, none of which make the data wrong.
     unverified = one("select count(*) from race where cycle = %s and office = %s and not rules_verified", where)
     if unverified:
