@@ -19,8 +19,8 @@
   "primary_method": "majority_runoff",
   "general_method": "plurality",
   "verified": false,
-  "check": null,
-  "check_basis": null
+  "check": "agrees",
+  "check_basis": "count"
  },
  "held": true,
  "results": null,
@@ -100,10 +100,15 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": true,
-   "photo": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelvin%20Datcher.png",
    "website": null,
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "AL",
+    "from": 2024,
+    "to": null
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

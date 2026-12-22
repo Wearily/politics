@@ -129,6 +129,10 @@ def run_stage(conn: psycopg.Connection, election: elections.Election, stage: Sta
     wikipedia.NOT_REFRESHED.clear()          # each stage answers for the pages it reads itself
     try:
         result, error = stage.run(conn, election, options), None
+        if stage.downloads and not options.refresh and isinstance(result, dict):
+            result = {**result, "from_saved_copies": True}          # not a fresh look at the source
+        elif wikipedia.NOT_REFRESHED and isinstance(result, dict):
+            result = {**result, "pages_not_refreshed": sorted(set(wikipedia.NOT_REFRESHED))}
         conn.commit()
     except (Exception, SystemExit) as problem:
         conn.rollback()

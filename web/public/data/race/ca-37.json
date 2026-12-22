@@ -20,7 +20,7 @@
   "general_method": "plurality",
   "verified": false,
   "check": "agrees",
-  "check_basis": "calendar"
+  "check_basis": "calendar and count"
  },
  "held": true,
  "results": null,
@@ -29,102 +29,13 @@
  "positions_trial": true,
  "candidates": [
   {
-   "id": 1832,
-   "name": "Samantha Mota",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 12579,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": {
-    "stage": "general",
-    "party": null,
-    "votes": 72112,
-    "share": 0.3922,
-    "outcome": null
-   },
-   "ballots": [
-    "primary:",
-    "general:"
-   ],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-10-14",
-    "total": 12579,
-    "sources": {
-     "small": 3785,
-     "large": 1636,
-     "committees": 0,
-     "party": 0,
-     "self": 7158,
-     "transfers": 0,
-     "other": 0,
-     "earlier": 0
-    },
-    "since": null,
-    "large_in_state_share": 0.847
-   }
-  },
-  {
-   "id": 1831,
-   "name": "Todd Lombardo",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 89461,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": {
-    "stage": "primary",
-    "party": null,
-    "votes": 4696,
-    "share": 0.0365,
-    "outcome": "lost"
-   },
-   "ballots": [
-    "primary:"
-   ],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-09-30",
-    "total": 89461,
-    "sources": {
-     "small": 8126,
-     "large": 54335,
-     "committees": 0,
-     "party": 0,
-     "self": 23100,
-     "transfers": 0,
-     "other": 3900,
-     "earlier": 0
-    },
-    "since": null,
-    "large_in_state_share": 0.415
-   }
-  },
-  {
    "id": 931,
    "name": "Sydney Kamlager-Dove",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Sydney%20Kamlager%20-%20118th%20Congress%20%28cropped%29.jpg",
-   "website": "https://a54.asmdc.org/",
+   "website": "https://sydneykamlager.com/",
    "raised": 1800866,
    "office": {
     "title": "U.S. Representative",
@@ -233,7 +144,7 @@
     "imm_asylum": {
      "record": [
       0.25,
-      0.39
+      0.389
      ]
     },
     "imm_enforcement": {
@@ -285,8 +196,17 @@
      ]
     }
    },
-   "reached": null,
-   "ballots": [],
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 111732,
+    "share": 0.6078,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
    "withdrew": false,
    "status": null,
    "status_source": null,
@@ -305,8 +225,97 @@
      "other": 1734,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.642
+    "since": 2025,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1832,
+   "name": "Samantha Mota",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://www.motaforcongress.com/",
+   "raised": 12579,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 72112,
+    "share": 0.3922,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-10-14",
+    "total": 12579,
+    "sources": {
+     "small": 3785,
+     "large": 1636,
+     "committees": 0,
+     "party": 0,
+     "self": 7158,
+     "transfers": 0,
+     "other": 0,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1831,
+   "name": "Todd Lombardo",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 89461,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": null,
+    "votes": 4696,
+    "share": 0.0365,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 89461,
+    "sources": {
+     "small": 8126,
+     "large": 54335,
+     "committees": 0,
+     "party": 0,
+     "self": 23100,
+     "transfers": 0,
+     "other": 3900,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": null
    }
   }
  ]

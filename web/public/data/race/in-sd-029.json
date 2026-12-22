@@ -19,8 +19,8 @@
   "primary_method": "plurality",
   "general_method": "plurality",
   "verified": false,
-  "check": null,
-  "check_basis": null
+  "check": "agrees",
+  "check_basis": "count"
  },
  "held": true,
  "results": null,
@@ -72,7 +72,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Ruckelshaus.jpg",
    "website": null,
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "IN",
+    "from": 2016,
+    "to": 2020
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -119,7 +124,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 56,
    "money": null
   },
   {

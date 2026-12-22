@@ -501,6 +501,8 @@ def remembered_images(articles: list[str], today: date | None = None) -> dict[st
     asked = json.loads(LEAD_IMAGES.read_text()) if LEAD_IMAGES.exists() else {}
     old = (today - timedelta(days=ASK_AGAIN_AFTER)).isoformat()
     due = [a for a in articles if a not in asked or (not asked[a][0] and asked[a][1] < old)][:ARTICLES_A_RUN]
+    if _busy_in_a_row >= GIVE_UP_AFTER:          # already turned away in this run
+        due = []
     for start in range(0, len(due), 50):
         batch = due[start:start + 50]
         try:

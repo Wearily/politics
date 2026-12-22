@@ -70,16 +70,6 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         ))}
         {person.role && person.offices.length === 0 && <div><dt>Known as</dt><dd>{person.role}</dd></div>}
         {(person.work?.length ?? 0) > 0 && <div><dt>Work</dt><dd>{person.work!.map((job, i) => (i ? job : job.charAt(0).toUpperCase() + job.slice(1))).join(", ")}</dd></div>}
-        {(person.committees?.length ?? 0) > 0 && (
-          <div>
-            <dt>Committees</dt>
-            <dd>
-              {person.committees!.map((seat, i) => (
-                <span key={seat.name}>{i > 0 && "; "}{seat.url ? <a href={seat.url}>{seat.name}</a> : seat.name}{seat.role && ` (${seat.role.toLowerCase()})`}</span>
-              ))}
-            </dd>
-          </div>
-        )}
         {person.reached && (
           <div>
             <dt>{lead?.cycle ?? 2026} result</dt>
@@ -93,6 +83,16 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         {person.age != null && <div><dt>Age</dt><dd>{person.age}</dd></div>}
         {lead && lead.office !== "governor" && <div><dt>Raised for this race</dt><dd>{money(person.raised)}</dd></div>}
         {person.website && <div><dt>Website</dt><dd><a href={person.website}>{new URL(person.website).hostname.replace(/^www\./, "")}</a></dd></div>}
+        {(person.committees?.length ?? 0) > 0 && (
+          <div>
+            <dt>Committees</dt>
+            <dd>
+              {person.committees!.map((seat, i) => (
+                <span key={seat.name}>{i > 0 && "; "}{seat.url ? <a href={seat.url}>{seat.name}</a> : seat.name}{seat.role && ` (${seat.role.toLowerCase()})`}</span>
+              ))}
+            </dd>
+          </div>
+        )}
       </dl>
       {person.photo && <p className="credit"><a href={person.photo}>Photo: {photoCredit(person.photo)}</a></p>}
 

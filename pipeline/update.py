@@ -55,6 +55,8 @@ def last_worked(conn: psycopg.Connection) -> dict[tuple[str, str | None], dateti
             "select stage, election, max(finished_at) from pipeline_run where error is null and finished_at is not null "
             # A run that had to make do with older copies of its pages is not counted: it is due again next time.
             "and coalesce(jsonb_array_length(nullif(summary->'pages_not_refreshed', 'null')), 0) = 0 "
+            # Nor is one that was told to use the copies on hand.
+            "and not coalesce((summary->>'from_saved_copies')::boolean, false) "
             "group by 1, 2"):
         found[(stage, election)] = finished
         found[(stage, None)] = max(finished, found.get((stage, None), finished))
@@ -116,7 +118,8 @@ def site_file(conn: psycopg.Connection) -> dict:
         stages = list(source.get("stages") or []) or ([source["logged_as"]] if source.get("logged_as") else [])
         times = [last[(stage, None)] for stage in stages if (stage, None) in last]
         listed.append({"id": source["id"], "what": source["what"], "name": source["name"], "url": source["url"],
-                       "checked": max(times).date().isoformat() if times else None})
+                       # the stage left longest speaks for the source, so the date never claims too much
+                       "checked": min(times).date().isoformat() if times else None})
     return {"sources": listed, "coverage": coverage.measure(conn)}
 
 

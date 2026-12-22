@@ -19,8 +19,8 @@
   "primary_method": "plurality",
   "general_method": "plurality",
   "verified": false,
-  "check": "agrees",
-  "check_basis": "calendar"
+  "check": null,
+  "check_basis": null
  },
  "held": true,
  "results": null,
@@ -33,10 +33,10 @@
    "name": "Kimberlyn King-Hinds",
    "party": "REP",
    "party_name": "Republican",
-   "incumbent": false,
+   "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kimberlyn%20King-Hinds%20official%20portrait.jpg",
    "website": null,
-   "raised": null,
+   "raised": 124748,
    "office": {
     "title": "U.S. Representative",
     "state": "MP",
@@ -73,7 +73,22 @@
    "status_source": null,
    "role": null,
    "age": 51,
-   "money": null
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 124748,
+    "sources": {
+     "small": 875,
+     "large": 42943,
+     "committees": 65296,
+     "party": 0,
+     "self": 0,
+     "transfers": 15551,
+     "other": 84,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": null
+   }
   },
   {
    "id": 12366,

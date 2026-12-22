@@ -20,7 +20,7 @@
   "general_method": "plurality",
   "verified": false,
   "check": "agrees",
-  "check_basis": "calendar"
+  "check_basis": "calendar and count"
  },
  "held": true,
  "results": null,
@@ -29,57 +29,13 @@
  "positions_trial": true,
  "candidates": [
   {
-   "id": 3237,
-   "name": "Diamant Hysenaj",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 483367,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": {
-    "stage": "general",
-    "party": null,
-    "votes": 30582,
-    "share": 0.1069,
-    "outcome": null
-   },
-   "ballots": [
-    "general:"
-   ],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-11-23",
-    "total": 483367,
-    "sources": {
-     "small": 294741,
-     "large": 178637,
-     "committees": 1100,
-     "party": 0,
-     "self": 8889,
-     "transfers": 0,
-     "other": 0,
-     "earlier": 0
-    },
-    "since": null,
-    "large_in_state_share": 0.518
-   }
-  },
-  {
    "id": 4209,
    "name": "Alexandria Ocasio-Cortez",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandria%20Ocasio-Cortez%20Official%20Portrait.jpg",
-   "website": "https://ocasio-cortez.house.gov/",
+   "website": "https://www.ocasiocortez.com/",
    "raised": 39663101,
    "office": {
     "title": "U.S. Representative",
@@ -164,7 +120,7 @@
     "foreign_engagement": {
      "record": [
       -0.289,
-      0.937
+      0.936
      ]
     },
     "foreign_israel": {
@@ -182,7 +138,7 @@
     "gov_courts": {
      "record": [
       0.138,
-      0.425
+      0.424
      ]
     },
     "gov_executive": {
@@ -194,7 +150,7 @@
     "gov_money": {
      "record": [
       0.441,
-      0.754
+      0.753
      ]
     },
     "gov_voting": {
@@ -266,7 +222,7 @@
     "justice_policing": {
      "record": [
       0.234,
-      0.943
+      0.942
      ]
     },
     "justice_sentencing": {
@@ -296,7 +252,7 @@
     "rights_dei": {
      "record": [
       0.811,
-      0.474
+      0.473
      ]
     },
     "rights_discrimination": {
@@ -339,11 +295,12 @@
    "reached": {
     "stage": "general",
     "party": null,
-    "votes": 17339,
-    "share": 0.0606,
-    "outcome": null
+    "votes": 112318,
+    "share": 0.3926,
+    "outcome": "won"
    },
    "ballots": [
+    "primary:DEM",
     "general:"
    ],
    "withdrew": false,
@@ -364,7 +321,51 @@
      "other": 921619,
      "earlier": 0
     },
-    "since": null,
+    "since": 2025,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3237,
+   "name": "Diamant Hysenaj",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": "https://votefordiamant.com/",
+   "raised": 483367,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 30582,
+    "share": 0.1069,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 483367,
+    "sources": {
+     "small": 294741,
+     "large": 178637,
+     "committees": 1100,
+     "party": 0,
+     "self": 8889,
+     "transfers": 0,
+     "other": 0,
+     "earlier": 0
+    },
+    "since": 2025,
     "large_in_state_share": null
    }
   },
@@ -385,7 +386,7 @@
     "party": "DEM",
     "votes": 2429,
     "share": 0.0676,
-    "outcome": null
+    "outcome": "lost"
    },
    "ballots": [
     "primary:DEM"
@@ -408,8 +409,8 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.808
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -429,7 +430,7 @@
     "party": "DEM",
     "votes": 2136,
     "share": 0.0595,
-    "outcome": null
+    "outcome": "lost"
    },
    "ballots": [
     "primary:DEM"
@@ -452,7 +453,7 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
+    "since": 2025,
     "large_in_state_share": null
    }
   },
@@ -488,8 +489,8 @@
      "other": 8088,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.072
+    "since": 2025,
+    "large_in_state_share": null
    }
   }
  ]

@@ -34,8 +34,8 @@
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": false,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Haynes%20-%20USHR%20Financial%20Services%20Committee%20New%20Members%20Fair%202026%20%281%29%20%28cropped%29.jpeg",
-   "website": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Haynes%20III%20at%20Calvary%20Baptist%20Church.png",
+   "website": "https://www.haynesforcongress.com/",
    "raised": 773767,
    "office": null,
    "votes_on_record": 0,
@@ -55,7 +55,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 66,
    "money": {
     "as_of": "2026-11-23",
     "total": 773767,
@@ -69,8 +69,8 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.473
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -80,7 +80,7 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": null,
-   "website": null,
+   "website": "https://jacksonfortexas.com/",
    "raised": 27771,
    "office": null,
    "votes_on_record": 0,
@@ -115,8 +115,8 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.987
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -160,8 +160,52 @@
      "other": 1247,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.4
+    "since": 2025,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 874,
+   "name": "Barbara Mallory Caraway",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 20148,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "primary",
+    "party": "DEM",
+    "votes": 24370,
+    "share": 0.2307,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:DEM"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 70,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 20148,
+    "sources": {
+     "small": 1401,
+     "large": 14325,
+     "committees": 0,
+     "party": 0,
+     "self": 4322,
+     "transfers": 0,
+     "other": 100,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -204,8 +248,8 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.774
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -248,8 +292,8 @@
      "other": 1048,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.724
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -356,7 +400,7 @@
     "imm_asylum": {
      "record": [
       0.25,
-      0.39
+      0.389
      ]
     },
     "imm_enforcement": {
@@ -422,42 +466,6 @@
    "role": null,
    "age": 45,
    "money": null
-  },
-  {
-   "id": 874,
-   "name": "Barbara Mallory Caraway",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 20148,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": null,
-   "ballots": [],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-09-30",
-    "total": 20148,
-    "sources": {
-     "small": 1401,
-     "large": 14325,
-     "committees": 0,
-     "party": 0,
-     "self": 4322,
-     "transfers": 0,
-     "other": 100,
-     "earlier": 0
-    },
-    "since": null,
-    "large_in_state_share": 1.0
-   }
   }
  ]
 }

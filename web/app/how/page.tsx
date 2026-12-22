@@ -122,7 +122,7 @@ export default function HowPage() {
         </ul>
         <div className="onfile">
           <table>
-            <caption>Candidates still running, and what we have on them</caption>
+            <caption>Candidates on this site, and what we have on them</caption>
             <thead><tr><th scope="col">Office</th><th scope="col">People</th>{FACTS.map(([key, label]) => <th scope="col" key={key}>{label}</th>)}</tr></thead>
             <tbody>
               {OFFICES.filter(([office]) => coverage[office]?.people).map(([office, label]) => (

@@ -19,8 +19,8 @@
   "primary_method": "majority_runoff",
   "general_method": "plurality",
   "verified": false,
-  "check": null,
-  "check_basis": null
+  "check": "agrees",
+  "check_basis": "count"
  },
  "held": true,
  "results": null,
@@ -71,7 +71,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Jones%20at%20ALNG%202025%20Legislative%20Briefing%20%28cropped%29.jpg",
    "website": "https://andrewandyou.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Senator",
+    "state": "AL",
+    "from": 2018,
+    "to": 2026
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

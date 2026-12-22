@@ -59,7 +59,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 55,
    "money": null
   },
   {
@@ -71,7 +71,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruno%20Barreiro.jpg",
    "website": "https://barreirofl.com/",
    "raised": null,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "FL",
+    "from": 1992,
+    "to": 1998
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {
@@ -88,7 +93,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 61,
    "money": null
   }
  ]

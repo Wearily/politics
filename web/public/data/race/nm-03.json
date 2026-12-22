@@ -29,63 +29,13 @@
  "positions_trial": true,
  "candidates": [
   {
-   "id": 3087,
-   "name": "Martin Zamora",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": "https://www.nmlegis.gov/Images/Legislators/House/HZAMO.jpg",
-   "website": "https://www.nmlegis.gov/Members/Legislator?SponCode=HZAMO",
-   "raised": 612989,
-   "office": {
-    "title": "State Representative",
-    "state": "NM",
-    "from": null,
-    "to": null
-   },
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": {
-    "stage": "general",
-    "party": null,
-    "votes": 87969,
-    "share": 0.3833,
-    "outcome": null
-   },
-   "ballots": [
-    "primary:REP",
-    "general:"
-   ],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-12-31",
-    "total": 612989,
-    "sources": {
-     "small": 29485,
-     "large": 550436,
-     "committees": 31168,
-     "party": 1900,
-     "self": 0,
-     "transfers": 0,
-     "other": 0,
-     "earlier": 0
-    },
-    "since": null,
-    "large_in_state_share": 0.961
-   }
-  },
-  {
    "id": 838,
    "name": "Teresa Leger Fernandez",
    "party": "DEM",
    "party_name": "Democrat",
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Teresa%20Leger%20Fernandez%20117th%20U.S%20Congress.jpg",
-   "website": null,
+   "website": "https://www.teresaforall.com/",
    "raised": 1694494,
    "office": {
     "title": "U.S. Representative",
@@ -122,7 +72,7 @@
     "econ_trade": {
      "record": [
       -0.12,
-      0.888
+      0.887
      ]
     },
     "edu_college": {
@@ -176,7 +126,7 @@
     "foreign_ukraine": {
      "record": [
       -0.77,
-      0.859
+      0.858
      ]
     },
     "gov_courts": {
@@ -194,13 +144,13 @@
     "gov_money": {
      "record": [
       0.415,
-      0.557
+      0.556
      ]
     },
     "gov_voting": {
      "record": [
       -0.708,
-      0.854
+      0.853
      ]
     },
     "guns_purchase": {
@@ -224,7 +174,7 @@
     "imm_asylum": {
      "record": [
       0.25,
-      0.39
+      0.389
      ]
     },
     "imm_enforcement": {
@@ -296,7 +246,7 @@
     "rights_trans": {
      "record": [
       -0.514,
-      0.809
+      0.808
      ]
     },
     "safety_family": {
@@ -324,8 +274,17 @@
      ]
     }
    },
-   "reached": null,
-   "ballots": [],
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 141512,
+    "share": 0.6167,
+    "outcome": "won"
+   },
+   "ballots": [
+    "primary:DEM",
+    "general:"
+   ],
    "withdrew": false,
    "status": null,
    "status_source": null,
@@ -344,8 +303,58 @@
      "other": 5377,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.702
+    "since": 2025,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 3087,
+   "name": "Martin Zamora",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": "https://www.nmlegis.gov/Images/Legislators/House/HZAMO.jpg",
+   "website": "https://zamorafornewmexico.com/",
+   "raised": 612989,
+   "office": {
+    "title": "State Representative",
+    "state": "NM",
+    "from": null,
+    "to": null
+   },
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 87969,
+    "share": 0.3833,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-12-31",
+    "total": 612989,
+    "sources": {
+     "small": 29485,
+     "large": 550436,
+     "committees": 31168,
+     "party": 1900,
+     "self": 0,
+     "transfers": 0,
+     "other": 0,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": null
    }
   }
  ]

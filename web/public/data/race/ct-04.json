@@ -35,7 +35,7 @@
    "party_name": "Democrat",
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jim%20Himes.jpg",
-   "website": "http://himes.house.gov",
+   "website": "https://www.himesforcongress.com/",
    "raised": 1820504,
    "office": {
     "title": "U.S. Representative",
@@ -144,7 +144,7 @@
     "gov_courts": {
      "record": [
       0.138,
-      0.425
+      0.424
      ]
     },
     "gov_executive": {
@@ -288,13 +288,13 @@
     "safety_family": {
      "record": [
       -0.5,
-      0.342
+      0.341
      ]
     },
     "safety_housing": {
      "record": [
       0.259,
-      0.739
+      0.738
      ]
     },
     "tech_privacy": {
@@ -338,8 +338,8 @@
      "other": 150708,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.496
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -349,7 +349,7 @@
    "party_name": "Republican",
    "incumbent": false,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/MichaelGoldsteinCT%20%28cropped%29.png",
-   "website": null,
+   "website": "https://goldsteinforcongress.com/",
    "raised": 60670,
    "office": null,
    "votes_on_record": 0,
@@ -383,13 +383,13 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.321
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
    "id": 1236,
-   "name": "Dan Miressi",
+   "name": "Daniel Miressi",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
@@ -399,8 +399,16 @@
    "office": null,
    "votes_on_record": 0,
    "positions": {},
-   "reached": null,
-   "ballots": [],
+   "reached": {
+    "stage": "primary",
+    "party": "REP",
+    "votes": 1606,
+    "share": 0.2575,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP"
+   ],
    "withdrew": false,
    "status": null,
    "status_source": null,
@@ -419,7 +427,7 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
+    "since": 2025,
     "large_in_state_share": null
    }
   }

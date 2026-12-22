@@ -644,13 +644,14 @@ nav.chips a:hover { border-color: var(--ink); }
 .weights .bar2 { grid-column: auto; margin: 0; }
 .howsources li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
 .howsources span:last-child { text-align: right; }
-.howsources small { display: block; }
-.onfile { overflow-x: auto; margin: 1rem 0; }
+.howsources small { display: block; white-space: nowrap; }
+.onfile { margin: 1rem 0; }
 .onfile table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
 .onfile caption { text-align: left; font-weight: 600; padding-bottom: 0.4rem; }
 .onfile th, .onfile td { padding: 0.45rem 0.5rem; text-align: right; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
 .onfile th:first-child { text-align: left; padding-left: 0; }
 .onfile thead th, .onfile tbody th { font-weight: 500; }
+@media (max-width: 30rem) { .onfile table { font-size: 0.75rem; } .onfile th, .onfile td { padding: 0.45rem 0.2rem; } }
 .howsources + p { margin-top: 0.75rem; }
 .trymatch { margin: 0.9rem 0; padding: 1rem; background: var(--card); border: 1.5px solid var(--line); border-radius: 0.6rem; }
 .trymatch h3 { font-size: 1rem; }

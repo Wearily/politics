@@ -20,7 +20,7 @@
   "general_method": "plurality",
   "verified": false,
   "check": "agrees",
-  "check_basis": "calendar"
+  "check_basis": "calendar and count"
  },
  "held": true,
  "results": null,
@@ -35,7 +35,7 @@
    "party_name": "Democrat",
    "incumbent": true,
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep.%20Susie%20Lee%20119th%20Portrait.jpg",
-   "website": "https://susielee.house.gov/",
+   "website": "https://susieleeforcongress.com/",
    "raised": 6160775,
    "office": {
     "title": "U.S. Representative",
@@ -132,13 +132,13 @@
     "foreign_ukraine": {
      "record": [
       -0.77,
-      0.859
+      0.858
      ]
     },
     "gov_courts": {
      "record": [
       0.138,
-      0.425
+      0.424
      ]
     },
     "gov_executive": {
@@ -174,7 +174,7 @@
     "guns_weapons": {
      "record": [
       0.35,
-      0.604
+      0.603
      ]
     },
     "health_coverage": {
@@ -258,7 +258,7 @@
     "rights_dei": {
      "record": [
       0.811,
-      0.474
+      0.473
      ]
     },
     "rights_discrimination": {
@@ -270,25 +270,25 @@
     "rights_trans": {
      "record": [
       -0.557,
-      0.837
+      0.836
      ]
     },
     "safety_family": {
      "record": [
       -0.5,
-      0.342
+      0.341
      ]
     },
     "safety_housing": {
      "record": [
       0.259,
-      0.739
+      0.738
      ]
     },
     "tech_privacy": {
      "record": [
       -0.231,
-      0.852
+      0.851
      ]
     },
     "tech_speech": {
@@ -327,8 +327,53 @@
      "other": 38407,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.245
+    "since": 2025,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 1398,
+   "name": "Martin O'Donnell",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 5744510,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": {
+    "stage": "general",
+    "party": null,
+    "votes": 103629,
+    "share": 0.3802,
+    "outcome": "lost"
+   },
+   "ballots": [
+    "primary:REP",
+    "general:"
+   ],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-11-23",
+    "total": 5744510,
+    "sources": {
+     "small": 320663,
+     "large": 465544,
+     "committees": 356985,
+     "party": 5000,
+     "self": 4007000,
+     "transfers": 516592,
+     "other": 72726,
+     "earlier": 0
+    },
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -400,17 +445,17 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.943
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
    "id": 3128,
-   "name": "Jeff Gunter",
+   "name": "Jeffrey Ross Gunter",
    "party": "REP",
    "party_name": "Republican",
    "incumbent": false,
-   "photo": null,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeffrey%20R.%20Gunter%20official%20photo.jpg",
    "website": null,
    "raised": 831039,
    "office": null,
@@ -430,7 +475,7 @@
    "status": null,
    "status_source": null,
    "role": null,
-   "age": null,
+   "age": 65,
    "money": {
     "as_of": "2026-09-30",
     "total": 831039,
@@ -444,8 +489,8 @@
      "other": 8324,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.093
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -488,8 +533,8 @@
      "other": 566,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.99
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -532,44 +577,8 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 1.0
-   }
-  },
-  {
-   "id": 1398,
-   "name": "Marty O'Donnell",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 5744510,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": null,
-   "ballots": [],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-11-23",
-    "total": 5744510,
-    "sources": {
-     "small": 320663,
-     "large": 465544,
-     "committees": 356985,
-     "party": 5000,
-     "self": 4007000,
-     "transfers": 516592,
-     "other": 72726,
-     "earlier": 0
-    },
-    "since": null,
-    "large_in_state_share": 0.373
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -604,7 +613,7 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
+    "since": 2025,
     "large_in_state_share": null
    }
   },
@@ -640,8 +649,8 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.0
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
@@ -676,7 +685,7 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
+    "since": 2025,
     "large_in_state_share": null
    }
   },
@@ -712,7 +721,7 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
+    "since": 2025,
     "large_in_state_share": null
    }
   },
@@ -748,8 +757,8 @@
      "other": 0,
      "earlier": 0
     },
-    "since": null,
-    "large_in_state_share": 0.379
+    "since": 2025,
+    "large_in_state_share": null
    }
   },
   {
