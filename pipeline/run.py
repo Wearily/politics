@@ -24,7 +24,7 @@ from typing import Callable
 
 import psycopg
 
-from . import (ballot_roster, bills, checks, corrections, db, election_calendar, elections, enrich, field, judgments, label_bills, money, polls,
+from . import (ballot_roster, bills, checks, committees, corrections, db, election_calendar, elections, enrich, field, judgments, label_bills, money, polls,
                publish, race_issues, roster, same_person, score_record, taxonomy, votes, wikipedia)
 
 
@@ -64,6 +64,8 @@ STAGES = [
           lambda conn, e, o: enrich.run(conn, refresh=o.refresh), downloads=True, optional=True),
     Stage("votes", "roll calls and how each rostered member voted",
           lambda conn, e, o: votes.run(conn, since_congress=o.since_congress, refresh=o.refresh), downloads=True),
+    Stage("committees", "the committees each member of Congress sits on",
+          lambda conn, e, o: committees.run(conn, refresh=o.refresh), downloads=True, optional=True),
     Stage("bills", "titles, official summaries and sponsors of the bills voted on",
           lambda conn, e, o: bills.run(conn, since_congress=o.since_congress, refresh=o.refresh), downloads=True),
     Stage("readings", "replay saved readings of bills; read new ones only with --label",
@@ -124,6 +126,7 @@ def run_stage(conn: psycopg.Connection, election: elections.Election, stage: Sta
         "insert into pipeline_run (stage, election) values (%s, %s) returning id",
         (stage.name, election.id)).fetchone()[0]
     conn.commit()
+    wikipedia.NOT_REFRESHED.clear()          # each stage answers for the pages it reads itself
     try:
         result, error = stage.run(conn, election, options), None
         conn.commit()

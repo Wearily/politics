@@ -1,0 +1,171 @@
+{
+ "sources": [
+  {
+   "id": "fec",
+   "what": "Candidates and campaign money, federal races",
+   "name": "Federal Election Commission",
+   "url": "https://www.fec.gov/data/browse-data/?tab=bulk-data",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "fec-calendar",
+   "what": "Election dates",
+   "name": "Federal Election Commission",
+   "url": "https://www.fec.gov/calendar/",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "wikipedia",
+   "what": "Results, polls, withdrawals and campaign websites",
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "wikidata",
+   "what": "Photos, ages, jobs and past offices",
+   "name": "Wikidata and Wikimedia Commons",
+   "url": "https://www.wikidata.org",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "voteview",
+   "what": "Votes in Congress",
+   "name": "Voteview",
+   "url": "https://voteview.com",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "govinfo",
+   "what": "Bills and their official summaries",
+   "name": "GovInfo",
+   "url": "https://www.govinfo.gov",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "open-states-people",
+   "what": "State legislators",
+   "name": "Open States",
+   "url": "https://openstates.org",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "open-states-votes",
+   "what": "State votes and bills",
+   "name": "Open States",
+   "url": "https://openstates.org",
+   "checked": null
+  },
+  {
+   "id": "fec-websites",
+   "what": "Campaign websites from committee filings",
+   "name": "Federal Election Commission",
+   "url": "https://www.fec.gov",
+   "checked": null
+  },
+  {
+   "id": "census",
+   "what": "District lines",
+   "name": "Census Bureau",
+   "url": "https://www.census.gov",
+   "checked": null
+  },
+  {
+   "id": "statements",
+   "what": "What candidates say",
+   "name": "Campaign sites and Wikipedia",
+   "url": "",
+   "checked": null
+  }
+ ],
+ "coverage": {
+  "governor": {
+   "people": 291,
+   "photo": 133,
+   "age": 122,
+   "website": 138,
+   "campaign_website": 103,
+   "work": 70,
+   "past_offices": 103,
+   "positions": 21,
+   "money": 4
+  },
+  "state_house": {
+   "people": 4274,
+   "photo": 1633,
+   "age": 1166,
+   "website": 2614,
+   "campaign_website": 1865,
+   "work": 261,
+   "past_offices": 1753,
+   "positions": 0,
+   "money": 22
+  },
+  "state_senate": {
+   "people": 1494,
+   "photo": 580,
+   "age": 417,
+   "website": 915,
+   "campaign_website": 644,
+   "work": 84,
+   "past_offices": 618,
+   "positions": 0,
+   "money": 11
+  },
+  "us_house": {
+   "people": 2261,
+   "photo": 730,
+   "age": 641,
+   "website": 1035,
+   "campaign_website": 875,
+   "work": 410,
+   "past_offices": 598,
+   "positions": 467,
+   "money": 2172
+  },
+  "us_president": {
+   "people": 41,
+   "photo": 27,
+   "age": 24,
+   "website": 21,
+   "campaign_website": 1,
+   "work": 24,
+   "past_offices": 22,
+   "positions": 14,
+   "money": 2
+  },
+  "us_senate": {
+   "people": 308,
+   "photo": 119,
+   "age": 115,
+   "website": 145,
+   "campaign_website": 98,
+   "work": 92,
+   "past_offices": 97,
+   "positions": 98,
+   "money": 300
+  },
+  "sitting_state_house": {
+   "people": 5368,
+   "photo": 4371,
+   "age": 2722,
+   "website": 5367,
+   "campaign_website": 995,
+   "work": 580,
+   "past_offices": 5368,
+   "positions": 4,
+   "money": 56
+  },
+  "sitting_state_senate": {
+   "people": 1962,
+   "photo": 1770,
+   "age": 1286,
+   "website": 1961,
+   "campaign_website": 290,
+   "work": 257,
+   "past_offices": 1962,
+   "positions": 3,
+   "money": 45
+  }
+ }
+}

@@ -202,14 +202,6 @@ def run(conn: psycopg.Connection, election: elections.Election, refresh: bool = 
                 party_code = coalesce(race_candidate.party_code, excluded.party_code), is_active = true,
                 status = excluded.status, status_source = excluded.status_source
             """, (race_id, person_id, listed.party, listed.status, listed.source))
-    # Their Wikidata entry, so the enrich stage can fill in birth dates and occupations.
-    try:
-        for article, qid in wikipedia.wikidata_ids([p.article for p in people], waits=(5,)).items():
-            conn.execute("insert into person_external_id (person_id, scheme, value) select person_id, 'wikidata', %s "
-                         "from person_external_id where scheme = 'wikipedia' and value = %s "
-                         "on conflict (scheme, value) do nothing", (qid, article))
-    except wikipedia.LookupFailed:
-        pass                                       # busy today; the next run asks again
     # Off the lists now: gone from the race, unless they have registered with the FEC.
     conn.execute("delete from race_candidate where race_id = %s and status is not null "
                  "and fec_candidate_id is null and not person_id = any(%s)", (race_id, kept))

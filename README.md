@@ -42,7 +42,8 @@ It works on an empty database. `--refresh` downloads every source again,
 `--election <name>` picks a file in `data/elections/`, and
 `python -m pipeline --help` lists the stages if you want one at a time.
 How it stays repeatable, how to add an election, and the scheduled job are in
-`docs/5-adding-an-election.md`.
+`docs/5-adding-an-election.md`. To bring everything up to date, or to fix one
+fact by hand: `docs/7-keeping-data-current.md`.
 
 Nothing in a plain run calls an AI model. Readings of bills already made are
 replayed from `data/judgments/`. To have a model read bills not read before:

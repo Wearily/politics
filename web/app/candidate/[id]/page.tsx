@@ -70,6 +70,16 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         ))}
         {person.role && person.offices.length === 0 && <div><dt>Known as</dt><dd>{person.role}</dd></div>}
         {(person.work?.length ?? 0) > 0 && <div><dt>Work</dt><dd>{person.work!.map((job, i) => (i ? job : job.charAt(0).toUpperCase() + job.slice(1))).join(", ")}</dd></div>}
+        {(person.committees?.length ?? 0) > 0 && (
+          <div>
+            <dt>Committees</dt>
+            <dd>
+              {person.committees!.map((seat, i) => (
+                <span key={seat.name}>{i > 0 && "; "}{seat.url ? <a href={seat.url}>{seat.name}</a> : seat.name}{seat.role && ` (${seat.role.toLowerCase()})`}</span>
+              ))}
+            </dd>
+          </div>
+        )}
         {person.reached && (
           <div>
             <dt>{lead?.cycle ?? 2026} result</dt>

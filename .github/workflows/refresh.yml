@@ -1,26 +1,25 @@
-# Rebuilds the data from public sources and the saved judgments, and commits
-# the result if the checks pass. Nothing here calls a model: bills that have
-# not been read stay unread until someone runs `pipeline run --label N` with a
-# key. See docs/5-adding-an-election.md.
+# Brings the site up to date: loads the newest database backup, asks every
+# source that is due (data/sources.yaml), checks the result, commits the files
+# the site reads and saves a new backup. Nothing here calls a model.
 #
-# Started by hand for now (Actions tab -> Refresh data -> Run workflow). Once
-# one run has gone through cleanly, uncomment the schedule to make it nightly.
+# Started by hand: Actions tab -> Refresh data -> Run workflow.
+# Needs two repository secrets once: docs/6-backups.md says how.
 name: Refresh data
 
 on:
   workflow_dispatch:
     inputs:
-      election:
-        description: A file in data/elections, without .yaml
-        default: us-senate-2026
-      skip:
-        description: Stages to leave out, comma-separated (donors is a 3 GB download)
+      dry:
+        description: Only list what is due
+        type: boolean
+        default: false
+      source:
+        description: Only these sources, comma-separated (blank for all that are due)
         default: ""
-  # schedule:
-  #   - cron: "17 9 * * *"
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: refresh
@@ -29,7 +28,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     services:
       postgres:
         image: postgres:16
@@ -42,6 +41,9 @@ jobs:
     env:
       DATABASE_URL: postgresql://postgres:postgres@localhost:5432/politics
       FEC_API_KEY: ${{ secrets.FEC_API_KEY || 'DEMO_KEY' }}
+      BACKUP_ENDPOINT: https://br-sparkling-king-bm83lika.storage.c-18.us-east-1.aws.neon.tech
+      BACKUP_BUCKET: backups
+      SOURCE: ${{ inputs.source }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -55,21 +57,35 @@ jobs:
           path: .cache
           key: downloads-${{ github.run_id }}
           restore-keys: downloads-
-      - name: Rebuild and publish
+      - name: Load the newest backup
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.BACKUP_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.BACKUP_SECRET }}
+        run: tools/backup.sh restore
+      - name: What is due
+        run: python -m pipeline update --dry ${SOURCE:+--source "$SOURCE"}
+      - name: Update
+        if: ${{ !inputs.dry }}
         shell: bash          # so a failed run is not hidden by the pipe to tee
-        run: >-
-          python -m pipeline run --refresh
-          --election "${{ inputs.election || 'us-senate-2026' }}"
-          ${{ inputs.skip && format('--skip {0}', inputs.skip) || '' }}
-          | tee run-report.json
+        run: python -m pipeline update ${SOURCE:+--source "$SOURCE"} | tee run-report.json
       - name: Tests
+        if: ${{ !inputs.dry }}
         run: python -m pytest -q
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: ${{ always() && !inputs.dry }}
         with:
           name: run-report
           path: run-report.json
+      - name: Save a new backup
+        if: ${{ !inputs.dry }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.BACKUP_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.BACKUP_SECRET }}
+        run: tools/backup.sh save
       - name: Commit what changed
+        if: ${{ !inputs.dry }}
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "data refresh"
           git config user.email "actions@users.noreply.github.com"
@@ -79,4 +95,5 @@ jobs:
           else
             git commit -m "Refresh data ($(date -u +%F))"
             git push
+            gh workflow run pages.yml --ref "$GITHUB_REF_NAME"     # a push made by a workflow does not start another
           fi

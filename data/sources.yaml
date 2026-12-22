@@ -36,6 +36,11 @@
   name: Voteview
   url: https://voteview.com
   stages: {votes: 2}
+- id: congress-legislators
+  what: Committees in Congress
+  name: congress-legislators project
+  url: https://github.com/unitedstates/congress-legislators
+  stages: {committees: 7}
 - id: govinfo
   what: Bills and their official summaries
   name: GovInfo
@@ -65,3 +70,8 @@
   name: Census Bureau
   url: https://www.census.gov
   by_hand: python tools/build_maps.py
+- id: statements
+  what: What candidates say
+  name: Campaign sites and Wikipedia
+  url: ""
+  by_hand: python -m pipeline worksheet export, then save (docs/5-adding-an-election.md)

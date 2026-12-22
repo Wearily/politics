@@ -91,19 +91,96 @@ GIVE_UP_AFTER = 3                   # busy this many pages in a row: stop asking
 _busy_in_a_row = 0
 
 
+REVISIONS = CACHE / "revisions.json"       # file name -> the revision saved
+_checked: set[str] = set()                 # files known to be current, as of this run
+
+
+def _file(title: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", title.lower()) + ".json"
+
+
+def _query(titles: list[str], sleep=time.sleep, **params) -> dict[str, dict]:
+    """title -> page, for up to 50 titles in as few requests as the service will answer in."""
+    pages, more = {}, {}
+    while True:
+        for wait in (15, 60, None):
+            response = requests.get(API, timeout=120, headers={"User-Agent": "candidate-data-pipeline/0.1"}, params={
+                "action": "query", "titles": "|".join(titles), "format": "json", "formatversion": 2, **params, **more})
+            if response.status_code != 429 or wait is None:
+                break
+            sleep(max(wait, min(int(response.headers.get("Retry-After", 0)), 120)))
+        response.raise_for_status()
+        data = response.json()
+        for page in data.get("query", {}).get("pages", []):
+            pages.setdefault(page["title"], {}).update(page)
+        more = data.get("continue")
+        if not more:
+            return pages
+
+
+def refresh_saved(match: str = "", pause: float = 1) -> dict:
+    """Bring every saved page whose file name contains `match` up to date. One
+    request says which of 50 pages changed since they were saved, and only
+    those are downloaded, several at a time. If the service turns us away,
+    what is left keeps its older copy and is listed in NOT_REFRESHED by the
+    stage that reads it."""
+    global _busy_in_a_row
+    saved = {}
+    for path in CACHE.glob("*.json"):
+        if path == REVISIONS or path == LEAD_IMAGES or match not in path.name or path.name in _checked:
+            continue
+        title = json.loads(path.read_text()).get("parse", {}).get("title")
+        if title and _file(title) == path.name:          # a page reached through a redirect is fetched on its own
+            saved[title] = path
+    revisions = json.loads(REVISIONS.read_text()) if REVISIONS.exists() else {}
+    report = {"pages": len(saved), "unchanged": 0, "downloaded": 0, "refused": False}
+    titles = sorted(saved, key=lambda title: saved[title].stat().st_mtime)            # the longest unchecked first
+    try:
+        for start in range(0, len(titles), 50):
+            batch = titles[start:start + 50]
+            now = {title: page.get("lastrevid") for title, page in _query(batch, prop="info").items()}
+            changed = []
+            for title in batch:
+                name = saved[title].name
+                if now.get(title) and revisions.get(name) == now[title]:
+                    _checked.add(name)
+                    saved[title].touch()
+                    report["unchanged"] += 1
+                else:
+                    changed.append(title)
+            time.sleep(pause)
+            for some in range(0, len(changed), 10):
+                for title, page in _query(changed[some:some + 10], prop="revisions", rvprop="ids|content", rvslots="main").items():
+                    if title not in saved or not page.get("revisions"):
+                        continue
+                    revision = page["revisions"][0]
+                    saved[title].write_text(json.dumps({"parse": {"title": title, "wikitext": revision["slots"]["main"]["content"]}}))
+                    revisions[saved[title].name] = revision["revid"]
+                    _checked.add(saved[title].name)
+                    report["downloaded"] += 1
+                REVISIONS.write_text(json.dumps(revisions))
+                time.sleep(pause)
+    except requests.RequestException as problem:
+        _busy_in_a_row = GIVE_UP_AFTER
+        report["refused"] = str(problem).split(" for url")[0]
+    return report
+
+
 def fetch(title: str, refresh: bool = False) -> str | None:
     """The page's source text, or None if there is no such page. When a fresh
     copy cannot be had and an older one is saved, the older one is used and
     the page is listed in NOT_REFRESHED."""
     global _busy_in_a_row
     CACHE.mkdir(parents=True, exist_ok=True)
-    path = CACHE / (re.sub(r"[^a-z0-9]+", "-", title.lower()) + ".json")
-    if refresh and path.exists() and _busy_in_a_row >= GIVE_UP_AFTER:
+    path = CACHE / _file(title)
+    if path.name in _checked:
+        pass
+    elif refresh and path.exists() and _busy_in_a_row >= GIVE_UP_AFTER:
         NOT_REFRESHED.append(title)
     elif refresh or not path.exists():
         try:
             # With nothing saved to fall back on, it is worth waiting out a busy spell.
-            for attempt in range(4 if path.exists() else 10):
+            for attempt in range(1 if _busy_in_a_row >= GIVE_UP_AFTER else 4 if path.exists() else 6):
                 response = requests.get(API, timeout=120, headers={"User-Agent": "candidate-data-pipeline/0.1"},
                                         params={"action": "parse", "page": title, "prop": "wikitext",
                                                 "redirects": 1, "format": "json", "formatversion": 2})
@@ -353,11 +430,6 @@ def campaign_sites(wikitext: str) -> list[tuple[str, str]]:
             if not re.match(r"https?://[^/]*\.gov(/|$)", url)]          # an office's site is not a campaign's
 
 
-class LookupFailed(Exception):
-    """Wikidata would not answer. Raised rather than swallowed: carrying on
-    without the links quietly drops photos and ages for everyone they cover."""
-
-
 NOT_A_PORTRAIT = re.compile(r"^(3x4|no[ _]image|placeholder|silhouette|replace this image|blank)|\.svg$|flag of|seal of|logo", re.I)
 
 
@@ -456,35 +528,6 @@ def backup_photos(conn: psycopg.Connection) -> int:
         added += conn.execute("update person set photo_url = %s where id = %s and photo_url is null",
                               (commons_url(file), wanted[article])).rowcount
     return added
-
-
-def wikidata_ids(articles: list[str], pause: float = 1, waits: tuple = (5, 20, 60)) -> dict[str, str]:
-    """Wikipedia article title -> Wikidata id, following redirects. Each
-    batch is tried again after a wait when the service is busy."""
-    found: dict[str, str] = {}
-    for start in range(0, len(articles), 50):
-        batch = articles[start:start + 50]
-        for wait in (*waits, None):
-            try:
-                response = requests.get("https://www.wikidata.org/w/api.php", timeout=120,
-                                        headers={"User-Agent": "candidate-data-pipeline/0.1"},
-                                        params={"action": "wbgetentities", "sites": "enwiki",
-                                                "titles": "|".join(batch), "props": "sitelinks",
-                                                "sitefilter": "enwiki", "format": "json"})
-                data = response.json() if response.status_code == 200 else None
-            except (ValueError, requests.RequestException):
-                data = None
-            if data is not None and "entities" in data:
-                break
-            if wait is None:
-                raise LookupFailed(f"Wikidata did not answer for {len(batch)} articles after {len(waits) + 1} tries")
-            time.sleep(wait)
-        for qid, entity in data["entities"].items():
-            title = entity.get("sitelinks", {}).get("enwiki", {}).get("title")
-            if qid.startswith("Q") and title:
-                found[title] = qid
-        time.sleep(pause)
-    return found
 
 
 def party_code(text: str | None) -> str | None:

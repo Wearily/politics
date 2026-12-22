@@ -23,16 +23,16 @@ const PARTS = [
   { id: "you", label: "Your side" }, { id: "them", label: "Their side" }, { id: "match", label: "The match" },
   { id: "limits", label: "What’s missing" }, { id: "sources", label: "Sources" }, { id: "privacy", label: "Privacy" },
 ];
-const SOURCES: [string, string, string][] = [
-  ["Votes in Congress", "Voteview", "https://voteview.com"],
-  ["Bills and their official summaries", "GovInfo", "https://www.govinfo.gov"],
-  ["State legislators, votes and bills", "Open States", "https://openstates.org"],
-  ["Campaign money, federal races", "Federal Election Commission", "https://www.fec.gov"],
-  ["Election results and polls", "Wikipedia", "https://en.wikipedia.org"],
-  ["What candidates say", "Campaign sites and Wikipedia", ""],
-  ["Photos and biographies", "Wikidata and Wikimedia Commons", "https://www.wikidata.org"],
-  ["District lines", "Census Bureau", "https://www.census.gov"],
+const OFFICES: [string, string][] = [
+  ["us_president", "President"], ["us_senate", "U.S. Senate"], ["us_house", "U.S. House"], ["governor", "Governor"],
+  ["state_senate", "State senates"], ["state_house", "State houses"],
 ];
+const FACTS: [string, string][] = [["photo", "Photo"], ["age", "Age"], ["website", "Website"], ["positions", "Positions"]];
+type OnFile = {
+  sources: { id: string; what: string; name: string; url: string; checked: string | null }[];
+  coverage: Record<string, Record<string, number>>;
+};
+const day = (date: string) => new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 
 type Field = { candidates: { id: number; positions?: Positions }[] };
 const data = <T,>(file: string) => JSON.parse(readFileSync(path.join(process.cwd(), "public", "data", file), "utf8")) as T;
@@ -49,6 +49,7 @@ export default function HowPage() {
     }
   }
   const states = legislatures();
+  const { sources, coverage } = data<OnFile>("sources.json");
   const core = coreQuestions(bank).length;
   const heaviest = Math.max(...ACTIONS.map((action) => action.weight));
   return (
@@ -119,14 +120,33 @@ export default function HowPage() {
           <li><b>Most statements come from Wikipedia so far,</b> not the candidate directly. Those are labeled “Reported position.”</li>
           <li><b>State votes are shown but not scored yet.</b></li>
         </ul>
+        <div className="onfile">
+          <table>
+            <caption>Candidates still running, and what we have on them</caption>
+            <thead><tr><th scope="col">Office</th><th scope="col">People</th>{FACTS.map(([key, label]) => <th scope="col" key={key}>{label}</th>)}</tr></thead>
+            <tbody>
+              {OFFICES.filter(([office]) => coverage[office]?.people).map(([office, label]) => (
+                <tr key={office}>
+                  <th scope="row">{label}</th>
+                  <td>{coverage[office].people.toLocaleString("en-US")}</td>
+                  {FACTS.map(([key]) => <td key={key}>{Math.round((coverage[office][key] / coverage[office].people) * 100)}%</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
         <p>See a mistake? <a href="https://github.com/Wearily/politics/issues">Report it</a> (needs a free GitHub account). The <a href="https://github.com/Wearily/politics">code and every reading</a> are public.</p>
       </section>
 
       <section id="sources">
         <h2 className="sub">Sources</h2>
         <ul className="plain howsources">
-          {SOURCES.map(([what, who, link]) => (
-            <li key={what}><span>{what}</span><span>{link ? <a href={link}>{who}</a> : who}</span></li>
+          {sources.map((source) => (
+            <li key={source.id}>
+              <span>{source.what}</span>
+              <span>{source.url ? <a href={source.url}>{source.name}</a> : source.name}
+                {source.checked && <small className="soft">Checked {day(source.checked)}</small>}</span>
+            </li>
           ))}
         </ul>
         <p className="soft small">This site never calls a race. Any projection shown names the outlet that made it.</p>

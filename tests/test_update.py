@@ -128,3 +128,26 @@ def test_articles_already_asked_about_are_not_asked_again(tmp_path, monkeypatch)
     assert asked == ["A", "B"]
     wikipedia.remembered_images(["A", "B"], day + timedelta(days=40))
     assert asked == ["A", "B", "B"]
+
+
+def test_saved_pages_are_checked_together_and_only_changed_ones_downloaded(tmp_path, monkeypatch):
+    import json
+    monkeypatch.setattr(wikipedia, "CACHE", tmp_path)
+    monkeypatch.setattr(wikipedia, "REVISIONS", tmp_path / "revisions.json")
+    monkeypatch.setattr(wikipedia, "LEAD_IMAGES", tmp_path / "lead_images.json")
+    monkeypatch.setattr(wikipedia, "_checked", set())
+    for name in ("One", "Two"):
+        (tmp_path / f"{name.lower()}.json").write_text(json.dumps({"parse": {"title": name, "wikitext": "old"}}))
+    (tmp_path / "revisions.json").write_text(json.dumps({"one.json": 5, "two.json": 5}))
+    downloaded = []
+
+    def query(titles, prop, **rest):
+        if prop == "info":
+            return {"One": {"lastrevid": 5}, "Two": {"lastrevid": 6}}
+        downloaded.extend(titles)
+        return {t: {"revisions": [{"revid": 6, "slots": {"main": {"content": "new"}}}]} for t in titles}
+
+    monkeypatch.setattr(wikipedia, "_query", query)
+    assert wikipedia.refresh_saved(pause=0) == {"pages": 2, "unchanged": 1, "downloaded": 1, "refused": False}
+    assert downloaded == ["Two"]
+    assert wikipedia.fetch("Two", refresh=True) == "new" and wikipedia.fetch("One", refresh=True) == "old"

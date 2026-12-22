@@ -19,14 +19,14 @@ from datetime import date, datetime, timedelta, timezone
 import psycopg
 import yaml
 
-from . import checks, coverage, db, elections, publish, results, sources, statehouse
+from . import checks, coverage, db, elections, publish, results, sources, statehouse, wikipedia
 from .run import STAGES, Options, run_stage
 
 FILE = sources.ROOT / "data" / "sources.yaml"
 SITE_FILE = publish.OUT / "sources.json"
 SETTLED_AFTER = timedelta(days=60)
 # These load the same rows whichever election they run for, so one run serves all.
-SHARED = {"load-taxonomy", "race-issues", "identity", "enrich", "enrich-linked", "votes", "bills", "readings",
+SHARED = {"load-taxonomy", "race-issues", "identity", "enrich", "enrich-linked", "votes", "committees", "bills", "readings",
           "score-record", "stated", "same-person", "corrections"}
 BY_CYCLE = {"calendar"}
 OUTSIDE = {"statehouse", "offices-held"}         # not part of any one election's run
@@ -53,6 +53,8 @@ def last_worked(conn: psycopg.Connection) -> dict[tuple[str, str | None], dateti
     found: dict[tuple[str, str | None], datetime] = {}
     for stage, election, finished in conn.execute(
             "select stage, election, max(finished_at) from pipeline_run where error is null and finished_at is not null "
+            # A run that had to make do with older copies of its pages is not counted: it is due again next time.
+            "and coalesce(jsonb_array_length(nullif(summary->'pages_not_refreshed', 'null')), 0) = 0 "
             "group by 1, 2"):
         found[(stage, election)] = finished
         found[(stage, None)] = max(finished, found.get((stage, None), finished))
@@ -154,11 +156,20 @@ def run(conn: psycopg.Connection, dry: bool = False, only_sources: list[str] | N
         return planned
 
     before = coverage.measure(conn)
+    conn.commit()                 # nothing is held open while waiting on a website
     failed, never_worked, done = {}, [], {}
     todo: dict[str, list[elections.Election]] = {}
     for stage, election in due:
         todo.setdefault(stage, []).append(election)
+    # Polls come from the pages wiki-results reads, so new pages mean reading them for polls too.
+    todo["polls"] = [e for e in wanted if e in todo.get("polls", []) + todo.get("wiki-results", [])
+                     and "polls" not in e.office.unsupported]
     options = Options(refresh=True)
+
+    if {"ballot-roster", "field", "wiki-results", "polls"} & {stage for stage, races in todo.items() if races}:
+        done["wikipedia pages"] = pages = wikipedia.refresh_saved()
+        if pages["refused"]:
+            failed["wikipedia pages"] = f"{pages['refused']}; what could not be checked keeps its last copy and is due again"
 
     def note(name: str, error: str | None, worked_before: bool) -> None:
         if error:

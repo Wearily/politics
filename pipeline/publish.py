@@ -552,6 +552,9 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict | None, to
             "races": races or ([race_ref(race, person)] if race else []),
             "seat": seat(conn, person_id), "sponsored": sponsored(conn, person_id),
             "offices": offices, "record": record,
+            "committees": [{"name": name, "url": url, "role": role} for name, url, role in conn.execute(
+                "select name, url, role from committee_seat where person_id = %s "
+                "order by array_position(array['Chair', 'Ranking member', 'Vice chair'], role), name", (person_id,))],
             # what they do or did for a living, and how a field list describes them
             **dict(zip(("work", "role"), conn.execute(
                 "select coalesce(occupations, '[]'::jsonb), role_note from person where id = %s", (person_id,)).fetchone())),

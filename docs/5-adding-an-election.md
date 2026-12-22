@@ -29,6 +29,7 @@ The stages, in order:
 | calendar | primary and runoff dates | FEC election calendar |
 | enrich | everyday names, photos, birth dates | Wikidata |
 | votes | every roll call, and how each member voted | Voteview |
+| committees | who sits on which committee of Congress now | congress-legislators |
 | bills | titles, official summaries, sponsors | govinfo |
 | readings | replays saved readings of bills | `data/judgments/bill_readings/` |
 | score-record | votes on read bills become record positions | arithmetic |
@@ -201,21 +202,9 @@ register state candidates, and Voteview does not carry state legislatures'
 votes. The stages after the sources (readings, positions, checks, publishing)
 do not care where the votes came from.
 
-## Keeping it current without anyone running it
+## Keeping it current
 
-`.github/workflows/refresh.yml` does a full run on GitHub's machines: it
-starts an empty database, downloads the sources, replays the saved judgments,
-runs the checks and the tests, and commits the published files if anything
-changed. The site then rebuilds itself as it does for any commit.
-
-It is started by hand for now (Actions, then "Refresh data", then "Run
-workflow"). It has not yet been run on GitHub, only its steps here. After one
-clean run, uncomment the `schedule` lines in the file to make it nightly.
-
-It needs no keys. The official election calendar uses the FEC's shared public
-key, which is often busy; a free key from api.data.gov, saved as a repository
-secret named `FEC_API_KEY`, makes that reliable. It does not read new bills:
-that stays a deliberate, costed step.
+See [7-keeping-data-current.md](7-keeping-data-current.md).
 
 ## How this was checked
 
