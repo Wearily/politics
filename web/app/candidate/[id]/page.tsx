@@ -1,5 +1,6 @@
 import Link from "../../../components/Go";
-import { candidate, initials, legislature, legislatures, longDate, money, races, race, seatName, stateRaces, years, STATE_NAMES } from "../../../lib/data";
+import { Face } from "../../../components/Face";
+import { candidate, legislature, legislatures, longDate, money, races, race, seatName, stateRaces, years, STATE_NAMES } from "../../../lib/data";
 import { noVotes, photoCredit } from "../../../lib/places";
 import { VoteList } from "../../../components/Votes";
 import { SectionNav } from "../../../components/SectionNav";
@@ -50,10 +51,9 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         ))}
         {seat && <Link href={`/legislature/${seat.state.toLowerCase()}`}>{STATE_NAMES[seat.state]} Legislature</Link>}
       </p>
+      {person.photo?.includes("commons.wikimedia.org") && <link rel="preconnect" href="https://thumb.wikimedia.org" />}
       <header className="who">
-        {person.photo
-          ? <img className="face big" src={`${person.photo}?width=240`} alt="" width={96} height={96} />
-          : <span className="face big none" aria-hidden="true">{initials(person.name)}</span>}
+        <Face photo={person.photo} name={person.name} size={96} big />
         <div>
           <h1 className="h">{person.name}</h1>
           <p className="partyline">

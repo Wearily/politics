@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "./Go";
+import { Face } from "./Face";
 import { useEffect, useRef, useState } from "react";
 import type { MouseEvent, ReactNode } from "react";
 
@@ -8,7 +9,7 @@ import type { MouseEvent, ReactNode } from "react";
 // The map itself is drawn on the server and passed in; without script its
 // links go to the same people in the list below.
 
-export type SeatPerson = { id: number; name: string; party: string | null; party_name: string; photo: string | null; initials: string };
+export type SeatPerson = { id: number; name: string; party: string | null; party_name: string; photo: string | null };
 export type SeatElection = { id: string; label: string; winners: { name: string; party: string | null }[] };
 export type SeatInfo = { anchor: string; name: string; members: SeatPerson[]; elections: SeatElection[] };
 
@@ -61,7 +62,7 @@ export function SeatMap({ seats, children, below }: { seats: SeatInfo[]; childre
                 {seat.members.map((member) => (
                   <li key={member.id}>
                     <Link href={`/candidate/${member.id}`}>
-                      {member.photo ? <img className="face" src={member.photo} alt="" width={48} height={48} /> : <span className="face none" aria-hidden="true">{member.initials}</span>}
+                      <Face photo={member.photo} name={member.name} size={48} />
                       <span><b>{member.name}</b><span className={`small party p-${(member.party ?? "").toLowerCase()}`}>{member.party_name}</span></span>
                     </Link>
                   </li>

@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "./Go";
+import { Face } from "./Face";
 import { useEffect, useState } from "react";
 import { at } from "../lib/base";
 import { loadBallot, onBallot, saveBallot, won } from "../lib/ballot";
 import type { SavedBallot } from "../lib/ballot";
 import type { Race } from "../lib/data";
 import { raceTitle } from "../lib/find";
-import { initials, longDate } from "../lib/format";
+import { longDate } from "../lib/format";
 import { match } from "../lib/match";
 import { IMPORTANT, coreQuestions, replay, withRaceIssues } from "../lib/quiz";
 import type { Bank, RaceIssue } from "../lib/quiz";
@@ -80,8 +81,7 @@ function Contest({ race, bank, quiz }: { race: Race; bank: Bank; quiz: ReturnTyp
       <ul>
         {shown.map(({ person, result }) => (
           <li key={person.id}>
-            {person.photo ? <img className="face" src={`${person.photo}?width=96`} alt="" loading="lazy" width={40} height={40} />
-              : <span className="face none" aria-hidden="true">{initials(person.name)}</span>}
+            <Face photo={person.photo} name={person.name} size={40} />
             <span>
               <Link href={`/candidate/${person.id}`}>{person.name}</Link>
               <span className="small"><span className={`party p-${(person.party ?? "").toLowerCase()}`}>{person.party_name}</span>{won(person) && <span className="tag">Won</span>}</span>

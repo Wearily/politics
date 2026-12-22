@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "./Go";
+import { Face } from "./Face";
 import { useEffect, useMemo, useState } from "react";
 import { at } from "../lib/base";
 import { onBallot } from "../lib/ballot";
@@ -8,7 +9,6 @@ import { MOST, differ, lines, pick } from "../lib/compare";
 import type { Line } from "../lib/compare";
 import type { Candidate, Race } from "../lib/data";
 import { raceTitle } from "../lib/find";
-import { initials } from "../lib/format";
 import { match } from "../lib/match";
 import { IMPORTANT, axisEstimate, coreQuestions, replay, withRaceIssues } from "../lib/quiz";
 import type { Axis, Bank, Profile, RaceIssue } from "../lib/quiz";
@@ -83,7 +83,7 @@ export function Compare() {
               const result = data.profile ? match(data.profile, person.positions ?? {}, data.bank) : null;
               return (
                 <li key={person.id}>
-                  {person.photo ? <img className="face" src={`${person.photo}?width=160`} alt="" width={64} height={64} /> : <span className="face none" aria-hidden="true">{initials(person.name)}</span>}
+                  <Face photo={person.photo} name={person.name} size={64} />
                   <span>
                     <Link href={`/candidate/${person.id}`}>{person.name}</Link>
                     <span className={`small party p-${(person.party ?? "").toLowerCase()}`}>{person.party_name}</span>

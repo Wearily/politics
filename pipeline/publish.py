@@ -619,7 +619,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
                                   "state": data["state"], "race": data["id"], "positions": person["positions"]})
     (OUT / "people.json").write_text(json.dumps({
         "trial": any(race_trial.values()),
-        "people": sorted(people_on_map, key=lambda person: person["id"])}, indent=1) + "\n")
+        "people": sorted(people_on_map, key=lambda person: person["id"])}, separators=(",", ":")) + "\n")      # browsers read this one
     legislatures = legislature_files(conn, today, entries, state_races)
     # Members whose page comes from their seat are found by that seat: "legislature-mi-lower-77".
     held: dict[int, list[tuple]] = {}             # person id -> the offices they hold today

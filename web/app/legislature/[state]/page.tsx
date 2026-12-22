@@ -1,5 +1,5 @@
 import Link from "../../../components/Go";
-import { initials, legislature, legislatures, mapFile, races } from "../../../lib/data";
+import { legislature, legislatures, mapFile, races } from "../../../lib/data";
 import type { SeatRace } from "../../../lib/data";
 import { Chambers } from "../../../components/Chambers";
 import { MemberList } from "../../../components/MemberList";
@@ -97,7 +97,7 @@ function ChamberMap({ state, chamber }: { state: string; chamber: Chamber }) {
     <SeatMap
       seats={groups.map((group) => ({
         anchor: group.anchor, name: title(group.district),
-        members: group.members.map(({ id, name, party, party_name, photo }) => ({ id, name, party, party_name, photo, initials: initials(name) })),
+        members: group.members.map(({ id, name, party, party_name, photo }) => ({ id, name, party, party_name, photo })),
         elections: group.races.map((item) => ({
           id: item.id, label: `${item.cycle} ${item.special ? "special election" : "election"}${position(item.id)}`,
           winners: (item.winners ?? (item.winner ? [item.winner] : [])).map(({ name, party }) => ({ name, party })),

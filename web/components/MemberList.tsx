@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "./Go";
+import { Face } from "./Face";
 import { useMemo, useState } from "react";
-import { initials } from "../lib/format";
 import { partyKey, words } from "../lib/people";
 import type { PartyKey } from "../lib/people";
 import { PartyChips } from "./PartyChips";
@@ -51,9 +51,7 @@ export function MemberList({ members, chamber }: { members: MemberRow[]; chamber
         {listed.map((member) => (
           <li key={member.id} id={member.anchor}>
             <Link href={`/candidate/${member.id}`}>
-              {member.photo
-                ? <img className="face" src={member.photo} alt="" loading="lazy" width={48} height={48} />
-                : <span className="face none" aria-hidden="true">{initials(member.name)}</span>}
+              <Face photo={member.photo} name={member.name} size={48} />
               <span>
                 <b>{member.name}</b>
                 <span className="soft small">

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "./Go";
+import { Face } from "./Face";
 import { useState } from "react";
 import type { KeyboardEvent } from "react";
 import { Info } from "lucide-react";
@@ -153,13 +154,10 @@ function smallShare(person: Candidate): number | null {
 }
 
 function Card({ person, early, matched }: { person: Candidate; early: boolean; matched: RaceMatch }) {
-  const initials = person.name.split(/\s+/).map((part) => part[0]).filter((c) => /[A-Z]/.test(c ?? "")).slice(0, 2).join("");
   const office = person.office;
   return (
     <li className="card">
-      {person.photo
-        ? <img className="face" src={`${person.photo}?width=160`} alt="" loading="lazy" width={64} height={64} />
-        : <span className="face none" aria-hidden="true">{initials}</span>}
+      <Face photo={person.photo} name={person.name} size={64} />
       <div>
         <h3><Link href={`/candidate/${person.id}`}>{person.name}</Link></h3>
         <p className="partyline">
