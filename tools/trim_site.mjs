@@ -1,8 +1,8 @@
 // Deletes files from a finished build that no page asks for. Next writes every
-// page's data twice: once whole (index.txt) and once in the segments the
-// browser really fetches when a link is followed (__next.*.txt). The whole
-// copies were a quarter of the site, which has to stay under GitHub Pages'
-// 1 GB. If a browser ever did ask for one, it would load the page in full.
+// page's data again as text files, for links that load a page's data in place
+// of the page. This site's links are ordinary ones (web/components/Go.tsx), so
+// nothing reads them, and they were a third of the site, which has to stay
+// under GitHub Pages' 1 GB.
 //   node tools/trim_site.mjs web/out
 import { existsSync, readdirSync, statSync, unlinkSync } from "node:fs";
 import path from "node:path";
@@ -14,8 +14,8 @@ for (const entry of readdirSync(root, { recursive: true, withFileTypes: true }))
   if (!entry.isFile()) continue;
   const file = path.join(entry.parentPath, entry.name);
   const size = statSync(file).size;
-  // Only where the segments that replace it are there.
-  if (entry.name === "index.txt" && existsSync(path.join(entry.parentPath, "__next._tree.txt"))) {
+  // Only beside or below a finished page, and only the names Next gives them.
+  if (entry.name === "index.txt" || /^__next\..*\.txt$/.test(entry.name)) {
     unlinkSync(file);
     files += 1; bytes += size;
   } else kept += size;

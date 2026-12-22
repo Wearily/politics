@@ -1,7 +1,7 @@
 import type { Positions } from "./match";
 // Reads the files written by `python -m pipeline publish`. Used at build time
 // only: every page is plain HTML by the time it is served.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 export type RaceSummary = {
@@ -144,3 +144,12 @@ export type ContestPolls = {
   result: Record<string, number>;
   miss: { winner: number; runner_up: number; polled_margin: number; actual_margin: number; difference: number } | null;
 };
+
+// How many lines the latest count for a race had when the site was built, so
+// the page can leave room for it while the live one loads.
+export function resultLines(id: string): number {
+  const file = path.join(process.cwd(), "public", "data", "results", `${id}.json`);
+  if (!existsSync(file)) return 0;
+  const { contests } = JSON.parse(readFileSync(file, "utf8")) as { contests?: { candidates: unknown[] }[] };
+  return contests?.at(-1)?.candidates.length ?? 0;
+}

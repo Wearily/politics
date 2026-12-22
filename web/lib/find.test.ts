@@ -117,3 +117,12 @@ test("a photo is credited to the site it comes from", () => {
   assert.equal(photoCredit("https://commons.wikimedia.org/x.jpg"), "Wikimedia Commons");
   assert.equal(photoCredit("http://www.capitol.tn.gov/a/b.jpg"), "capitol.tn.gov");
 });
+
+test("links reach a page's own address, and map names hold what is drawn on them", async () => {
+  const { page } = await import("./base.ts");
+  const { spoken } = await import("./places.ts");
+  assert.deepEqual(["/", "/races", "/quiz?race=tx", "/how/#match", "/races#top", "#you"].map(page),
+    ["/", "/races/", "/quiz/?race=tx", "/how/#match", "/races/#top", "#you"]);
+  assert.equal(spoken("Alaska: 1 district", "AK"), "Alaska, AK: 1 district");
+  assert.equal(spoken("Texas 7th District: won by A. Person", "7"), "Texas District 7: won by A. Person");
+});

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useMemo, useState } from "react";
 import { initials } from "../lib/format";
 import { partyKey, words } from "../lib/people";
@@ -50,7 +50,7 @@ export function MemberList({ members, chamber }: { members: MemberRow[]; chamber
       <ul className="members">
         {listed.map((member) => (
           <li key={member.id} id={member.anchor}>
-            <Link href={`/candidate/${member.id}`} prefetch={false}>
+            <Link href={`/candidate/${member.id}`}>
               {member.photo
                 ? <img className="face" src={member.photo} alt="" loading="lazy" width={48} height={48} />
                 : <span className="face none" aria-hidden="true">{initials(member.name)}</span>}
@@ -62,7 +62,7 @@ export function MemberList({ members, chamber }: { members: MemberRow[]; chamber
                 </span>
               </span>
             </Link>
-            {member.race && <Link className="seatrace" href={`/race/${member.race}`} prefetch={false}>{member.year} election for this seat</Link>}
+            {member.race && <Link className="seatrace" href={`/race/${member.race}`}>{member.year} election for this seat</Link>}
           </li>
         ))}
       </ul>

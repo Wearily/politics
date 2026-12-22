@@ -1,12 +1,12 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useEffect, useState } from "react";
 import { effectivePosition, match } from "../lib/match";
 import type { Match, Positions } from "../lib/match";
 import { IMPORTANT, axisEstimate, coreQuestions, replay } from "../lib/quiz";
 import type { Axis, Bank } from "../lib/quiz";
-import { load } from "../lib/store";
+import { CORE, answered, load } from "../lib/store";
 import { at } from "../lib/base";
 
 // On a candidate's page: how the reader compares with this one person, and
@@ -26,6 +26,7 @@ export function YouAndThem({ name, raceId, positions }: { name: string; raceId: 
   const [state, setState] = useState<State>(null);
 
   useEffect(() => {
+    if (answered() < CORE) return setState({ kind: "no_quiz" });
     fetch(at("/data/bank.json")).then((r) => r.json()).then((bank: Bank) => {
       const saved = load(bank.version);
       if (saved.answers.length < coreQuestions(bank).length) return setState({ kind: "no_quiz" });
@@ -40,11 +41,12 @@ export function YouAndThem({ name, raceId, positions }: { name: string; raceId: 
     }).catch(() => {});
   }, [positions]);
 
-  if (!state || Object.keys(positions).length === 0) return null;
+  if (Object.keys(positions).length === 0) return null;
+  if (!state) return <div className="wait-pair" aria-busy="true" />;
   if (state.kind === "no_quiz") {
     return (
       <div className="notice">
-        <h3>You and {name}</h3>
+        <h2>You and {name}</h2>
         <p className="soft small">Answer 13 questions to see where you agree and differ.</p>
         <div className="actions" style={{ margin: "0.75rem 0 0" }}><Link className="primary" href={`/quiz?race=${raceId}`}>Take the quiz</Link></div>
       </div>

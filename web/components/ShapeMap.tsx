@@ -1,6 +1,7 @@
-import Link from "next/link";
+import Link from "./Go";
 import { geoAlbersUsa, geoMercator, geoPath } from "d3-geo";
 import type { Feature, FeatureCollection } from "geojson";
+import { spoken } from "../lib/places";
 import { ZoomFrame } from "./ZoomFrame";
 
 // A real map drawn once, when the site is built: each shape is a link, and it
@@ -60,7 +61,7 @@ export function ShapeMap({ shapes, describe, nation = false, name, districts, in
           );
           return item.href === null
             ? <g key={item.short} className="off" data-tip={item.label}>{box}</g>
-            : <Link key={item.short} href={item.href} aria-label={item.label} draggable={false}>{box}</Link>;
+            : <Link key={item.short} href={item.href} aria-label={spoken(item.label, item.short)} draggable={false}>{box}</Link>;
         })}
       </g>
     )}>
@@ -81,8 +82,8 @@ export function ShapeMap({ shapes, describe, nation = false, name, districts, in
         );
         // A place on this same page is a plain link, so the page can answer the tap itself.
         return item.href!.startsWith("#")
-          ? <a key={item.href} href={item.href!} aria-label={item.label} draggable={false}>{inside}</a>
-          : <Link key={item.href + item.short} href={item.href!} aria-label={item.label} draggable={false} data-state={detail && opens(item.state) ? item.state : undefined}>{inside}</Link>;
+          ? <a key={item.href} href={item.href!} aria-label={spoken(item.label, item.short)} draggable={false}>{inside}</a>
+          : <Link key={item.href + item.short} href={item.href!} aria-label={spoken(item.label, item.short)} draggable={false} data-state={detail && opens(item.state) ? item.state : undefined}>{inside}</Link>;
       })}
     </ZoomFrame>
   );

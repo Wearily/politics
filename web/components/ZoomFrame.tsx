@@ -2,10 +2,11 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { ReactNode, PointerEvent as ReactPointerEvent } from "react";
-import Link from "next/link";
+import Link from "./Go";
 import { geoAlbersUsa, geoPath } from "d3-geo";
 import type { FeatureCollection } from "geojson";
 import { Minus, Plus, RotateCcw } from "lucide-react";
+import { spoken } from "../lib/places";
 import { at } from "../lib/base";
 
 // Wraps a map drawn at build time so it can be zoomed and dragged: pinch or
@@ -182,7 +183,7 @@ export function ZoomFrame({ width, height, name, children, detail, fixed }: { wi
           {view.k >= DISTRICTS_UNTIL && Object.entries(districts).map(([code, list]) => (
             <g key={code} className="districts">
               {list.map((item) => (
-                <Link key={item.race} href={`/race/${item.race}`} aria-label={item.label} draggable={false}>
+                <Link key={item.race} href={`/race/${item.race}`} aria-label={spoken(item.label, item.short)} draggable={false}>
                   <path d={item.d} />
                   <text x={item.x} y={item.y} textAnchor="middle" dominantBaseline="central" data-k={item.need}
                         style={{ display: view.k >= item.need ? undefined : "none" }}>{item.short}</text>

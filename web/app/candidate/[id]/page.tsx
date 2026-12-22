@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "../../../components/Go";
 import { candidate, initials, legislature, legislatures, longDate, money, races, race, seatName, stateRaces, years, STATE_NAMES } from "../../../lib/data";
 import { noVotes, photoCredit } from "../../../lib/places";
 import { VoteList } from "../../../components/Votes";
@@ -89,7 +89,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
       {parts.length > 1 && <SectionNav items={parts} />}
       {missing.length > 0 && (
         <div className="notice missing">
-          <h3>Not on file yet</h3>
+          <h2>Not on file yet</h2>
           <ul className="soft small">{missing.map((line) => <li key={line}>{line}</li>)}</ul>
         </div>
       )}

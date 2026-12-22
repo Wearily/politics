@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "../../components/Go";
 import { NON_VOTING, STATE_NAMES, districtName, houseRaces, mapFile } from "../../lib/data";
 import { Chambers } from "../../components/Chambers";
 import { Search } from "../../components/Search";

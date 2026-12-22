@@ -1,5 +1,5 @@
-import Link from "next/link";
-import { STATE_CHAMBERS, STATE_NAMES, legislature, longDate, race, races, seatName, stateRaces } from "../../../lib/data";
+import Link from "../../../components/Go";
+import { STATE_CHAMBERS, STATE_NAMES, legislature, longDate, race, races, seatName, stateRaces, resultLines } from "../../../lib/data";
 import type { Race } from "../../../lib/data";
 import { Chambers } from "../../../components/Chambers";
 import { RaceField } from "../../../components/RaceField";
@@ -79,7 +79,7 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
         <p className="soft small">Only the primaries are loaded for this seat. Our source does not have the general election count yet.</p>
       )}
       {(data.seats ?? 1) > 1 && <p className="soft small">Percentages are shares of all votes cast, and most people cast more than one, so a winner’s share can look low.</p>}
-      <RaceField raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} polls={data.polls} />
+      <RaceField lines={resultLines(data.id)} raceId={data.id} candidates={data.candidates} byParty={data.rules.primary_type === "partisan"} polls={data.polls} />
       {national ? (
         <p className="soft small" style={{ marginTop: "1.5rem" }}>
           Listed: people who have declared, formed an exploratory committee, or said in public that they are interested in running,

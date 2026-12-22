@@ -1,8 +1,10 @@
-import Link from "next/link";
+import Link from "./Go";
 
 // The same bar on every page: the name goes home, the places people want next, and the search.
 export function TopBar() {
   return (
+    <div className="top">
+    <a className="skip" href="#content">Skip to content</a>
     <nav className="topbar" aria-label="Site">
       <Link className="wordmark" href="/">Politics</Link>
       <span className="toplinks">
@@ -14,5 +16,7 @@ export function TopBar() {
         </Link>
       </span>
     </nav>
+    <span id="content" tabIndex={-1} />
+    </div>
   );
 }

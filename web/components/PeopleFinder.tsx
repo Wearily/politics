@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useEffect, useMemo, useState } from "react";
 import { raceTitle } from "../lib/find";
 import { NO_FILTERS, OFFICES, PARTIES, STANDINGS, fromAddress, partyLabel, searchPeople, standingLabel, toAddress } from "../lib/people";
@@ -69,7 +69,7 @@ export function PeopleFinder(props: SearchKnown) {
           <ul className="hits people">
             {result.rows.slice(0, shown).map(([id, name, race, party, standing]) => (
               <li key={id}>
-                <Link href={`/candidate/${id}`} prefetch={false}>
+                <Link href={`/candidate/${id}`}>
                   <span><span className="racename">{name}</span> <span className={`small party p-${(party ?? "").toLowerCase()}`}>{partyLabel(party)}</span></span>
                   <span className="soft small">{[raceTitle(race), standingLabel(standing)].filter(Boolean).join(" · ")}</span>
                 </Link>

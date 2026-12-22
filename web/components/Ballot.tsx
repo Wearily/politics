@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useEffect, useState } from "react";
 import { at } from "../lib/base";
 import { ballotFor, loadBallot, onBallot, saveBallot, won } from "../lib/ballot";

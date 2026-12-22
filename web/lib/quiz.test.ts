@@ -104,3 +104,8 @@ test("Neither sits between the statements, more loosely than In between", () => 
   assert.ok(after("between").mean < after("neither").mean && after("neither").mean < after("not_sure").mean);
   assert.ok(after("between").variance < after("neither").variance);
 });
+
+test("the opening quiz is as long as the pages assume", async () => {
+  const { CORE } = await import("./store.ts");
+  assert.equal(coreQuestions(bank).length, CORE);
+});

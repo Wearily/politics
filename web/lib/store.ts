@@ -23,6 +23,17 @@ export function load(bankVersion: number): Saved {
   return fresh(bankVersion);
 }
 
+// How many questions this browser has answered, without needing the questions.
+export function answered(): number {
+  try { return (JSON.parse(localStorage.getItem(STORE) ?? "null")?.answers ?? []).length; } catch { return 0; }
+}
+
+export const CORE = 13;    // the opening questions; a match needs all of them (tested against the bank)
+
+// Run before the page is first drawn, so room can be left for results that
+// load a moment later (see "Room for what loads late" in globals.css).
+export const MARK_QUIZ = `try{if(JSON.parse(localStorage.getItem("${STORE}")).answers.length>=${CORE})document.documentElement.dataset.quiz="done"}catch(e){}`;
+
 export function save(state: Saved): void {
   try { localStorage.setItem(STORE, JSON.stringify(state)); } catch { /* private mode */ }
 }

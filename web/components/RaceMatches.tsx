@@ -1,12 +1,12 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useEffect, useState } from "react";
 import { match } from "../lib/match";
 import type { Match, Positions } from "../lib/match";
 import { IMPORTANT, coreQuestions, replay, withRaceIssues } from "../lib/quiz";
 import type { Bank, RaceIssue } from "../lib/quiz";
-import { load } from "../lib/store";
+import { CORE, answered, load } from "../lib/store";
 import { at } from "../lib/base";
 
 type Person = { id: number; name: string; party_name: string; positions: Positions };
@@ -23,10 +23,12 @@ export type RaceMatch = State;
 
 // Reads the saved quiz and scores everyone in the race against it. The candidates
 // section uses this to show each person's match on their own card.
-export function useRaceMatch(raceId: string): State {
-  const [state, setState] = useState<State>({ kind: "loading" });
+export function useRaceMatch(raceId: string, placed: boolean): State {
+  const [state, setState] = useState<State>({ kind: placed ? "loading" : "no_positions" });
 
   useEffect(() => {
+    if (!placed) return;
+    if (answered() < CORE) return setState({ kind: "no_quiz" });
     Promise.all([
       fetch(at("/data/bank.json")).then((r) => r.json()),
       fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json()),
@@ -43,13 +45,13 @@ export function useRaceMatch(raceId: string): State {
       rows.sort((x, y) => (y.result.score ?? -1) - (x.result.score ?? -1));
       setState({ kind: "matches", rows, bank, blank, trial: Boolean(race.positions_trial) });
     }).catch(() => setState({ kind: "no_positions" }));
-  }, [raceId]);
+  }, [raceId, placed]);
   return state;
 }
 
 // The line above the candidates: what the match numbers are, or how to get them.
 export function MatchIntro({ state, raceId }: { state: State; raceId: string }) {
-  if (state.kind === "loading") return null;
+  if (state.kind === "loading") return <div className="wait-match" aria-busy="true" />;
   if (state.kind === "no_positions") {
     return <p className="soft small matchintro">Match scores are not available yet for this race: candidates’ positions are still being worked out. <Link href="/quiz">Take the quiz now</Link> so your side is ready.</p>;
   }

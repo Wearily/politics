@@ -1,17 +1,13 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useEffect, useState } from "react";
-import { STORE } from "../lib/store";
-
-const CORE = 13;
+import { CORE, answered as count } from "../lib/store";
 
 // The first thing to do depends on whether this browser already holds quiz answers.
 export function HomeActions() {
   const [answered, setAnswered] = useState(0);
-  useEffect(() => {
-    try { setAnswered((JSON.parse(localStorage.getItem(STORE) ?? "null")?.answers ?? []).length); } catch { /* no storage */ }
-  }, []);
+  useEffect(() => setAnswered(count()), []);
   if (answered >= CORE) {
     return (
       <>

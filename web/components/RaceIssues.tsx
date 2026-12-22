@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useEffect, useState } from "react";
 import { effectivePosition } from "../lib/match";
 import type { Positions } from "../lib/match";

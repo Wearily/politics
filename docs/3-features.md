@@ -373,3 +373,9 @@ pollster track records, and any forecast, which this site will not make.
   panel is a grid of cards across the full page. Each dot is a button: it
   opens the position in words, the votes, bills or quotes it rests on with a
   source link for each, and a link to the candidate's page.
+
+## Speed and accessibility
+
+- Links are ordinary ones (`web/components/Go.tsx`), so a page loads only itself. The copies of page data Next writes for its own links are deleted after a build (`tools/trim_site.mjs`).
+- What loads after the page has room kept for it, so nothing jumps. Quiz answers are noticed before the page is drawn (`MARK_QUIZ` in `web/lib/store.ts`).
+- Everything works from the keyboard: a link past the menu, arrow keys on the tabs of a race, and the quiz moves to each new question so a screen reader reads it out. Places on a map are named with the letters or number drawn on them.

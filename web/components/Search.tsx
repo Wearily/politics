@@ -1,9 +1,8 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
-import { at } from "../lib/base";
+import { at, page } from "../lib/base";
 import { find, looksLikeAddress, raceTitle, sittingFor } from "../lib/find";
 import { ballotFor, saveBallot } from "../lib/ballot";
 import type { SavedBallot } from "../lib/ballot";
@@ -25,7 +24,6 @@ export type SearchKnown = { races: string[]; senate: string[]; within?: string; 
 type Props = SearchKnown & { full?: boolean; initial?: string; onText?: (text: string) => void };
 
 export function Search({ races, senate, within, president = null, governor = NONE, statehouses = NONE, full = false, initial = "", onText }: Props) {
-  const router = useRouter();
   const [text, setText] = useState(initial);
   const [places, setPlaces] = useState<Places | null>(null);
   const [people, setPeople] = useState<Person[] | null>(null);
@@ -50,7 +48,7 @@ export function Search({ races, senate, within, president = null, governor = NON
   }, [text, known, places, people, within, full]);
 
   // A place on another page's map: the browser's own navigation lands on it.
-  const go = (href: string) => { if (href.includes("#")) window.location.assign(at(href)); else router.push(href); };
+  const go = (href: string) => window.location.assign(page(href));
 
   async function lookUp() {
     setState("looking");

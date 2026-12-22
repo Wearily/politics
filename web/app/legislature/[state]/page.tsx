@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "../../../components/Go";
 import { initials, legislature, legislatures, mapFile, races } from "../../../lib/data";
 import type { SeatRace } from "../../../lib/data";
 import { Chambers } from "../../../components/Chambers";
@@ -137,7 +137,7 @@ function Elections({ races }: { races: SeatRace[] }) {
           const winners = item.winners ?? (item.winner ? [item.winner] : []);
           return (
             <li key={item.id}>
-              <Link href={`/race/${item.id}`} prefetch={false}>
+              <Link href={`/race/${item.id}`}>
                 <span className="racename">District {item.district}{position(item.id)}{item.special && " (special)"}</span>
                 {winners.length
                   ? <span className="small">Won by {winners.map((person, index) => (

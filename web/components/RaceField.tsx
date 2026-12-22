@@ -1,7 +1,8 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useState } from "react";
+import type { KeyboardEvent } from "react";
 import { Info } from "lucide-react";
 import { money, years } from "../lib/format";
 import type { Candidate, ContestPolls } from "../lib/data";
@@ -49,7 +50,7 @@ function groupsFor(candidates: Candidate[], byParty: boolean): Group[] {
   ].filter((group) => candidates.some(group.has));
 }
 
-export function RaceField(props: { raceId: string; candidates: Candidate[]; byParty: boolean; polls: Record<string, ContestPolls> }) {
+export function RaceField(props: { raceId: string; candidates: Candidate[]; byParty: boolean; polls: Record<string, ContestPolls>; lines: number }) {
   const groups = groupsFor(props.candidates, props.byParty);
   // Open on the latest round: the general election (or its runoff) once that ballot is known,
   // and everyone while the race is still in its primaries.
@@ -57,7 +58,7 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
   const [chosen, setChosen] = useState(latest?.id ?? "all");
   const [tab, setTab] = useState("results");
   const group = groups.find((item) => item.id === chosen) ?? EVERYONE;
-  const matched = useRaceMatch(props.raceId);
+  const matched = useRaceMatch(props.raceId, props.candidates.some((person) => Object.keys(person.positions ?? {}).length > 0));
   // With quiz answers saved, the people closest to you come first; otherwise the order the race file gives.
   const rank = new Map(matched.kind === "matches" ? matched.rows.map((row, index) => [row.person.id, row.result.score === null ? 9999 : index]) : []);
   const people = props.candidates.filter(group.has)
@@ -67,6 +68,16 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
   const comparable = people.filter((person) => Object.keys(person.positions ?? {}).length > 0);
   const early = props.candidates.some((person) => person.status);
   const first = people.slice(0, FIRST), rest = people.slice(FIRST);
+  // Arrow keys move along the tabs, as they do in any set of tabs.
+  const onTabKey = (event: KeyboardEvent) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+    const here = TABS.findIndex((item) => item.id === tab);
+    const next = event.key === "Home" ? 0 : event.key === "End" ? TABS.length - 1 : step ? (here + step + TABS.length) % TABS.length : null;
+    if (next === null) return;
+    event.preventDefault();
+    setTab(TABS[next].id);
+    document.getElementById(`tab-${TABS[next].id}`)?.focus();
+  };
   return (
     <>
       {groups.length > 2 && (
@@ -80,20 +91,21 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
       {/* On a phone one panel shows at a time; on a wide screen they sit side by side. */}
       <div className="tabs" role="tablist" aria-label="Sections">
         {TABS.map((item) => (
-          <button key={item.id} role="tab" aria-selected={tab === item.id} onClick={() => setTab(item.id)}>{item.label}</button>
+          <button key={item.id} id={`tab-${item.id}`} role="tab" aria-selected={tab === item.id} aria-controls={`panel-${item.id}`}
+                  tabIndex={tab === item.id ? 0 : -1} onKeyDown={onTabKey} onClick={() => setTab(item.id)}>{item.label}</button>
         ))}
       </div>
       <div className="racegrid" data-tab={tab}>
-        <div className="panel p-results">
-          <RaceResults raceId={props.raceId} focus={group.id.includes(":") ? group.id : null} />
+        <div className="panel p-results" id="panel-results" role="tabpanel" aria-labelledby="tab-results">
+          <RaceResults rows={props.lines} raceId={props.raceId} focus={group.id.includes(":") ? group.id : null} />
         </div>
-        <div className="panel p-polls">
+        <div className="panel p-polls" id="panel-polls" role="tabpanel" aria-labelledby="tab-polls">
           <Polls data={props.polls[group.id.includes(":") ? group.id : "general:"] ?? null} />
         </div>
-        <div className="panel p-issues">
+        <div className="panel p-issues" id="panel-issues" role="tabpanel" aria-labelledby="tab-issues">
           <RaceIssues raceId={props.raceId} only={group.id === "all" ? null : people.map((person) => person.id)} />
         </div>
-        <div className="panel p-people">
+        <div className="panel p-people" id="panel-people" role="tabpanel" aria-labelledby="tab-people">
           <h2 className="sub">{people.length} {people.length === 1 ? "candidate" : "candidates"}</h2>
           <MatchIntro state={matched} raceId={props.raceId} />
           {comparable.length > 1 && <p className="small"><Link href={`/compare?race=${props.raceId}&who=${comparable.slice(0, 2).map((person) => person.id).join(",")}`}>Compare candidates side by side</Link></p>}

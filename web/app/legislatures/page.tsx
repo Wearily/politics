@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "../../components/Go";
 import { STATE_NAMES, legislatures, mapFile } from "../../lib/data";
 import { ShapeMap } from "../../components/ShapeMap";
 import { Chambers } from "../../components/Chambers";

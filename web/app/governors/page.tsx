@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "../../components/Go";
 import { STATE_NAMES, longDate, mapFile, governorRaces } from "../../lib/data";
 import { Chambers } from "../../components/Chambers";
 import { RaceList } from "../../components/RaceList";

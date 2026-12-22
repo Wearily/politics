@@ -1,12 +1,12 @@
 "use client";
 
-import Link from "next/link";
+import Link from "./Go";
 import { useEffect, useState } from "react";
 import { match } from "../lib/match";
 import type { Positions } from "../lib/match";
 import { IMPORTANT, coreQuestions, replay } from "../lib/quiz";
 import type { Bank } from "../lib/quiz";
-import { load } from "../lib/store";
+import { CORE, answered, load } from "../lib/store";
 import { at } from "../lib/base";
 import { partyKey } from "../lib/people";
 import type { PartyKey } from "../lib/people";
@@ -25,6 +25,7 @@ export function RaceList({ rows }: { rows: RaceRow[] }) {
   const listed = party ? won.filter((row) => partyKey(row.winner!.party) === party) : rows;
 
   useEffect(() => {
+    if (answered() < CORE) return;      // nothing to compare with, so nothing to load
     Promise.all([
       fetch(at("/data/bank.json")).then((r) => r.json()),
       fetch(at("/data/people.json")).then((r) => r.json()),
@@ -43,7 +44,6 @@ export function RaceList({ rows }: { rows: RaceRow[] }) {
 
   return (
     <div>
-    {Object.keys(closest).length > 0 && <p className="soft small">“Closest to you” looks only at candidates with enough votes or statements on file to compare.</p>}
     {rows.length >= 8 && won.length > 0 && <PartyChips total={rows.length} codes={won.map((row) => row.winner!.party)} value={party} onChange={setParty} label="Won by" />}
     <ul className="racelist">
       {listed.map((row) => (
@@ -58,6 +58,7 @@ export function RaceList({ rows }: { rows: RaceRow[] }) {
         </li>
       ))}
     </ul>
+    {Object.keys(closest).length > 0 && <p className="soft small">“Closest to you” looks only at candidates with enough votes or statements on file to compare.</p>}
     </div>
   );
 }

@@ -1,7 +1,8 @@
 "use client";
 
-import Link from "next/link";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import Link from "../../components/Go";
+import { preload } from "react-dom";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { IMPORTANT, axisEstimate, coreQuestions, nextQuestion, replay, withRaceIssues } from "../../lib/quiz";
 import type { Answer, Bank, Question, RaceIssue } from "../../lib/quiz";
 import { candidateSpread } from "../../lib/match";
@@ -26,6 +27,7 @@ const STEPS: { label: string; dot: string }[] = [
 const VALUES: Answer[] = ["strong_a", "a", "between", "b", "strong_b"];
 
 export default function QuizPage() {
+  preload(at("/data/bank.json"), { as: "fetch", crossOrigin: "anonymous" });     // asked for with the page, not after its script
   const [bank, setBank] = useState<Bank | null>(null);
   const [saved, setSaved] = useState<Saved | null>(null);
   const [failed, setFailed] = useState(false);
@@ -167,6 +169,8 @@ function flipFor(questionId: string, saved: Saved, update: (change: (old: Saved)
   return flipped;
 }
 
+let asked = false;      // whether a question has been on screen since the page loaded
+
 function QuestionScreen(props: {
   question: Question; topic: string; flipped: boolean; count: string; progress: number;
   onAnswer: (value: Answer) => void; onBack?: () => void; onStop?: () => void; stopLabel?: string;
@@ -174,6 +178,14 @@ function QuestionScreen(props: {
   const { question, flipped, onAnswer } = props;
   const [first] = useState(flipped);          // hold the order steady while this screen is up
   const values = first ? [...VALUES].reverse() : VALUES;
+
+  // Each question is a new screen, so the button just pressed is gone. Move to
+  // the new question, which a screen reader then reads out.
+  const top = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (asked) top.current?.focus({ preventScroll: true });
+    asked = true;
+  }, []);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -188,14 +200,16 @@ function QuestionScreen(props: {
     <main className="page">
       <TopBar />
       <div className="bar">
-        <div className="track" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(props.progress * 100)}>
+        <div className="track" role="progressbar" aria-label="Questions answered" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(props.progress * 100)}>
           <i style={{ width: `${props.progress * 100}%` }} />
         </div>
         <span className="count">{props.count}</span>
       </div>
+      <h1 className="unseen">Quiz</h1>
+      <div ref={top} className="question" role="group" aria-labelledby="ask first second" tabIndex={-1}>
       <p className="topic">{props.topic}</p>
-      <p className="prompt">Which is closer to your view?</p>
-      <p className="statement">{first ? question.b : question.a}</p>
+      <p className="prompt" id="ask">Which is closer to your view?</p>
+      <p className="statement" id="first"><span className="unseen">First view: </span>{first ? question.b : question.a}</p>
       <ul className="scale">
         {STEPS.map((step, index) => (
           <li key={index}>
@@ -206,7 +220,8 @@ function QuestionScreen(props: {
           </li>
         ))}
       </ul>
-      <p className="statement">{first ? question.a : question.b}</p>
+      <p className="statement" id="second"><span className="unseen">Second view: </span>{first ? question.a : question.b}</p>
+      </div>
       <div className="quizfoot">
         <button className="textlink" onClick={props.onBack} disabled={!props.onBack}>Back</button>
         <span>

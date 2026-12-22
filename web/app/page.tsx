@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "../components/Go";
 import { STATE_NAMES, mapFile, governorRaces, houseRaces, legislatures, presidentRace, senateRaces } from "../lib/data";
 import { Search } from "../components/Search";
 import { HomeActions } from "../components/HomeActions";

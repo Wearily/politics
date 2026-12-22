@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "./Go";
 import { governorRaces, legislatures, presidentRace } from "../lib/data";
 
 // Which set of races is on screen, and the way to the others.

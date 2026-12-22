@@ -39,3 +39,10 @@ export const noVotes = (office: { title: string; to: number | null } | null) =>
   /^State (Senator|Representative)$/.test(office?.title ?? "") ? "Votes in the legislature not loaded yet"
   : !/^U\.S\. (Senator|Representative)$/.test(office?.title ?? "") ? "No voting record"
   : office!.to !== null && office!.to <= 2013 ? "No votes loaded (served before 2013)" : "No votes loaded";
+
+// The name of a shape on a map, as a screen reader says it and a voice command
+// asks for it: it has to hold the letters or number drawn on the shape.
+// "Alaska: 1 district" -> "Alaska, AK: 1 district"; "Texas 7th District: …" -> "Texas District 7: …".
+export const spoken = (label: string, short: string) =>
+  /^\d+$/.test(short) ? label.replace(/(\d+)(st|nd|rd|th) District/, "District $1")
+    : new RegExp(`\\b${short}\\b`).test(label) ? label : label.replace(/^[^:]+/, (place) => `${place}, ${short}`);
