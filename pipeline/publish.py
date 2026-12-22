@@ -152,7 +152,14 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     candidates = []
     for role, person_id, full_name, display_name, photo, website, party, incumbency, receipts, born, withdrew, status, status_source in conn.execute(
             """
-            select p.role_note, p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website), rc.party_code, rc.incumbency,
+            select p.role_note, p.id, p.full_name, p.display_name, p.photo_url, coalesce(p.campaign_website, p.website),
+                   -- a filing that names no party: the one the roster of the office they hold now gives
+                   coalesce(nullif(rc.party_code, 'UNK'), (
+                       select case t.party when 'Republican' then 'REP' when 'Democrat' then 'DEM' when 'Independent' then 'IND' else t.party end
+                       from office_term t where t.person_id = p.id and t.party is not null
+                       and (t.is_current or (t.source = 'congress-legislators' and t.end_date > current_date))
+                       order by t.start_date desc limit 1), rc.party_code),
+                   rc.incumbency,
                    coalesce((select f.total_receipts from finance_summary f where f.race_id = rc.race_id and f.person_id = rc.person_id), rc.receipts),
                    p.birth_date, rc.withdrew, rc.status, rc.status_source
             from race_candidate rc join person p on p.id = rc.person_id
@@ -426,6 +433,16 @@ def district_number(district: str | None) -> str | None:
     return split.group(1) + split.group(2).upper() if split else district
 
 
+def holds_seat(held: list[tuple[str, str, str | None]], race: dict) -> bool:
+    """Whether one of the offices someone holds now, as (office, state, district),
+    is the seat this race fills."""
+    bare = lambda district: re.sub(r"[^a-z0-9]", "", (district_number(district) or "").lower())
+    fills = {"senate": "us_senate", "house": "us_house"}.get(race["office"], (race["office"] or "").replace("-", "_"))
+    return any(office == fills and state == race["state"]
+               and (office in ("us_senate", "governor") or bare(district) == bare(race["district"]))
+               for office, state, district in held)
+
+
 def race_for_seat(races: list[dict], person_id: int) -> str | None:
     """The election a member's card links to: the newest for their district.
     Where a district holds one for each of its positions, the one the member
@@ -542,6 +559,7 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict | None, to
 
 
 MAP_MIN_POSITIONS = 4
+IN_OFFICE, WON, HOLDS_IT = 1, 2, 4      # added together in search.json; the last: the office held is the seat listed
 
 
 def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
@@ -600,16 +618,30 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         "trial": any(race_trial.values()),
         "people": sorted(people_on_map, key=lambda person: person["id"])}, indent=1) + "\n")
     legislatures = legislature_files(conn, today, entries, state_races)
-    # Members whose page comes from their seat: the search box sends them to their legislature.
-    seated_only = [[person_id, name, f"legislature-{state.lower()}"] for person_id, name, state in conn.execute(
-        "select p.id, coalesce(p.display_name, p.full_name), t.state from office_term t join person p on p.id = t.person_id "
-        "where t.is_current and t.source = 'open_states'") if person_id not in entries]
+    # Members whose page comes from their seat are found by that seat: "legislature-mi-lower-77".
+    held: dict[int, list[tuple]] = {}             # person id -> the offices they hold today
+    for person_id, *term in conn.execute(
+            "select person_id, office, state, district from office_term where is_current "
+            "or (source = 'congress-legislators' and start_date <= %s and end_date > %s) "
+            "or (office = 'governor' and start_date <= %s and coalesce(end_date, 'infinity') > %s)", (today,) * 4):
+        held.setdefault(person_id, []).append(tuple(term))
+    seated_only = [[person_id, name, f"legislature-{state.lower()}-{'upper' if office == 'state_senate' else 'lower'}-{district}",
+                    party or "", IN_OFFICE + HOLDS_IT]
+                   for person_id, name, state, office, district, party in conn.execute(
+        "select distinct on (p.id) p.id, coalesce(p.display_name, p.full_name), t.state, t.office, t.district, t.party "
+        "from office_term t join person p on p.id = t.person_id "
+        "where t.is_current and t.source = 'open_states' order by p.id") if person_id not in entries]
     (OUT / "legislatures.json").write_text(json.dumps(legislatures, indent=1) + "\n")
     (OUT / "races.json").write_text(json.dumps({"cycle": cycle, "races": index}, indent=1) + "\n")
-    # For the search box: every person, with the race their page leads with.
+    # For the search page: every person, with the race their page leads with, their
+    # party, and whether they hold office now (that seat or another) or won.
+    def standing(person_id: int, listed: list[tuple]) -> int:
+        won = any((person["reached"] or {}).get("outcome") == "won" for person, _, _ in listed)
+        holds_it = bool(listed[0][0]["incumbent"]) or holds_seat(held.get(person_id, []), listed[0][1])
+        return IN_OFFICE * (holds_it or person_id in held) + WON * won + HOLDS_IT * holds_it
     (OUT / "search.json").write_text(json.dumps(
-        sorted([[person_id, listed[0][0]["name"], listed[0][1]["id"]] for person_id, listed in entries.items()]
-               + seated_only),
+        sorted([[person_id, listed[0][0]["name"], listed[0][1]["id"], listed[0][0]["party"] or "", standing(person_id, listed)]
+                for person_id, listed in entries.items()] + seated_only),
         separators=(",", ":")) + "\n")
     return {"races": len(index), "candidates": sum(r["candidates"] for r in index), "people": len(entries),
             "state_legislative_races": sum(len(listed) for listed in state_races.values()),

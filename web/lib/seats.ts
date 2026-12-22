@@ -2,10 +2,17 @@
 // its map. Sources spell a district's name differently ("Norfolk, Plymouth and
 // Bristol", "Norfolk-Plymouth-Bristol"), so names are compared bare.
 
-const bare = (district: string) => district.toLowerCase().replace(/\band\b|[^a-z0-9]/g, "");
+// A district's name as two sources write it: "05" and "5", "First Suffolk" and "1st Suffolk".
+const ORDINALS: Record<string, string> = { first: "1st", second: "2nd", third: "3rd", fourth: "4th", fifth: "5th", sixth: "6th", seventh: "7th", eighth: "8th", ninth: "9th", tenth: "10th" };
+export function districtKey(name: string): string {
+  return name.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ")
+    .map((word) => ORDINALS[word] ?? word.replace(/^0+(?=\d)/, "")).join(" ");
+}
+
+const bare = (district: string) => districtKey(district).replace(/\band\b|[^a-z0-9]/g, "");
 // An Idaho House district elects two people to seats A and B, over the same ground.
 const drawnAs = (state: string, chamber: string, district: string) =>
-  bare(state === "ID" && chamber === "lower" ? district.replace(/[AB]$/, "") : district);
+  bare(state === "ID" && chamber === "lower" ? district.replace(/[AB]$/i, "") : district);
 
 export const seatAnchor = (state: string, chamber: string, district: string) => `seat-${chamber}-${drawnAs(state, chamber, district)}`;
 

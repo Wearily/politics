@@ -347,6 +347,14 @@ pollster track records, and any forecast, which this site will not make.
   say so. A street address is the only thing that leaves the device: it goes
   to the Census Bureau's address service for a point, and the district is
   worked out in the browser from the same lines.
+- **Search page and list filters** (`web/app/search`, `web/lib/people.ts`,
+  `web/components/PeopleFinder.tsx`, `MemberList.tsx`, `PartyChips.tsx`).
+  Everyone on the site, by name, state, office, party and status; the filters
+  stay in the page's address so a search can be shared. Names match in any
+  order and without accents, and a one-letter slip is forgiven when nothing
+  else matches. "Michigan House 77" opens that seat on its map. Chamber lists
+  can be searched, filtered by party and ordered by how often a member votes
+  with their party.
 - **State legislative district maps** (`web/components/SeatMap.tsx`,
   `web/lib/seats.ts`). Each chamber on `/legislature/<state>` has its map;
   tapping a district shows who holds it and its election. A race for a state

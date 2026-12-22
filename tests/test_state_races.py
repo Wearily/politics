@@ -435,3 +435,15 @@ def test_a_members_card_links_the_position_they_stood_in():
     assert race_for_seat([one, two], 2) == "wa-hd-001-p2"
     assert race_for_seat([one, two], 9) is None             # neither: no telling which seat is theirs
     assert race_for_seat([one], 9) == "wa-hd-001-p1" and race_for_seat([], 9) is None
+
+
+def test_a_seat_someone_holds_is_told_from_another_office():
+    from pipeline.publish import holds_seat
+    held = [("state_house", "MN", "38B")]
+    assert holds_seat(held, {"office": "state-house", "state": "MN", "district": "038b"})
+    assert not holds_seat(held, {"office": "state-senate", "state": "MN", "district": "38"})
+    assert not holds_seat(held, {"office": "senate", "state": "MN", "district": None})
+    assert holds_seat([("us_senate", "MS", None)], {"office": "senate", "state": "MS", "district": None})
+    assert not holds_seat([("us_house", "MI", "11")], {"office": "senate", "state": "MI", "district": None})
+    assert holds_seat([("us_house", "MI", "7")], {"office": "house", "state": "MI", "district": "07"})
+    assert not holds_seat([], {"office": "governor", "state": "MI", "district": None})

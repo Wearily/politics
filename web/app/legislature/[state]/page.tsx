@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { initials, legislature, legislatures, mapFile, races } from "../../../lib/data";
-import type { Member, SeatRace } from "../../../lib/data";
+import type { SeatRace } from "../../../lib/data";
 import { Chambers } from "../../../components/Chambers";
+import { MemberList } from "../../../components/MemberList";
 import { SeatMap } from "../../../components/SeatMap";
 import { ShapeMap } from "../../../components/ShapeMap";
 import { seatAnchor, seatGroups } from "../../../lib/seats";
@@ -16,7 +17,6 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
 }
 
 const PARTY_ORDER = ["DEM", "REP"];
-const percent = (share: number) => `${Math.round(share * 100)}%`;
 
 export default async function LegislaturePage({ params }: { params: Promise<{ state: string }> }) {
   const data = legislature((await params).state);
@@ -62,13 +62,15 @@ export default async function LegislaturePage({ params }: { params: Promise<{ st
             </div>
             <ChamberMap state={data.state} chamber={chamber} />
             <h3 className="listhead">All members</h3>
-            <ul className="members">
-              {chamber.members.map((member, index) => (
-                <MemberCard key={member.id} member={member} races={chamber.races ?? []}
-                  anchor={chamber.members.findIndex((other) => seatAnchor(data.state, chamber.key, other.district) === seatAnchor(data.state, chamber.key, member.district)) === index
-                    ? seatAnchor(data.state, chamber.key, member.district) : undefined} />
-              ))}
-            </ul>
+            <MemberList chamber={chamber.name} members={chamber.members.map((member, index) => {
+              const anchor = seatAnchor(data.state, chamber.key, member.district);
+              return {
+                id: member.id, name: member.name, sort: member.sort ?? member.name, party: member.party, district: member.district, photo: member.photo, with_party: member.with_party,
+                race: member.race ?? null, year: chamber.races?.find((item) => item.id === member.race)?.cycle ?? null,
+                // the first of a district's members carries its address
+                anchor: chamber.members.findIndex((other) => seatAnchor(data.state, chamber.key, other.district) === anchor) === index ? anchor : undefined,
+              };
+            })} />
           </section>
         );
       })}
@@ -148,27 +150,5 @@ function Elections({ races }: { races: SeatRace[] }) {
         })}
       </ul>
     </details>
-  );
-}
-
-const raceYear = (id: string, races: SeatRace[]) => races.find((item) => item.id === id)?.cycle ?? "";
-
-function MemberCard({ member, races, anchor }: { member: Member; races: SeatRace[]; anchor?: string }) {
-  return (
-    <li id={anchor}>
-      <Link href={`/candidate/${member.id}`}>
-        {member.photo
-          ? <img className="face" src={member.photo} alt="" loading="lazy" width={48} height={48} />
-          : <span className="face none" aria-hidden="true">{initials(member.name)}</span>}
-        <span>
-          <b>{member.name}</b>
-          <span className="soft small">
-            District {member.district} · <span className={`party p-${(member.party ?? "").toLowerCase()}`}>{(member.party ?? "").charAt(0) || "?"}</span>
-            {member.with_party !== null && ` · ${percent(member.with_party)} with party`}
-          </span>
-        </span>
-      </Link>
-      {member.race && <Link className="seatrace" href={`/race/${member.race}`}>{raceYear(member.race, races)} election for this seat</Link>}
-    </li>
   );
 }

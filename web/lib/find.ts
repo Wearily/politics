@@ -1,5 +1,9 @@
 // Turns what someone typed into places on the site. Pure functions, so they
 // can be tested without a browser.
+import { searchPeople, seatOf } from "./people.ts";
+import type { Row } from "./people.ts";
+import { districtKey, seatAnchor } from "./seats.ts";
+export { districtKey };
 import { NON_VOTING, STATE_NAMES, chamberName, districtName, stateDistrict } from "./places.ts";
 
 export type Hit = { href: string; title: string; note?: string };
@@ -20,6 +24,8 @@ export function raceTitle(id: string): string {
     return `${STATE_NAMES[state.toUpperCase()] ?? state.toUpperCase()} ${chamberName(state.toUpperCase(), seat === "sd" ? "state-senate" : "state-house")} District ${stateDistrict(district)}${special ? " (special)" : ""}`;
   }
   if (state === "president") return `President ${seat}`;
+  if (state === "legislature" && rest.length > 1)
+    return `${STATE_NAMES[seat.toUpperCase()]} ${chamberName(seat.toUpperCase(), rest[0] === "upper" ? "state-senate" : "state-house")} District ${rest.slice(1).join("-")}`;
   if (state === "legislature") return `${STATE_NAMES[seat.toUpperCase()] ?? seat.toUpperCase()} Legislature`;
   if (seat === "gov") return `${STATE_NAMES[state.toUpperCase()] ?? state.toUpperCase()} Governor`;
   const name = STATE_NAMES[state.toUpperCase()] ?? state.toUpperCase();
@@ -38,13 +44,29 @@ export function statesMatching(text: string): string[] {
 
 // "MI-7", "mi 07", "Michigan 7", "Michigan's 7th district", "texas at-large".
 export function districtAsked(text: string): string | null {
-  const q = clean(text).replace(/congressional|district|cd/g, " ").replace(/\s+/g, " ").trim();
+  const q = clean(text).replace(/congressional|district|\bcd\b|\b(us |u s )?house\b/g, " ").replace(/\s+/g, " ").trim();
   const found = q.match(/^(.+?)[\s-]+(\d{1,2})(?:st|nd|rd|th)?$/) ?? q.match(/^(.+?)[\s-]+(at[\s-]?large|al)$/);
   if (!found) return null;
   const state = (found[1].length === 2 ? found[1].toUpperCase() : BY_NAME.get(found[1].replace(/s$/, ""))) ?? BY_NAME.get(found[1]);
   if (!state || !STATE_NAMES[state]) return null;
   const number = /^\d/.test(found[2]) ? found[2].padStart(2, "0") : "al";
   return `${state.toLowerCase()}-${number}`;
+}
+
+// "Michigan House 77", "MI SD-21": a seat in a state legislature, shown on its chamber's map.
+// Only seats someone on file holds or ran for, so a made-up number finds nothing.
+export function seatAsked(text: string, people: Row[]): Hit[] {
+  const found = clean(text).replace(/-/g, " ").replace(/\b(district|dist|no|number)\b|#/g, " ").replace(/\s+/g, " ").trim()
+    .match(/^(.+?)(?: state)? (senate|sen|sd|house|assembly|hd|ad|legislature|ld)(?: of (?:representatives|delegates))? (\S.*)$/);
+  if (!found) return [];
+  const state = BY_NAME.get(found[1]) ?? BY_NAME.get(found[1].replace(/s$/, "")) ?? (STATE_NAMES[found[1].toUpperCase()] ? found[1].toUpperCase() : null);
+  if (!state) return [];
+  const chamber = state === "NE" || /^(sen|sd)/.test(found[2]) ? "upper" : "lower";
+  const place = (district: string) => seatAnchor(state, chamber, district);
+  const wanted = place(found[3]);
+  const hit = people.some((row) => { const seat = seatOf(row[2]); return seat.state === state && seat.office === chamber && place(seat.district) === wanted; });
+  return hit ? [{ href: `/legislature/${state.toLowerCase()}/#${wanted}`, note: "who holds it, on the map",
+    title: `${STATE_NAMES[state]} ${chamberName(state, chamber === "upper" ? "state-senate" : "state-house")} District ${/^\d/.test(found[3]) ? stateDistrict(found[3].replace(/\s/g, "")) : stateDistrict(found[3].replace(/\s/g, "-"))}` }] : [];
 }
 
 export const zipIn = (text: string): string | null => text.match(/(?:^|\D)(\d{5})(?:-\d{4})?\s*$/)?.[1] ?? null;
@@ -64,12 +86,13 @@ export function cityHits(text: string, places: Places, limit = 5): Hit[] {
 }
 
 // Everything that needs no lookup of an address.
-export function find(text: string, known: Known, places: Places | null, people: [number, string, string][] | null): Hit[] {
+export function find(text: string, known: Known, places: Places | null, people: Row[] | null, limit = 5): Hit[] {
   const q = text.trim();
   if (q.length < 2) return [];
   const hits: Hit[] = [];
   const district = districtAsked(q);
   if (district && known.house.has(district)) hits.push({ href: `/race/${district}`, title: raceTitle(district) });
+  if (people) hits.push(...seatAsked(q, people));
   const zip = /^\d{5}(-\d{4})?$/.test(q) ? zipIn(q) : null;
   if (zip && places) {
     const race = places.zips[zip];
@@ -87,11 +110,8 @@ export function find(text: string, known: Known, places: Places | null, people: 
       if (seats.length > 1) hits.push({ href: `/house/${code}`, title: `${STATE_NAMES[state]} House districts`, note: `${seats.length} districts, with a map` });
     }
     if (places) hits.push(...cityHits(q, places));
-    if (people && q.length >= 3) {
-      const name = clean(q);
-      hits.push(...people.filter(([, person]) => clean(person).includes(name)).slice(0, 5)
-        .map(([id, person, race]) => ({ href: `/candidate/${id}`, title: person, note: raceTitle(race) })));
-    }
+    if (people && limit && q.length >= 3)
+      hits.push(...searchPeople(people, { q }).rows.slice(0, limit).map(([id, person, race]) => ({ href: `/candidate/${id}`, title: person, note: raceTitle(race) })));
   }
   return hits.slice(0, 10);
 }
@@ -113,13 +133,6 @@ export function shapeAt(x: number, y: number, features: { geometry: { type: stri
     if (polygons.some((rings) => inPolygon(x, y, rings))) return feature.properties.race;
   }
   return null;
-}
-
-// A district's name as two sources write it: "05" and "5", "First Suffolk" and "1st Suffolk".
-const ORDINALS: Record<string, string> = { first: "1st", second: "2nd", third: "3rd", fourth: "4th", fifth: "5th", sixth: "6th", seventh: "7th", eighth: "8th", ninth: "9th", tenth: "10th" };
-export function districtKey(name: string): string {
-  return name.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().split(" ")
-    .map((word) => ORDINALS[word] ?? word.replace(/^0+(?=\d)/, "")).join(" ");
 }
 
 // The people who sit for an address: everyone in the chamber whose district has the name the

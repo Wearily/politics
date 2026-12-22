@@ -56,7 +56,7 @@ export type Office = { title: string; state: string; from: number | null; to: nu
 // A seat in a state legislature.
 export type Seat = { state: string; chamber: "upper" | "lower"; chamber_name: string; district: string; party: string | null };
 export type Member = {
-  id: number; name: string; party: string | null; party_name: string; district: string; photo: string | null;
+  id: number; name: string; sort?: string | null; party: string | null; party_name: string; district: string; photo: string | null;
   votes: number; with_party: number | null;
   race?: string | null;      // the election for this seat, where the site has one
 };

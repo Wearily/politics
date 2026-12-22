@@ -8,6 +8,9 @@ import { IMPORTANT, coreQuestions, replay } from "../lib/quiz";
 import type { Bank } from "../lib/quiz";
 import { load } from "../lib/store";
 import { at } from "../lib/base";
+import { partyKey } from "../lib/people";
+import type { PartyKey } from "../lib/people";
+import { PartyChips } from "./PartyChips";
 
 // The list of races. Once the quiz is done, each race also names the
 // candidate closest to the reader among those with enough on file.
@@ -17,6 +20,9 @@ type Closest = Record<string, { name: string; score: number }>;
 
 export function RaceList({ rows }: { rows: RaceRow[] }) {
   const [closest, setClosest] = useState<Closest>({});
+  const [party, setParty] = useState<PartyKey | "">("");
+  const won = rows.filter((row) => row.winner);
+  const listed = party ? won.filter((row) => partyKey(row.winner!.party) === party) : rows;
 
   useEffect(() => {
     Promise.all([
@@ -38,8 +44,9 @@ export function RaceList({ rows }: { rows: RaceRow[] }) {
   return (
     <div>
     {Object.keys(closest).length > 0 && <p className="soft small">“Closest to you” looks only at candidates with enough votes or statements on file to compare.</p>}
+    {rows.length >= 8 && won.length > 0 && <PartyChips total={rows.length} codes={won.map((row) => row.winner!.party)} value={party} onChange={setParty} label="Won by" />}
     <ul className="racelist">
-      {rows.map((row) => (
+      {listed.map((row) => (
         <li key={row.id}>
           <Link href={`/race/${row.id}`}>
             <span className="racename">{row.state}{row.special && " (special)"}</span>
