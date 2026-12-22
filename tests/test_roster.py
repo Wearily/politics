@@ -40,16 +40,6 @@ def test_states_without_a_race_are_dropped_and_small_filers_are_inactive():
     assert not entries[0].is_active
 
 
-def test_same_name_in_same_race_is_flagged_not_merged():
-    entries = roster.build_entries(
-        [filing("S6AK00010", "WEIL, JOSHUA", "AK"), filing("S6AK00011", "WEIL, JOSHUA JOSEPH", "AK"),
-         filing("S6MI00012", "WEIL, JOSHUA", "MI")],
-        LEGISLATORS, {"AK", "MI"})
-    assert len(entries) == 3
-    groups = roster.possible_duplicates(entries)
-    assert len(groups) == 1 and {e.state for e in groups[0]} == {"AK"}
-
-
 def test_former_member_under_a_new_fec_id_is_suggested_not_matched():
     entries = roster.build_entries(
         [filing("S6MI00099", "FORMER, MIKE J", "MI"), filing("S6AK00098", "FORMER, MIKE", "AK"),

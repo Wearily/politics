@@ -191,9 +191,28 @@ def test_one_person_filing_for_two_seats_becomes_one_record(conn):
                      "values (%s, %s, %s, %s)", (race_id, person_id, fec, committee))
     numbers = {"S0XX1": first, "H0XX1": second, "H0XX2": other}
     assert roster.link_by_committee(conn, numbers, cycle=2090) == 1
-    assert numbers == {"S0XX1": first, "H0XX1": first, "H0XX2": other}      # a different surname is left alone
+    assert numbers == {"S0XX1": first, "H0XX1": first, "H0XX2": other, f"merged:{second}": first}      # a different surname is left alone
     assert conn.execute("select count(*) from race_candidate where person_id = %s", (first,)).fetchone()[0] == 2
     assert conn.execute("select count(*) from person where id = %s", (second,)).fetchone()[0] == 0
+
+
+def test_merging_keeps_rows_only_the_dropped_record_has(conn):
+    keep, drop = (conn.execute("insert into person (full_name, last_name, photo_url) values ('Pat Example', 'Example', %s) "
+                               "returning id", (photo,)).fetchone()[0] for photo in (None, "https://x.example/p.jpg"))
+    race = conn.execute("insert into race (cycle, office, state, district, name, primary_type, primary_method, general_method) "
+                        "values (2090, 'us_house', 'MI', '09', 'x', 'partisan', 'plurality', 'plurality') returning id").fetchone()[0]
+    for person, fec, raised in ((keep, "H0YY1", 10), (drop, "H0YY2", 500)):
+        conn.execute("insert into race_candidate (race_id, person_id, fec_candidate_id, receipts, is_active) "
+                     "values (%s, %s, %s, %s, true)", (race, person, fec, raised))
+        conn.execute("insert into office_term (person_id, office, state, start_date, source) "
+                     "values (%s, 'state_house', 'MI', '2080-01-01', 'test')", (person,))
+    conn.execute("insert into office_term (person_id, office, state, start_date, source) "
+                 "values (%s, 'state_house', 'MI', '2082-01-01', 'test')", (drop,))
+    roster.merge_people(conn, keep, drop)
+    assert conn.execute("select count(*) from office_term where person_id = %s", (keep,)).fetchone()[0] == 2
+    assert conn.execute("select fec_candidate_id, receipts from race_candidate where person_id = %s",
+                        (keep,)).fetchall() == [("H0YY2", 500)]        # the registration that raised more
+    assert conn.execute("select photo_url from person where id = %s", (keep,)).fetchone()[0] == "https://x.example/p.jpg"
 
 
 # ---- the field before the FEC's list, and issues for one race ----

@@ -151,13 +151,15 @@ def find_person(conn: psycopg.Connection, listed: Listed, legislators: dict[str,
         first, last, suffix = _split(listed.name)
         key = f"{scheme}:{listed.article}"
         number = numbers.get(key)
-        if number and not conn.execute("select 1 from person where id = %s", (number,)).fetchone():
+        if number and conn.execute("select 1 from person where id = %s", (number,)).fetchone():
+            person_id = number            # joined to someone already here on an earlier run
+        elif number:
             person_id = conn.execute(
                 "insert into person (id, full_name, first_name, last_name, suffix) overriding system value "
                 "values (%s, %s, %s, %s, %s) returning id", (number, listed.name, first, last, suffix)).fetchone()[0]
         else:
             conn.execute("select setval(pg_get_serial_sequence('person', 'id'), greatest(%s, "
-                         "(select coalesce(max(id), 1) from person)))", (max(numbers.values(), default=1),))
+                         "(select coalesce(max(id), 1) from person)))", (roster.last_number(numbers),))
             person_id = conn.execute(
                 "insert into person (full_name, first_name, last_name, suffix) values (%s, %s, %s, %s) returning id",
                 (listed.name, first, last, suffix)).fetchone()[0]

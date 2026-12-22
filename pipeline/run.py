@@ -25,7 +25,7 @@ from typing import Callable
 import psycopg
 
 from . import (ballot_roster, bills, checks, db, election_calendar, elections, enrich, field, judgments, label_bills, money, polls,
-               publish, race_issues, roster, score_record, taxonomy, votes, wikipedia)
+               publish, race_issues, roster, same_person, score_record, taxonomy, votes, wikipedia)
 
 
 @dataclass(frozen=True)
@@ -77,6 +77,8 @@ STAGES = [
                                              page_titles=e.spec.get("pages")), downloads=True, optional=True),
     Stage("enrich-linked", "photos and birth dates for people the race pages just linked to Wikidata",
           lambda conn, e, o: enrich.run(conn, refresh=o.refresh), downloads=True, optional=True),
+    Stage("same-person", "join records of one person that came from different lists",
+          lambda conn, e, o: same_person.run(conn)),
     Stage("money", "where each campaign's money came from, and outside spending",
           lambda conn, e, o: money.run(conn, e, refresh=o.refresh), downloads=True, optional=True),
     Stage("donors", "where larger donors live and work (a 3 GB download the first time)",

@@ -1,14 +1,15 @@
 """The review queue: list open items and record a decision.
 
 Approving an identity match applies it: the person receives the member's
-identifiers and terms. Other kinds only record the decision for now.
+identifiers and terms. Approving a possible duplicate joins the two records.
+Both answers are saved to a file and replayed on a rebuild. Other kinds only record the decision for now.
 """
 
 import json
 
 import psycopg
 
-from . import judgments, roster, sources
+from . import judgments, roster, same_person, sources
 
 
 def list_open(conn: psycopg.Connection, kind: str | None = None) -> list[dict]:
@@ -43,6 +44,13 @@ def decide(conn: psycopg.Connection, item_id: int, approve: bool, note: str | No
             raise SystemExit(f"No member of Congress with id {subject['bioguide']}")
         roster.attach_legislator(conn, subject["person_id"], member)
         applied = f"attached {subject['bioguide']} to person {subject['person_id']}"
+    if kind == "possible_duplicate":
+        first, second = subject["person_ids"]
+        same_person.record(conn, first, second, approve, note)
+        if approve:
+            numbers = roster.load_numbers()
+            applied = f"joined into person {same_person.join(conn, first, second, numbers)}"
+            roster.save_numbers(conn, numbers)
     if kind == "identity_match" and subject.get("bioguide"):
         # Saved to a file as well, so a rebuilt database gets the same answer without asking again.
         judgments.record_identity(judgments.person_key(conn, subject["person_id"]), subject["bioguide"],

@@ -29,6 +29,8 @@ The stages one at a time, in the order `run` runs them:
     python -m pipeline race-issues       check and load data/race_issues (issues for one race only)
     python -m pipeline publish           write the files the website reads
 
+    python -m pipeline same-person [--dry]   join records of one person; ask about the rest
+
     python -m pipeline review list [--kind identity_match]
     python -m pipeline review approve ID [--note "why"]
     python -m pipeline review reject ID [--note "why"]
@@ -38,7 +40,7 @@ import argparse
 import json
 from datetime import datetime, timedelta
 
-from . import checks, elections, judgments, run as runner, polls, money, wikipedia, backtest, bills, db, label_bills, publish, race_issues, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes, statehouse
+from . import checks, elections, judgments, run as runner, polls, money, wikipedia, backtest, bills, db, label_bills, publish, race_issues, results, websites, score_record, election_calendar, enrich, review, roster, taxonomy, votes, same_person, statehouse
 
 
 def main() -> None:
@@ -98,6 +100,8 @@ def main() -> None:
     offices_cmd = commands.add_parser("offices-held")
     offices_cmd.add_argument("--refresh", action="store_true", help="ask Wikidata again instead of using saved answers")
     offices_cmd.add_argument("--limit", type=int, default=None, help="look up only the first N people")
+    same_cmd = commands.add_parser("same-person")
+    same_cmd.add_argument("--dry", action="store_true")
     statehouse_cmd = commands.add_parser("statehouse")
     statehouse_cmd.add_argument("--state", required=True)
     statehouse_cmd.add_argument("--refresh", action="store_true")
@@ -163,6 +167,8 @@ def main() -> None:
             result = money.run(conn, elections.load(args.election))
             if args.donors:
                 result["donors"] = money.load_donors(conn, elections.load(args.election))
+        elif args.command == "same-person":
+            result = same_person.run(conn, dry=args.dry)
         elif args.command == "statehouse":
             db.migrate(conn)
             states = sorted(statehouse.known()) if args.state == "all" else [args.state]

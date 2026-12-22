@@ -1,0 +1,50 @@
+# Reviewers' answers to: are these two records one person?
+# Written by `python -m pipeline review approve|reject`; replayed on a rebuild.
+- people:
+  - ballot:2026/al-hd-076/Terrence "Watchdog" Johnson
+  - ballot:2026/al-hd-082/Terrence K. Johnson
+  names:
+  - Terrence K. Johnson
+  - Terrence "Watchdog" Johnson
+  same: false
+  note: Two people on ballots the same day in different districts
+- people:
+  - ballot:2026/mi-sd-009/Brendan Johnson
+  - ballot:2026/mi-sd-026/Brendan J. Johnson
+  names:
+  - Brendan Johnson
+  - Brendan J. Johnson
+  same: false
+  note: Both on ballots the same day in different districts; one is an Oakland County commissioner
+- people:
+  - ballot:2026/wa-hd-006-p2/Aaron Croft
+  - fec:H6WA05197
+  names:
+  - Aaron Matthew Croft
+  - Aaron Croft
+  same: true
+  note: Full name on one filing; same person on the state ballot
+- people:
+  - fec:H2OH04164
+  - fec:H6OH04173
+  names:
+  - Tamara Wilson
+  - Tamara Wilson
+  same: true
+  note: Both registrations report the same money to the dollar
+- people:
+  - fec:H6NE02216
+  - wikipedia:Brett Lindstrom
+  names:
+  - Brett Lindstrom
+  - Brett Lindstrom
+  same: true
+  note: The state senator who ran for governor
+- people:
+  - fec:S4AK00214
+  - fec:S6AK00326
+  names:
+  - Dan Sullivan
+  - Daniel J Sullivan
+  same: false
+  note: A retired educator from Petersburg with a ballot line of his own beside the senator's

@@ -104,8 +104,9 @@ hands out the same numbers; only someone new gets a new one.
    anything runs, with the reason.
 2. **Run it.** `python -m pipeline run --election <name>`.
 3. **Answer what it asks.** `python -m pipeline review list` shows the
-   candidates who may be a former member of Congress under another FEC id.
-   Each answer is saved to `data/judgments/identity.yaml` and never asked
+   candidates who may be a former member of Congress under another FEC id,
+   and pairs of records that may be one person. Each answer is saved
+   (`data/judgments/identity.yaml` and `same_person.yaml`) and never asked
    again.
 4. **Read the new bills**, if the new candidates voted on bills nobody has
    read: `python -m pipeline run --election <name> --label N`.
@@ -170,17 +171,26 @@ in `data/race_issues/README.md`; `python -m pipeline race-issues` loads them.
 
 ### One person, one page
 
-A person's page lists every race they are in (`races` in their file). Two
+A person's page lists every race they are in (`races` in their file). Three
 things keep one person from becoming two when they run for different offices:
 
 - Anyone who has served in Congress is matched through the list of every FEC
   number they have held, House, Senate or presidential.
-- Anyone else is joined when two registrations for different seats share a
-  campaign committee and a last name (`roster.link_by_committee`). The later
-  record is folded into the earlier and its page number retired.
+- Two registrations for different seats that share a campaign committee and a
+  last name are joined (`roster.link_by_committee`).
+- `python -m pipeline same-person` (a stage of every run) compares everyone
+  who shares a name. It joins two records when the state, the party and how
+  rare the name is leave little doubt, keeps them apart when they stood
+  against each other or on two ballots the same day, and sends the rest to a
+  reviewer. `--dry` shows what it would do.
 
-A challenger who starts a brand-new committee for a new office is not caught
-by either; that case goes to a reviewer as a name match.
+The later record is folded into the earlier. Its page number is kept in
+`data/person_numbers.json` as `merged:<old number>`, and the build puts a page
+at the old address that sends people to the new one.
+
+Some state sites file portraits by seat, not by person, so an old address
+later shows someone else or a seal. `statehouse.drop_old_seat_photos` drops a
+photo of a seat the person no longer holds.
 
 The roster, identity, enrich, votes, bills, readings, positions, money and
 donors stages already work for any office the FEC registers candidates for.

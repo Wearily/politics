@@ -159,14 +159,6 @@ def member_name_matches(entries: list[RosterEntry], legislators: list[dict]) -> 
     return matches
 
 
-def possible_duplicates(entries: list[RosterEntry]) -> list[list[RosterEntry]]:
-    """Entries in the same race whose names look like the same person."""
-    buckets = defaultdict(list)
-    for entry in entries:
-        buckets[(entry.seat, match_key(entry.name.first, entry.name.last))].append(entry)
-    return [group for group in buckets.values() if len(group) > 1]
-
-
 # ------------------------------------------------------------------ database
 
 def race_name(state: str, district: str | None, body: str, cycle: int, special: bool) -> str:
@@ -293,10 +285,38 @@ def save_numbers(conn: psycopg.Connection, numbers: dict[str, int]) -> None:
     PERSON_NUMBERS.write_text(json.dumps(dict(sorted(numbers.items())), indent=0) + "\n")
 
 
+FINANCE = ("finance_summary", "committee_gift", "outside_spending", "donor_employer")
+
+
 def merge_people(conn: psycopg.Connection, keep: int, drop: int) -> None:
     """Fold one person's rows into another's: every table that points at a
-    person is moved over. Where both already hold the same row (the same
-    position, say), the kept person's stands."""
+    person is moved over, row by row. Where both already hold the same row
+    (the same position, say), the kept person's stands. In a race both are
+    listed in, the registration that raised more is the one that counts, and
+    its money comes with it whole."""
+    for race_id, kept, dropped in conn.execute(
+            "select a.race_id, coalesce(a.receipts, 0), coalesce(b.receipts, 0) from race_candidate a "
+            "join race_candidate b on b.race_id = a.race_id where a.person_id = %s and b.person_id = %s",
+            (keep, drop)).fetchall():
+        loser = keep if dropped > kept else drop
+        for table in FINANCE:
+            conn.execute(f"delete from {table} where race_id = %s and person_id = %s", (race_id, loser))
+        if loser == keep:
+            conn.execute(
+                "update race_candidate a set party_code = coalesce(b.party_code, a.party_code), "
+                "fec_candidate_id = b.fec_candidate_id, receipts = b.receipts, disbursements = b.disbursements, "
+                "finance_as_of = b.finance_as_of, committee_id = b.committee_id from race_candidate b "
+                "where a.race_id = %s and b.race_id = a.race_id and a.person_id = %s and b.person_id = %s",
+                (race_id, keep, drop))
+        conn.execute(
+            "update race_candidate a set is_active = a.is_active or b.is_active, withdrew = a.withdrew and b.withdrew, "
+            "party_code = coalesce(a.party_code, b.party_code), incumbency = coalesce(a.incumbency, b.incumbency), "
+            "fec_candidate_id = coalesce(a.fec_candidate_id, b.fec_candidate_id), "
+            "withdrew_source = coalesce(a.withdrew_source, b.withdrew_source), "
+            "status = coalesce(a.status, b.status), status_source = coalesce(a.status_source, b.status_source) "
+            "from race_candidate b where a.race_id = %s and b.race_id = a.race_id and a.person_id = %s and b.person_id = %s",
+            (race_id, keep, drop))
+
     tables = conn.execute(
         "select c.conrelid::regclass::text, a.attname from pg_constraint c join pg_attribute a "
         "on a.attrelid = c.conrelid and a.attnum = any(c.conkey) "
@@ -305,9 +325,32 @@ def merge_people(conn: psycopg.Connection, keep: int, drop: int) -> None:
         try:
             with conn.transaction():
                 conn.execute(f"update {table} set {column} = %s where {column} = %s", (keep, drop))
-        except psycopg.errors.UniqueViolation:
-            conn.execute(f"delete from {table} where {column} = %s", (drop,))
+        except psycopg.errors.UniqueViolation:                # both hold some of the same rows: one at a time
+            for (row,) in conn.execute(f"select ctid from {table} where {column} = %s", (drop,)).fetchall():
+                try:
+                    with conn.transaction():
+                        conn.execute(f"update {table} set {column} = %s where ctid = %s", (keep, row))
+                except psycopg.errors.UniqueViolation:
+                    conn.execute(f"delete from {table} where ctid = %s", (row,))
+    blanks = ("birth_date", "photo_url", "photo_license", "display_name", "website", "campaign_website", "occupations", "role_note", "suffix")
+    conn.execute("update person a set " + ", ".join(f"{field} = coalesce(a.{field}, b.{field})" for field in blanks)
+                 + " from person b where a.id = %s and b.id = %s", (keep, drop))
     conn.execute("delete from person where id = %s", (drop,))
+
+
+def renumber(numbers: dict[str, int], keep: int, drop: int) -> None:
+    """After a merge: everything that led to the dropped number leads to the
+    kept one, and the dropped number is remembered ("merged:123"), so that it
+    is never given to anyone else and its old page can point to the new one."""
+    for key, person_id in list(numbers.items()):
+        if person_id == drop:
+            numbers[key] = keep
+    numbers[f"merged:{drop}"] = keep
+
+
+def last_number(numbers: dict[str, int]) -> int:
+    """The highest number ever given to anyone, merged or not."""
+    return max([*numbers.values(), *(int(key.split(":")[1]) for key in numbers if key.startswith("merged:"))], default=1)
 
 
 def link_by_committee(conn: psycopg.Connection, numbers: dict[str, int] | None = None,
@@ -337,9 +380,7 @@ def link_by_committee(conn: psycopg.Connection, numbers: dict[str, int] | None =
         merge_people(conn, keep, drop)
         now_is[drop] = keep
         if numbers is not None:
-            for fec_id, person_id in list(numbers.items()):
-                if person_id == drop:
-                    numbers[fec_id] = keep
+            renumber(numbers, keep, drop)
         merged += 1
     return merged
 
@@ -351,8 +392,10 @@ def upsert_person(conn: psycopg.Connection, entry: RosterEntry, numbers: dict[st
     if person_id is None:
         own = sorted({filing.fec_id for filing in entry.filings})
         known = sorted({numbers[fec_id] for fec_id in own if fec_id in numbers}) if numbers else []
-        taken = known and conn.execute("select 1 from person where id = %s", (known[0],)).fetchone()
-        if known and not taken:
+        if known and conn.execute("select 1 from person where id = %s", (known[0],)).fetchone():
+            person_id = known[0]          # joined to someone already here on an earlier run
+    if person_id is None:
+        if known:
             person_id = conn.execute(
                 "insert into person (id, full_name, first_name, last_name, suffix, birth_date) "
                 "overriding system value values (%s, %s, %s, %s, %s, %s) returning id", (known[0], *fields),
@@ -360,7 +403,7 @@ def upsert_person(conn: psycopg.Connection, entry: RosterEntry, numbers: dict[st
         else:
             if numbers is not None:      # a new person: number them past everyone ever numbered
                 conn.execute("select setval(pg_get_serial_sequence('person', 'id'), greatest(%s, "
-                             "(select coalesce(max(id), 1) from person)))", (max(numbers.values(), default=1),))
+                             "(select coalesce(max(id), 1) from person)))", (last_number(numbers),))
             person_id = conn.execute(
                 "insert into person (full_name, first_name, last_name, suffix, birth_date) "
                 "values (%s, %s, %s, %s, %s) returning id", fields,
@@ -397,7 +440,8 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
     person_ids = {}
     numbers = load_numbers()
     numbered_before = len(set(numbers.values()))
-    for entry in entries:
+    # Where one person has two registrations in a race, the one that raised more is written last and stands.
+    for entry in sorted(entries, key=lambda e: e.lead.receipts or 0):
         person_id = upsert_person(conn, entry, numbers)
         person_ids[id(entry)] = person_id
         lead = entry.lead
@@ -428,26 +472,6 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
         "and not exists (select 1 from office_term t where t.person_id = p.id)",
         ([row[0] for row in stale],))
 
-    # ...and a duplicate question about them has answered itself.
-    conn.execute(
-        """
-        update review_item set status = 'corrected', resolved_at = now(),
-               resolution = '{"note": "merged: the registrations share one campaign committee"}'
-        where kind = 'possible_duplicate' and status = 'open'
-          and (select count(*) from person p
-               where p.id in (select value::bigint from jsonb_array_elements_text(subject->'person_ids'))) < 2
-        """)
-
-    duplicates = possible_duplicates(entries)
-    for group in duplicates:
-        ids = sorted(person_ids[id(e)] for e in group)
-        conn.execute(
-            "insert into review_item (kind, subject, reason) values ('possible_duplicate', %s, %s) "
-            "on conflict do nothing",
-            (json.dumps({"person_ids": ids, "race_id": race_ids[group[0].seat]}),
-             "Same race, same last name and first name, different FEC ids"),
-        )
-
     name_matches = member_name_matches(entries, legislators)
     for entry, person in name_matches:
         bioguide = person["id"]["bioguide"]
@@ -455,16 +479,8 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
         owner = conn.execute(
             "select person_id from person_external_id where scheme = 'bioguide' and value = %s",
             (bioguide,)).fetchone()
-        if owner and owner[0] != person_ids[id(entry)]:
-            conn.execute(
-                "insert into review_item (kind, subject, reason) values ('possible_duplicate', %s, %s) "
-                "on conflict do nothing",
-                (json.dumps({"person_ids": sorted([owner[0], person_ids[id(entry)]]),
-                             "race_id": race_ids[entry.seat]}),
-                 f"May be a second filing by {member_name}, who is already on the roster"))
-            continue
         if owner:
-            continue                                  # already confirmed as this member
+            continue                                  # confirmed as this member, or a question for same_person.py
         served = sorted({TERM_OFFICE[t["type"]] for t in person["terms"]})
         last_end = max(t["end"] for t in person["terms"])
         conn.execute(
@@ -483,7 +499,6 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None, re
         "filers": len(entries),
         "active": sum(e.is_active for e in entries),
         "matched_to_congress": sum(e.legislator is not None for e in entries),
-        "possible_duplicates": len(duplicates),
         "member_name_matches_to_review": len(name_matches),
     }
     conn.execute("update pipeline_run set finished_at = now(), summary = %s where id = %s",

@@ -89,6 +89,37 @@ def official_photo(url: str, hosts: list[str]) -> str | None:
     return url.strip() if host and (host.endswith((".gov", ".us")) or host in hosts) else None
 
 
+# These sites file portraits by seat, not by person: when a member moves on, the
+# same address shows whoever has the seat next, or the chamber's seal.
+BY_SEAT = re.compile(r"^https?://(www\.)?(assembly\.state\.ny\.us|nyassembly\.gov|capitol\.tn\.gov|cga\.ct\.gov|"
+                     r"legislature\.ky\.gov|nebraskalegislature\.gov|webapi\.assembly\.ca\.gov|house\.louisiana\.gov|"
+                     r"senate\.la\.gov)/", re.I)
+
+
+def shows_seat(url: str, chamber: str, district: str) -> bool:
+    """Whether a portrait filed by seat is of the seat this person holds. True for every other address."""
+    if not BY_SEAT.match(url):
+        return True
+    path = urlparse(url).path
+    number = int((re.findall(r"\d+", path.rsplit("/", 1)[-1].rsplit(".", 1)[0]) or [0])[-1])
+    upper = bool(re.search(r"senate|senpics|nebraska|/s\d", url, re.I))
+    if "legislature.ky.gov" in url and upper:                 # senate112.jpg is District 12
+        number -= 100
+    return upper == (chamber in ("upper", "legislature")) and district.isdigit() and int(district) == number
+
+
+def drop_old_seat_photos(conn: psycopg.Connection) -> int:
+    """Take down portraits of a seat the person does not hold now, whichever run put them there."""
+    dropped = 0
+    for person_id, url, office, district in conn.execute(
+            "select p.id, p.photo_url, t.office, t.district from person p left join office_term t "
+            "on t.person_id = p.id and t.is_current and t.office in ('state_house', 'state_senate') "
+            "where p.photo_url is not null").fetchall():
+        if not shows_seat(url, "upper" if office == "state_senate" else "lower", (district or "").strip()):
+            dropped += conn.execute("update person set photo_url = null, photo_license = null where id = %s", (person_id,)).rowcount
+    return dropped
+
+
 def members(state: str, refresh: bool = False) -> list[dict]:
     hosts = known().get(state, {}).get("photo_hosts", [])
     path = sources.fetch(PEOPLE.format(state=state), f"openstates/people-{state}.csv", refresh)
@@ -186,6 +217,7 @@ def load_members(conn: psycopg.Connection, state: str, session: str | None, refr
         "update office_term set is_current = false, end_date = coalesce(end_date, current_date) "
         "where source = 'open_states' and state = %s and is_current and not person_id = any(%s)",
         (state.upper(), [person_id for person_id, _, _ in seated.values()]))
+    drop_old_seat_photos(conn)
     roster.save_numbers(conn, numbers)
     return {"seated": seated, "matched": matched}
 
