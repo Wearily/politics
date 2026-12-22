@@ -64,6 +64,7 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
     .map((person, index) => ({ person, index }))
     .sort((x, y) => (rank.get(x.person.id) ?? 9999) - (rank.get(y.person.id) ?? 9999) || x.index - y.index)
     .map(({ person }) => person);
+  const comparable = people.filter((person) => Object.keys(person.positions ?? {}).length > 0);
   const early = props.candidates.some((person) => person.status);
   const first = people.slice(0, FIRST), rest = people.slice(FIRST);
   return (
@@ -95,6 +96,7 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
         <div className="panel p-people">
           <h2 className="sub">{people.length} {people.length === 1 ? "candidate" : "candidates"}</h2>
           <MatchIntro state={matched} raceId={props.raceId} />
+          {comparable.length > 1 && <p className="small"><Link href={`/compare?race=${props.raceId}&who=${comparable.slice(0, 2).map((person) => person.id).join(",")}`}>Compare candidates side by side</Link></p>}
           <ul className="cards">{first.map((person) => <Card key={person.id} person={person} early={early} matched={matched} />)}</ul>
           {rest.length > 0 && (
             <details className="more" key={group.id}>

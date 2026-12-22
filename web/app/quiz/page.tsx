@@ -38,7 +38,7 @@ export default function QuizPage() {
     fetch(at("/data/bank.json")).then((r) => r.json()).then(async (base: Bank) => {
       let loaded = base;
       const state = load(loaded.version);
-      if (raceId && /^[a-z-]+$/.test(raceId)) {
+      if (raceId && /^[a-z0-9-]+$/.test(raceId)) {
         try {
           const file: { candidates: { positions: Positions }[]; issues?: RaceIssue[] } = await fetch(at(`/data/race/${raceId}.json`)).then((r) => r.json());
           loaded = withRaceIssues(loaded, file.issues);

@@ -1,3 +1,4 @@
+import type { Positions } from "./match";
 // Reads the files written by `python -m pipeline publish`. Used at build time
 // only: every page is plain HTML by the time it is served.
 import { readFileSync } from "node:fs";
@@ -29,6 +30,7 @@ export type Candidate = {
   reached?: { stage: string; party: string | null; votes: number | null; share: number | null; outcome: string | null } | null;
   office: Office | null;
   votes_on_record: number;
+  positions?: Positions;
 };
 export type Race = {
   positions_trial?: boolean;

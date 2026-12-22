@@ -522,3 +522,36 @@ nav.chips a:hover { border-color: var(--ink); }
 .districts summary { cursor: pointer; padding: 0.5rem 0; font-weight: 600; }
 .districts ul { list-style: none; margin: 0.25rem 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 1.5rem; }
 .districts a { display: grid; gap: 0.1rem; padding: 0.6rem 0; height: 100%; border-bottom: 1px solid var(--line); text-decoration: none; }
+
+/* My ballot: one block per race. */
+.toballot { margin: 0.9rem 0 0; }
+.askballot { max-width: 38rem; }
+.ballothead .textlink { padding: 0; }
+.ballot, .ballot ul { list-style: none; margin: 0; padding: 0; }
+.ballot { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; margin: 1rem 0 1.25rem; }
+.ballot > li { padding: 1rem 1.1rem; background: var(--card); border: 1.5px solid var(--line); border-radius: 0.6rem; }
+.ballot h2 { font: 500 1.2rem/1.2 var(--serif); }
+.ballot h2 a, .ballot ul a { text-decoration: none; }
+.ballot h2 a:hover, .ballot ul a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ballot ul { margin: 0.5rem 0 0.3rem; }
+.ballot ul li { display: flex; align-items: center; gap: 0.7rem; padding: 0.45rem 0; }
+.ballot ul li > span:not(.face) { flex: 1; min-width: 0; display: grid; }
+.ballot ul b { text-align: right; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.ballot ul b .soft { display: block; font-weight: 400; font-size: 0.72rem; }
+.ballot .face { width: 2.5rem; height: 2.5rem; font-size: 0.8rem; }
+.ballot .tag { margin-left: 0.5rem; }
+
+/* Two or three people, issue by issue. */
+.heads { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.heads li { display: flex; flex-wrap: wrap; align-items: flex-start; align-content: flex-start; gap: 0.6rem 0.9rem; min-width: 0; }
+.heads li > span:last-child { display: grid; min-width: 0; }
+.heads a { font: 500 1.2rem/1.2 var(--serif); text-decoration: none; overflow-wrap: anywhere; }
+.chips button:disabled { opacity: 0.4; cursor: default; }
+.comparelist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); gap: 0 3rem; }
+.compareissue { padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+.compareissue h2 { display: flex; align-items: center; gap: 0.45rem; font-size: 1rem; margin-bottom: 0.4rem; }
+.heads ~ .chips, .crumb ~ .chips { margin-bottom: 0.6rem; }
+.compareissue ul { list-style: none; margin: 0; padding: 0; }
+.compareissue li { padding: 0.3rem 0; }
+.compareissue .who { font-weight: 600; }
+.compareissue .rail { display: block; height: 1.2rem; margin: 0.15rem 0.5rem; }
