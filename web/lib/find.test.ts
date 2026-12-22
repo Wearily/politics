@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { seatName, noVotes, photoCredit } from "./places.ts";
-import { districtKey, sittingFor, cityHits, districtAsked, find, looksLikeAddress, raceTitle, shapeAt, statesMatching, zipIn } from "./find.ts";
+import { areaHits, areaRace, districtKey, sittingFor, cityHits, districtAsked, find, looksLikeAddress, raceTitle, shapeAt, statesMatching, zipIn } from "./find.ts";
 import { stateDistrict } from "./places.ts";
 
 const known = { house: new Set(["mi-07", "mi-08", "wy-al"]), senate: new Set(["mi", "fl-special"]) };
@@ -125,4 +125,14 @@ test("links reach a page's own address, and map names hold what is drawn on them
     ["/", "/races/", "/quiz/?race=tx", "/how/#match", "/races/#top", "#you"]);
   assert.equal(spoken("Alaska: 1 district", "AK"), "Alaska, AK: 1 district");
   assert.equal(spoken("Texas 7th District: won by A. Person", "7"), "Texas District 7: won by A. Person");
+});
+
+test("a ZIP code or city is offered while it is typed, and finds its race", () => {
+  assert.deepEqual(areaHits("488", places), ["48823"]);
+  assert.deepEqual(areaHits("48823", places), []);                 // nothing left to finish
+  assert.deepEqual(areaHits("la", places), []);
+  assert.deepEqual(areaHits("lansing", places), ["Lansing, MI", "Lansing, KS", "Lansingburgh, NY"]);
+  assert.equal(areaRace("48823-1234", places), "mi-07");
+  assert.equal(areaRace("Lansing, KS", places), "ks-02");
+  assert.equal(areaRace("00000", places), null);
 });

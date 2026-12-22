@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { at } from "../lib/base";
+import { ResultsWait } from "./Wait";
 
 type Line = { id: number | null; name: string; party: string | null; votes: number; share: number; outcome?: string | null };
 type Projection = { outlet: string; candidate: number; name: string | null; called_at: string; source: string };
@@ -38,7 +39,7 @@ export function RaceResults({ raceId, focus = null, rows = 0 }: { raceId: string
     return () => { stopped = true; clearInterval(timer); };
   }, [raceId]);
 
-  if (contests === null) return <div className={rows ? "wait-results" : undefined} aria-busy="true" style={{ ["--rows" as string]: rows }} />;
+  if (contests === null) return <ResultsWait rows={rows} />;
   if (contests === "none") return <p className="soft small results-none">Results are not loaded yet.</p>;
   // The contest the reader picked, if any; otherwise the latest stage.
   const picked = contests.find((contest) => `${contest.stage}:${contest.party ?? ""}` === focus);

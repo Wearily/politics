@@ -8,6 +8,7 @@ import { IMPORTANT, coreQuestions, replay, withRaceIssues } from "../lib/quiz";
 import type { Bank, RaceIssue } from "../lib/quiz";
 import { CORE, answered, load } from "../lib/store";
 import { at } from "../lib/base";
+import { Lines } from "./Wait";
 
 type Person = { id: number; name: string; party_name: string; positions: Positions };
 type Row = { person: Person; result: Match };
@@ -51,7 +52,7 @@ export function useRaceMatch(raceId: string, placed: boolean): State {
 
 // The line above the candidates: what the match numbers are, or how to get them.
 export function MatchIntro({ state, raceId }: { state: State; raceId: string }) {
-  if (state.kind === "loading") return <div className="wait-match" aria-busy="true" />;
+  if (state.kind === "loading") return <div className="wait-match" aria-busy="true"><Lines rows={2} /></div>;
   if (state.kind === "no_positions") {
     return <p className="soft small matchintro">Match scores are not available yet for this race: candidates’ positions are still being worked out. <Link href="/quiz">Take the quiz now</Link> so your side is ready.</p>;
   }

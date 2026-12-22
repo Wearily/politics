@@ -355,6 +355,12 @@ pollster track records, and any forecast, which this site will not make.
   else matches. "Michigan House 77" opens that seat on its map. Chamber lists
   can be searched, filtered by party and ordered by how often a member votes
   with their party.
+- **Where do you vote?** (`web/components/WhereYouVote.tsx`, `web/lib/where.ts`).
+  One form, on My ballot, as the last step of the quiz (it can be skipped) and
+  on the results. The boxes carry the names browsers know, so a saved address
+  fills in; ZIP codes and cities are offered as they are typed, from the
+  site's own list. No street suggestions: those need an outside service that
+  sees each keystroke.
 - **How this works** (`web/app/how`, `web/components/TryMatch.tsx`,
   `web/lib/method.ts`). Where positions and matches come from, what is missing,
   the sources and what happens to a visitor's data, linked from the foot of
@@ -378,4 +384,5 @@ pollster track records, and any forecast, which this site will not make.
 
 - Links are ordinary ones (`web/components/Go.tsx`), so a page loads only itself. The copies of page data Next writes for its own links are deleted after a build (`tools/trim_site.mjs`).
 - What loads after the page has room kept for it, so nothing jumps. Quiz answers are noticed before the page is drawn (`MARK_QUIZ` in `web/lib/store.ts`).
+- While something loads, its outline shows in the same place at the same size (`web/components/Wait.tsx`). The outlines are plain styling: no script, only opacity moves, and nothing shows for the first moment so a fast load has no flash.
 - Everything works from the keyboard: a link past the menu, arrow keys on the tabs of a race, and the quiz moves to each new question so a screen reader reads it out. Places on a map are named with the letters or number drawn on them.

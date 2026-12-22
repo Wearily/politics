@@ -8,6 +8,7 @@ import { IMPORTANT, axisEstimate, coreQuestions, replay } from "../lib/quiz";
 import type { Axis, Bank } from "../lib/quiz";
 import { CORE, answered, load } from "../lib/store";
 import { at } from "../lib/base";
+import { PairWait } from "./Wait";
 
 // On a candidate's page: how the reader compares with this one person, and
 // the issues where the two are closest and furthest apart.
@@ -42,7 +43,7 @@ export function YouAndThem({ name, raceId, positions }: { name: string; raceId: 
   }, [positions]);
 
   if (Object.keys(positions).length === 0) return null;
-  if (!state) return <div className="wait-pair" aria-busy="true" />;
+  if (!state) return <PairWait name={name} />;
   if (state.kind === "no_quiz") {
     return (
       <div className="notice">

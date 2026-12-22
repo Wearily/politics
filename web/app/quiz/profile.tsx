@@ -1,4 +1,8 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import Link from "../../components/Go";
+import { loadBallot, saveBallot } from "../../lib/ballot";
+import type { SavedBallot } from "../../lib/ballot";
+import { page } from "../../lib/base";
 import { axisEstimate } from "../../lib/quiz";
 import type { Answer, Axis, Bank, Profile } from "../../lib/quiz";
 import { byImportance, topicViews } from "../../lib/results";
@@ -7,6 +11,7 @@ import { BeliefMap } from "../../components/BeliefMap";
 import { IssueIcon } from "../../components/IssueIcon";
 import { ShareResults } from "../../components/ShareResults";
 import { TopBar } from "../../components/TopBar";
+import { WhereYouVote } from "../../components/WhereYouVote";
 
 // How sure an estimate has to be before it is drawn as settled.
 const CLEAR = 0.7;
@@ -44,10 +49,28 @@ export function ProfileView(props: {
       </div>
       <Firmest bank={bank} profile={profile} answers={answers} />
 
+      <YourRaces />
       <div id="closest"><BeliefMap bank={bank} profile={profile} /></div>
       <p className="soft small">Your answers are stored only on this device.</p>
       <div className="quizfoot"><button className="textlink" onClick={() => { if (confirm("Erase your answers and start again?")) props.onRestart(); }}>Start over</button></div>
     </main>
+  );
+}
+
+// The way from the answers to the names on the reader's own ballot.
+function YourRaces() {
+  const [ballot, setBallot] = useState<SavedBallot | null>(null);
+  useEffect(() => setBallot(loadBallot()), []);
+  return (
+    <section className="yourraces" id="your-races">
+      <h2 className="sub">Your races</h2>
+      {ballot ? (
+        <>
+          <p className="soft small">See your match with each candidate in the {ballot.races.length === 1 ? "race" : `${ballot.races.length} races`} where you vote.</p>
+          <div className="actions"><Link className="primary" href="/ballot">See my ballot</Link></div>
+        </>
+      ) : <WhereYouVote action="Show my ballot" done={(found) => { saveBallot(found); window.location.assign(page("/ballot")); }} />}
+    </section>
   );
 }
 

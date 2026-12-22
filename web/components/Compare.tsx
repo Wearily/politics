@@ -14,6 +14,7 @@ import { IMPORTANT, axisEstimate, coreQuestions, replay, withRaceIssues } from "
 import type { Axis, Bank, Profile, RaceIssue } from "../lib/quiz";
 import { load } from "../lib/store";
 import { IssueIcon } from "./IssueIcon";
+import { CompareWait } from "./Wait";
 
 type Data = { race: Race; bank: Bank; people: Candidate[]; profile: Profile | null };
 const FEW = 3;
@@ -49,7 +50,7 @@ export function Compare() {
 
   const chosen = useMemo(() => who.flatMap((id) => data?.people.find((person) => person.id === id) ?? []), [who, data]);
   if (failed) return <><h1 className="h">Compare candidates</h1><p className="soft">Pick a race first, then choose who to compare. <Link href="/races">See the races</Link></p></>;
-  if (!data) return <p className="soft" aria-busy="true">Loading…</p>;
+  if (!data) return <CompareWait />;
 
   const choose = (id: number) => {
     const next = who.includes(id) ? who.filter((item) => item !== id) : [...who, id];

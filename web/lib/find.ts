@@ -85,6 +85,25 @@ export function cityHits(text: string, places: Places, limit = 5): Hit[] {
     .map(([city, state, race]) => ({ href: `/race/${race}`, title: `${city}, ${state}`, note: `${raceTitle(race)} at the city’s center` }));
 }
 
+// What to offer while someone types a ZIP code or a city. Two places can share
+// a name in one state; the larger is the one offered.
+export function areaHits(text: string, places: Places, limit = 6): string[] {
+  const q = text.trim();
+  if (/^\d{3,5}$/.test(q)) {
+    const found: string[] = [];
+    for (const zip in places.zips) if (zip.startsWith(q) && zip !== q) found.push(zip);
+    return found.sort().slice(0, limit);
+  }
+  return [...new Set(cityHits(q, places, limit * 2).map((hit) => hit.title))].slice(0, limit);
+}
+
+// The House race at the center of a ZIP code or city.
+export function areaRace(text: string, places: Places): string | null {
+  const zip = zipIn(text);
+  if (zip) return places.zips[zip] ?? null;
+  return cityHits(text, places, 1)[0]?.href.replace("/race/", "") ?? null;
+}
+
 // Everything that needs no lookup of an address.
 export function find(text: string, known: Known, places: Places | null, people: Row[] | null, limit = 5): Hit[] {
   const q = text.trim();

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { at } from "../lib/base";
 import { longDate } from "../lib/format";
 import type { Vote } from "../lib/data";
+import { Lines } from "./Wait";
 
 const PARTY_PLURAL: Record<string, string> = { DEM: "Democrats", REP: "Republicans", IND: "Independents" };
 const VOTE_KIND: Record<string, string> = { passage: "Vote to pass", cloture: "Vote to end debate", amendment: "Vote on an amendment" };
@@ -29,7 +30,7 @@ export function VoteList({ title, votes, total, person, list, empty }: { title: 
         <details className="more" onToggle={(event) => event.currentTarget.open && load()}>
           <summary>Show {total - SHOWN} more</summary>
           {failed && <p className="soft small">Could not load the rest. Try again in a moment.</p>}
-          {!rest && !failed && <p className="soft small">Loading…</p>}
+          {!rest && !failed && <Lines rows={6} />}
           {rest && <ul className="votes">{rest.map((vote, index) => <VoteRow key={index} vote={vote} />)}</ul>}
         </details>
       )}

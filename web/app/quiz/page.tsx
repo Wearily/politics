@@ -12,6 +12,9 @@ import type { Saved } from "../../lib/store";
 import { ProfileView } from "./profile";
 import { at } from "../../lib/base";
 import { TopBar } from "../../components/TopBar";
+import { QuizWait } from "../../components/Wait";
+import { WhereYouVote } from "../../components/WhereYouVote";
+import { loadBallot, saveBallot } from "../../lib/ballot";
 
 const DEEPER_TARGET = 25;      // the "about 25 more" the profile screen promises
 const RACE_QUESTIONS = 6;      // a race quiz is short
@@ -31,6 +34,7 @@ export default function QuizPage() {
   const [bank, setBank] = useState<Bank | null>(null);
   const [saved, setSaved] = useState<Saved | null>(null);
   const [failed, setFailed] = useState(false);
+  const [placing, setPlacing] = useState(false);      // the last step, for anyone who has not said where they vote
 
   // A race quiz: /quiz?race=tx asks only about what separates that race's candidates.
   const [race, setRace] = useState<{ id: string; spread: Record<string, number>; start: number } | null>(null);
@@ -68,7 +72,7 @@ export default function QuizPage() {
     () => (bank && saved ? replay(bank, saved.answers, importance) : null), [bank, saved?.answers, importance]);
 
   if (failed) return <main className="page"><p>The questions could not be loaded. Check your connection and reload.</p></main>;
-  if (!bank || !saved || !profile) return <main className="page" aria-busy="true" />;
+  if (!bank || !saved || !profile) return <QuizWait />;
 
   const core = coreQuestions(bank);
   const inCore = saved.answers.length < core.length;
@@ -137,10 +141,26 @@ export default function QuizPage() {
             );
           })}
         </div>
-        <button className="primary" onClick={() => update((old) => ({ ...old, importanceDone: true, view: race ? "quiz" : "profile" }))}>
-          {race ? "Continue" : saved.important.length ? "See my profile" : "Skip and see my profile"}
+        <button className="primary" onClick={() => {
+          setPlacing(!race && !loadBallot());
+          update((old) => ({ ...old, importanceDone: true, view: race ? "quiz" : "profile" }));
+        }}>
+          {saved.important.length || race ? "Continue" : "Skip"}
         </button>
         <div className="quizfoot"><button className="textlink" onClick={back}>Back</button></div>
+      </main>
+    );
+  }
+
+  if (placing) {
+    return (
+      <main className="page">
+        <TopBar />
+        <h1 className="h">Find the races you vote in</h1>
+        <p className="soft">Then you can see how each candidate on your ballot matches your answers.</p>
+        <WhereYouVote action="Continue" done={(ballot) => { saveBallot(ballot); setPlacing(false); }} />
+        <div className="actions"><button className="secondary" onClick={() => setPlacing(false)}>Skip and see my results</button></div>
+        <div className="quizfoot"><button className="textlink" onClick={() => { setPlacing(false); update((old) => ({ ...old, importanceDone: false })); }}>Back</button></div>
       </main>
     );
   }

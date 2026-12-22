@@ -9,6 +9,7 @@ import { STATE_NAMES } from "../lib/places";
 import { loadPeople } from "../lib/searchdata";
 import { Search } from "./Search";
 import type { SearchKnown } from "./Search";
+import { Lines } from "./Wait";
 
 // The search page: places and races from the box, and everyone on the site
 // below it, narrowed by any mix of state, office, party and standing.
@@ -60,11 +61,12 @@ export function PeopleFinder(props: SearchKnown) {
         </div>
         <p className="soft small" role="status">
           {failed ? "The list of people did not load. Check your connection and reload the page."
-            : !result ? "Loading…"
+            : !result ? ""
             : idle ? `${people!.length.toLocaleString("en-US")} people. Type a name or pick a filter.`
             : result.close ? "No exact match. Close spellings:"
             : `${result.rows.length.toLocaleString("en-US")} ${result.rows.length === 1 ? "person" : "people"}`}
         </p>
+        {!result && !failed && <Lines rows={8} />}
         {result && !idle && (
           <ul className="hits people">
             {result.rows.slice(0, shown).map(([id, name, race, party, standing]) => (

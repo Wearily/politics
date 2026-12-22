@@ -9,6 +9,7 @@ import { effectivePosition } from "../lib/match";
 import type { Positions } from "../lib/match";
 import { axisEstimate } from "../lib/quiz";
 import type { Bank, Profile } from "../lib/quiz";
+import { MapWait } from "./Wait";
 
 type Person = { id: number; name: string; party_name: string; state: string; race: string; positions: Positions };
 type File = { trial: boolean; people: Person[] };
@@ -47,7 +48,7 @@ export function BeliefMap({ bank, profile }: { bank: Bank; profile: Profile }) {
     return { others, points };
   }, [file, mine]);
 
-  if (!drawn) return <div className="notice" aria-busy="true"><h3>You among the candidates</h3></div>;
+  if (!drawn) return <MapWait />;
   if (drawn.others.length < 3) {
     return (
       <div className="notice">

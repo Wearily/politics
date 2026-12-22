@@ -11,6 +11,7 @@ import { at } from "../lib/base";
 import { IssueIcon } from "./IssueIcon";
 import type { Stand } from "../lib/data";
 import { StandItem } from "./StandItem";
+import { IssuesWait, Lines } from "./Wait";
 
 // The candidates side by side on each issue, the issues they differ on most
 // first, as a grid of cards. One line per person, so dots never sit on top of
@@ -42,7 +43,7 @@ export function RaceIssues({ raceId, only = null }: { raceId: string; only?: num
     }).catch(() => {});
   }, [raceId]);
 
-  if (!state) return <div className="notice" aria-busy="true"><h3>Issue by issue</h3></div>;
+  if (!state) return <IssuesWait />;
   const people = state.people.filter((person) => !only || only.includes(person.id));
   const issues: Issue[] = state.bank.axes.map((axis) => {
     const placed = people.flatMap((person) => {
@@ -110,7 +111,7 @@ function Reasons({ axis, item, onClose }: { axis: Axis; item: Placed; onClose: (
         {said ? (reported ? "From positions reported about them." : "From what they say.") : "From their votes and bills."}
         {basis && ` Rests on ${basis.count} ${basis.count === 1 ? "item" : "items"}${basis.count > evidence.length ? "; newest shown" : ""}.`}
       </p>
-      {stand === undefined && <p className="soft small" aria-busy="true">Loading…</p>}
+      {stand === undefined && <Lines rows={3} />}
       {stand !== undefined && evidence.length === 0 && <p className="soft small">The items behind this are not on file.</p>}
       {evidence.length > 0 && <ul className="why">{evidence.map((entry, index) => <StandItem key={index} item={entry} />)}</ul>}
       <p className="small"><Link href={`/candidate/${person.id}`}>Everything on {person.name}</Link></p>

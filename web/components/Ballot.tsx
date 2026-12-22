@@ -3,17 +3,17 @@
 import Link from "./Go";
 import { useEffect, useState } from "react";
 import { at } from "../lib/base";
-import { ballotFor, loadBallot, onBallot, saveBallot, won } from "../lib/ballot";
+import { loadBallot, onBallot, saveBallot, won } from "../lib/ballot";
 import type { SavedBallot } from "../lib/ballot";
-import type { Race, RaceSummary } from "../lib/data";
-import { cityHits, looksLikeAddress, raceTitle } from "../lib/find";
-import type { Places } from "../lib/find";
+import type { Race } from "../lib/data";
+import { raceTitle } from "../lib/find";
 import { initials, longDate } from "../lib/format";
-import { place } from "../lib/locate";
 import { match } from "../lib/match";
 import { IMPORTANT, coreQuestions, replay, withRaceIssues } from "../lib/quiz";
 import type { Bank, RaceIssue } from "../lib/quiz";
 import { load } from "../lib/store";
+import { BallotWait } from "./Wait";
+import { WhereYouVote } from "./WhereYouVote";
 
 const SHOWN = 4;        // people listed under a race before "and 3 more"
 const json = (path: string) => fetch(at(path)).then((r) => { if (!r.ok) throw new Error(path); return r.json(); });
@@ -23,46 +23,7 @@ export function Ballot() {
   useEffect(() => setSaved(loadBallot()), []);
   if (saved === "loading") return null;
   const keep = (ballot: SavedBallot | null) => { saveBallot(ballot); setSaved(ballot); };
-  return saved ? <Races saved={saved} change={() => keep(null)} /> : <Ask done={keep} />;
-}
-
-function Ask({ done }: { done: (ballot: SavedBallot) => void }) {
-  const [text, setText] = useState("");
-  const [state, setState] = useState<"idle" | "looking" | "none">("idle");
-
-  async function look() {
-    setState("looking");
-    try {
-      const [{ races }, places]: [{ races: RaceSummary[] }, Places] = await Promise.all([json("/data/races.json"), json("/maps/places.json")]);
-      const house = races.filter((race) => race.office === "house").map((race) => race.id);
-      let race: string | null = null, upper: string | null = null, lower: string | null = null, exact = false;
-      if (looksLikeAddress(text)) {
-        const found = await place(text, house, places);
-        race = found.race; upper = found.spot?.upper ?? null; lower = found.spot?.lower ?? null; exact = Boolean(found.spot);
-      } else {
-        const zip = text.trim().match(/^(\d{5})(-\d{4})?$/)?.[1];
-        race = zip ? places.zips[zip] ?? null : cityHits(text, places, 1)[0]?.href.replace("/race/", "") ?? null;
-      }
-      if (!race) return setState("none");
-      const legislature = upper || lower ? await json(`/data/legislature/${race.split("-")[0]}.json`).catch(() => null) : null;
-      done({ races: ballotFor(race, races, legislature, { upper, lower }), exact });
-    } catch { setState("none"); }
-  }
-
-  return (
-    <form className="search askballot" onSubmit={(event) => { event.preventDefault(); if (text.trim()) look(); }}>
-      <label htmlFor="where">Where do you vote?</label>
-      <div className="searchrow">
-        <input id="where" type="text" value={text} autoComplete="street-address" placeholder="Street address, city, state"
-               onChange={(event) => { setText(event.target.value); setState("idle"); }} />
-        <button type="submit" className="primary" disabled={state === "looking"}>{state === "looking" ? "Looking…" : "Show my ballot"}</button>
-      </div>
-      <p className="soft small" aria-live="polite">
-        {state === "none" ? "No match for that. Try the full address with the city, state and ZIP code."
-          : "A ZIP code or city works too, but only a street address is exact. It is sent to the Census Bureau to place it, and is not saved."}
-      </p>
-    </form>
-  );
+  return saved ? <Races saved={saved} change={() => keep(null)} /> : <WhereYouVote done={keep} action="Show my ballot" />;
 }
 
 type Loaded = { races: Race[]; bank: Bank };
@@ -74,7 +35,7 @@ function Races({ saved, change }: { saved: SavedBallot; change: () => void }) {
       .then(([bank, ...races]) => setData({ bank, races: races.filter(Boolean) }))
       .catch(() => setData(null));
   }, [saved]);
-  if (!data) return <p className="soft" aria-busy="true">Loading your races…</p>;
+  if (!data) return <BallotWait races={saved.races.length} />;
   const quiz = load(data.bank.version);
   const ready = quiz.answers.length >= coreQuestions(data.bank).length;
   const local = data.races.some((race) => race.office?.startsWith("state-"));
