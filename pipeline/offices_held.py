@@ -527,7 +527,7 @@ def people(conn: psycopg.Connection) -> list[dict]:
                 from person p
                 where exists (select 1 from race_candidate rc where rc.person_id = p.id)
                   and exists (select 1 from person_external_id e where e.person_id = p.id
-                              and e.scheme in ('wikidata', 'wikipedia'))
+                              and e.scheme = 'wikidata')
                   and (exists (select 1 from race_candidate rc join race r on r.id = rc.race_id
                                where rc.person_id = p.id and r.office = 'governor')
                        or not exists (select 1 from office_term t where t.person_id = p.id and t.source <> %s))
@@ -587,6 +587,7 @@ def run(conn: psycopg.Connection, refresh: bool = False, limit: int | None = Non
                 undated.append(f"{person['name']}: {label}")
             if reason == "not a known public office":
                 unknown[label] += 1
+    conn.execute("insert into pipeline_run (stage, finished_at) values ('offices-held', now())")
     conn.commit()
     blocked = {} if not not_asked else {
         "ok": False,

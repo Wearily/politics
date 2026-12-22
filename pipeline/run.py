@@ -24,7 +24,7 @@ from typing import Callable
 
 import psycopg
 
-from . import (ballot_roster, bills, checks, db, election_calendar, elections, enrich, field, judgments, label_bills, money, polls,
+from . import (ballot_roster, bills, checks, corrections, db, election_calendar, elections, enrich, field, judgments, label_bills, money, polls,
                publish, race_issues, roster, same_person, score_record, taxonomy, votes, wikipedia)
 
 
@@ -85,6 +85,8 @@ STAGES = [
           lambda conn, e, o: money.load_donors(conn, e, refresh=o.refresh), downloads=True, optional=True),
     Stage("polls", "opinion polls from each race's Wikipedia page",
           lambda conn, e, o: polls.run(conn, cycle=e.cycle), downloads=True, optional=True),
+    Stage("corrections", "facts and candidates entered by hand, from data/corrections.yaml",
+          lambda conn, e, o: corrections.run(conn)),
     Stage("check", "refuse to publish data that looks wrong",
           lambda conn, e, o: checks.run(conn, e)),
     Stage("publish", "write the files the website reads",
@@ -115,6 +117,25 @@ def plan(only: list[str] | None, start: str | None, skip: list[str] | None = Non
     return stages[[s.name for s in stages].index(start):] if start else stages
 
 
+def run_stage(conn: psycopg.Connection, election: elections.Election, stage: Stage,
+              options: Options) -> tuple[dict | None, str | None]:
+    """One stage, kept whole or undone whole, with a line in pipeline_run either way: (result, error)."""
+    run_id = conn.execute(
+        "insert into pipeline_run (stage, election) values (%s, %s) returning id",
+        (stage.name, election.id)).fetchone()[0]
+    conn.commit()
+    try:
+        result, error = stage.run(conn, election, options), None
+        conn.commit()
+    except (Exception, SystemExit) as problem:
+        conn.rollback()
+        result, error = None, f"{type(problem).__name__}: {problem}"[:2000]
+    conn.execute("update pipeline_run set finished_at = now(), summary = %s, error = %s where id = %s",
+                 (json.dumps(result, default=str) if result is not None else None, error, run_id))
+    conn.commit()
+    return result, error
+
+
 def run(conn: psycopg.Connection, election: elections.Election, options: Options = Options(),
         only: list[str] | None = None, start: str | None = None, max_age_hours: float = 0,
         skip: list[str] | None = None) -> dict:
@@ -131,23 +152,9 @@ def run(conn: psycopg.Connection, election: elections.Election, options: Options
             if last and datetime.now(timezone.utc) - last < timedelta(hours=max_age_hours):
                 report[stage.name] = {"skipped": f"ran at {last:%Y-%m-%d %H:%M} UTC"}
                 continue
-        run_id = conn.execute(
-            "insert into pipeline_run (stage, election) values (%s, %s) returning id",
-            (stage.name, election.id)).fetchone()[0]
-        conn.commit()
-        try:
-            result = stage.run(conn, election, options)
-            conn.commit()
-            error = None
-        except (Exception, SystemExit) as problem:
-            conn.rollback()
-            result = None
-            error = f"{type(problem).__name__}: {problem}"[:2000]
+        result, error = run_stage(conn, election, stage, options)
         if stage.name == "check" and result and result["errors"]:
             blocked = True
-        conn.execute("update pipeline_run set finished_at = now(), summary = %s, error = %s where id = %s",
-                     (json.dumps(result, default=str) if result is not None else None, error, run_id))
-        conn.commit()
         report[stage.name] = result if error is None else {"failed": error}
         if error:
             failed.append(stage.name)

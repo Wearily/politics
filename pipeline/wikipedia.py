@@ -13,7 +13,7 @@ import json
 import re
 import time
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
 
@@ -55,7 +55,31 @@ def district_sections(wikitext: str) -> dict[str, str]:
     for start, body, number in marks:
         end = min(e for e in ends if e > start)
         parts[f"{number:02d}"] = re.sub(r"^=(=+.*?=+)=\s*$", r"\1", wikitext[body:end], flags=re.M)
+    # The campaign sites are listed once, at the foot of the page, under a line for each district.
+    for code, bullets in site_lists(wikitext).items():
+        if f"{int(code):02d}" in parts:
+            parts[f"{int(code):02d}"] += "\n== External links ==\n" + bullets
     return parts
+
+
+def site_lists(wikitext: str) -> dict[str, str]:
+    """District number -> the bullets under 'Official campaign websites for
+    7th district candidates' at the foot of the page."""
+    start = wikitext.rfind("External links")
+    if start < 0:
+        return {}
+    found: dict[str, str] = {}
+    current = None
+    for line in wikitext[start:].splitlines():
+        heading = re.search(r"websites for (?:the )?(\d+)(?:st|nd|rd|th)?(?: congressional)? district", line, re.I) \
+            or re.search(r"websites for district (\d+)", line, re.I)
+        if heading:
+            current = heading.group(1)
+        elif line.startswith("*") and current:
+            found[current] = found.get(current, "") + line + "\n"
+        elif line.startswith(("=", "'''", ";")):
+            current = None
+    return found
 
 
 def page_url(title: str) -> str:
@@ -373,7 +397,7 @@ def lead_images(articles: list[str], pause: float = 1) -> dict[str, str]:
     """article -> the picture at the top of it, for articles that have one."""
     found = {}
     for start in range(0, len(articles), 50):
-        for wait in (10, 40, 90, None):        # the service turns bursts away; a wait usually clears it
+        for wait in (10, 40, None):        # the service turns bursts away; a wait usually clears it
             response = requests.get(API, timeout=120, headers={"User-Agent": "candidate-data-pipeline/0.1"}, params={
                 "action": "query", "format": "json", "prop": "pageimages", "piprop": "name", "pilicense": "free",
                 "redirects": 1, "titles": "|".join(articles[start:start + 50])})
@@ -393,6 +417,30 @@ def lead_images(articles: list[str], pause: float = 1) -> dict[str, str]:
     return found
 
 
+LEAD_IMAGES = CACHE / "lead_images.json"
+ASK_AGAIN_AFTER = 30         # days before asking again about an article that had no picture
+ARTICLES_A_RUN = 500         # the service turns long runs away; the rest wait for the next run
+
+
+def remembered_images(articles: list[str], today: date | None = None) -> dict[str, str]:
+    """lead_images, asking only about articles not asked about lately. Each
+    batch's answers are saved as they come, so a refusal loses nothing."""
+    today = today or date.today()
+    asked = json.loads(LEAD_IMAGES.read_text()) if LEAD_IMAGES.exists() else {}
+    old = (today - timedelta(days=ASK_AGAIN_AFTER)).isoformat()
+    due = [a for a in articles if a not in asked or (not asked[a][0] and asked[a][1] < old)][:ARTICLES_A_RUN]
+    for start in range(0, len(due), 50):
+        batch = due[start:start + 50]
+        try:
+            found = lead_images(batch)
+        except requests.RequestException:
+            break
+        asked.update({article: [found.get(article), today.isoformat()] for article in batch})
+        LEAD_IMAGES.parent.mkdir(parents=True, exist_ok=True)
+        LEAD_IMAGES.write_text(json.dumps(asked))
+    return {article: asked[article][0] for article in articles if article in asked and asked[article][0]}
+
+
 def commons_url(file: str) -> str:
     return "https://commons.wikimedia.org/wiki/Special:FilePath/" + quote(file)
 
@@ -404,7 +452,7 @@ def backup_photos(conn: psycopg.Connection) -> int:
         "select x.value, x.person_id from person_external_id x join person p on p.id = x.person_id "
         "where x.scheme = 'wikipedia' and p.photo_url is null").fetchall())
     added = 0
-    for article, file in lead_images(sorted(wanted)).items():
+    for article, file in remembered_images(sorted(wanted)).items():
         added += conn.execute("update person set photo_url = %s where id = %s and photo_url is null",
                               (commons_url(file), wanted[article])).rowcount
     return added
@@ -511,7 +559,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
     sort = state_races.classify if state_office else classify
     now = datetime.now(timezone.utc)
     report = {"races_with_results": 0, "contests_loaded": 0, "pages_missing": [], "tables_not_placed": [],
-              "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0, "wikidata_links_added": 0,
+              "unmatched_with_5_percent": [], "candidates_placed": 0, "campaign_sites": 0, "articles_linked": 0,
               "withdrawn": 0, "withdrawn_not_matched": 0, "photos_from_race_page": 0}
     articles: dict[int, str] = {}
     rows = conn.execute(
@@ -659,19 +707,11 @@ def run(conn: psycopg.Connection, cycle: int = 2026, refresh: bool = False, offi
             loaded += 1
         report["contests_loaded"] += loaded
         report["races_with_results"] += bool(loaded)
-    # A table that links a person's article gives their Wikidata entry, and with it a photo and a birth date.
-    linked = {row[0] for row in conn.execute("select person_id from person_external_id where scheme = 'wikidata'")}
-    wanted = {person_id: title for person_id, title in articles.items() if person_id not in linked}
-    try:
-        ids = wikidata_ids(sorted(set(wanted.values())))
-    except LookupFailed as problem:     # results still load; the checks notice if photos went missing
-        ids = {}
-        report["wikidata_lookup_failed"] = str(problem)
-    for person_id, title in wanted.items():
-        if title in ids:
-            report["wikidata_links_added"] += conn.execute(
-                "insert into person_external_id (person_id, scheme, value) values (%s, 'wikidata', %s) "
-                "on conflict (scheme, value) do nothing", (person_id, ids[title])).rowcount
+    # A table that links a person's article: the enrich stage follows it to Wikidata, once it has checked it is them.
+    for person_id, title in articles.items():
+        report["articles_linked"] += conn.execute(
+            "insert into person_external_id (person_id, scheme, value) values (%s, 'wikipedia', %s) "
+            "on conflict (scheme, value) do nothing", (person_id, title)).rowcount
     try:
         report["photos_from_articles"] = backup_photos(conn)
     except requests.RequestException as problem:

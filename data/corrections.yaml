@@ -1,0 +1,13 @@
+# Facts entered by hand, for what no source has or a source has wrong. They
+# are applied after every download, so a refresh never undoes them. Add one
+# with a command, which checks it first:
+#
+#   python -m pipeline correct 5722 birth_date=1963-05-14 --source https://...
+#   python -m pipeline correct 5722 withdrew=true --race mi --source https://...
+#   python -m pipeline add-candidate --race mi-07 --name "Pat Doe" --party DEM --source https://...
+#
+# `person` is the number in the page's address. `name` is there to catch a
+# mistyped number. Every entry needs the page it came from. Positions are not
+# set here: those come only from votes, bills and quotes.
+corrections: []
+candidates: []

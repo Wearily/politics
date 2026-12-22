@@ -13,6 +13,7 @@ matches alone are still never applied.
 import json
 import re
 from collections import defaultdict
+from datetime import date
 
 import psycopg
 import requests
@@ -172,8 +173,84 @@ def link_by_election(conn: psycopg.Connection, cycle: int = 2026) -> int:
     return len(matches)
 
 
+ARTICLES = """
+SELECT ?title ?item ?itemLabel ?birth ?death (GROUP_CONCAT(DISTINCT ?job; separator=" ") AS ?jobs)
+       (SAMPLE(?post) AS ?held) (SAMPLE(?ran) AS ?stood) WHERE {
+  VALUES ?title { %s }
+  ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title .
+  ?item wdt:P31 wd:Q5 .
+  OPTIONAL { ?item wdt:P569 ?birth } OPTIONAL { ?item wdt:P570 ?death } OPTIONAL { ?item wdt:P106 ?job }
+  OPTIONAL { ?item wdt:P39 ?post } OPTIONAL { ?item wdt:P3602 ?ran }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} GROUP BY ?title ?item ?itemLabel ?birth ?death
+"""
+POLITICIAN = "Q82955"
+
+
+def article_problem(row: dict, name: tuple[str, str, str], born: str | None, today: date) -> str | None:
+    """Why the subject of a Wikipedia article is not taken to be this person,
+    or None. An article is found by name, and names repeat: a legislator's link
+    can lead to a namesake who died in 1950 or who played baseball."""
+    shown, first, last = name
+    if row.get("death"):
+        return "has died"
+    label = row.get("itemLabel", "")
+    family = name_tokens(last) or name_tokens(shown)
+    if not family & (name_tokens(label) | name_tokens(row["title"])):
+        return "another name"
+    birth = row.get("birth", "")
+    if re.match(r"\d{4}-", birth):
+        if not 18 <= today.year - int(birth[:4]) <= 100:
+            return "wrong age"
+        if born and abs(int(birth[:4]) - int(born[:4])) > 1:
+            return "another birth date"
+    # An entry that names no work at all is only unfinished; one that names other work is someone else.
+    in_politics = not row.get("jobs") or POLITICIAN in row["jobs"] or row.get("held") or row.get("stood")
+    if not in_politics and "politician" not in row["title"]:
+        return "not known for politics"
+    return None
+
+
+def link_by_article(conn: psycopg.Connection, today: date | None = None) -> dict:
+    """Give a Wikidata id to everyone known by their Wikipedia article. Most
+    people in state races are known no other way."""
+    today = today or date.today()
+    wanted = {title: (person_id, (shown or "", first or "", last), str(born) if born else None)
+              for title, person_id, shown, first, last, born in conn.execute(
+                  """
+                  select x.value, p.id, coalesce(p.display_name, p.full_name), p.first_name, p.last_name, p.birth_date
+                  from person_external_id x join person p on p.id = x.person_id
+                  where x.scheme = 'wikipedia' and not exists
+                      (select 1 from person_external_id w where w.person_id = p.id and w.scheme = 'wikidata')
+                  """)}
+    titles, rows = sorted(wanted), []
+    for start in range(0, len(titles), BATCH):
+        values = " ".join(json.dumps(title, ensure_ascii=False) + "@en" for title in titles[start:start + BATCH])
+        response = requests.post(SPARQL, data={"query": ARTICLES % values}, timeout=120,
+                                 headers={**sources.HEADERS, "Accept": "application/sparql-results+json"})
+        response.raise_for_status()
+        rows += [{k: v["value"] for k, v in b.items()} for b in response.json()["results"]["bindings"]]
+    linked, refused = 0, defaultdict(list)
+    seen: dict[int, set[str]] = defaultdict(set)
+    for row in rows:
+        seen[wanted[row["title"]][0]].add(row["item"].rsplit("/", 1)[-1])
+    for row in rows:
+        person_id, name, born = wanted[row["title"]]
+        problem = "two articles" if len(seen[person_id]) > 1 else article_problem(row, name, born, today)
+        if problem:
+            entry = f"{person_id} {name[0]}: {row['title']}"
+            if entry not in refused[problem]:
+                refused[problem].append(entry)
+            continue
+        linked += conn.execute(
+            "insert into person_external_id (person_id, scheme, value) values (%s, 'wikidata', %s) "
+            "on conflict (scheme, value) do nothing", (person_id, row["item"].rsplit("/", 1)[-1])).rowcount
+    return {"asked": len(titles), "linked": linked, "refused": dict(refused)}
+
+
 def run(conn: psycopg.Connection, refresh: bool = False) -> dict:
     linked_by_election = link_by_election(conn)
+    linked_by_article = link_by_article(conn)
     fec_to_person = dict(conn.execute(
         "select value, person_id from person_external_id where scheme = 'fec'").fetchall())
     item_to_person = dict(conn.execute(
@@ -185,14 +262,21 @@ def run(conn: psycopg.Connection, refresh: bool = False) -> dict:
         "select person_id from person_external_id where scheme = 'bioguide'")}
     by_bioguide = {p["id"]["bioguide"]: p for p in sources.legislators(refresh)}
 
+    listed_elsewhere = {row[0] for row in conn.execute(
+        "select person_id from person_external_id where scheme in ('open_states', 'ballot')")}
+
     confirmed = 0
     for person_id, record in records.items():
         conn.execute(
             "insert into person_external_id (person_id, scheme, value) values (%s, 'wikidata', %s) "
             "on conflict (scheme, value) do nothing", (person_id, record["wikidata"]))
+        # A ballot or a legislature already gave these people a name, and often a current
+        # portrait and an office page: Wikidata only fills what is blank for them.
+        kept = person_id in listed_elsewhere
+        pick = "coalesce({0}, %s)" if kept else "coalesce(%s, {0})"
         conn.execute(
-            "update person set display_name = coalesce(%s, display_name), "
-            "photo_url = coalesce(%s, photo_url), website = coalesce(%s, website), "
+            f"update person set display_name = {pick.format('display_name')}, "
+            f"photo_url = {pick.format('photo_url')}, website = {pick.format('website')}, "
             "birth_date = coalesce(birth_date, %s), occupations = %s where id = %s",
             (record.get("display_name"), record.get("photo_url"), record.get("website"), record.get("birth_date"),
              json.dumps(sorted(record["occupations"])[:OCCUPATIONS_KEPT]) if record.get("occupations") else None,
@@ -224,6 +308,7 @@ def run(conn: psycopg.Connection, refresh: bool = False) -> dict:
     return {
         "people_found": len(records), "of_filers": total,
         "linked_through_election_entry": linked_by_election,
+        "linked_through_article": linked_by_article,
         "active_found": active_found, "of_active": active,
         "with_photo": sum("photo_url" in r for r in records.values()),
         "with_website": sum("website" in r for r in records.values()),

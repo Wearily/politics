@@ -42,26 +42,6 @@ def district_number(district: str) -> str:
     return split.group(1) + split.group(2).upper() if split else district
 
 
-def campaign_site_lists(wikitext: str) -> dict[str, str]:
-    """District -> the bullets under 'Official campaign websites for 7th
-    district candidates' at the foot of the page."""
-    start = wikitext.rfind("External links")
-    if start < 0:
-        return {}
-    found: dict[str, str] = {}
-    current = None
-    for line in wikitext[start:].splitlines():
-        heading = re.search(r"websites for (?:the )?(\d+)(?:st|nd|rd|th)? district", line, re.I) \
-            or re.search(r"websites for district (\d+)", line, re.I)
-        if heading:
-            current = district_code(heading.group(1))
-        elif line.startswith("*") and current:
-            found[current] = found.get(current, "") + line + "\n"
-        elif line.startswith(("=", "'''", ";")):
-            current = None
-    return found
-
-
 def sections(wikitext: str) -> dict[str, str]:
     """The chamber's page cut into its districts: '007' -> that district's
     part, with its headings raised so it reads like a page about one race.
@@ -95,7 +75,8 @@ def sections(wikitext: str) -> dict[str, str]:
         parts.setdefault(code, table)
     for code, part in parts.items():
         parts[code] = with_summary_count(part)
-    for code, bullets in campaign_site_lists(wikitext).items():
+    for code, bullets in wikipedia.site_lists(wikitext).items():
+        code = district_code(code)
         if code in parts:
             parts[code] += "\n== External links ==\n" + bullets
     return parts

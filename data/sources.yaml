@@ -1,0 +1,67 @@
+# Every outside source the site is built from: what it gives, which pipeline
+# stages read it, and how often to look again.
+#
+# `python -m pipeline update` reads this file, works out what is due and runs
+# only that. Days are since the stage last worked. `active` applies while a
+# race is still being run or counted; `settled` starts 60 days after the
+# general election. Sources with one number are the same all year.
+#
+# A new source is an entry here plus a stage in pipeline/run.py. A source with
+# no stages is read by hand, with the command under `by_hand`.
+
+- id: fec
+  what: Candidates and campaign money, federal races
+  name: Federal Election Commission
+  url: https://www.fec.gov/data/browse-data/?tab=bulk-data
+  stages: {roster: {active: 2, settled: 30}, money: {active: 2, settled: 30}, donors: {active: 14, settled: 60}}
+- id: fec-calendar
+  what: Election dates
+  name: Federal Election Commission
+  url: https://www.fec.gov/calendar/
+  stages: {calendar: {active: 14, settled: 90}}
+  limits: 40 requests an hour without a key. Set FEC_API_KEY for more.
+- id: wikipedia
+  what: Results, polls, withdrawals and campaign websites
+  name: Wikipedia
+  url: https://en.wikipedia.org
+  stages: {ballot-roster: {active: 2, settled: 30}, field: 2, wiki-results: {active: 2, settled: 30}, polls: {active: 2, settled: 90}}
+  limits: Slows down and refuses after a few hundred pages. The saved copy is used then.
+- id: wikidata
+  what: Photos, ages, jobs and past offices
+  name: Wikidata and Wikimedia Commons
+  url: https://www.wikidata.org
+  stages: {enrich: 7, offices-held: 30}
+- id: voteview
+  what: Votes in Congress
+  name: Voteview
+  url: https://voteview.com
+  stages: {votes: 2}
+- id: govinfo
+  what: Bills and their official summaries
+  name: GovInfo
+  url: https://www.govinfo.gov
+  stages: {bills: 2}
+- id: open-states-people
+  what: State legislators
+  name: Open States
+  url: https://openstates.org
+  stages: {statehouse: 7}
+- id: open-states-votes
+  what: State votes and bills
+  name: Open States
+  url: https://openstates.org
+  by_hand: python -m pipeline statehouse --state xx --refresh
+  logged_as: statehouse-votes
+  limits: About 250 requests a day, a day or more for each large state.
+- id: fec-websites
+  what: Campaign websites from committee filings
+  name: Federal Election Commission
+  url: https://www.fec.gov
+  by_hand: python -m pipeline websites
+  logged_as: fec-websites
+  limits: One request a campaign. 40 an hour without a key, 1,000 with one.
+- id: census
+  what: District lines
+  name: Census Bureau
+  url: https://www.census.gov
+  by_hand: python tools/build_maps.py

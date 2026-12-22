@@ -1,6 +1,11 @@
 """Command line for the pipeline.
 
-Everything for one election, in order, safely repeatable:
+Everyday use, then everything for one election in order, safely repeatable:
+
+    python -m pipeline update [--dry]        bring every election up to date: what is due, and nothing else
+    python -m pipeline coverage              how much is on file for each office
+    python -m pipeline correct ID field=value --source URL [--race mi]          enter a fact by hand
+    python -m pipeline add-candidate --race mi-07 --name "..." --source URL     add someone no source lists
 
     python -m pipeline run [--election us-senate-2026] [--refresh] [--max-age HOURS] [--label N]
     python -m pipeline status            when each stage last worked, and what waits on a person
@@ -60,6 +65,22 @@ def main() -> None:
     for name in ("run", "status", "check", "roster", "money"):
         (run_cmd if name == "run" else commands.add_parser(name)).add_argument(
             "--election", default=elections.DEFAULT, help="a file in data/elections, without .yaml")
+    update_cmd = commands.add_parser("update")
+    update_cmd.add_argument("--dry", action="store_true", help="say what is due and stop")
+    update_cmd.add_argument("--source", help="comma-separated sources from data/sources.yaml")
+    update_cmd.add_argument("--election", help="comma-separated election files")
+    update_cmd.add_argument("--force", action="store_true", help="whether due or not")
+    commands.add_parser("coverage")
+    correct_cmd = commands.add_parser("correct")
+    correct_cmd.add_argument("id", type=int)
+    correct_cmd.add_argument("values", nargs="+", metavar="field=value")
+    correct_cmd.add_argument("--source", required=True)
+    correct_cmd.add_argument("--race")
+    correct_cmd.add_argument("--note")
+    add_cmd = commands.add_parser("add-candidate")
+    for flag in ("--race", "--name", "--source"):
+        add_cmd.add_argument(flag, required=True)
+    add_cmd.add_argument("--party")
     commands.add_parser("elections")
     commands.add_parser("race-issues")
     judgments_cmd = commands.add_parser("judgments")
@@ -130,6 +151,18 @@ def main() -> None:
             result = runner.run(conn, elections.load(args.election), runner.Options(refresh=args.refresh, label=args.label),
                                 only=args.only.split(",") if args.only else None, start=args.start,
                                 max_age_hours=args.max_age, skip=args.skip.split(",") if args.skip else None)
+        elif args.command == "update":
+            from . import update
+            split = lambda text: text.split(",") if text else None
+            result = update.run(conn, args.dry, split(args.source), split(args.election), args.force)
+        elif args.command == "coverage":
+            from . import coverage
+            result = coverage.measure(conn)
+        elif args.command in ("correct", "add-candidate"):
+            from . import corrections
+            db.migrate(conn)
+            result = corrections.correct(conn, args.id, args.values, args.source, args.race, args.note) \
+                if args.command == "correct" else corrections.add_candidate(conn, args.race, args.name, args.party, args.source)
         elif args.command == "status":
             result = runner.status(conn, elections.load(args.election))
         elif args.command == "check":

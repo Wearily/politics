@@ -632,6 +632,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         "from office_term t join person p on p.id = t.person_id "
         "where t.is_current and t.source = 'open_states' order by p.id") if person_id not in entries]
     (OUT / "legislatures.json").write_text(json.dumps(legislatures, indent=1) + "\n")
+    from . import update                    # here, not at the top: that module publishes with this one
+    update.write_site_file(conn)
     (OUT / "races.json").write_text(json.dumps({"cycle": cycle, "races": index}, indent=1) + "\n")
     # For the search page: every person, with the race their page leads with, their
     # party, and whether they hold office now (that seat or another) or won.

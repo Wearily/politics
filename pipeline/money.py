@@ -218,9 +218,7 @@ def load_donors(conn: psycopg.Connection, election: elections.Election | None = 
     election = election or elections.load()
     cycle, office, period = election.cycle, election.office, election.fec_period
     yy = str(period)[2:]
-    archive = sources.CACHE / f"indiv{yy}.zip"
-    if refresh or not archive.exists():
-        subprocess.run(["curl", "-sf", "-o", str(archive), f"{sources.FEC_BULK}/{period}/indiv{yy}.zip"], check=True)
+    archive = sources.fetch(f"{sources.FEC_BULK}/{period}/indiv{yy}.zip", f"indiv{yy}.zip", refresh)
     fec_owner = {fec_id: (race_id, person_id, state) for race_id, person_id, state, fec_id in conn.execute(
         """
         select rc.race_id, rc.person_id, r.state, x.value

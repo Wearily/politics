@@ -442,5 +442,8 @@ def run(conn: psycopg.Connection, state: str, refresh: bool = False, members_onl
     report["whole_session_held"] = bool(session) and complete(state, session)
     conn.execute("update pipeline_run set finished_at = now(), summary = %s where id = %s",
                  (json.dumps(report), run_id))
+    if not members_only and session:
+        conn.execute("insert into pipeline_run (stage, election, finished_at) values ('statehouse-votes', %s, now())",
+                     (f"legislature-{state}",))
     conn.commit()
     return report

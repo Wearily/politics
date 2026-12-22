@@ -4,9 +4,11 @@ Downloads are cached under .cache/ so re-runs do not refetch.
 """
 
 import io
+import os
 import zipfile
 from dataclasses import dataclass
 from datetime import date, datetime
+from email.utils import formatdate, parsedate_to_datetime
 from pathlib import Path
 
 import requests
@@ -26,13 +28,46 @@ INCUMBENCY = {"I": "incumbent", "C": "challenger", "O": "open_seat"}
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; candidate-data-pipeline/0.1)"}
 
 
+MIN_SHARE = 0.5                 # a new copy less than half the size of the last one is a broken download
+_asked: set[str] = set()       # fetched again already in this run: several elections read the same files
+
+
+class Shrunk(Exception):
+    """A source answered with far less than it did last time."""
+
+
 def fetch(url: str, name: str, refresh: bool = False) -> Path:
+    """The file, from the cache unless `refresh`. A refresh asks the source
+    only for something newer than the copy on hand, once per run, and never
+    replaces a good copy with half of one."""
     CACHE.mkdir(exist_ok=True)
     path = CACHE / name
-    if refresh or not path.exists():
-        response = requests.get(url, timeout=300, headers=HEADERS)
+    if path.exists() and (not refresh or name in _asked):
+        return path
+    headers = dict(HEADERS)
+    if path.exists():
+        headers["If-Modified-Since"] = formatdate(path.stat().st_mtime, usegmt=True)
+    partial = path.with_name(path.name + ".part")
+    with requests.get(url, timeout=300, headers=headers, stream=True) as response:
+        if response.status_code == 304:
+            _asked.add(name)
+            return path
         response.raise_for_status()
-        path.write_bytes(response.content)
+        with partial.open("wb") as file:
+            for chunk in response.iter_content(1 << 20):
+                file.write(chunk)
+        changed = response.headers.get("Last-Modified")
+        promised = int(response.headers.get("Content-Length") or 0)
+        plain = response.headers.get("Content-Encoding") in (None, "", "identity")
+    size, before = partial.stat().st_size, path.stat().st_size if path.exists() else 0
+    if (plain and size < promised) or size < before * MIN_SHARE:
+        partial.unlink()
+        raise Shrunk(f"{name}: got {size:,} bytes, expected about {max(promised, before):,}; kept the last copy")
+    partial.replace(path)
+    if changed:                 # so the next refresh asks for what is newer than the source's own date
+        stamp = parsedate_to_datetime(changed).timestamp()
+        os.utime(path, (stamp, stamp))
+    _asked.add(name)
     return path
 
 

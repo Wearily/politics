@@ -76,6 +76,8 @@ def run(conn: psycopg.Connection, limit: int | None = None) -> dict:
         if website:
             found += 1
             conn.execute("update person set campaign_website = %s where id = %s", (website, person_id))
+    if asked:
+        conn.execute("insert into pipeline_run (stage, finished_at) values ('fec-websites', now())")
     conn.commit()
     have, total = conn.execute(
         "select count(*) filter (where p.campaign_website is not null), count(*) "
