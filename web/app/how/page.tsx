@@ -87,11 +87,12 @@ export default function HowPage() {
           <ul className="howlist">
             <li><b>What they did comes first.</b> What they say is used where the record is thin. When the two are far apart, their page says so.</li>
             <li><b>A no is not the opposite of a yes.</b> People vote no for many reasons, so it moves them only {NO_REACH === 0.5 ? "half as far" : `${NO_REACH} as far`}.</li>
+            <li><b>A governor’s veto counts as a no.</b> A signature counts for less than a yes vote, since governors sign most of what reaches them.</li>
             <li><b>Mixed packages don’t count.</b> When one vote covers unrelated things, we show it but take no position from it.</li>
             <li><b>Bills change on the way.</b> When parts were added after the summary was written, we say which, and a no on that vote moves nobody. Congress also reuses bill numbers, so a vote is judged by what the bill was that day.</li>
             <li><b>The reasons are their own.</b> For the most contested votes we list what each side argued, in the words of members who spoke in the debate.</li>
             <li><b>Newer counts more.</b> A vote loses half its weight every {WORDS[RECORD_HALVES]} years, a statement every {WORDS[STATED_HALVES]}.</li>
-            <li><b>AI reads the bills, twice.</b> It sees the title and official summary, not who voted for it. The second time the ends of each scale are swapped, and a reading is used only if both agree.</li>
+            <li><b>AI reads the bills, twice.</b> It sees the title and official summary, or only the title for state bills, and not who voted for it. The second time the ends of each scale are swapped, and a reading is used only if both agree.</li>
           </ul>
         </div>
       </section>
@@ -102,8 +103,9 @@ export default function HowPage() {
           <TryMatch axis={bank.axes.find((axis) => axis.id === EXAMPLE)!} />
           <ul className="howlist">
             <li><b>Same spot is 100%, opposite ends is 0%.</b> Issues are averaged into topics, and topics into one number.</li>
+            <li><b>What you pick counts more.</b> A topic or issue you picked weighs three times as much as one you did not.</li>
             <li><b>Firm evidence counts more.</b> An issue weighs less when your answers or their record say little about it.</li>
-            <li><b>Too little to go on, no number.</b> We need at least {WORDS[MIN_COMPARED]} issues in common. If they have a position on less than {LIMITED_COVERAGE === 0.5 ? "half" : `${LIMITED_COVERAGE * 100}%`} of the issues, the match is marked “limited.”</li>
+            <li><b>Too little to go on, no number.</b> We need at least {WORDS[MIN_COMPARED]} issues in common. If they have a position on less than {LIMITED_COVERAGE === 0.5 ? "half" : `${LIMITED_COVERAGE * 100}%`} of the issues you answered on, the match is marked “limited.”</li>
             <li><b>Your match ignores party.</b> Party is used in one place only: a vote against their own side counts for more.</li>
           </ul>
         </div>
@@ -113,14 +115,14 @@ export default function HowPage() {
         <h2 className="sub">What’s missing</h2>
         <p className="howlead">This is a trial run. No person has checked the positions yet, and some will be wrong.</p>
         <div className="stats">
-          <div><b>{placed.record.size}</b><span>candidates placed by votes and bills, all current or former members of Congress</span></div>
+          <div><b>{placed.record.size}</b><span>candidates placed by votes and bills, in Congress, a legislature or as governor</span></div>
           <div><b>{placed.stated.size}</b><span>candidates placed by what they say</span></div>
           <div><b>{states.filter((state) => state.roll_calls > 0).length} of {states.length}</b><span>state legislatures with votes loaded</span></div>
         </div>
         <ul className="howlist">
-          <li><b>Most challengers have no match score.</b> Someone who has never served in Congress has no votes there for us to read, and few campaign sites have been read.</li>
+          <li><b>Most challengers have no match score.</b> Someone who has never held office has no votes for us to read, and few campaign sites have been read.</li>
           <li><b>Most statements come from Wikipedia so far,</b> not the candidate directly. Those are labeled “Reported position.”</li>
-          <li><b>State votes are shown but not scored yet.</b></li>
+          <li><b>State records are partly read.</b> Only the most contested state bills count toward positions so far, and we judged those by their titles.</li>
         </ul>
         <div className="onfile">
           <table>

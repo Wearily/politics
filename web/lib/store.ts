@@ -6,10 +6,12 @@ export const STORE = "poltics.quiz.v1";
 export type Saved = {
   bankVersion: number;
   answers: [string, Answer][];
-  important: string[];
+  important: string[];              // what matters most: topic and issue ids (lib/picks.ts)
   importanceDone: boolean;
   flips: Record<string, boolean>;   // question id -> statement B shown first
   view: "quiz" | "profile";
+  focus?: { from: number; on?: string[] } | null;   // asking about certain issues, since this many answers: `on`, or whatever was picked
+  placing?: boolean;                // still to be asked where they vote
 };
 
 export const fresh = (bankVersion: number): Saved =>

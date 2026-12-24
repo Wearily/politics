@@ -81,7 +81,7 @@ def read_files(folder: Path = FOLDER) -> dict[tuple[int, str], list[dict]]:
 
 def run(conn: psycopg.Connection, folder: Path = FOLDER, commit: bool = True) -> dict:
     files = read_files(folder)
-    addresses = {(cycle, publish.slug(state, special, district, office, cycle)): race_id
+    addresses = {(cycle, publish.slug(state, special, district, office, cycle if office == "us_president" else None)): race_id
                  for race_id, state, special, district, office, cycle in conn.execute(
                      "select id, state, is_special, district, office, cycle from race")}
     version = conn.execute("select coalesce(max(version), 1) from axis where race_id is null").fetchone()[0]

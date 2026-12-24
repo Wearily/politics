@@ -3,7 +3,7 @@ import { longDate } from "../lib/format";
 
 // One thing a position rests on: a vote, a bill, or a quote, with its source.
 
-const ACTION: Record<string, string> = { sponsorship: "Sponsored", cosponsorship: "Co-sponsored" };
+const ACTION: Record<string, string> = { sponsorship: "Sponsored", cosponsorship: "Co-sponsored", signature: "Signed as governor", veto: "Vetoed as governor" };
 
 export function StandItem({ item }: { item: StandEvidence }) {
   if (item.type === "passage") {

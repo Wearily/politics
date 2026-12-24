@@ -57,7 +57,10 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
   // and everyone while the race is still in its primaries.
   const latest = groups.find((item) => item.id.startsWith("general_runoff:")) ?? groups.find((item) => item.id.startsWith("general:"));
   const [chosen, setChosen] = useState(latest?.id ?? "all");
-  const [tab, setTab] = useState("results");
+  // A race still years off has nothing to count and no polls: it is its people and where they stand.
+  const counted = props.lines > 0, polled = Object.keys(props.polls).length > 0;
+  const tabs = TABS.filter((item) => (item.id !== "results" || counted) && (item.id !== "polls" || polled));
+  const [tab, setTab] = useState(tabs[0].id);
   const group = groups.find((item) => item.id === chosen) ?? EVERYONE;
   const matched = useRaceMatch(props.raceId, props.candidates.some((person) => Object.keys(person.positions ?? {}).length > 0));
   // With quiz answers saved, the people closest to you come first; otherwise the order the race file gives.
@@ -72,12 +75,12 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
   // Arrow keys move along the tabs, as they do in any set of tabs.
   const onTabKey = (event: KeyboardEvent) => {
     const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-    const here = TABS.findIndex((item) => item.id === tab);
-    const next = event.key === "Home" ? 0 : event.key === "End" ? TABS.length - 1 : step ? (here + step + TABS.length) % TABS.length : null;
+    const here = tabs.findIndex((item) => item.id === tab);
+    const next = event.key === "Home" ? 0 : event.key === "End" ? tabs.length - 1 : step ? (here + step + tabs.length) % tabs.length : null;
     if (next === null) return;
     event.preventDefault();
-    setTab(TABS[next].id);
-    document.getElementById(`tab-${TABS[next].id}`)?.focus();
+    setTab(tabs[next].id);
+    document.getElementById(`tab-${tabs[next].id}`)?.focus();
   };
   return (
     <>
@@ -91,24 +94,24 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
 
       {/* On a phone one panel shows at a time; on a wide screen they sit side by side. */}
       <div className="tabs" role="tablist" aria-label="Sections">
-        {TABS.map((item) => (
+        {tabs.map((item) => (
           <button key={item.id} id={`tab-${item.id}`} role="tab" aria-selected={tab === item.id} aria-controls={`panel-${item.id}`}
                   tabIndex={tab === item.id ? 0 : -1} onKeyDown={onTabKey} onClick={() => setTab(item.id)}>{item.label}</button>
         ))}
       </div>
-      <div className="racegrid" data-tab={tab}>
-        <div className="panel p-results" id="panel-results" role="tabpanel" aria-labelledby="tab-results">
+      <div className={counted ? "racegrid" : "racegrid uncounted"} data-tab={tab}>
+        {counted && <div className="panel p-results" id="panel-results" role="tabpanel" aria-labelledby="tab-results">
           <RaceResults rows={props.lines} raceId={props.raceId} focus={group.id.includes(":") ? group.id : null} />
-        </div>
-        <div className="panel p-polls" id="panel-polls" role="tabpanel" aria-labelledby="tab-polls">
+        </div>}
+        {polled && <div className="panel p-polls" id="panel-polls" role="tabpanel" aria-labelledby="tab-polls">
           <Polls data={props.polls[group.id.includes(":") ? group.id : "general:"] ?? null} />
-        </div>
+        </div>}
         <div className="panel p-issues" id="panel-issues" role="tabpanel" aria-labelledby="tab-issues">
           <RaceIssues raceId={props.raceId} only={group.id === "all" ? null : people.map((person) => person.id)} />
         </div>
         <div className="panel p-people" id="panel-people" role="tabpanel" aria-labelledby="tab-people">
-          <h2 className="sub">{people.length} {people.length === 1 ? "candidate" : "candidates"}</h2>
-          <MatchIntro state={matched} raceId={props.raceId} />
+          <h2 className="sub">{people.length === 0 ? "No one has announced yet" : `${people.length} ${people.length === 1 ? "candidate" : "candidates"}`}</h2>
+          {people.length > 0 && <MatchIntro state={matched} raceId={props.raceId} />}
           {comparable.length > 1 && <p className="small"><Link href={`/compare?race=${props.raceId}&who=${comparable.slice(0, 2).map((person) => person.id).join(",")}`}>Compare candidates side by side</Link></p>}
           <ul className="cards">{first.map((person) => <Card key={person.id} person={person} early={early} matched={matched} />)}</ul>
           {rest.length > 0 && (
@@ -126,7 +129,7 @@ export function RaceField(props: { raceId: string; candidates: Candidate[]; byPa
 const STAGE: Record<string, string> = { primary: "primary", primary_runoff: "primary runoff", general: "general election", general_runoff: "general runoff" };
 
 // How the race ended for this person, from the last contest they were in.
-const STATUS: Record<string, string> = { declared: "Declared", exploring: "Exploring a run", interested: "Says they may run" };
+const STATUS: Record<string, string> = { declared: "Declared", undecided: "Has not said if they will run", exploring: "Exploring a run", interested: "Says they may run" };
 
 // Someone who quit after ballots were printed still shows up in the count.
 function stayed(person: Candidate): string | null {
@@ -150,7 +153,7 @@ function smallShare(person: Candidate): number | null {
   const money = person.money;
   // Earlier years' donations are not split by size, so they are left out of both sides.
   const split = money ? money.total - money.sources.earlier : 0;
-  return money && split > 0 ? Math.round((money.sources.small / split) * 100) : null;
+  return money && split > 0 && money.sources.small + money.sources.large > 0 ? Math.round((money.sources.small / split) * 100) : null;
 }
 
 function Card({ person, early, matched }: { person: Candidate; early: boolean; matched: RaceMatch }) {

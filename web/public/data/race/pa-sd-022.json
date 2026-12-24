@@ -7,6 +7,7 @@
  "district": "022",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 10649,
@@ -44,7 +45,32 @@
     "to": null
    },
    "votes_on_record": 700,
-   "positions": {},
+   "positions": {
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.586
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.235,
+      0.415
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      0.5,
+      0.602
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.5,
+      0.353
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

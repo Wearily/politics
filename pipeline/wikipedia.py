@@ -101,7 +101,12 @@ def _file(title: str) -> str:
 
 def _query(titles: list[str], sleep=time.sleep, **params) -> dict[str, dict]:
     """title -> page, for up to 50 titles in as few requests as the service will answer in."""
-    pages, more = {}, {}
+    return _query_with_redirects(titles, sleep, **params)[0]
+
+
+def _query_with_redirects(titles: list[str], sleep=time.sleep, **params) -> tuple[dict[str, dict], dict[str, str]]:
+    """The pages, and which title each one asked for led to."""
+    pages, leads, more = {}, {}, {}
     while True:
         for wait in (15, 60, None):
             response = requests.get(API, timeout=120, headers={"User-Agent": "candidate-data-pipeline/0.1"}, params={
@@ -113,9 +118,14 @@ def _query(titles: list[str], sleep=time.sleep, **params) -> dict[str, dict]:
         data = response.json()
         for page in data.get("query", {}).get("pages", []):
             pages.setdefault(page["title"], {}).update(page)
+        for step in data.get("query", {}).get("normalized", []) + data.get("query", {}).get("redirects", []):
+            leads[step["from"]] = step["to"]
         more = data.get("continue")
         if not more:
-            return pages
+            for title in titles:                                   # tidied first, then redirected
+                while leads.get(leads.get(title)) and leads[leads[title]] != leads[title]:
+                    leads[title] = leads[leads[title]]
+            return pages, leads
 
 
 def refresh_saved(match: str = "", pause: float = 1) -> dict:
@@ -378,9 +388,9 @@ def sortname(text: str) -> str:
         positional = [a for a in args if "=" not in a]
         dab = next((a.split("=", 1)[1] for a in args if a.startswith("dab=")), None)
         name = " ".join(positional[:2]).strip()
-        article = positional[2] if len(positional) > 2 else (f"{name} ({dab})" if dab else name)
+        article = positional[2] if len(positional) > 2 and positional[2] else (f"{name} ({dab})" if dab else name)
         return f"[[{article}|{name}]]"
-    return re.sub(r"\{\{\s*sortname\s*\|([^{}]*)\}\}", link, text, flags=re.I)
+    return re.sub(r"\{\{\s*sort ?name\s*\|([^{}]*)\}\}", link, text, flags=re.I)
 
 
 def results_wikitable(wikitext: str) -> str:

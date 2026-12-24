@@ -81,7 +81,7 @@ def plan(races: list[elections.Election], generals: dict[str, date | None], wait
             continue
         served = set()
         for election in races:
-            if stage.name in election.office.unsupported or (stage.name == "field" and not election.spec.get("field")):
+            if stage.name in election.office.unsupported or (stage.name == "field" and not (election.spec.get("field") or election.spec.get("overview"))):
                 continue
             shares = "all" if stage.name in SHARED else election.cycle if stage.name in BY_CYCLE else election.id
             if shares in served:

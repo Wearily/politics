@@ -34,6 +34,7 @@ export default function Landing() {
         {house.length > 0 && <Link className="secondary" href="/house">{house.length} House races, with maps</Link>}
         {governors.length > 0 && <Link className="secondary" href="/governors">{governors.length} governor races</Link>}
         {legislatures().length > 0 && <Link className="secondary" href="/legislatures">State legislatures: members and votes</Link>}
+        {senateRaces(2028).length > 0 && <Link className="secondary" href="/races/2028">2028 races: who holds each seat</Link>}
         {president && <Link className="secondary" href={`/race/${president.id}`}>President {president.id.split("-")[1]}: who is running</Link>}
       </section>
     </main>

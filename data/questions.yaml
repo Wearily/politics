@@ -359,7 +359,7 @@ questions:
     b: Adults who can work should have to work or train to receive aid.
     axes: {safety_work: 1}
   - id: q_safety_housing
-    topic: safety
+    topic: housing
     a: Housing gets cheaper when rules are cut and builders can build more.
     b: Housing gets cheaper when government funds affordable homes and helps with rent.
     axes: {safety_housing: 1}
@@ -368,3 +368,357 @@ questions:
     a: Every family with children should get a monthly payment, working or not.
     b: Tax breaks for children should go to parents who work.
     axes: {safety_family: 1}
+
+  # ---- econ, more issues
+  - id: q_econ_tips
+    topic: econ
+    a: Tips and overtime pay should not be taxed.
+    b: "All pay should be taxed by the same rules, whether it is tips, overtime or salary."
+    axes: {econ_tips: 1}
+  - id: q_econ_debt
+    topic: econ
+    a: The federal government should be required to balance its budget.
+    b: "Borrowing for important needs is fine, and a strict limit would do harm."
+    axes: {econ_debt: 1}
+  - id: q_econ_banks
+    topic: econ
+    a: Banks and credit card companies need tougher rules and a strong consumer watchdog.
+    b: Rules on banks and lenders have gone too far and make credit harder to get.
+    axes: {econ_banks: 1}
+  - id: q_econ_crypto
+    topic: econ
+    a: Cryptocurrency should follow the same strict rules as banks and stocks.
+    b: Cryptocurrency should have light rules so the industry can grow in America.
+    axes: {econ_crypto: 1}
+  - id: q_econ_industry
+    topic: econ
+    a: "Government should invest in key industries, such as computer chips, to keep factories here."
+    b: Government should not pick winners by giving public money to certain industries.
+    axes: {econ_industry: 1}
+  - id: q_econ_state_tax
+    topic: econ
+    a: "State income and property taxes should be cut, even if services shrink."
+    b: State taxes should be kept or raised to pay for schools and services.
+    axes: {econ_state_tax: 1}
+
+  # ---- health, more issues
+  - id: q_health_aca
+    topic: health
+    a: "The Affordable Care Act should be kept, with more help paying for premiums."
+    b: "The Affordable Care Act should be repealed or replaced with cheaper, more flexible plans."
+    axes: {health_aca: 1}
+  - id: q_health_vaccines
+    topic: health
+    a: Schools and some workplaces should require vaccines to protect everyone.
+    b: "Vaccines should be a personal choice, never a requirement."
+    axes: {health_vaccines: 1}
+  - id: q_health_mental
+    topic: health
+    a: Government should spend more on mental health and addiction care and make insurers cover it.
+    b: "Mental health and addiction care is better left to states, insurers and local groups."
+    axes: {health_mental: 1}
+  - id: q_health_bills
+    topic: health
+    a: Government should limit what hospitals charge and how medical debt is collected.
+    b: Government limits on medical prices would lead to less care. Let hospitals and insurers compete.
+    axes: {health_bills: 1}
+
+  # ---- imm, more issues
+  - id: q_imm_border
+    topic: imm
+    a: The border needs more walls and more agents.
+    b: "Border money should go to judges and processing, not more walls."
+    axes: {imm_border: 1}
+  - id: q_imm_cities
+    topic: imm
+    a: Local police should have to help federal immigration officers.
+    b: Cities and states should be able to keep their police out of immigration enforcement.
+    axes: {imm_cities: 1}
+  - id: q_imm_workers
+    topic: imm
+    a: "Employers need more visas for foreign workers, from farm hands to engineers."
+    b: Work visas should be cut back so jobs go to Americans first.
+    axes: {imm_workers: 1}
+  - id: q_imm_benefits
+    topic: imm
+    a: Public benefits should go to citizens only.
+    b: Immigrants who live and work here should be able to get public benefits.
+    axes: {imm_benefits: 1}
+  - id: q_imm_refugees
+    topic: imm
+    a: America should take in more refugees fleeing war and persecution.
+    b: America should take in very few refugees and end temporary protections.
+    axes: {imm_refugees: 1}
+
+  # ---- repro, more issues
+  - id: q_repro_funding
+    topic: repro
+    a: Public money should not go to abortions or to groups that provide them.
+    b: Public health insurance should cover abortion like other care.
+    axes: {repro_funding: 1}
+
+  # ---- guns, more issues
+  - id: q_guns_industry
+    topic: guns
+    a: Victims of shootings should be able to sue gun makers and sellers.
+    b: Gun makers and sellers should not be sued for crimes other people commit.
+    axes: {guns_industry: 1}
+  - id: q_guns_schools
+    topic: guns
+    a: Trained teachers and staff should be able to carry guns to protect students.
+    b: "Guns do not belong in schools, even in the hands of staff."
+    axes: {guns_schools: 1}
+
+  # ---- energy, more issues
+  - id: q_energy_nuclear
+    topic: energy
+    a: America should build more nuclear power plants.
+    b: Nuclear power is too risky and costly to expand.
+    axes: {energy_nuclear: 1}
+  - id: q_energy_permits
+    topic: energy
+    a: Energy projects take too long to approve. Reviews should be shorter.
+    b: "Pipelines, mines and power lines need full environmental review, even if it takes years."
+    axes: {energy_permits: 1}
+  - id: q_energy_cars
+    topic: energy
+    a: Government should help more people switch to electric cars.
+    b: Government should end electric car incentives and rules that limit gas cars.
+    axes: {energy_cars: 1}
+  - id: q_energy_pollution
+    topic: energy
+    a: "Limits on air and water pollution should be stronger, even if businesses pay more."
+    b: Pollution rules cost too much and should be cut back.
+    axes: {energy_pollution: 1}
+
+  # ---- edu, more issues
+  - id: q_edu_teachers
+    topic: edu
+    a: "Teachers should be paid more, and their unions protected."
+    b: "Teacher pay should depend on results, and unions should have less power."
+    axes: {edu_teachers: 1}
+  - id: q_edu_preschool
+    topic: edu
+    a: Every child should be able to attend free public preschool.
+    b: "Preschool should be up to families and states, not a public program for all."
+    axes: {edu_preschool: 1}
+  - id: q_edu_meals
+    topic: edu
+    a: Schools should give free meals to every student.
+    b: Free school meals should go only to families who cannot afford them.
+    axes: {edu_meals: 1}
+
+  # ---- foreign, more issues
+  - id: q_foreign_iran
+    topic: foreign
+    a: A negotiated agreement is the best way to stop Iran from getting a nuclear weapon.
+    b: Only heavy sanctions and the use of force will stop Iran.
+    axes: {foreign_iran: 1}
+  - id: q_foreign_war
+    topic: foreign
+    a: Presidents should need approval from Congress before using military force.
+    b: "Presidents must be free to use military force quickly, without waiting for Congress."
+    axes: {foreign_war: 1}
+  - id: q_foreign_aid
+    topic: foreign
+    a: America should give more aid to fight hunger and disease abroad.
+    b: Most foreign aid should end so the money can be used at home.
+    axes: {foreign_aid: 1}
+  - id: q_foreign_taiwan
+    topic: foreign
+    a: America should promise to defend Taiwan if China attacks.
+    b: America should stay out of any conflict between China and Taiwan.
+    axes: {foreign_taiwan: 1}
+
+  # ---- justice, more issues
+  - id: q_justice_bail
+    topic: justice
+    a: People should not sit in jail before trial because they cannot pay bail.
+    b: Cash bail keeps communities safe and should be used more.
+    axes: {justice_bail: 1}
+  - id: q_justice_fentanyl
+    topic: justice
+    a: Fentanyl dealers should face much longer prison terms.
+    b: Money spent on treatment and prevention saves more lives than longer prison terms.
+    axes: {justice_fentanyl: 1}
+  - id: q_justice_troops
+    topic: justice
+    a: The president should send troops or federal agents to cities with high crime.
+    b: Troops should not police American cities unless a state asks for help.
+    axes: {justice_troops: 1}
+
+  # ---- rights, more issues
+  - id: q_rights_sports
+    topic: rights
+    a: Transgender students should be able to play on teams that match their gender identity.
+    b: "Girls' and women's teams should be limited to athletes who were female at birth."
+    axes: {rights_sports: 1}
+  - id: q_rights_marriage
+    topic: rights
+    a: Same-sex marriage should be protected by law in every state.
+    b: Marriage should be defined as between a man and a woman.
+    axes: {rights_marriage: 1}
+  - id: q_rights_religion
+    topic: rights
+    a: Religion should be kept out of public schools and government.
+    b: Prayer and religious displays belong in public schools and public life.
+    axes: {rights_religion: 1}
+  - id: q_rights_workplace
+    topic: rights
+    a: Laws on equal pay and workplace discrimination should be stronger.
+    b: Current laws are enough. New ones mostly bring lawsuits and paperwork.
+    axes: {rights_workplace: 1}
+  - id: q_rights_tribes
+    topic: rights
+    a: "Tribal nations should have more control over their land, courts and services."
+    b: State and federal laws should apply on tribal lands the same as anywhere else.
+    axes: {rights_tribes: 1}
+
+  # ---- gov, more issues
+  - id: q_gov_districts
+    topic: gov
+    a: "Independent commissions, not politicians, should draw election districts."
+    b: Elected state lawmakers should draw election districts.
+    axes: {gov_districts: 1}
+  - id: q_gov_stocks
+    topic: gov
+    a: Members of Congress should not be allowed to trade stocks.
+    b: Members of Congress should be able to invest like anyone else if they report it.
+    axes: {gov_stocks: 1}
+  - id: q_gov_terms
+    topic: gov
+    a: Members of Congress should have term limits.
+    b: "Voters should decide how long someone serves, with no set limit."
+    axes: {gov_terms: 1}
+  - id: q_gov_workers
+    topic: gov
+    a: Federal workers should be protected from mass layoffs and political firings.
+    b: "The federal workforce should be much smaller, and workers easier to fire."
+    axes: {gov_workers: 1}
+  - id: q_gov_agencies
+    topic: gov
+    a: Congress should have to approve major rules written by federal agencies.
+    b: Agency experts should be able to write rules without Congress approving each one.
+    axes: {gov_agencies: 1}
+  - id: q_gov_statehood
+    topic: gov
+    a: "Washington, D.C. and Puerto Rico should be able to become states."
+    b: There should be no new states.
+    axes: {gov_statehood: 1}
+  - id: q_gov_electoral
+    topic: gov
+    a: The candidate with the most votes nationwide should become president.
+    b: "The Electoral College should stay, so that smaller states keep their voice."
+    axes: {gov_electoral: 1}
+
+  # ---- tech, more issues
+  - id: q_tech_kids
+    topic: tech
+    a: Social media companies should have to check ages and protect children by law.
+    b: "Parents, not government, should decide what children do online."
+    axes: {tech_kids: 1}
+  - id: q_tech_datacenters
+    topic: tech
+    a: Data centers should face limits and pay the full cost of the power they use.
+    b: Data centers bring jobs and investment and should be approved faster.
+    axes: {tech_datacenters: 1}
+  - id: q_tech_foreign_apps
+    topic: tech
+    a: "Apps controlled by rival countries, such as China, should be banned or sold."
+    b: Government should not ban apps that Americans choose to use.
+    axes: {tech_foreign_apps: 1}
+
+  # ---- safety, more issues
+  - id: q_safety_medicare
+    topic: safety
+    a: "Medicare should cover more, such as dental, vision and hearing care."
+    b: Private plans should play a larger role in Medicare.
+    axes: {safety_medicare: 1}
+  - id: q_safety_childcare
+    topic: safety
+    a: Government should pay part of child care costs so no family pays too much.
+    b: Fewer rules and lower taxes would help parents more than a child care program.
+    axes: {safety_childcare: 1}
+  - id: q_safety_disability
+    topic: safety
+    a: Disability benefits and home care should be expanded.
+    b: Disability programs need stricter rules on who qualifies.
+    axes: {safety_disability: 1}
+
+  # ---- Housing. No broad opening question: asked of people who pick it, and later in the quiz
+  - id: q_housing_zoning
+    topic: housing
+    a: "Cities should have to allow more homes, including apartments, in more neighborhoods."
+    b: Local residents should decide what gets built in their neighborhood.
+    axes: {housing_zoning: 1}
+  - id: q_housing_rent
+    topic: housing
+    a: There should be limits on how much landlords can raise the rent.
+    b: Rent limits lead to fewer homes. Owners should set the rent.
+    axes: {housing_rent: 1}
+  - id: q_housing_homeless
+    topic: housing
+    a: "The best answer to homelessness is housing, with help offered but not required."
+    b: Cities should clear camps and require treatment for addiction and mental illness.
+    axes: {housing_homeless: 1}
+  - id: q_housing_investors
+    topic: housing
+    a: Large investment companies should be barred from buying up houses.
+    b: Limits on who can buy houses would do more harm than good.
+    axes: {housing_investors: 1}
+
+  # ---- Infrastructure and disasters. No broad opening question: asked of people who pick it, and later in the quiz
+  - id: q_infra_transit
+    topic: infra
+    a: More transportation money should go to trains and buses.
+    b: "Transportation money should go to roads and bridges, which most people use."
+    axes: {infra_transit: 1}
+  - id: q_infra_internet
+    topic: infra
+    a: Government should help pay for internet access and set rules for providers.
+    b: Private companies build better internet service with fewer rules and no public money.
+    axes: {infra_internet: 1}
+  - id: q_infra_disasters
+    topic: infra
+    a: The federal government should lead and pay for most disaster relief.
+    b: "States should handle disasters themselves, with much less from Washington."
+    axes: {infra_disasters: 1}
+
+  # ---- Farms, water and public lands. No broad opening question: asked of people who pick it, and later in the quiz
+  - id: q_land_farms
+    topic: land
+    a: Farmers need strong government support to get through bad years.
+    b: Farm subsidies cost too much and mostly help large farms.
+    axes: {land_farms: 1}
+  - id: q_land_public
+    topic: land
+    a: More public land should be protected from drilling and mining.
+    b: "More public land should be opened to energy, mining and local control."
+    axes: {land_public: 1}
+  - id: q_land_wildlife
+    topic: land
+    a: "Endangered animals need stronger protection, even when it limits development."
+    b: Species protections go too far and should weigh jobs and local needs.
+    axes: {land_wildlife: 1}
+  - id: q_land_water
+    topic: land
+    a: We need more dams and storage so farms and cities have enough water.
+    b: We should use less water and leave more in rivers for fish and nature.
+    axes: {land_water: 1}
+
+  # ---- Veterans and the military. No broad opening question: asked of people who pick it, and later in the quiz
+  - id: q_vets_care
+    topic: vets
+    a: Veterans are best served by well-funded VA hospitals.
+    b: "Veterans should be able to see private doctors at the VA's expense whenever they choose."
+    axes: {vets_care: 1}
+  - id: q_vets_benefits
+    topic: vets
+    a: "Veterans' benefits should be expanded, even at a high cost."
+    b: "New veterans' benefits should be added only if the cost is paid for by cuts elsewhere."
+    axes: {vets_benefits: 1}
+  - id: q_vets_social
+    topic: vets
+    a: "The military should be open to everyone who qualifies, with programs that support diversity."
+    b: The military should drop diversity programs and social policies.
+    axes: {vets_social: 1}

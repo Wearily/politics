@@ -28,7 +28,7 @@ from pydantic import ValidationError
 
 from engine import bank as bank_module
 
-from . import judgments, label_bills
+from . import issue_readings, judgments, label_bills
 
 SUMMARY_LIMIT = 24000      # characters; the few longer summaries are cut here, and the reading says so
 
@@ -102,6 +102,7 @@ def save(conn: psycopg.Connection, files: list[Path]) -> dict:
     good, problems = _read(conn, files)
     judgments.save_readings([item["record"] for item in good])
     applied = judgments.apply_readings(conn)
+    issue_readings.apply(conn)
     conn.commit()
     return {"saved": len(good), "problems": problems,
             "two_readings_disagree": sum(item["disagreed"] for item in good), "applied": applied}

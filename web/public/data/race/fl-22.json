@@ -7,6 +7,7 @@
  "district": "22",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-08-18",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 2188,
@@ -39,7 +40,32 @@
    "raised": 5335346,
    "office": null,
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_trade": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "edu_preschool": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "gov_stocks": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "safety_retirement": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

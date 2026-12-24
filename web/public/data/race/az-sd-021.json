@@ -7,6 +7,7 @@
  "district": "021",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-07-21",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5670,
@@ -44,7 +45,32 @@
     "to": null
    },
    "votes_on_record": 800,
-   "positions": {},
+   "positions": {
+    "econ_crypto": {
+     "record": [
+      -0.313,
+      0.534
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      -0.25,
+      0.319
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      0.219,
+      0.409
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.083,
+      0.597
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

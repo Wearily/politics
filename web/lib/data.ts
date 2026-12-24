@@ -8,8 +8,11 @@ export type RaceSummary = {
   id: string; state: string; name: string; special: boolean; general: string | null;
   office?: Chamber; district?: string | null; nonvoting?: boolean;
   held: boolean; has_results: boolean; candidates: number;
+  cycle?: number; holder?: Holder | null;
   winner?: { name: string; party: string | null; party_name: string } | null;
 };
+// Who holds a seat that is not up for a while, and what they have said about running again.
+export type Holder = { id: number; name: string; party: string | null; plans: "running" | "undecided" | "retiring" | "term_limited" | null; source: string | null };
 export type Chamber = "senate" | "house" | "president" | "governor" | "state-senate" | "state-house";
 // A seat as a person's page refers to it.
 export type RaceRef = {
@@ -22,7 +25,7 @@ export type Candidate = {
   photo: string | null; website: string | null; raised: number | null;
   ballots?: string[];
   withdrew?: boolean;
-  status?: "declared" | "exploring" | "interested" | null;
+  status?: "declared" | "undecided" | "exploring" | "interested" | null;
   status_source?: string | null;
   role?: string | null;
   age?: number | null;
@@ -39,6 +42,7 @@ export type Race = {
   office?: Chamber; district?: string | null; cycle?: number; nonvoting?: boolean;
   dates: { primary: string | null; primary_runoff: string | null; general: string | null; general_runoff: string | null };
   rules: { primary_type: string; primary_method: string; general_method: string; verified: boolean; check?: "agrees" | "differs" | null; check_basis?: string | null };
+  holder?: Holder | null;
   seats?: number;            // how many are elected at once, where it is more than one
   held: boolean; results: null; candidates: Candidate[];
   issues?: import("./quiz").RaceIssue[];
@@ -82,6 +86,7 @@ export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_n
   race: RaceRef | null;
   races?: RaceRef[];
   seat?: Seat | null;
+  desk?: Desk | null;
   sponsored?: { count: number; bills: { bill: string; title: string | null; date: string | null; url: string | null }[] } | null;
   offices: Office[];
   committees?: { name: string; url: string | null; role: string | null }[];
@@ -90,8 +95,11 @@ export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_n
   positions: unknown;
   stands: Stand[];
 };
+// What a governor did with the bills sent to them.
+export type DeskBill = { bill: string; title: string | null; date: string; url: string | null; overridden?: boolean };
+export type Desk = { signed: number; vetoed: number; overridden: number; from: string; to: string; newest: { vetoed: DeskBill[]; signed: DeskBill[] } };
 export type StandEvidence = {
-  kind: "record" | "stated"; type: "vote" | "sponsorship" | "cosponsorship" | "passage"; value: number; date: string | null;
+  kind: "record" | "stated"; type: "vote" | "sponsorship" | "cosponsorship" | "signature" | "veto" | "passage"; value: number; date: string | null;
   title?: string | null; bill?: string | null; url?: string | null; vote?: "yea" | "nay" | null; quote?: string | null; reported?: boolean;
 };
 export type StandPosition = { value: number; confidence: number; count: number };
@@ -116,9 +124,21 @@ import type { FeatureCollection } from "geojson";
 export const mapFile = (name: string): FeatureCollection =>
   JSON.parse(readFileSync(path.join(process.cwd(), "public", "maps", `${name}.json`), "utf8"));
 
-export const senateRaces = () => races().filter((item) => (item.office ?? "senate") === "senate");
-export const houseRaces = () => races().filter((item) => item.office === "house");
-export const governorRaces = () => races().filter((item) => item.office === "governor");
+// Election years with races on file. The first is the one whose addresses carry no year.
+export const CYCLES = [2026, 2028];
+export const cycleOf = (item: { cycle?: number }) => item.cycle ?? CYCLES[0];
+const ofYear = (office: Chamber, cycle: number) => races().filter((item) => (item.office ?? "senate") === office && cycleOf(item) === cycle);
+export const senateRaces = (cycle = CYCLES[0]) => ofYear("senate", cycle);
+export const houseRaces = (cycle = CYCLES[0]) => ofYear("house", cycle);
+export const governorRaces = (cycle = CYCLES[0]) => ofYear("governor", cycle);
+const PLANS = { running: "running again", undecided: "has not said if they will run", retiring: "not running again", term_limited: "cannot run again" };
+// One line about a race that has no winner yet: who holds the seat, or how many are in it.
+export function seatLine(item: Pick<RaceSummary, "holder" | "candidates">): string {
+  const count = `${item.candidates} ${item.candidates === 1 ? "candidate" : "candidates"}`;
+  if (!item.holder) return count;
+  const others = item.candidates - (item.holder.plans === "running" || item.holder.plans === "undecided" ? 1 : 0);
+  return `${item.holder.name}, ${PLANS[item.holder.plans ?? "undecided"]}${others > 0 ? ` · ${others} ${others === 1 ? "other" : "others"} in the race` : ""}`;
+}
 // The next presidential race, if one is published.
 export const presidentRace = () => races().filter((item) => item.office === "president").sort((x, y) => x.id.localeCompare(y.id))[0] ?? null;
 

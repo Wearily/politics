@@ -3,7 +3,7 @@
 Generated from `data/axes.yaml` and `data/questions.yaml` by
 `tools/check_bank.py`. Edit those files, not this one.
 
-13 topics, 51 axes, 64 questions.
+17 topics, 115 axes, 128 questions.
 
 How to read it: each axis runs from side A (-1) to side B (+1). Which
 side is A is arbitrary. The five lines under an axis are what a person at
@@ -108,6 +108,114 @@ Question:
 - (A) Wages should be set by employers, workers and states, not by Washington.
 - (B) Washington should raise the minimum wage and make it easier to join a union.
 
+### Tax on tips, overtime and wages
+
+A: Exempt tips and overtime from income tax  
+B: Tax all pay by the same rules
+
+| Value | Position |
+|---|---|
+| -1 | Supports permanently ending income tax on tips and overtime |
+| -0.5 | Supports limited tax breaks for tips or overtime |
+| 0 | Supports testing such breaks for a few years before deciding |
+| +0.5 | Supports phasing out special breaks for tips and overtime |
+| +1 | Opposes any special tax treatment for tips or overtime |
+
+Question:
+
+- (A) Tips and overtime pay should not be taxed.
+- (B) All pay should be taxed by the same rules, whether it is tips, overtime or salary.
+
+### National debt and balanced budgets
+
+A: Require a balanced budget  
+B: Borrow when the country needs it
+
+| Value | Position |
+|---|---|
+| -1 | Supports a constitutional amendment requiring a balanced budget |
+| -0.5 | Supports firm caps on federal spending and borrowing |
+| 0 | Supports lowering deficits gradually with no fixed limit |
+| +0.5 | Supports raising the debt limit without conditions |
+| +1 | Supports ending the debt limit and borrowing for public needs |
+
+Question:
+
+- (A) The federal government should be required to balance its budget.
+- (B) Borrowing for important needs is fine, and a strict limit would do harm.
+
+### Banks, credit cards and lenders
+
+A: Stronger rules and a strong consumer agency  
+B: Fewer rules on banks and lenders
+
+| Value | Position |
+|---|---|
+| -1 | Supports strict new limits on bank fees, interest rates and risk |
+| -0.5 | Supports stronger enforcement by the consumer finance agency |
+| 0 | Supports keeping current banking rules |
+| +0.5 | Supports easing rules for smaller banks and lenders |
+| +1 | Supports closing the consumer finance agency and cutting banking rules broadly |
+
+Question:
+
+- (A) Banks and credit card companies need tougher rules and a strong consumer watchdog.
+- (B) Rules on banks and lenders have gone too far and make credit harder to get.
+
+### Cryptocurrency
+
+A: Strict rules like those for banks  
+B: Light rules to help it grow
+
+| Value | Position |
+|---|---|
+| -1 | Supports strict limits on cryptocurrency, including bans on some uses |
+| -0.5 | Supports regulating cryptocurrency like stocks and banks |
+| 0 | Supports basic consumer protections and little else |
+| +0.5 | Supports a separate, lighter set of rules for digital assets |
+| +1 | Supports the fewest possible rules and government use of cryptocurrency |
+
+Question:
+
+- (A) Cryptocurrency should follow the same strict rules as banks and stocks.
+- (B) Cryptocurrency should have light rules so the industry can grow in America.
+
+### Public money for American industry
+
+A: Government invests in key industries  
+B: No special help for any industry
+
+| Value | Position |
+|---|---|
+| -1 | Supports large public investment and government ownership stakes in key industries |
+| -0.5 | Supports grants and tax credits for key industries |
+| 0 | Supports help only for industries vital to national security |
+| +0.5 | Supports winding down most subsidies to industry |
+| +1 | Opposes public money for any private industry |
+
+Question:
+
+- (A) Government should invest in key industries, such as computer chips, to keep factories here.
+- (B) Government should not pick winners by giving public money to certain industries.
+
+### State income and property taxes
+
+A: Lower or end them  
+B: Keep them to pay for services
+
+| Value | Position |
+|---|---|
+| -1 | Supports ending the state income tax or property tax on homes |
+| -0.5 | Supports cutting state income or property tax rates |
+| 0 | Supports keeping state tax rates where they are |
+| +0.5 | Supports modest state tax increases for schools and services |
+| +1 | Supports large state tax increases on those with the most |
+
+Question:
+
+- (A) State income and property taxes should be cut, even if services shrink.
+- (B) State taxes should be kept or raised to pay for schools and services.
+
 ## Healthcare
 
 **First question, asked of everyone**
@@ -168,6 +276,78 @@ Question:
 
 - (A) Adults who can work should have to work or train to keep Medicaid.
 - (B) Medicaid should cover more low-income people, without work conditions.
+
+### The Affordable Care Act
+
+A: Keep and expand it  
+B: Repeal it
+
+| Value | Position |
+|---|---|
+| -1 | Supports expanding the law with larger, permanent subsidies |
+| -0.5 | Supports keeping the law and extending its subsidies |
+| 0 | Supports keeping the law but letting extra subsidies end |
+| +0.5 | Supports allowing cheaper plans that do not meet the law's rules |
+| +1 | Supports repealing the law |
+
+Question:
+
+- (A) The Affordable Care Act should be kept, with more help paying for premiums.
+- (B) The Affordable Care Act should be repealed or replaced with cheaper, more flexible plans.
+
+### Vaccines and public health powers
+
+A: Vaccine requirements protect everyone  
+B: Vaccines are a personal choice
+
+| Value | Position |
+|---|---|
+| -1 | Supports broad vaccine requirements with few exemptions |
+| -0.5 | Supports school vaccine requirements with limited exemptions |
+| 0 | Supports recommending vaccines and leaving requirements to states |
+| +0.5 | Supports broad exemptions and limits on mandates |
+| +1 | Opposes all vaccine requirements |
+
+Question:
+
+- (A) Schools and some workplaces should require vaccines to protect everyone.
+- (B) Vaccines should be a personal choice, never a requirement.
+
+### Mental health and addiction care
+
+A: More public funding and coverage rules  
+B: Leave it to states, insurers and communities
+
+| Value | Position |
+|---|---|
+| -1 | Supports guaranteed mental health and addiction care paid for publicly |
+| -0.5 | Supports more federal funding and stronger insurance coverage rules |
+| 0 | Supports keeping current programs and funding |
+| +0.5 | Supports giving states more control with fewer federal rules |
+| +1 | Supports cutting federal programs and relying on communities |
+
+Question:
+
+- (A) Government should spend more on mental health and addiction care and make insurers cover it.
+- (B) Mental health and addiction care is better left to states, insurers and local groups.
+
+### Hospital bills and medical debt
+
+A: Limits on prices and medical debt  
+B: Let hospitals and insurers set prices
+
+| Value | Position |
+|---|---|
+| -1 | Supports government limits on hospital prices and canceling medical debt |
+| -0.5 | Supports banning surprise bills and keeping medical debt off credit reports |
+| 0 | Supports requiring hospitals to post prices, without limits |
+| +0.5 | Supports easing price and billing rules for hospitals and insurers |
+| +1 | Opposes government rules on medical prices and billing |
+
+Question:
+
+- (A) Government should limit what hospitals charge and how medical debt is collected.
+- (B) Government limits on medical prices would lead to less care. Let hospitals and insurers compete.
 
 ## Immigration
 
@@ -248,6 +428,96 @@ Question:
 - (A) Most people who cross the border to claim asylum should be turned back quickly.
 - (B) People who reach the border should get a full hearing on their asylum claim.
 
+### Border walls and patrols
+
+A: Build more walls and add agents  
+B: Fewer barriers, more judges and processing
+
+| Value | Position |
+|---|---|
+| -1 | Supports finishing a border wall and sending the military to the border |
+| -0.5 | Supports more barriers, agents and technology |
+| 0 | Supports technology and staffing without new walls |
+| +0.5 | Supports shifting border money to judges and processing |
+| +1 | Supports taking down barriers and cutting border patrols |
+
+Question:
+
+- (A) The border needs more walls and more agents.
+- (B) Border money should go to judges and processing, not more walls.
+
+### Local police and immigration enforcement
+
+A: Require local help with enforcement  
+B: Let cities and states decline
+
+| Value | Position |
+|---|---|
+| -1 | Supports penalties and loss of funding for places that do not cooperate |
+| -0.5 | Supports requiring local jails to honor immigration requests |
+| 0 | Supports cooperation only for people convicted of serious crimes |
+| +0.5 | Supports letting cities and states decide for themselves |
+| +1 | Supports barring local police from immigration enforcement |
+
+Question:
+
+- (A) Local police should have to help federal immigration officers.
+- (B) Cities and states should be able to keep their police out of immigration enforcement.
+
+### Visas for foreign workers
+
+A: More visas for needed workers  
+B: Fewer, to protect American workers
+
+| Value | Position |
+|---|---|
+| -1 | Supports large increases in work visas at all skill levels |
+| -0.5 | Supports more visas for specific fields such as farming and medicine |
+| 0 | Supports keeping current limits |
+| +0.5 | Supports lower limits and higher wage rules for work visas |
+| +1 | Supports ending most work visa programs |
+
+Question:
+
+- (A) Employers need more visas for foreign workers, from farm hands to engineers.
+- (B) Work visas should be cut back so jobs go to Americans first.
+
+### Public benefits for immigrants
+
+A: Citizens only  
+B: Open to immigrants who qualify
+
+| Value | Position |
+|---|---|
+| -1 | Supports limiting public benefits to citizens |
+| -0.5 | Supports longer waits before legal immigrants can get benefits |
+| 0 | Supports current rules, with most benefits for legal residents only |
+| +0.5 | Supports ending waiting periods for legal immigrants |
+| +1 | Supports opening benefits to immigrants regardless of status |
+
+Question:
+
+- (A) Public benefits should go to citizens only.
+- (B) Immigrants who live and work here should be able to get public benefits.
+
+### Refugees and humanitarian protection
+
+A: Accept more  
+B: Accept few or none
+
+| Value | Position |
+|---|---|
+| -1 | Supports large increases in refugees and lasting protection for those here |
+| -0.5 | Supports admitting more refugees each year |
+| 0 | Supports a moderate number with careful screening |
+| +0.5 | Supports sharply lower numbers and ending temporary protections |
+| +1 | Supports ending refugee admissions |
+
+Question:
+
+- (A) America should take in more refugees fleeing war and persecution.
+- (B) America should take in very few refugees and end temporary protections.
+
 ## Abortion and reproductive health
 
 **First question, asked of everyone**
@@ -308,6 +578,24 @@ Question:
 
 - (A) Federal law should guarantee access to abortion pills, IVF and birth control.
 - (B) States should be able to limit abortion pills and regulate fertility treatment.
+
+### Public money and abortion
+
+A: No public money for abortion or its providers  
+B: Public insurance should cover it
+
+| Value | Position |
+|---|---|
+| -1 | Supports barring all public money to any group that provides abortions |
+| -0.5 | Supports a permanent ban on federal money for abortions |
+| 0 | Supports keeping yearly limits on federal funding, with exceptions |
+| +0.5 | Supports funding providers for other care, such as cancer screening |
+| +1 | Supports covering abortion in public insurance programs |
+
+Question:
+
+- (A) Public money should not go to abortions or to groups that provide them.
+- (B) Public health insurance should cover abortion like other care.
 
 ## Guns
 
@@ -388,6 +676,42 @@ Question:
 - (A) A judge should be able to temporarily take guns from someone shown to be dangerous.
 - (B) Nobody should lose their guns without being convicted of a crime.
 
+### Lawsuits against gun makers
+
+A: Let victims sue  
+B: Protect makers and sellers from lawsuits
+
+| Value | Position |
+|---|---|
+| -1 | Supports ending all special legal protection for gun makers |
+| -0.5 | Supports allowing lawsuits over careless sales or marketing |
+| 0 | Supports keeping current protections and exceptions |
+| +0.5 | Supports stronger protection from lawsuits for gun makers |
+| +1 | Supports full protection from lawsuits over crimes by others |
+
+Question:
+
+- (A) Victims of shootings should be able to sue gun makers and sellers.
+- (B) Gun makers and sellers should not be sued for crimes other people commit.
+
+### Guns and safety in schools
+
+A: Allow trained staff to carry  
+B: Keep guns out of schools
+
+| Value | Position |
+|---|---|
+| -1 | Supports arming trained teachers and staff nationwide |
+| -0.5 | Supports letting each school allow trained staff to carry |
+| 0 | Supports armed police in schools, but not armed staff |
+| +0.5 | Supports spending on counselors and secure buildings over armed guards |
+| +1 | Opposes all guns in schools, including those of police |
+
+Question:
+
+- (A) Trained teachers and staff should be able to carry guns to protect students.
+- (B) Guns do not belong in schools, even in the hands of staff.
+
 ## Climate and energy
 
 **First question, asked of everyone**
@@ -448,6 +772,78 @@ Question:
 
 - (A) Pollution limits on cars and power plants cost too much and should be eased.
 - (B) Pollution limits on cars and power plants should be tightened.
+
+### Nuclear power
+
+A: Build more  
+B: Phase it out
+
+| Value | Position |
+|---|---|
+| -1 | Supports large public investment in new nuclear plants |
+| -0.5 | Supports faster approval of new reactors |
+| 0 | Supports keeping existing plants running |
+| +0.5 | Supports no new plants until waste and safety problems are solved |
+| +1 | Supports closing nuclear plants |
+
+Question:
+
+- (A) America should build more nuclear power plants.
+- (B) Nuclear power is too risky and costly to expand.
+
+### Approving pipelines, mines and power lines
+
+A: Faster approval  
+B: Full environmental review
+
+| Value | Position |
+|---|---|
+| -1 | Supports exempting most energy projects from environmental review |
+| -0.5 | Supports strict deadlines and limits on lawsuits |
+| 0 | Supports modest speedups that keep current reviews |
+| +0.5 | Supports stronger review and more say for nearby communities |
+| +1 | Supports blocking new pipelines and mines |
+
+Question:
+
+- (A) Energy projects take too long to approve. Reviews should be shorter.
+- (B) Pipelines, mines and power lines need full environmental review, even if it takes years.
+
+### Electric cars and fuel rules
+
+A: Help drivers switch to electric  
+B: No mandates or incentives
+
+| Value | Position |
+|---|---|
+| -1 | Supports ending sales of new gas cars by a set date |
+| -0.5 | Supports tax credits and chargers for electric cars |
+| 0 | Supports letting buyers choose, with current fuel rules |
+| +0.5 | Supports ending electric car incentives |
+| +1 | Supports barring any rule that limits gas cars |
+
+Question:
+
+- (A) Government should help more people switch to electric cars.
+- (B) Government should end electric car incentives and rules that limit gas cars.
+
+### Clean air and water rules
+
+A: Stronger limits on pollution  
+B: Fewer limits on business and landowners
+
+| Value | Position |
+|---|---|
+| -1 | Supports much stricter limits on pollution of all kinds |
+| -0.5 | Supports tighter limits on specific pollutants |
+| 0 | Supports keeping current rules |
+| +0.5 | Supports easing rules that cost businesses and landowners the most |
+| +1 | Supports broad cuts to federal pollution rules |
+
+Question:
+
+- (A) Limits on air and water pollution should be stronger, even if businesses pay more.
+- (B) Pollution rules cost too much and should be cut back.
 
 ## Education
 
@@ -527,6 +923,60 @@ Question:
 
 - (A) Parents and lawmakers should be able to keep certain topics and books out of schools.
 - (B) Teachers and librarians should decide what is taught and what is on the shelves.
+
+### Teacher pay and unions
+
+A: Raise pay and protect unions  
+B: Tie pay to results and limit unions
+
+| Value | Position |
+|---|---|
+| -1 | Supports a high minimum salary for all teachers and stronger unions |
+| -0.5 | Supports raising teacher pay across the board |
+| 0 | Supports leaving pay to local districts |
+| +0.5 | Supports pay based on performance over seniority |
+| +1 | Supports ending bargaining rights for teachers' unions |
+
+Question:
+
+- (A) Teachers should be paid more, and their unions protected.
+- (B) Teacher pay should depend on results, and unions should have less power.
+
+### Preschool
+
+A: Free public preschool for all  
+B: Leave it to families
+
+| Value | Position |
+|---|---|
+| -1 | Supports free public preschool for every child |
+| -0.5 | Supports more money for programs such as Head Start |
+| 0 | Supports keeping current programs |
+| +0.5 | Supports turning programs over to states with fewer rules |
+| +1 | Supports ending federal preschool programs |
+
+Question:
+
+- (A) Every child should be able to attend free public preschool.
+- (B) Preschool should be up to families and states, not a public program for all.
+
+### School meals
+
+A: Free meals for every student  
+B: Free only for families in need
+
+| Value | Position |
+|---|---|
+| -1 | Supports free school meals for every student |
+| -0.5 | Supports making many more students eligible |
+| 0 | Supports current rules, based on family income |
+| +0.5 | Supports stricter checks on who gets free meals |
+| +1 | Supports cutting federal school meal programs |
+
+Question:
+
+- (A) Schools should give free meals to every student.
+- (B) Free school meals should go only to families who cannot afford them.
 
 ## Foreign policy and defense
 
@@ -625,6 +1075,78 @@ Question:
 - (A) Trade with China benefits Americans and should mostly continue.
 - (B) America should cut economic ties with China, even if prices rise.
 
+### Iran
+
+A: Diplomacy and an agreement  
+B: Maximum pressure, including force
+
+| Value | Position |
+|---|---|
+| -1 | Supports lifting sanctions in return for a nuclear agreement |
+| -0.5 | Supports talks, with some sanctions kept in place |
+| 0 | Supports keeping current sanctions and the option of talks |
+| +0.5 | Supports much harsher sanctions |
+| +1 | Supports military force to stop Iran's nuclear program |
+
+Question:
+
+- (A) A negotiated agreement is the best way to stop Iran from getting a nuclear weapon.
+- (B) Only heavy sanctions and the use of force will stop Iran.
+
+### Who decides on military action
+
+A: Congress must approve first  
+B: The president needs a free hand
+
+| Value | Position |
+|---|---|
+| -1 | Supports barring any military action without a vote of Congress |
+| -0.5 | Supports ending old war authorizations and stricter limits on presidents |
+| 0 | Supports current practice, with notice to Congress |
+| +0.5 | Supports wide authority for presidents to act against threats |
+| +1 | Opposes any limit by Congress on the president's use of force |
+
+Question:
+
+- (A) Presidents should need approval from Congress before using military force.
+- (B) Presidents must be free to use military force quickly, without waiting for Congress.
+
+### Foreign aid
+
+A: Give more  
+B: Cut it sharply
+
+| Value | Position |
+|---|---|
+| -1 | Supports large increases in aid to poorer countries |
+| -0.5 | Supports moderate increases, mainly for health and hunger |
+| 0 | Supports keeping aid near current levels |
+| +0.5 | Supports cutting aid and tying it to American interests |
+| +1 | Supports ending most foreign aid |
+
+Question:
+
+- (A) America should give more aid to fight hunger and disease abroad.
+- (B) Most foreign aid should end so the money can be used at home.
+
+### Taiwan
+
+A: Commit to defend it  
+B: Stay out of any conflict
+
+| Value | Position |
+|---|---|
+| -1 | Supports a firm promise to defend Taiwan with American forces |
+| -0.5 | Supports more weapons and closer official ties |
+| 0 | Supports the current policy of arms sales with no firm promise |
+| +0.5 | Supports fewer arms sales to avoid provoking China |
+| +1 | Opposes any American role in defending Taiwan |
+
+Question:
+
+- (A) America should promise to defend Taiwan if China attacks.
+- (B) America should stay out of any conflict between China and Taiwan.
+
 ## Crime and justice
 
 **First question, asked of everyone**
@@ -704,6 +1226,60 @@ Question:
 - (A) The death penalty should be abolished.
 - (B) The death penalty should be kept for the worst crimes.
 
+### Bail and jail before trial
+
+A: End cash bail for most charges  
+B: Keep cash bail and hold more people
+
+| Value | Position |
+|---|---|
+| -1 | Supports ending cash bail for all charges |
+| -0.5 | Supports ending cash bail for minor charges |
+| 0 | Supports leaving bail decisions to judges |
+| +0.5 | Supports requiring cash bail for more charges |
+| +1 | Supports holding people without bail for a wide range of charges |
+
+Question:
+
+- (A) People should not sit in jail before trial because they cannot pay bail.
+- (B) Cash bail keeps communities safe and should be used more.
+
+### Fentanyl and drug dealing
+
+A: Tougher prison terms  
+B: Focus on treatment and prevention
+
+| Value | Position |
+|---|---|
+| -1 | Supports life in prison or death for fentanyl dealers |
+| -0.5 | Supports longer mandatory sentences for fentanyl |
+| 0 | Supports current penalties along with more treatment |
+| +0.5 | Supports treatment over new penalties |
+| +1 | Supports ending mandatory sentences for drug crimes |
+
+Question:
+
+- (A) Fentanyl dealers should face much longer prison terms.
+- (B) Money spent on treatment and prevention saves more lives than longer prison terms.
+
+### Troops and federal agents in cities
+
+A: Send them where crime is high  
+B: Only at a state's request
+
+| Value | Position |
+|---|---|
+| -1 | Supports using the active military against crime in cities |
+| -0.5 | Supports sending the National Guard even where governors object |
+| 0 | Supports sending federal help when crime spikes, for a limited time |
+| +0.5 | Supports sending troops only when a governor asks |
+| +1 | Supports barring troops from any police work inside the country |
+
+Question:
+
+- (A) The president should send troops or federal agents to cities with high crime.
+- (B) Troops should not police American cities unless a state asks for help.
+
 ## Civil rights and identity
 
 **First question, asked of everyone**
@@ -764,6 +1340,96 @@ Question:
 
 - (A) Hiring and admissions should never take race into account.
 - (B) Hiring and admissions may consider race to make up for unequal opportunity.
+
+### Transgender athletes
+
+A: Compete by gender identity  
+B: Compete by sex at birth
+
+| Value | Position |
+|---|---|
+| -1 | Supports letting athletes compete by gender identity at every level |
+| -0.5 | Supports inclusion in school sports, with limits at elite levels |
+| 0 | Supports leaving rules to each sport or school |
+| +0.5 | Supports separating teams by sex at birth in high school and college |
+| +1 | Supports a national ban on transgender athletes in girls' and women's sports |
+
+Question:
+
+- (A) Transgender students should be able to play on teams that match their gender identity.
+- (B) Girls' and women's teams should be limited to athletes who were female at birth.
+
+### Same-sex marriage
+
+A: Protect it in law  
+B: Marriage is between a man and a woman
+
+| Value | Position |
+|---|---|
+| -1 | Supports guaranteeing same-sex marriage in every state by law |
+| -0.5 | Supports requiring states to recognize same-sex marriages from elsewhere |
+| 0 | Supports leaving current court rulings in place |
+| +0.5 | Supports letting each state decide |
+| +1 | Supports defining marriage as between a man and a woman |
+
+Question:
+
+- (A) Same-sex marriage should be protected by law in every state.
+- (B) Marriage should be defined as between a man and a woman.
+
+### Religion in public life
+
+A: Keep religion and government separate  
+B: More room for faith in public institutions
+
+| Value | Position |
+|---|---|
+| -1 | Supports strict separation, with no public money for religious groups |
+| -0.5 | Supports tighter limits on religion in public schools and offices |
+| 0 | Supports current court rules |
+| +0.5 | Supports voluntary prayer and public money for religious groups |
+| +1 | Supports religious displays and teaching in public schools |
+
+Question:
+
+- (A) Religion should be kept out of public schools and government.
+- (B) Prayer and religious displays belong in public schools and public life.
+
+### Equal pay and workplace discrimination
+
+A: Stronger laws and easier lawsuits  
+B: Current laws are enough
+
+| Value | Position |
+|---|---|
+| -1 | Supports strict pay reporting and much larger penalties for unequal pay |
+| -0.5 | Supports stronger equal pay laws and protection from retaliation |
+| 0 | Supports enforcing the laws already in place |
+| +0.5 | Supports limits on lawsuits over workplace discrimination |
+| +1 | Supports cutting federal rules on workplace discrimination |
+
+Question:
+
+- (A) Laws on equal pay and workplace discrimination should be stronger.
+- (B) Current laws are enough. New ones mostly bring lawsuits and paperwork.
+
+### Tribal nations
+
+A: More tribal control and funding  
+B: The same rules as everyone else
+
+| Value | Position |
+|---|---|
+| -1 | Supports returning federal land and full funding of treaty promises |
+| -0.5 | Supports more tribal control over land, courts and services |
+| 0 | Supports keeping current arrangements |
+| +0.5 | Supports more state authority on tribal lands |
+| +1 | Supports ending separate legal status for tribes |
+
+Question:
+
+- (A) Tribal nations should have more control over their land, courts and services.
+- (B) State and federal laws should apply on tribal lands the same as anywhere else.
 
 ## Democracy and government
 
@@ -862,6 +1528,132 @@ Question:
 - (A) The Supreme Court should be left as it is.
 - (B) Supreme Court justices should have term limits.
 
+### Drawing election districts
+
+A: Independent commissions  
+B: State lawmakers
+
+| Value | Position |
+|---|---|
+| -1 | Supports requiring independent commissions in every state |
+| -0.5 | Supports a national ban on maps drawn to favor a party |
+| 0 | Supports letting courts strike down only the most extreme maps |
+| +0.5 | Supports leaving maps to state lawmakers |
+| +1 | Supports letting states redraw maps whenever lawmakers choose |
+
+Question:
+
+- (A) Independent commissions, not politicians, should draw election districts.
+- (B) Elected state lawmakers should draw election districts.
+
+### Stock trading by members of Congress
+
+A: Ban it  
+B: Disclosure is enough
+
+| Value | Position |
+|---|---|
+| -1 | Supports banning stock ownership by members, spouses and top officials |
+| -0.5 | Supports banning members from trading individual stocks |
+| 0 | Supports bigger fines and faster disclosure |
+| +0.5 | Supports keeping current disclosure rules |
+| +1 | Opposes any new limits on members' investments |
+
+Question:
+
+- (A) Members of Congress should not be allowed to trade stocks.
+- (B) Members of Congress should be able to invest like anyone else if they report it.
+
+### Term limits for Congress
+
+A: Set limits  
+B: Let voters decide
+
+| Value | Position |
+|---|---|
+| -1 | Supports a constitutional amendment with strict term limits |
+| -0.5 | Supports term limits long enough to allow experience |
+| 0 | Supports limits on leadership posts only |
+| +0.5 | Supports leaving terms unlimited |
+| +1 | Opposes any limit on whom voters may elect |
+
+Question:
+
+- (A) Members of Congress should have term limits.
+- (B) Voters should decide how long someone serves, with no set limit.
+
+### Federal workers
+
+A: Protect jobs and unions  
+B: Make it easier to cut and fire
+
+| Value | Position |
+|---|---|
+| -1 | Supports strong job protections and union rights for federal workers |
+| -0.5 | Supports limits on mass layoffs |
+| 0 | Supports keeping current civil service rules |
+| +0.5 | Supports smaller staffs and easier firing for poor performance |
+| +1 | Supports deep cuts and letting presidents replace most workers |
+
+Question:
+
+- (A) Federal workers should be protected from mass layoffs and political firings.
+- (B) The federal workforce should be much smaller, and workers easier to fire.
+
+### Power of federal agencies
+
+A: Congress must approve major rules  
+B: Experts at agencies should decide
+
+| Value | Position |
+|---|---|
+| -1 | Supports requiring a vote of Congress on every major rule |
+| -0.5 | Supports making agency rules easier to block or overturn |
+| 0 | Supports the current process for making rules |
+| +0.5 | Supports more freedom for agencies to act |
+| +1 | Supports wide agency authority with little interference by courts or Congress |
+
+Question:
+
+- (A) Congress should have to approve major rules written by federal agencies.
+- (B) Agency experts should be able to write rules without Congress approving each one.
+
+### Statehood for D.C. and Puerto Rico
+
+A: Admit new states  
+B: Keep fifty states
+
+| Value | Position |
+|---|---|
+| -1 | Supports admitting both Washington, D.C. and Puerto Rico as states |
+| -0.5 | Supports statehood where local voters choose it |
+| 0 | Supports more self-rule without statehood |
+| +0.5 | Supports keeping the current arrangement |
+| +1 | Supports more control by Congress over Washington, D.C. |
+
+Question:
+
+- (A) Washington, D.C. and Puerto Rico should be able to become states.
+- (B) There should be no new states.
+
+### How presidents are elected
+
+A: National popular vote  
+B: Keep the Electoral College
+
+| Value | Position |
+|---|---|
+| -1 | Supports ending the Electoral College by amendment |
+| -0.5 | Supports state agreements to follow the national popular vote |
+| 0 | Supports splitting each state's electoral votes |
+| +0.5 | Supports keeping the current system |
+| +1 | Opposes any change, including state agreements to work around it |
+
+Question:
+
+- (A) The candidate with the most votes nationwide should become president.
+- (B) The Electoral College should stay, so that smaller states keep their voice.
+
 ## Technology and privacy
 
 **First question, asked of everyone**
@@ -941,6 +1733,60 @@ Question:
 - (A) Social media companies should be required to take down harmful and false content.
 - (B) Social media companies should not remove posts that are legal.
 
+### Children online
+
+A: Strict limits and age checks  
+B: Leave it to parents
+
+| Value | Position |
+|---|---|
+| -1 | Supports banning social media for children and requiring age checks |
+| -0.5 | Supports requiring platforms to design for children's safety |
+| 0 | Supports better tools for parents |
+| +0.5 | Supports few new rules, because of privacy and speech concerns |
+| +1 | Opposes government limits on children's internet use |
+
+Question:
+
+- (A) Social media companies should have to check ages and protect children by law.
+- (B) Parents, not government, should decide what children do online.
+
+### Data centers
+
+A: Limits on power, water and tax breaks  
+B: Welcome them and build faster
+
+| Value | Position |
+|---|---|
+| -1 | Supports pausing new data centers |
+| -0.5 | Supports making data centers pay the full cost of power and water |
+| 0 | Supports case-by-case approval by local officials |
+| +0.5 | Supports faster approval of data centers |
+| +1 | Supports tax breaks and federal land for data centers |
+
+Question:
+
+- (A) Data centers should face limits and pay the full cost of the power they use.
+- (B) Data centers bring jobs and investment and should be approved faster.
+
+### Foreign-owned apps and equipment
+
+A: Ban or force a sale  
+B: No bans without proof of harm
+
+| Value | Position |
+|---|---|
+| -1 | Supports banning apps and equipment from rival countries |
+| -0.5 | Supports forcing foreign owners to sell or leave |
+| 0 | Supports keeping them off government devices only |
+| +0.5 | Supports data rules for all companies over bans on some |
+| +1 | Opposes banning any app |
+
+Question:
+
+- (A) Apps controlled by rival countries, such as China, should be banned or sold.
+- (B) Government should not ban apps that Americans choose to use.
+
 ## Safety net and families
 
 **First question, asked of everyone**
@@ -984,6 +1830,80 @@ Question:
 - (A) Food and cash aid should go to people in need, whether or not they work.
 - (B) Adults who can work should have to work or train to receive aid.
 
+### Support for families
+
+A: A larger child credit for all families and paid leave  
+B: Credits tied to work; no new federal program
+
+| Value | Position |
+|---|---|
+| -1 | Supports monthly child payments to all families and federal paid leave |
+| -0.5 | Supports a larger child tax credit that includes non-earning families |
+| 0 | Supports the current child tax credit |
+| +0.5 | Supports credits only for working taxpayers and employer incentives for leave |
+| +1 | Opposes expanding family credits or creating paid leave |
+
+Question:
+
+- (A) Every family with children should get a monthly payment, working or not.
+- (B) Tax breaks for children should go to parents who work.
+
+### Medicare benefits and private plans
+
+A: Expand Medicare benefits  
+B: Rely more on private plans
+
+| Value | Position |
+|---|---|
+| -1 | Supports adding dental, vision and hearing and a lower eligibility age |
+| -0.5 | Supports adding some new benefits |
+| 0 | Supports keeping current benefits and choices |
+| +0.5 | Supports giving private plans a larger role |
+| +1 | Supports turning Medicare into help with buying private insurance |
+
+Question:
+
+- (A) Medicare should cover more, such as dental, vision and hearing care.
+- (B) Private plans should play a larger role in Medicare.
+
+### Child care costs
+
+A: Public money to cap costs  
+B: Fewer rules and tax breaks
+
+| Value | Position |
+|---|---|
+| -1 | Supports public funding that caps what families pay |
+| -0.5 | Supports more money for child care programs |
+| 0 | Supports keeping current help for families with low incomes |
+| +0.5 | Supports tax breaks for families over public programs |
+| +1 | Supports cutting rules and public spending on child care |
+
+Question:
+
+- (A) Government should pay part of child care costs so no family pays too much.
+- (B) Fewer rules and lower taxes would help parents more than a child care program.
+
+### Disability benefits and home care
+
+A: Expand benefits and home care  
+B: Tighten eligibility
+
+| Value | Position |
+|---|---|
+| -1 | Supports much higher benefits and home care for all who need it |
+| -0.5 | Supports raising asset limits and funding more home care |
+| 0 | Supports keeping current programs |
+| +0.5 | Supports more frequent reviews of who qualifies |
+| +1 | Supports stricter rules and lower spending on disability benefits |
+
+Question:
+
+- (A) Disability benefits and home care should be expanded.
+- (B) Disability programs need stricter rules on who qualifies.
+
+## Housing
+
 ### Housing costs
 
 A: Cut rules so more homes get built privately  
@@ -1002,20 +1922,260 @@ Question:
 - (A) Housing gets cheaper when rules are cut and builders can build more.
 - (B) Housing gets cheaper when government funds affordable homes and helps with rent.
 
-### Support for families
+### Zoning and what can be built
 
-A: A larger child credit for all families and paid leave  
-B: Credits tied to work; no new federal program
+A: Allow more building everywhere  
+B: Keep local control
 
 | Value | Position |
 |---|---|
-| -1 | Supports monthly child payments to all families and federal paid leave |
-| -0.5 | Supports a larger child tax credit that includes non-earning families |
-| 0 | Supports the current child tax credit |
-| +0.5 | Supports credits only for working taxpayers and employer incentives for leave |
-| +1 | Opposes expanding family credits or creating paid leave |
+| -1 | Supports ending single-family-only zoning by law |
+| -0.5 | Supports state rules that make cities allow more homes |
+| 0 | Supports rewards for cities that allow more homes |
+| +0.5 | Supports leaving zoning to local governments |
+| +1 | Supports stronger local power to block new development |
 
 Question:
 
-- (A) Every family with children should get a monthly payment, working or not.
-- (B) Tax breaks for children should go to parents who work.
+- (A) Cities should have to allow more homes, including apartments, in more neighborhoods.
+- (B) Local residents should decide what gets built in their neighborhood.
+
+### Rent limits and tenant rights
+
+A: Limit rent increases  
+B: No limits on rent
+
+| Value | Position |
+|---|---|
+| -1 | Supports strict limits on rent increases everywhere |
+| -0.5 | Supports caps on large increases and stronger eviction protection |
+| 0 | Supports basic tenant protections without rent limits |
+| +0.5 | Supports fewer rules on landlords |
+| +1 | Supports banning rent limits |
+
+Question:
+
+- (A) There should be limits on how much landlords can raise the rent.
+- (B) Rent limits lead to fewer homes. Owners should set the rent.
+
+### Homelessness
+
+A: Housing first  
+B: Clear camps and require treatment
+
+| Value | Position |
+|---|---|
+| -1 | Supports permanent housing for everyone without a home, with no conditions |
+| -0.5 | Supports housing first, with services offered |
+| 0 | Supports a mix of shelter, housing and treatment |
+| +0.5 | Supports clearing camps and requiring treatment for those who need it |
+| +1 | Supports arrest or forced treatment for people living on the street |
+
+Question:
+
+- (A) The best answer to homelessness is housing, with help offered but not required.
+- (B) Cities should clear camps and require treatment for addiction and mental illness.
+
+### Large investors buying homes
+
+A: Limit or ban it  
+B: Leave the market alone
+
+| Value | Position |
+|---|---|
+| -1 | Supports forcing large investors to sell houses they own |
+| -0.5 | Supports banning large investors from buying more houses |
+| 0 | Supports giving families a first chance to buy |
+| +0.5 | Supports no new limits on investors |
+| +1 | Opposes any limit on who can buy a home |
+
+Question:
+
+- (A) Large investment companies should be barred from buying up houses.
+- (B) Limits on who can buy houses would do more harm than good.
+
+## Infrastructure and disasters
+
+### Roads, rail and transit
+
+A: More money for trains and buses  
+B: Put the money into roads
+
+| Value | Position |
+|---|---|
+| -1 | Supports major new spending on rail and transit over highways |
+| -0.5 | Supports a larger share for rail and transit |
+| 0 | Supports the current split between roads and transit |
+| +0.5 | Supports a larger share for roads and bridges |
+| +1 | Supports ending federal money for transit and passenger rail |
+
+Question:
+
+- (A) More transportation money should go to trains and buses.
+- (B) Transportation money should go to roads and bridges, which most people use.
+
+### Internet access
+
+A: Public money and price rules  
+B: Leave it to private companies
+
+| Value | Position |
+|---|---|
+| -1 | Supports running internet service as a public utility |
+| -0.5 | Supports public money for access and rules on fair treatment of traffic |
+| 0 | Supports public money only where no company offers service |
+| +0.5 | Supports fewer rules on internet companies |
+| +1 | Opposes public spending and rules on internet service |
+
+Question:
+
+- (A) Government should help pay for internet access and set rules for providers.
+- (B) Private companies build better internet service with fewer rules and no public money.
+
+### Disaster relief
+
+A: A strong federal role  
+B: States take the lead
+
+| Value | Position |
+|---|---|
+| -1 | Supports more federal money for relief and for preparing ahead |
+| -0.5 | Supports faster federal help and more staff |
+| 0 | Supports the current split between states and FEMA |
+| +0.5 | Supports states paying a larger share |
+| +1 | Supports closing FEMA and leaving disasters to states |
+
+Question:
+
+- (A) The federal government should lead and pay for most disaster relief.
+- (B) States should handle disasters themselves, with much less from Washington.
+
+## Farms, water and public lands
+
+### Farm subsidies
+
+A: Protect and expand farm aid  
+B: Cut it back
+
+| Value | Position |
+|---|---|
+| -1 | Supports larger payments and price guarantees for farmers |
+| -0.5 | Supports modest increases in farm aid |
+| 0 | Supports keeping current farm programs |
+| +0.5 | Supports limits on payments to the largest farms |
+| +1 | Supports ending most farm subsidies |
+
+Question:
+
+- (A) Farmers need strong government support to get through bad years.
+- (B) Farm subsidies cost too much and mostly help large farms.
+
+### Federal public lands
+
+A: Protect more land  
+B: Open more to drilling, mining and sale
+
+| Value | Position |
+|---|---|
+| -1 | Supports large new protected areas with no drilling or mining |
+| -0.5 | Supports protecting more land and rivers |
+| 0 | Supports the current balance of protection and use |
+| +0.5 | Supports opening more land to drilling, mining and logging |
+| +1 | Supports selling federal land or giving it to states |
+
+Question:
+
+- (A) More public land should be protected from drilling and mining.
+- (B) More public land should be opened to energy, mining and local control.
+
+### Endangered species
+
+A: Stronger protection  
+B: Weigh costs and give states control
+
+| Value | Position |
+|---|---|
+| -1 | Supports protecting more species and habitat regardless of cost |
+| -0.5 | Supports stronger enforcement of current protections |
+| 0 | Supports keeping current law |
+| +0.5 | Supports removing protection sooner and giving states more say |
+| +1 | Supports a broad rollback of federal species protections |
+
+Question:
+
+- (A) Endangered animals need stronger protection, even when it limits development.
+- (B) Species protections go too far and should weigh jobs and local needs.
+
+### Water supply
+
+A: Build more dams and storage  
+B: Conserve and protect rivers
+
+| Value | Position |
+|---|---|
+| -1 | Supports new dams and more water for farms and cities |
+| -0.5 | Supports more storage and fewer limits on pumping |
+| 0 | Supports a balance of storage and conservation |
+| +0.5 | Supports conservation and more water left in rivers |
+| +1 | Supports removing dams and strict limits on water use |
+
+Question:
+
+- (A) We need more dams and storage so farms and cities have enough water.
+- (B) We should use less water and leave more in rivers for fish and nature.
+
+## Veterans and the military
+
+### Veterans' health care
+
+A: Strengthen VA hospitals  
+B: More private care
+
+| Value | Position |
+|---|---|
+| -1 | Supports large new funding for VA hospitals and less use of private care |
+| -0.5 | Supports more VA staff, with private care as a backup |
+| 0 | Supports the current mix of VA and private care |
+| +0.5 | Supports easier access to private doctors |
+| +1 | Supports letting every veteran choose private care paid for by the VA |
+
+Question:
+
+- (A) Veterans are best served by well-funded VA hospitals.
+- (B) Veterans should be able to see private doctors at the VA's expense whenever they choose.
+
+### Veterans' benefits
+
+A: Expand them  
+B: Control costs
+
+| Value | Position |
+|---|---|
+| -1 | Supports broad new benefits for all veterans and their families |
+| -0.5 | Supports adding benefits for specific groups, such as those exposed to toxins |
+| 0 | Supports keeping current benefits, adjusted for prices |
+| +0.5 | Supports new benefits only if other spending is cut |
+| +1 | Supports tighter rules on who qualifies |
+
+Question:
+
+- (A) Veterans' benefits should be expanded, even at a high cost.
+- (B) New veterans' benefits should be added only if the cost is paid for by cuts elsewhere.
+
+### Social policy in the military
+
+A: Diversity programs and open service  
+B: End them
+
+| Value | Position |
+|---|---|
+| -1 | Supports diversity programs and service open to transgender people by law |
+| -0.5 | Supports keeping such programs and open service |
+| 0 | Supports leaving these choices to military leaders |
+| +0.5 | Supports ending diversity programs in the military |
+| +1 | Supports ending those programs and barring transgender service |
+
+Question:
+
+- (A) The military should be open to everyone who qualifies, with programs that support diversity.
+- (B) The military should drop diversity programs and social policies.

@@ -7,6 +7,7 @@
  "district": "036",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-08-04",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5213,
@@ -44,7 +45,50 @@
     "to": null
    },
    "votes_on_record": 597,
-   "positions": {},
+   "positions": {
+    "energy_clean": {
+     "record": [
+      -0.25,
+      0.445
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      0.25,
+      0.298
+     ]
+    },
+    "health_bills": {
+     "record": [
+      0.25,
+      0.25
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      0.25,
+      0.307
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      0.25,
+      0.446
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      -0.25,
+      0.696
+     ]
+    },
+    "tech_kids": {
+     "record": [
+      0.25,
+      0.541
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-03-03",
   "primary_runoff": "2026-03-31",
@@ -116,7 +117,7 @@
   }
  },
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 4858,
@@ -134,7 +135,38 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "edu_choice": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "edu_curriculum": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "health_vaccines": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "justice_death": {
+     "stated": [
+      0.0,
+      0.231
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

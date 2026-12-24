@@ -7,6 +7,7 @@
  "district": "011",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-08-04",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5262,
@@ -44,7 +45,80 @@
     "to": null
    },
    "votes_on_record": 597,
-   "positions": {},
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.5,
+      0.519
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.5,
+      0.887
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      0.125,
+      0.411
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      -0.5,
+      0.722
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.0,
+      0.473
+     ]
+    },
+    "health_bills": {
+     "record": [
+      -0.5,
+      0.274
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      0.0,
+      0.495
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      -0.5,
+      0.458
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      -0.5,
+      0.626
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      -0.113,
+      0.838
+     ]
+    },
+    "tech_ai": {
+     "record": [
+      -0.5,
+      0.277
+     ]
+    },
+    "tech_kids": {
+     "record": [
+      -0.5,
+      0.727
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

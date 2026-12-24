@@ -52,10 +52,10 @@
   url: https://openstates.org
   stages: {statehouse: 7}
 - id: open-states-votes
-  what: State votes and bills
+  what: State votes and bills, and what governors signed or vetoed
   name: Open States
   url: https://openstates.org
-  by_hand: python -m pipeline statehouse --state xx --refresh
+  by_hand: python -m pipeline statehouse --state next
   logged_as: statehouse-votes
   limits: About 250 requests a day, a day or more for each large state.
 - id: fec-websites
@@ -74,4 +74,4 @@
   what: What candidates say
   name: Campaign sites and Wikipedia
   url: ""
-  by_hand: python -m pipeline worksheet export, then save (docs/5-adding-an-election.md)
+  by_hand: python -m pipeline worksheet export or articles export, then save (docs/5-adding-an-election.md)

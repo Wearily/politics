@@ -1,6 +1,6 @@
 // Comparing a person with a candidate. A port of engine/match.py, checked
 // against it in lib/quiz.test.ts. See docs/2-quiz-and-matching.md, 2.6.
-import { NORMAL, axisEstimate } from "./quiz.ts";
+import { axisEstimate, weightOf } from "./quiz.ts";
 import type { Bank, Profile } from "./quiz.ts";
 
 const RECORD_MIN_CONFIDENCE = 0.5;   // below this the stated position is used instead
@@ -34,25 +34,28 @@ export function match(profile: Profile, candidate: Positions, bank: Bank): Match
   let weightedScore = 0, weightTotal = 0, covered = 0, possible = 0;
 
   for (const topic of bank.topics) {
-    const axisIds = bank.axes.filter((axis) => axis.topic === topic.id && !profile.ignored.has(axis.id)).map((axis) => axis.id);
+    // Only issues the person has said something about.
+    const axisIds = bank.axes.filter((axis) => axis.topic === topic.id && axisEstimate(profile, axis.id).certainty > 0).map((axis) => axis.id);
     let agreement = 0, weight = 0, have = 0;
+    let importance = 0;            // a topic counts as much as the weightiest issue compared in it
     for (const axisId of axisIds) {
+      const matters = weightOf(profile, axisId, topic.id);
+      possible += matters;
       const position = effectivePosition(candidate[axisId]);
       if (!position) continue;
       have += 1;
+      covered += matters;
       const estimate = axisEstimate(profile, axisId);
-      const w = position.confidence * estimate.certainty;
+      const w = matters * position.confidence * estimate.certainty;
       if (w > 0) {
         agreement += w * (1 - Math.abs(estimate.mean - position.value) / 2);
         weight += w;
+        importance = Math.max(importance, matters);
         used[position.kind] += 1;
       }
     }
     topics[topic.id] = { score: weight ? agreement / weight : null, coverage: axisIds.length ? have / axisIds.length : 0 };
 
-    const importance = profile.importance[topic.id] ?? NORMAL;
-    possible += importance * axisIds.length;
-    covered += importance * have;
     if (weight) {
       weightedScore += importance * (agreement / weight);
       weightTotal += importance;
@@ -62,6 +65,13 @@ export function match(profile: Profile, candidate: Positions, bank: Bank): Match
   const coverage = possible ? covered / possible : 0;
   const score = weightTotal && used.record + used.stated >= MIN_COMPARED ? weightedScore / weightTotal : null;
   return { score, coverage, limited: coverage < LIMITED_COVERAGE, topics, usedRecord: used.record, usedStated: used.stated };
+}
+
+// Closeness on one issue, from 0 to 1. Null when either side has no view on file.
+export function issueMatch(profile: Profile, candidate: Positions, axisId: string): number | null {
+  const position = effectivePosition(candidate[axisId]);
+  const estimate = axisEstimate(profile, axisId);
+  return position && estimate.certainty > 0 ? 1 - Math.abs(estimate.mean - position.value) / 2 : null;
 }
 
 // How much a race's candidates differ on each axis (0 = they agree).

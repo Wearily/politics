@@ -33,7 +33,7 @@
    "what": "Votes in Congress",
    "name": "Voteview",
    "url": "https://voteview.com",
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "congress-legislators",
@@ -47,7 +47,7 @@
    "what": "Bills, their official summaries and the debates before votes",
    "name": "GovInfo",
    "url": "https://www.govinfo.gov",
-   "checked": "2026-12-21"
+   "checked": "2026-12-24"
   },
   {
    "id": "open-states-people",
@@ -58,7 +58,7 @@
   },
   {
    "id": "open-states-votes",
-   "what": "State votes and bills",
+   "what": "State votes and bills, and what governors signed or vetoed",
    "name": "Open States",
    "url": "https://openstates.org",
    "checked": "2026-12-24"
@@ -87,15 +87,15 @@
  ],
  "coverage": {
   "governor": {
-   "people": 291,
-   "photo": 133,
-   "age": 122,
-   "website": 138,
+   "people": 298,
+   "photo": 140,
+   "age": 129,
+   "website": 145,
    "campaign_website": 103,
-   "work": 70,
-   "past_offices": 103,
-   "positions": 21,
-   "money": 4
+   "work": 75,
+   "past_offices": 110,
+   "positions": 57,
+   "money": 5
   },
   "state_house": {
    "people": 4274,
@@ -105,7 +105,7 @@
    "campaign_website": 1872,
    "work": 261,
    "past_offices": 1753,
-   "positions": 0,
+   "positions": 615,
    "money": 22
   },
   "state_senate": {
@@ -116,41 +116,41 @@
    "campaign_website": 646,
    "work": 84,
    "past_offices": 618,
-   "positions": 0,
+   "positions": 196,
    "money": 11
   },
   "us_house": {
-   "people": 2261,
-   "photo": 776,
-   "age": 684,
-   "website": 1047,
+   "people": 2265,
+   "photo": 779,
+   "age": 686,
+   "website": 1048,
    "campaign_website": 875,
    "work": 426,
-   "past_offices": 601,
-   "positions": 467,
-   "money": 2189
+   "past_offices": 630,
+   "positions": 511,
+   "money": 2190
   },
   "us_president": {
    "people": 41,
-   "photo": 27,
-   "age": 24,
-   "website": 21,
-   "campaign_website": 1,
-   "work": 24,
+   "photo": 28,
+   "age": 26,
+   "website": 22,
+   "campaign_website": 2,
+   "work": 26,
    "past_offices": 22,
-   "positions": 14,
-   "money": 2
+   "positions": 24,
+   "money": 8
   },
   "us_senate": {
-   "people": 308,
-   "photo": 122,
-   "age": 116,
-   "website": 146,
-   "campaign_website": 99,
-   "work": 93,
-   "past_offices": 97,
-   "positions": 98,
-   "money": 300
+   "people": 349,
+   "photo": 157,
+   "age": 150,
+   "website": 180,
+   "campaign_website": 102,
+   "work": 127,
+   "past_offices": 131,
+   "positions": 135,
+   "money": 334
   },
   "sitting_state_house": {
    "people": 5369,
@@ -160,7 +160,7 @@
    "campaign_website": 995,
    "work": 580,
    "past_offices": 5369,
-   "positions": 4,
+   "positions": 782,
    "money": 56
   },
   "sitting_state_senate": {
@@ -171,7 +171,7 @@
    "campaign_website": 290,
    "work": 258,
    "past_offices": 1962,
-   "positions": 3,
+   "positions": 273,
    "money": 45
   }
  }

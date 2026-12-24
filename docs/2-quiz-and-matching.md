@@ -18,8 +18,13 @@ Both write to the same belief vector, so a race quiz also sharpens the profile.
 Flow:
 
 1. **Landing.** One line of explanation and one button.
-2. **Base quiz, core.** About 12 questions, one per screen.
-3. **What matters to you?** Tap the topics you care about most.
+2. **What matters to you?** Pick an everyday concern (a group such as "raising
+   kids" that cuts across topics), a whole topic, or single issues. Skippable,
+   and changeable later from the results.
+3. **Base quiz, core.** 13 broad questions, one per screen, topics picked
+   first. Then up to 12 direct questions on what was picked, including topics
+   that have no broad question (housing, infrastructure, farms and public
+   lands, veterans).
 4. **Your profile.** The person's political profile (section 2.5). No sign-up
    wall.
 5. **Go deeper (optional).** The rest of the base quiz, about 25 more
@@ -42,7 +47,7 @@ Each question is tied to one or two axes. Three kinds:
 |---|---|---|
 | Tradeoff pair | "Which is closer to your view?" with two statements | Default. Hardest to word in a leading way, because both sides get a full sentence |
 | Scale | A statement with five answers from strongly disagree to strongly agree | Where a tradeoff reads awkwardly |
-| Importance | Tap topics that matter most | Once, after the core questions |
+| Importance | Pick topics or single issues that matter most | Once, before the core questions |
 
 Every question also offers **Neither** (both statements turned down: read as
 the midpoint between them with extra doubt, so it nudges the estimate toward
@@ -108,7 +113,7 @@ voter is compared with four made-up candidates.
 Picking at random would be right 25% of the time. Regret is how much worse the
 chosen candidate is than the best one: 0% is the best, 100% the worst.
 
-Reading this honestly: thirteen broad questions cannot describe 51 axes, so
+Reading this honestly: thirteen broad questions cannot describe 115 axes, so
 the first profile is a rough sketch and must look like one. The deeper
 questions are what make it accurate. These numbers come from voters invented
 to be consistent with the question bank, so they show the method works as
@@ -126,7 +131,8 @@ question is the unasked one with the highest score:
 ```
 score = Σ over every axis of
         expected drop in that axis's uncertainty
-        × the person's importance for the axis's topic
+        × the person's importance for the axis: its own if it was picked by
+          itself, else its topic's
 ```
 
 Because axes are linked, a question is credited for what it reveals about
@@ -190,7 +196,7 @@ axis agreement    s = 1 − |u − p| / 2              (0 = opposite, 1 = same)
 axis weight       w = q × c                         (0 if "don't care")
 
 topic score       S = Σ w × s / Σ w
-topic coverage    = share of the topic's axes the candidate has a position on
+topic coverage    = share of the topic's axes the person answered on that the candidate has a position on
 
 overall match     = Σ I × S / Σ I     over topics with any coverage
 overall coverage  = importance-weighted share of axes covered

@@ -25,8 +25,9 @@ def bank_json() -> dict:
     return {
         "version": axis_data["version"],
         "topics": [{"id": t["id"], "name": t["name"]} for t in axis_data["topics"]],
+        "groups": axis_data.get("groups", []),
         "axes": [{"id": a["id"], "topic": t["id"], "name": a["name"], "a": a["a"], "b": a["b"],
-                  "anchors": a["anchors"]}
+                  "anchors": a["anchors"], "levels": a.get("levels", ["federal", "state"]), "tags": a.get("tags", [])}
                  for t in axis_data["topics"] for a in t["axes"]],
         "questions": [{"id": q["id"], "topic": q["topic"], "core": bool(q.get("core")),
                        "a": q["a"], "b": q["b"], "axes": q["axes"]}
@@ -43,7 +44,7 @@ def example() -> dict:
     same numbers."""
     bank = bank_module.load()
     cycle = ["strong_a", "b", "between", "a", "strong_b", "not_sure", "b", "a", "dont_care", "neither"]
-    importance = {"econ": quiz.IMPORTANT, "health": quiz.IMPORTANT}
+    importance = {"econ": quiz.IMPORTANT, "health": quiz.IMPORTANT, "guns_weapons": quiz.IMPORTANT, "land_water": quiz.IMPORTANT}
     profile = quiz.Profile.start(bank)
     answers = []
     for i, question in enumerate(quiz.core_questions(bank)):
@@ -96,7 +97,7 @@ def example() -> dict:
 
 def main() -> None:
     BANK_FILE.parent.mkdir(parents=True, exist_ok=True)
-    BANK_FILE.write_text(json.dumps(bank_json(), indent=1) + "\n")
+    BANK_FILE.write_text(json.dumps(bank_json(), separators=(",", ":"), ensure_ascii=False) + "\n")
     EXAMPLE_FILE.write_text(json.dumps(example(), indent=1) + "\n")
     print(f"wrote {BANK_FILE.relative_to(ROOT)} and {EXAMPLE_FILE.relative_to(ROOT)}")
 

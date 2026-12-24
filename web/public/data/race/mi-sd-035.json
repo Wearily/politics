@@ -7,6 +7,7 @@
  "district": "035",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-08-04",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5141,
@@ -44,7 +45,32 @@
     "to": null
    },
    "votes_on_record": 211,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.5,
+      0.887
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      0.0,
+      0.282
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.862
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

@@ -7,6 +7,7 @@
  "district": "12",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-06-23",
   "primary_runoff": null,
@@ -524,6 +525,567 @@
    }
   },
   {
+   "id": 1067,
+   "name": "Jerrold Nadler",
+   "party": "DEM",
+   "party_name": "Democrat",
+   "incumbent": true,
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerrold%20Nadler%2C%20Official%20Portrait%2C%20c112th%20Congress.jpg",
+   "website": "https://nadler.house.gov/",
+   "raised": 258402,
+   "office": {
+    "title": "U.S. Representative",
+    "state": "NY",
+    "from": 1992,
+    "to": null
+   },
+   "votes_on_record": 7647,
+   "positions": {
+    "econ_banks": {
+     "record": [
+      -0.02,
+      0.996
+     ]
+    },
+    "econ_crypto": {
+     "record": [
+      -0.25,
+      0.516
+     ]
+    },
+    "econ_debt": {
+     "record": [
+      0.442,
+      0.755
+     ]
+    },
+    "econ_industry": {
+     "record": [
+      -0.431,
+      0.455
+     ]
+    },
+    "econ_labor": {
+     "record": [
+      0.55,
+      0.976
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.24,
+      1.0
+     ]
+    },
+    "econ_spending": {
+     "record": [
+      0.508,
+      1.0
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.166,
+      0.647
+     ]
+    },
+    "econ_trade": {
+     "record": [
+      -0.128,
+      0.932
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.389,
+      0.694
+     ]
+    },
+    "edu_federal": {
+     "record": [
+      0.354,
+      0.657
+     ]
+    },
+    "energy_cars": {
+     "record": [
+      -0.27,
+      0.711
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.062,
+      0.295
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      0.281,
+      0.981
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.325,
+      0.998
+     ]
+    },
+    "energy_nuclear": {
+     "record": [
+      -0.305,
+      0.695
+     ]
+    },
+    "energy_permits": {
+     "record": [
+      0.223,
+      0.953
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      -0.286,
+      0.998
+     ]
+    },
+    "foreign_aid": {
+     "record": [
+      -0.169,
+      0.298
+     ]
+    },
+    "foreign_china": {
+     "record": [
+      0.0,
+      0.865
+     ]
+    },
+    "foreign_defense": {
+     "record": [
+      0.133,
+      0.253
+     ]
+    },
+    "foreign_engagement": {
+     "record": [
+      -0.355,
+      0.955
+     ]
+    },
+    "foreign_iran": {
+     "record": [
+      0.269,
+      0.988
+     ]
+    },
+    "foreign_israel": {
+     "record": [
+      0.183,
+      0.858
+     ]
+    },
+    "foreign_taiwan": {
+     "record": [
+      -0.5,
+      0.45
+     ]
+    },
+    "foreign_ukraine": {
+     "record": [
+      -0.743,
+      0.944
+     ]
+    },
+    "foreign_war": {
+     "record": [
+      -0.5,
+      0.552
+     ]
+    },
+    "gov_agencies": {
+     "record": [
+      0.294,
+      0.914
+     ]
+    },
+    "gov_courts": {
+     "record": [
+      0.138,
+      0.424
+     ]
+    },
+    "gov_districts": {
+     "record": [
+      -0.914,
+      0.436
+     ]
+    },
+    "gov_executive": {
+     "record": [
+      0.341,
+      0.969
+     ]
+    },
+    "gov_money": {
+     "record": [
+      0.44,
+      0.807
+     ]
+    },
+    "gov_statehood": {
+     "record": [
+      -0.5,
+      0.978
+     ]
+    },
+    "gov_stocks": {
+     "record": [
+      0.25,
+      0.433
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.656,
+      0.922
+     ]
+    },
+    "gov_workers": {
+     "record": [
+      -0.81,
+      0.931
+     ]
+    },
+    "guns_carry": {
+     "record": [
+      -0.225,
+      0.247
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      -0.48,
+      0.925
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.838,
+      0.574
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      0.262,
+      0.709
+     ]
+    },
+    "health_aca": {
+     "record": [
+      -0.488,
+      0.789
+     ]
+    },
+    "health_bills": {
+     "record": [
+      -0.265,
+      0.472
+     ]
+    },
+    "health_coverage": {
+     "record": [
+      0.321,
+      0.859
+     ]
+    },
+    "health_drug_prices": {
+     "record": [
+      -0.5,
+      0.353
+     ]
+    },
+    "health_medicaid": {
+     "record": [
+      0.261,
+      0.321
+     ]
+    },
+    "health_mental": {
+     "record": [
+      -0.39,
+      0.959
+     ]
+    },
+    "health_vaccines": {
+     "record": [
+      -0.25,
+      0.284
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      -0.5,
+      0.292
+     ]
+    },
+    "housing_zoning": {
+     "record": [
+      0.0,
+      0.271
+     ]
+    },
+    "imm_asylum": {
+     "record": [
+      0.174,
+      0.602
+     ]
+    },
+    "imm_border": {
+     "record": [
+      0.054,
+      0.748
+     ]
+    },
+    "imm_cities": {
+     "record": [
+      0.387,
+      0.505
+     ]
+    },
+    "imm_enforcement": {
+     "record": [
+      -0.284,
+      0.968
+     ]
+    },
+    "imm_legal_levels": {
+     "record": [
+      0.469,
+      0.651
+     ]
+    },
+    "imm_refugees": {
+     "record": [
+      -0.533,
+      0.881
+     ]
+    },
+    "imm_status": {
+     "record": [
+      -0.332,
+      0.924
+     ]
+    },
+    "imm_workers": {
+     "record": [
+      -0.5,
+      0.631
+     ]
+    },
+    "infra_disasters": {
+     "record": [
+      -0.917,
+      0.84
+     ]
+    },
+    "infra_internet": {
+     "record": [
+      -0.396,
+      0.697
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      0.36,
+      0.848
+     ]
+    },
+    "justice_fentanyl": {
+     "record": [
+      0.312,
+      0.427
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.095,
+      0.959
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      -0.214,
+      0.99
+     ]
+    },
+    "land_public": {
+     "record": [
+      -0.382,
+      0.998
+     ]
+    },
+    "land_water": {
+     "record": [
+      0.094,
+      0.419
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      -0.279,
+      0.83
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -0.655,
+      0.826
+     ]
+    },
+    "repro_federal": {
+     "record": [
+      -0.604,
+      0.714
+     ]
+    },
+    "repro_funding": {
+     "record": [
+      0.332,
+      0.326
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.405,
+      0.661
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.993,
+      0.485
+     ]
+    },
+    "rights_discrimination": {
+     "record": [
+      0.621,
+      0.83
+     ]
+    },
+    "rights_marriage": {
+     "record": [
+      -0.5,
+      0.635
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      -0.5,
+      0.339
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.577,
+      0.817
+     ]
+    },
+    "rights_tribes": {
+     "record": [
+      -0.481,
+      0.996
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      -0.5,
+      0.995
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      -0.5,
+      0.513
+     ]
+    },
+    "safety_disability": {
+     "record": [
+      -0.46,
+      0.289
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.5,
+      0.341
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.372,
+      0.709
+     ]
+    },
+    "safety_medicare": {
+     "record": [
+      -0.363,
+      0.542
+     ]
+    },
+    "tech_datacenters": {
+     "record": [
+      -0.385,
+      0.423
+     ]
+    },
+    "tech_foreign_apps": {
+     "record": [
+      -0.21,
+      0.421
+     ]
+    },
+    "tech_kids": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
+    "tech_privacy": {
+     "record": [
+      0.208,
+      0.978
+     ]
+    },
+    "tech_speech": {
+     "record": [
+      -0.5,
+      0.526
+     ]
+    },
+    "vets_benefits": {
+     "record": [
+      -0.341,
+      0.991
+     ]
+    },
+    "vets_care": {
+     "record": [
+      0.319,
+      0.612
+     ]
+    }
+   },
+   "reached": null,
+   "ballots": [],
+   "withdrew": false,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": 79,
+   "money": null
+  },
+  {
    "id": 3200,
    "name": "Alan Pardee",
    "party": "DEM",
@@ -692,291 +1254,6 @@
     "since": 2025,
     "large_in_state_share": null
    }
-  },
-  {
-   "id": 1067,
-   "name": "Jerrold Nadler",
-   "party": "DEM",
-   "party_name": "Democrat",
-   "incumbent": true,
-   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerrold%20Nadler%2C%20Official%20Portrait%2C%20c112th%20Congress.jpg",
-   "website": "https://nadler.house.gov/",
-   "raised": 258402,
-   "office": {
-    "title": "U.S. Representative",
-    "state": "NY",
-    "from": 1992,
-    "to": null
-   },
-   "votes_on_record": 7647,
-   "positions": {
-    "econ_labor": {
-     "record": [
-      0.55,
-      0.976
-     ]
-    },
-    "econ_regulation": {
-     "record": [
-      -0.24,
-      1.0
-     ]
-    },
-    "econ_spending": {
-     "record": [
-      0.508,
-      1.0
-     ]
-    },
-    "econ_top_tax": {
-     "record": [
-      -0.166,
-      0.647
-     ]
-    },
-    "econ_trade": {
-     "record": [
-      -0.128,
-      0.932
-     ]
-    },
-    "edu_college": {
-     "record": [
-      -0.389,
-      0.695
-     ]
-    },
-    "edu_federal": {
-     "record": [
-      0.354,
-      0.657
-     ]
-    },
-    "energy_clean": {
-     "record": [
-      -0.062,
-      0.295
-     ]
-    },
-    "energy_emissions": {
-     "record": [
-      0.281,
-      0.982
-     ]
-    },
-    "energy_fossil": {
-     "record": [
-      0.325,
-      0.998
-     ]
-    },
-    "foreign_china": {
-     "record": [
-      0.0,
-      0.865
-     ]
-    },
-    "foreign_defense": {
-     "record": [
-      0.133,
-      0.253
-     ]
-    },
-    "foreign_engagement": {
-     "record": [
-      -0.355,
-      0.955
-     ]
-    },
-    "foreign_israel": {
-     "record": [
-      0.183,
-      0.858
-     ]
-    },
-    "foreign_ukraine": {
-     "record": [
-      -0.743,
-      0.944
-     ]
-    },
-    "gov_courts": {
-     "record": [
-      0.138,
-      0.424
-     ]
-    },
-    "gov_executive": {
-     "record": [
-      0.341,
-      0.969
-     ]
-    },
-    "gov_money": {
-     "record": [
-      0.44,
-      0.807
-     ]
-    },
-    "gov_voting": {
-     "record": [
-      -0.656,
-      0.922
-     ]
-    },
-    "guns_carry": {
-     "record": [
-      -0.225,
-      0.248
-     ]
-    },
-    "guns_purchase": {
-     "record": [
-      -0.48,
-      0.925
-     ]
-    },
-    "guns_redflag": {
-     "record": [
-      -0.838,
-      0.574
-     ]
-    },
-    "guns_weapons": {
-     "record": [
-      0.262,
-      0.709
-     ]
-    },
-    "health_coverage": {
-     "record": [
-      0.321,
-      0.859
-     ]
-    },
-    "health_drug_prices": {
-     "record": [
-      -0.5,
-      0.353
-     ]
-    },
-    "health_medicaid": {
-     "record": [
-      0.261,
-      0.321
-     ]
-    },
-    "imm_asylum": {
-     "record": [
-      0.174,
-      0.602
-     ]
-    },
-    "imm_enforcement": {
-     "record": [
-      -0.284,
-      0.968
-     ]
-    },
-    "imm_legal_levels": {
-     "record": [
-      0.469,
-      0.652
-     ]
-    },
-    "imm_status": {
-     "record": [
-      -0.332,
-      0.924
-     ]
-    },
-    "justice_drugs": {
-     "record": [
-      0.36,
-      0.848
-     ]
-    },
-    "justice_policing": {
-     "record": [
-      0.095,
-      0.959
-     ]
-    },
-    "justice_sentencing": {
-     "record": [
-      -0.214,
-      0.99
-     ]
-    },
-    "repro_access": {
-     "record": [
-      -0.655,
-      0.826
-     ]
-    },
-    "repro_federal": {
-     "record": [
-      -0.604,
-      0.715
-     ]
-    },
-    "repro_legality": {
-     "record": [
-      0.405,
-      0.661
-     ]
-    },
-    "rights_dei": {
-     "record": [
-      0.993,
-      0.485
-     ]
-    },
-    "rights_discrimination": {
-     "record": [
-      0.621,
-      0.83
-     ]
-    },
-    "rights_trans": {
-     "record": [
-      -0.577,
-      0.817
-     ]
-    },
-    "safety_family": {
-     "record": [
-      -0.5,
-      0.341
-     ]
-    },
-    "safety_housing": {
-     "record": [
-      0.372,
-      0.709
-     ]
-    },
-    "tech_privacy": {
-     "record": [
-      0.208,
-      0.978
-     ]
-    },
-    "tech_speech": {
-     "record": [
-      -0.5,
-      0.526
-     ]
-    }
-   },
-   "reached": null,
-   "ballots": [],
-   "withdrew": false,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": 79,
-   "money": null
   },
   {
    "id": 3205,

@@ -6,6 +6,7 @@ import { effectivePosition, match } from "../lib/match";
 import type { Match, Positions } from "../lib/match";
 import { IMPORTANT, axisEstimate, coreQuestions, replay } from "../lib/quiz";
 import type { Axis, Bank } from "../lib/quiz";
+import { isPicked, singles } from "../lib/picks";
 import { CORE, answered, load } from "../lib/store";
 import { at } from "../lib/base";
 import { PairWait } from "./Wait";
@@ -14,16 +15,17 @@ import { PairWait } from "./Wait";
 // the issues where the two are closest and furthest apart.
 
 type Pair = { axis: Axis; you: number; them: number; gap: number };
-type State = null | { kind: "no_quiz" } | { kind: "ready"; result: Match; pairs: Pair[] };
+type State = null | { kind: "no_quiz" } | { kind: "ready"; result: Match; pairs: Pair[]; picked: Set<string>; silent: string[] };
 
 const SHOWN = 3;
+const MINE = 8;             // the most listed of the issues the reader picked
 const SURE = 0.3;           // how settled the reader's answer must be before an issue is listed
 const CLOSE = 0.5, FAR = 1; // gaps on the −1..+1 scale: within one step, two steps or more
 const anchor = (axis: Axis, value: number) => axis.anchors[Math.round((Math.max(-1, Math.min(1, value)) + 1) * 2)];
 const lower = (text: string) => text.charAt(0).toLowerCase() + text.slice(1);
 const mine = (text: string) => lower(text).replace(/^supports /, "you support ").replace(/^opposes /, "you oppose ");
 
-export function YouAndThem({ name, raceId, positions }: { name: string; raceId: string; positions: Positions }) {
+export function YouAndThem({ name, raceId, positions }: { name: string; raceId?: string; positions: Positions }) {
   const [state, setState] = useState<State>(null);
 
   useEffect(() => {
@@ -38,7 +40,11 @@ export function YouAndThem({ name, raceId, positions }: { name: string; raceId: 
         if (!them || you.ignored || you.certainty < SURE) return [];
         return [{ axis, you: you.mean, them: them.value, gap: Math.abs(you.mean - them.value) }];
       });
-      setState({ kind: "ready", result: match(profile, positions, bank), pairs });
+      setState({
+        kind: "ready", result: match(profile, positions, bank), pairs,
+        picked: new Set(bank.axes.filter((axis) => isPicked(saved.important, axis)).map((axis) => axis.id)),
+        silent: singles(bank, saved.important).filter((axis) => !effectivePosition(positions[axis.id])).map((axis) => axis.name),
+      });
     }).catch(() => {});
   }, [positions]);
 
@@ -49,11 +55,13 @@ export function YouAndThem({ name, raceId, positions }: { name: string; raceId: 
       <div className="notice">
         <h2>You and {name}</h2>
         <p className="soft small">Answer 13 questions to see where you agree and differ.</p>
-        <div className="actions" style={{ margin: "0.75rem 0 0" }}><Link className="primary" href={`/quiz?race=${raceId}`}>Take the quiz</Link></div>
+        <div className="actions" style={{ margin: "0.75rem 0 0" }}><Link className="primary" href={raceId ? `/quiz?race=${raceId}` : "/quiz"}>Take the quiz</Link></div>
       </div>
     );
   }
-  const { result, pairs } = state;
+  const { result, picked, silent } = state;
+  const yours = state.pairs.filter((pair) => picked.has(pair.axis.id));
+  const pairs = state.pairs.filter((pair) => !picked.has(pair.axis.id));
   const agree = pairs.filter((pair) => pair.gap <= CLOSE).sort((x, y) => x.gap - y.gap).slice(0, SHOWN);
   const differ = pairs.filter((pair) => pair.gap >= FAR).sort((x, y) => y.gap - x.gap).slice(0, SHOWN);
   const issues = result.usedRecord + result.usedStated;
@@ -64,6 +72,8 @@ export function YouAndThem({ name, raceId, positions }: { name: string; raceId: 
         <b>{result.score === null ? "–" : `${Math.round(result.score * 100)}%`}</b>
         <span className="soft small">{result.score === null ? "Too few issues in common to compare" : `agreement across ${issues} ${issues === 1 ? "issue" : "issues"} you both have a position on`}</span>
       </p>
+      {yours.length > 0 && <List title="What matters to you" pairs={yours.slice(0, MINE)} />}
+      {silent.length > 0 && <p className="soft small">No position on file: {silent.map(lower).join("; ")}.</p>}
       {agree.length > 0 && <List title="Closest" pairs={agree} />}
       {differ.length > 0 && <List title="Furthest apart" pairs={differ} />}
     </section>

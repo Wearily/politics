@@ -3,7 +3,7 @@
 import type { Candidate, RaceSummary } from "./data";
 import { districtKey } from "./find.ts";
 
-type Listed = Pick<RaceSummary, "id" | "state" | "office">;
+type Listed = Pick<RaceSummary, "id" | "state" | "office" | "cycle">;
 type Chambers = { chambers: { key: string; races?: { id: string; district: string }[] }[] };
 
 const RANK: Record<string, number> = { president: 0, governor: 1, senate: 2, house: 3 };
@@ -12,6 +12,7 @@ const RANK: Record<string, number> = { president: 0, governor: 1, senate: 2, hou
 export function ballotFor(house: string, races: Listed[], legislature: Chambers | null, districts: { upper: string | null; lower: string | null }): string[] {
   const state = house.split("-")[0].toUpperCase();
   const top = races
+    .filter((race) => (race.cycle ?? 2026) === 2026)          // the election the ballot page is about
     .filter((race) => race.id === house || (race.state === state && race.office !== "house" && race.office !== "president"))
     .sort((x, y) => (RANK[x.office ?? "senate"] ?? 9) - (RANK[y.office ?? "senate"] ?? 9) || x.id.localeCompare(y.id))
     .map((race) => race.id);

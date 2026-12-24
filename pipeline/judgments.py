@@ -52,12 +52,18 @@ def person_key(conn: psycopg.Connection, person_id: int) -> str | None:
     until that match has been replayed."""
     row = conn.execute(
         "select coalesce((select min(fec_candidate_id) from race_candidate where person_id = %s), "
-        "(select min(value) from person_external_id where person_id = %s and scheme = 'fec'))",
-        (person_id, person_id)).fetchone()
+        "(select min(value) from person_external_id where person_id = %s and scheme = 'fec'), "
+        # a governor or a mayor has never registered with the FEC
+        "(select 'wikipedia:' || min(value) from person_external_id where person_id = %s and scheme = 'wikipedia'))",
+        (person_id, person_id, person_id)).fetchone()
     return row[0]
 
 
 def find_person(conn: psycopg.Connection, key: str) -> int | None:
+    if key.startswith("wikipedia:"):
+        row = conn.execute("select person_id from person_external_id where scheme = 'wikipedia' and value = %s",
+                           (key.removeprefix("wikipedia:"),)).fetchone()
+        return row[0] if row else None
     row = conn.execute(
         "select person_id from person_external_id where scheme = 'fec' and value = %s "
         "union select person_id from race_candidate where fec_candidate_id = %s limit 1", (key, key)).fetchone()
@@ -246,7 +252,7 @@ def apply_stated(conn: psycopg.Connection, today: date | None = None) -> dict:
             if person_id is None:
                 unknown.add(item["person"])
                 continue
-            items.append({**item, "person_id": person_id, "fetched_on": data["fetched_on"]})
+            items.append({**item, "person_id": person_id, "fetched_on": item.get("fetched_on", data["fetched_on"])})
     result = stated.load(conn, items, pages, today)
     return {"files": len(files), **result, "people_not_on_roster": sorted(unknown)}
 
@@ -317,6 +323,8 @@ def status(conn: psycopg.Connection) -> dict:
 
 
 def apply(conn: psycopg.Connection, force: bool = False) -> dict:
+    from . import issue_readings            # which itself reads this module's files
     return {"identity": apply_identity(conn), "bill_readings": apply_readings(conn, force),
+            "later_issues": issue_readings.apply(conn),
             "bill_summaries": apply_summaries(conn),
             "stated": apply_stated(conn)}

@@ -20,7 +20,8 @@ from engine.aggregate import Evidence, aggregate
 
 EXTRACTOR_VERSION = "record-1"
 ROLE_WEIGHT = {"main_purpose": 1.0, "major_part": 0.5, "rider": 0.1}
-ACTION_WEIGHT = {"sponsorship": 1.5, "cosponsorship": 1.2, "yea": 1.0, "nay": 0.6}
+# A signature says less than a vote: governors sign most of what reaches them. A veto is a choice made alone.
+ACTION_WEIGHT = {"sponsorship": 1.5, "cosponsorship": 1.2, "yea": 1.0, "nay": 0.6, "signed": 0.6, "vetoed": 1.0}
 VOTE_TYPE_WEIGHT = {"passage": 1.0, "cloture": 0.5}
 NAY_REACH = 0.5                      # how far a no vote places someone on the other side
 BROKE_WITH_PARTY_BONUS = 1.5          # a vote against one's own party says more
@@ -109,6 +110,17 @@ def run(conn: psycopg.Connection, today: date | None = None,
         for role, axis_id, value, confidence in by_bill[bill_id]:
             rows.append((person_id, axis_id, source, None, bill_id, value, None, confidence,
                          ROLE_WEIGHT[role] * ACTION_WEIGHT[source], introduced_on))
+
+    # What governors did with the bills sent to them. A veto is read as a no vote
+    # is: against this bill, not for its mirror image.
+    for person_id, bill_id, action, acted_on in conn.execute(
+            "select person_id, bill_id, action, acted_on from governor_action where bill_id = any(%s) "
+            "and (%s::bigint[] is null or person_id = any(%s))", (bill_ids, people, people)).fetchall():
+        for role, axis_id, value, confidence in by_bill[bill_id]:
+            signed = action == "signed"
+            rows.append((person_id, axis_id, "signature" if signed else "veto", None, bill_id,
+                         value if signed else -value * NAY_REACH, "supported" if signed else "default", confidence,
+                         ROLE_WEIGHT[role] * ACTION_WEIGHT[action], acted_on))
 
     with conn.cursor() as cur:
         cur.executemany(

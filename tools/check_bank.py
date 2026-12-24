@@ -33,13 +33,18 @@ def check(axes, bank):
             if aid in axis_topic:
                 problems.append(f"duplicate axis {aid}")
             axis_topic[aid] = topic["id"]
-            if not aid.startswith(topic["id"] + "_"):
-                problems.append(f"{aid}: id should start with {topic['id']}_")
+            if not set(axis.get("levels", ["federal"])) <= {"federal", "state", "local"}:
+                problems.append(f"{aid}: levels are federal, state and local")
             if len(axis.get("anchors", [])) != 5:
                 problems.append(f"{aid}: needs exactly 5 anchors")
             for key in ("name", "a", "b"):
                 if not axis.get(key):
                     problems.append(f"{aid}: missing {key}")
+
+    for group in axes.get("groups", []):
+        for aid in group["axes"]:
+            if aid not in axis_topic:
+                problems.append(f"group {group['id']}: unknown axis {aid}")
 
     seen, core_per_topic, covered = set(), {}, set()
     for q in bank["questions"]:
@@ -58,7 +63,7 @@ def check(axes, bank):
         for aid, loading in q.get("axes", {}).items():
             if aid not in axis_topic:
                 problems.append(f"{qid}: unknown axis {aid}")
-            elif axis_topic[aid] != q["topic"]:
+            elif axis_topic[aid] != q["topic"] and not q.get("core"):
                 problems.append(f"{qid}: axis {aid} belongs to another topic")
             if loading not in (1, -1):
                 problems.append(f"{qid}: loading for {aid} must be 1 or -1")
@@ -68,8 +73,8 @@ def check(axes, bank):
             covered.update(q["axes"])
 
     for tid in sorted(topic_ids):
-        if core_per_topic.get(tid, 0) != 1:
-            problems.append(f"topic {tid}: needs exactly one core question")
+        if core_per_topic.get(tid, 0) > 1:          # none: only asked of people who pick it
+            problems.append(f"topic {tid}: at most one core question")
     for aid in sorted(set(axis_topic) - covered):
         problems.append(f"axis {aid}: no question of its own")
     return problems
@@ -102,8 +107,9 @@ def render(axes, bank):
     ]
     for topic in axes["topics"]:
         out += [f"## {topic['name']}", ""]
-        q = core[topic["id"]]
-        out += ["**First question, asked of everyone**", "", f"- {q['a']}", f"- {q['b']}", ""]
+        q = core.get(topic["id"])
+        if q:
+            out += ["**First question, asked of everyone**", "", f"- {q['a']}", f"- {q['b']}", ""]
         for axis in topic["axes"]:
             out += [f"### {axis['name']}", "", f"A: {axis['a']}  ", f"B: {axis['b']}", ""]
             out += ["| Value | Position |", "|---|---|"]

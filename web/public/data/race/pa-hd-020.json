@@ -7,6 +7,7 @@
  "district": "020",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 10553,
@@ -44,7 +45,134 @@
     "to": null
    },
    "votes_on_record": 2592,
-   "positions": {},
+   "positions": {
+    "econ_industry": {
+     "record": [
+      -0.5,
+      0.614
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.5,
+      0.783
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.5,
+      0.281
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.5,
+      0.629
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      -0.5,
+      0.254
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.252
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      1.0,
+      0.481
+     ]
+    },
+    "guns_redflag": {
+     "record": [
+      -0.5,
+      0.486
+     ]
+    },
+    "health_mental": {
+     "record": [
+      -0.5,
+      0.289
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      -0.078,
+      0.848
+     ]
+    },
+    "housing_zoning": {
+     "record": [
+      -0.5,
+      0.28
+     ]
+    },
+    "justice_drugs": {
+     "record": [
+      0.5,
+      0.252
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -0.5,
+      0.62
+     ]
+    },
+    "repro_legality": {
+     "record": [
+      0.5,
+      0.492
+     ]
+    },
+    "rights_marriage": {
+     "record": [
+      -1.0,
+      0.493
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      -0.5,
+      0.74
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      -0.5,
+      0.255
+     ]
+    },
+    "safety_family": {
+     "record": [
+      -0.75,
+      0.483
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.476
+     ]
+    },
+    "tech_ai": {
+     "record": [
+      -0.5,
+      0.636
+     ]
+    },
+    "tech_datacenters": {
+     "record": [
+      -0.5,
+      0.479
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

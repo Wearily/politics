@@ -7,6 +7,7 @@
  "district": "168",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 6311,
@@ -44,7 +45,14 @@
     "to": null
    },
    "votes_on_record": 541,
-   "positions": {},
+   "positions": {
+    "econ_state_tax": {
+     "record": [
+      -0.006,
+      0.568
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

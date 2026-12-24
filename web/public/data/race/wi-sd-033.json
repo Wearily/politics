@@ -7,6 +7,7 @@
  "district": "033",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-08-11",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 11984,
@@ -44,7 +45,62 @@
     "to": null
    },
    "votes_on_record": 190,
-   "positions": {},
+   "positions": {
+    "econ_tips": {
+     "record": [
+      -0.5,
+      0.47
+     ]
+    },
+    "edu_choice": {
+     "record": [
+      0.5,
+      0.681
+     ]
+    },
+    "edu_curriculum": {
+     "record": [
+      -0.5,
+      0.263
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      0.5,
+      0.274
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      0.5,
+      0.502
+     ]
+    },
+    "imm_benefits": {
+     "record": [
+      0.0,
+      0.265
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      0.5,
+      0.732
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.764,
+      0.938
+     ]
+    },
+    "tech_foreign_apps": {
+     "record": [
+      -1.0,
+      0.272
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

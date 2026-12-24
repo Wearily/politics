@@ -7,6 +7,7 @@
  "district": "09",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-03-03",
   "primary_runoff": "2026-05-26",
@@ -186,6 +187,12 @@
    },
    "votes_on_record": 1202,
    "positions": {
+    "econ_banks": {
+     "record": [
+      0.5,
+      0.247
+     ]
+    },
     "econ_regulation": {
      "record": [
       0.502,
@@ -204,6 +211,18 @@
       0.656
      ]
     },
+    "energy_permits": {
+     "record": [
+      -0.466,
+      0.606
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      0.494,
+      0.586
+     ]
+    },
     "foreign_israel": {
      "record": [
       0.5,
@@ -216,10 +235,28 @@
       0.335
      ]
     },
+    "gov_agencies": {
+     "record": [
+      -0.668,
+      0.472
+     ]
+    },
     "gov_executive": {
      "record": [
       0.5,
-      0.306
+      0.305
+     ]
+    },
+    "gov_workers": {
+     "record": [
+      0.5,
+      0.222
+     ]
+    },
+    "health_aca": {
+     "record": [
+      0.684,
+      0.69
      ]
     },
     "health_coverage": {
@@ -228,10 +265,22 @@
       0.749
      ]
     },
+    "land_public": {
+     "record": [
+      0.5,
+      0.358
+     ]
+    },
     "tech_privacy": {
      "record": [
       0.165,
       0.243
+     ]
+    },
+    "vets_care": {
+     "record": [
+      0.28,
+      0.294
      ]
     }
    },

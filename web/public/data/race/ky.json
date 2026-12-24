@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -505,6 +506,30 @@
    },
    "votes_on_record": 7652,
    "positions": {
+    "econ_banks": {
+     "record": [
+      0.505,
+      1.0
+     ]
+    },
+    "econ_crypto": {
+     "record": [
+      0.5,
+      0.86
+     ]
+    },
+    "econ_debt": {
+     "record": [
+      -0.638,
+      0.76
+     ]
+    },
+    "econ_industry": {
+     "record": [
+      0.197,
+      0.328
+     ]
+    },
     "econ_labor": {
      "record": [
       -0.434,
@@ -521,6 +546,12 @@
      "record": [
       -0.179,
       0.999
+     ]
+    },
+    "econ_tips": {
+     "record": [
+      -0.5,
+      0.271
      ]
     },
     "econ_top_tax": {
@@ -556,13 +587,19 @@
     "edu_federal": {
      "record": [
       -0.398,
-      0.563
+      0.562
+     ]
+    },
+    "energy_cars": {
+     "record": [
+      0.275,
+      0.861
      ]
     },
     "energy_clean": {
      "record": [
       0.404,
-      0.513
+      0.512
      ]
     },
     "energy_emissions": {
@@ -575,6 +612,30 @@
      "record": [
       -0.524,
       1.0
+     ]
+    },
+    "energy_nuclear": {
+     "record": [
+      -0.5,
+      0.705
+     ]
+    },
+    "energy_permits": {
+     "record": [
+      -0.461,
+      0.997
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      0.484,
+      1.0
+     ]
+    },
+    "foreign_aid": {
+     "record": [
+      0.388,
+      0.401
      ]
     },
     "foreign_china": {
@@ -595,16 +656,40 @@
       0.956
      ]
     },
+    "foreign_iran": {
+     "record": [
+      0.492,
+      0.999
+     ]
+    },
     "foreign_israel": {
      "record": [
       0.58,
       0.969
      ]
     },
+    "foreign_taiwan": {
+     "record": [
+      -0.5,
+      0.501
+     ]
+    },
     "foreign_ukraine": {
      "record": [
       -0.541,
       0.922
+     ]
+    },
+    "foreign_war": {
+     "record": [
+      0.25,
+      0.383
+     ]
+    },
+    "gov_agencies": {
+     "record": [
+      -0.632,
+      0.997
      ]
     },
     "gov_courts": {
@@ -625,10 +710,28 @@
       0.52
      ]
     },
+    "gov_statehood": {
+     "record": [
+      0.956,
+      0.983
+     ]
+    },
+    "gov_stocks": {
+     "record": [
+      -0.264,
+      0.741
+     ]
+    },
     "gov_voting": {
      "record": [
       0.82,
       0.814
+     ]
+    },
+    "gov_workers": {
+     "record": [
+      0.492,
+      0.861
      ]
     },
     "guns_carry": {
@@ -655,6 +758,12 @@
       0.551
      ]
     },
+    "health_aca": {
+     "record": [
+      0.694,
+      0.934
+     ]
+    },
     "health_coverage": {
      "record": [
       -0.586,
@@ -673,10 +782,46 @@
       0.302
      ]
     },
+    "health_mental": {
+     "record": [
+      -0.38,
+      0.97
+     ]
+    },
+    "health_vaccines": {
+     "record": [
+      0.5,
+      0.428
+     ]
+    },
+    "housing_zoning": {
+     "record": [
+      0.0,
+      0.476
+     ]
+    },
     "imm_asylum": {
      "record": [
       -0.417,
-      0.759
+      0.758
+     ]
+    },
+    "imm_benefits": {
+     "record": [
+      -0.496,
+      0.262
+     ]
+    },
+    "imm_border": {
+     "record": [
+      -0.592,
+      0.821
+     ]
+    },
+    "imm_cities": {
+     "record": [
+      -0.799,
+      0.815
      ]
     },
     "imm_enforcement": {
@@ -691,10 +836,34 @@
       0.531
      ]
     },
+    "imm_refugees": {
+     "record": [
+      0.219,
+      0.819
+     ]
+    },
     "imm_status": {
      "record": [
       0.096,
-      0.759
+      0.758
+     ]
+    },
+    "imm_workers": {
+     "record": [
+      0.25,
+      0.239
+     ]
+    },
+    "infra_disasters": {
+     "record": [
+      -0.626,
+      0.84
+     ]
+    },
+    "infra_internet": {
+     "record": [
+      0.2,
+      0.606
      ]
     },
     "justice_drugs": {
@@ -703,16 +872,40 @@
       0.794
      ]
     },
+    "justice_fentanyl": {
+     "record": [
+      -0.416,
+      0.808
+     ]
+    },
     "justice_policing": {
      "record": [
       -0.386,
-      0.916
+      0.915
      ]
     },
     "justice_sentencing": {
      "record": [
       0.262,
       0.994
+     ]
+    },
+    "land_public": {
+     "record": [
+      0.354,
+      1.0
+     ]
+    },
+    "land_water": {
+     "record": [
+      -0.5,
+      0.55
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      0.49,
+      0.961
      ]
     },
     "repro_access": {
@@ -725,6 +918,12 @@
      "record": [
       -0.173,
       0.623
+     ]
+    },
+    "repro_funding": {
+     "record": [
+      -0.687,
+      0.607
      ]
     },
     "repro_legality": {
@@ -745,10 +944,46 @@
       0.524
      ]
     },
+    "rights_marriage": {
+     "record": [
+      0.25,
+      0.295
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      1.0,
+      0.779
+     ]
+    },
     "rights_trans": {
      "record": [
       0.64,
       0.927
+     ]
+    },
+    "rights_tribes": {
+     "record": [
+      -0.43,
+      0.995
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      0.014,
+      0.888
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      0.25,
+      0.238
+     ]
+    },
+    "safety_disability": {
+     "record": [
+      0.046,
+      0.339
      ]
     },
     "safety_family": {
@@ -760,13 +995,31 @@
     "safety_housing": {
      "record": [
       0.067,
-      0.692
+      0.691
+     ]
+    },
+    "safety_medicare": {
+     "record": [
+      -0.184,
+      0.362
      ]
     },
     "safety_work": {
      "record": [
       0.364,
       0.231
+     ]
+    },
+    "tech_datacenters": {
+     "record": [
+      -0.14,
+      0.443
+     ]
+    },
+    "tech_foreign_apps": {
+     "record": [
+      -0.663,
+      0.423
      ]
     },
     "tech_privacy": {
@@ -779,6 +1032,18 @@
      "record": [
       -0.5,
       0.34
+     ]
+    },
+    "vets_benefits": {
+     "record": [
+      -0.415,
+      0.994
+     ]
+    },
+    "vets_care": {
+     "record": [
+      0.5,
+      0.682
      ]
     }
    },
@@ -835,19 +1100,19 @@
     "econ_labor": {
      "stated": [
       1.0,
-      0.23
+      0.229
      ]
     },
     "energy_clean": {
      "stated": [
       -1.0,
-      0.23
+      0.229
      ]
     },
     "gov_money": {
      "stated": [
       1.0,
-      0.23
+      0.229
      ]
     },
     "health_coverage": {
@@ -865,13 +1130,13 @@
     "repro_legality": {
      "stated": [
       0.5,
-      0.23
+      0.229
      ]
     },
     "rights_dei": {
      "stated": [
       1.0,
-      0.23
+      0.229
      ]
     }
    },
@@ -928,7 +1193,7 @@
     "repro_legality": {
      "stated": [
       -0.5,
-      0.23
+      0.229
      ]
     }
    },
@@ -979,31 +1244,31 @@
     "econ_top_tax": {
      "stated": [
       -0.5,
-      0.23
+      0.229
      ]
     },
     "guns_purchase": {
      "stated": [
       -0.5,
-      0.23
+      0.229
      ]
     },
     "health_coverage": {
      "stated": [
       0.5,
-      0.508
+      0.507
      ]
     },
     "justice_policing": {
      "stated": [
       0.5,
-      0.407
+      0.406
      ]
     },
     "repro_legality": {
      "stated": [
       0.5,
-      0.407
+      0.406
      ]
     }
    },
@@ -1059,7 +1324,7 @@
     "rights_trans": {
      "stated": [
       -0.5,
-      0.23
+      0.229
      ]
     }
    },
@@ -1228,42 +1493,6 @@
    }
   },
   {
-   "id": 274,
-   "name": "Nate Morris",
-   "party": "REP",
-   "party_name": "Republican",
-   "incumbent": false,
-   "photo": null,
-   "website": null,
-   "raised": 9082021,
-   "office": null,
-   "votes_on_record": 0,
-   "positions": {},
-   "reached": null,
-   "ballots": [],
-   "withdrew": true,
-   "status": null,
-   "status_source": null,
-   "role": null,
-   "age": null,
-   "money": {
-    "as_of": "2026-09-30",
-    "total": 9082021,
-    "sources": {
-     "small": 665132,
-     "large": 1295838,
-     "committees": 43500,
-     "party": 0,
-     "self": 6751500,
-     "transfers": 309691,
-     "other": 16360,
-     "earlier": 0
-    },
-    "since": 2025,
-    "large_in_state_share": null
-   }
-  },
-  {
    "id": 27,
    "name": "Mitch McConnell",
    "party": "REP",
@@ -1280,6 +1509,24 @@
    },
    "votes_on_record": 5091,
    "positions": {
+    "econ_banks": {
+     "record": [
+      0.5,
+      0.908
+     ]
+    },
+    "econ_crypto": {
+     "record": [
+      0.5,
+      0.895
+     ]
+    },
+    "econ_debt": {
+     "record": [
+      -0.047,
+      0.667
+     ]
+    },
     "econ_labor": {
      "record": [
       -0.5,
@@ -1316,6 +1563,12 @@
       0.484
      ]
     },
+    "energy_cars": {
+     "record": [
+      -0.199,
+      0.818
+     ]
+    },
     "energy_emissions": {
      "record": [
       -0.489,
@@ -1326,6 +1579,24 @@
      "record": [
       -0.474,
       0.982
+     ]
+    },
+    "energy_permits": {
+     "record": [
+      -0.453,
+      0.884
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      0.487,
+      0.992
+     ]
+    },
+    "foreign_aid": {
+     "record": [
+      0.5,
+      0.331
      ]
     },
     "foreign_china": {
@@ -1346,6 +1617,12 @@
       0.797
      ]
     },
+    "foreign_iran": {
+     "record": [
+      0.31,
+      0.451
+     ]
+    },
     "foreign_israel": {
      "record": [
       0.408,
@@ -1358,16 +1635,28 @@
       0.359
      ]
     },
+    "foreign_war": {
+     "record": [
+      0.25,
+      0.679
+     ]
+    },
     "gov_executive": {
      "record": [
       0.176,
-      0.968
+      0.967
      ]
     },
     "gov_money": {
      "record": [
       -0.25,
       0.298
+     ]
+    },
+    "gov_statehood": {
+     "record": [
+      1.0,
+      0.366
      ]
     },
     "gov_voting": {
@@ -1382,16 +1671,52 @@
       0.235
      ]
     },
+    "health_aca": {
+     "record": [
+      0.427,
+      0.429
+     ]
+    },
     "health_coverage": {
      "record": [
       -0.343,
-      0.543
+      0.542
+     ]
+    },
+    "health_mental": {
+     "record": [
+      -0.5,
+      0.587
+     ]
+    },
+    "health_vaccines": {
+     "record": [
+      0.497,
+      0.832
+     ]
+    },
+    "housing_zoning": {
+     "record": [
+      0.0,
+      0.55
      ]
     },
     "imm_asylum": {
      "record": [
       0.083,
       0.438
+     ]
+    },
+    "imm_benefits": {
+     "record": [
+      -0.563,
+      0.265
+     ]
+    },
+    "imm_border": {
+     "record": [
+      -0.288,
+      0.518
      ]
     },
     "imm_enforcement": {
@@ -1406,6 +1731,18 @@
       0.291
      ]
     },
+    "infra_disasters": {
+     "record": [
+      -0.183,
+      0.274
+     ]
+    },
+    "infra_internet": {
+     "record": [
+      -0.119,
+      0.7
+     ]
+    },
     "justice_policing": {
      "record": [
       -0.163,
@@ -1416,6 +1753,18 @@
      "record": [
       0.403,
       0.511
+     ]
+    },
+    "land_public": {
+     "record": [
+      0.363,
+      0.951
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      0.5,
+      0.779
      ]
     },
     "repro_access": {
@@ -1430,6 +1779,12 @@
       0.49
      ]
     },
+    "repro_funding": {
+     "record": [
+      -0.529,
+      0.379
+     ]
+    },
     "repro_legality": {
      "record": [
       -0.059,
@@ -1440,6 +1795,12 @@
      "record": [
       -0.25,
       0.321
+     ]
+    },
+    "rights_marriage": {
+     "record": [
+      0.25,
+      0.299
      ]
     },
     "rights_trans": {
@@ -1465,6 +1826,18 @@
       -0.065,
       0.706
      ]
+    },
+    "vets_benefits": {
+     "record": [
+      -0.231,
+      0.611
+     ]
+    },
+    "vets_care": {
+     "record": [
+      0.5,
+      0.269
+     ]
     }
    },
    "reached": null,
@@ -1488,6 +1861,42 @@
      "earlier": 6077262
     },
     "since": 2021,
+    "large_in_state_share": null
+   }
+  },
+  {
+   "id": 274,
+   "name": "Nate Morris",
+   "party": "REP",
+   "party_name": "Republican",
+   "incumbent": false,
+   "photo": null,
+   "website": null,
+   "raised": 9082021,
+   "office": null,
+   "votes_on_record": 0,
+   "positions": {},
+   "reached": null,
+   "ballots": [],
+   "withdrew": true,
+   "status": null,
+   "status_source": null,
+   "role": null,
+   "age": null,
+   "money": {
+    "as_of": "2026-09-30",
+    "total": 9082021,
+    "sources": {
+     "small": 665132,
+     "large": 1295838,
+     "committees": 43500,
+     "party": 0,
+     "self": 6751500,
+     "transfers": 309691,
+     "other": 16360,
+     "earlier": 0
+    },
+    "since": 2025,
     "large_in_state_share": null
    }
   },

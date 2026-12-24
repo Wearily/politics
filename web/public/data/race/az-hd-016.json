@@ -7,6 +7,7 @@
  "district": "016",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-07-21",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 14574,
@@ -73,7 +74,86 @@
     "to": null
    },
    "votes_on_record": 862,
-   "positions": {},
+   "positions": {
+    "econ_crypto": {
+     "record": [
+      1.0,
+      0.28
+     ]
+    },
+    "edu_choice": {
+     "record": [
+      0.5,
+      0.275
+     ]
+    },
+    "gov_electoral": {
+     "record": [
+      0.5,
+      0.274
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -1.0,
+      0.28
+     ]
+    },
+    "health_medicaid": {
+     "record": [
+      -0.5,
+      0.471
+     ]
+    },
+    "health_vaccines": {
+     "record": [
+      0.5,
+      0.619
+     ]
+    },
+    "infra_transit": {
+     "record": [
+      0.5,
+      0.28
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      0.5,
+      0.739
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -1.0,
+      0.501
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      0.5,
+      0.272
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.835,
+      0.619
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      -0.5,
+      0.273
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.379
+     ]
+    }
+   },
    "reached": {
     "stage": "primary",
     "party": "REP",
@@ -107,7 +187,80 @@
     "to": null
    },
    "votes_on_record": 862,
-   "positions": {},
+   "positions": {
+    "econ_crypto": {
+     "record": [
+      1.0,
+      0.28
+     ]
+    },
+    "edu_choice": {
+     "record": [
+      0.5,
+      0.275
+     ]
+    },
+    "gov_electoral": {
+     "record": [
+      0.5,
+      0.274
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -1.0,
+      0.28
+     ]
+    },
+    "health_medicaid": {
+     "record": [
+      -0.5,
+      0.471
+     ]
+    },
+    "health_vaccines": {
+     "record": [
+      0.5,
+      0.619
+     ]
+    },
+    "infra_transit": {
+     "record": [
+      0.5,
+      0.28
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      0.5,
+      0.739
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -1.0,
+      0.501
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      0.5,
+      0.272
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.881,
+      0.738
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.613
+     ]
+    }
+   },
    "reached": {
     "stage": "primary",
     "party": "REP",

@@ -6,7 +6,25 @@
 #
 # anchors: what a person at -1, -0.5, 0, +0.5, +1 supports. The scoring model
 # scores evidence against these, and the site shows them as position labels.
+#
+# levels: the offices where the issue is decided (federal, state, local).
+# tags: other words people use for it, for search.
+# since: the round an issue was added in (1 when absent). Bills read before that
+# round are read again for the new issues only (pipeline/issue_readings.py).
 version: 1
+
+# Everyday concerns that cut across topics. An issue has one home topic and can
+# be in any number of these. Picking one in the quiz picks all of its issues.
+groups:
+  - {id: cost_of_living, name: Cost of living, axes: [econ_labor, econ_tips, econ_trade, health_drug_prices, health_bills, energy_fossil, safety_housing, safety_childcare]}
+  - {id: raising_kids, name: Raising kids, axes: [safety_family, safety_childcare, edu_preschool, edu_choice, edu_curriculum, edu_meals, guns_schools, tech_kids]}
+  - {id: getting_older, name: Getting older, axes: [safety_retirement, safety_medicare, safety_disability, health_drug_prices, health_bills]}
+  - {id: renting_buying, name: Renting or buying a home, axes: [safety_housing, housing_rent, housing_zoning, housing_investors, econ_banks, econ_state_tax]}
+  - {id: running_business, name: Running a business, axes: [econ_regulation, econ_top_tax, econ_trade, econ_labor, imm_workers, health_aca, gov_agencies]}
+  - {id: rural_life, name: Rural life, axes: [land_farms, land_water, land_public, infra_internet, infra_disasters, imm_workers, guns_carry]}
+  - {id: military_life, name: Military and veterans, axes: [vets_care, vets_benefits, vets_social, foreign_defense, foreign_war]}
+  - {id: safe_streets, name: Crime and safety, axes: [justice_policing, justice_sentencing, justice_bail, justice_fentanyl, justice_troops, guns_purchase, guns_carry]}
+  - {id: fair_government, name: Fair government, axes: [gov_voting, gov_districts, gov_money, gov_stocks, gov_terms, gov_courts]}
 
 topics:
   - id: econ
@@ -16,6 +34,8 @@ topics:
         name: Taxes on high earners and corporations
         a: Raise them to pay for public priorities
         b: Cut them to encourage growth
+        levels: [federal, state]
+        tags: [rich, billionaires, wealth tax, corporate tax]
         anchors:
           - Supports large tax increases on high earners and corporations
           - Supports modest tax increases on high earners or corporations
@@ -26,6 +46,8 @@ topics:
         name: Federal spending level
         a: Cut spending to shrink government and the deficit
         b: Spend more on public programs
+        levels: [federal]
+        tags: [budget, shutdown, deficit]
         anchors:
           - Supports deep cuts across most federal programs
           - Supports targeted cuts to federal spending
@@ -36,6 +58,8 @@ topics:
         name: Regulation of business
         a: Stronger rules to protect workers and consumers
         b: Fewer rules so businesses can grow
+        levels: [federal, state]
+        tags: [red tape, consumer protection, small business]
         anchors:
           - Supports much stronger rules on business across industries
           - Supports tighter rules in specific industries
@@ -46,6 +70,8 @@ topics:
         name: Trade and tariffs
         a: Open trade with low tariffs
         b: Tariffs to protect American industry
+        levels: [federal]
+        tags: [imports, China, prices]
         anchors:
           - Supports removing tariffs and signing new trade agreements
           - Supports lowering tariffs, with narrow exceptions
@@ -56,12 +82,92 @@ topics:
         name: Wages and unions
         a: Let states and markets set wages; limit union power
         b: A higher federal minimum wage and stronger union rights
+        levels: [federal, state]
+        tags: [minimum wage, right to work, strikes]
         anchors:
           - Supports ending the federal minimum wage or national right-to-work
           - Supports leaving wages to states and opposes new union rights
           - Supports a small minimum wage increase and current union law
           - Supports a substantial minimum wage increase or easier union organizing
           - Supports a much higher minimum wage and sweeping new union rights
+      - id: econ_tips
+        name: "Tax on tips, overtime and wages"
+        a: Exempt tips and overtime from income tax
+        b: Tax all pay by the same rules
+        levels: [federal, state]
+        tags: [paycheck, take-home pay, payroll tax, workers]
+        since: 2
+        anchors:
+          - Supports permanently ending income tax on tips and overtime
+          - Supports limited tax breaks for tips or overtime
+          - Supports testing such breaks for a few years before deciding
+          - Supports phasing out special breaks for tips and overtime
+          - Opposes any special tax treatment for tips or overtime
+      - id: econ_debt
+        name: National debt and balanced budgets
+        a: Require a balanced budget
+        b: Borrow when the country needs it
+        levels: [federal]
+        tags: [deficit, debt limit, debt ceiling, borrowing]
+        since: 2
+        anchors:
+          - Supports a constitutional amendment requiring a balanced budget
+          - Supports firm caps on federal spending and borrowing
+          - Supports lowering deficits gradually with no fixed limit
+          - Supports raising the debt limit without conditions
+          - Supports ending the debt limit and borrowing for public needs
+      - id: econ_banks
+        name: "Banks, credit cards and lenders"
+        a: Stronger rules and a strong consumer agency
+        b: Fewer rules on banks and lenders
+        levels: [federal, state]
+        tags: [CFPB, consumer protection, credit card fees, overdraft, loans, Wall Street]
+        since: 2
+        anchors:
+          - "Supports strict new limits on bank fees, interest rates and risk"
+          - Supports stronger enforcement by the consumer finance agency
+          - Supports keeping current banking rules
+          - Supports easing rules for smaller banks and lenders
+          - Supports closing the consumer finance agency and cutting banking rules broadly
+      - id: econ_crypto
+        name: Cryptocurrency
+        a: Strict rules like those for banks
+        b: Light rules to help it grow
+        levels: [federal, state]
+        tags: [bitcoin, stablecoin, digital currency, digital assets]
+        since: 2
+        anchors:
+          - "Supports strict limits on cryptocurrency, including bans on some uses"
+          - Supports regulating cryptocurrency like stocks and banks
+          - Supports basic consumer protections and little else
+          - "Supports a separate, lighter set of rules for digital assets"
+          - Supports the fewest possible rules and government use of cryptocurrency
+      - id: econ_industry
+        name: Public money for American industry
+        a: Government invests in key industries
+        b: No special help for any industry
+        levels: [federal, state]
+        tags: [manufacturing, chips, semiconductors, subsidies, factories]
+        since: 2
+        anchors:
+          - Supports large public investment and government ownership stakes in key industries
+          - Supports grants and tax credits for key industries
+          - Supports help only for industries vital to national security
+          - Supports winding down most subsidies to industry
+          - Opposes public money for any private industry
+      - id: econ_state_tax
+        name: State income and property taxes
+        a: Lower or end them
+        b: Keep them to pay for services
+        levels: [state]
+        tags: [property tax, state income tax, homeowners, schools funding]
+        since: 2
+        anchors:
+          - Supports ending the state income tax or property tax on homes
+          - Supports cutting state income or property tax rates
+          - Supports keeping state tax rates where they are
+          - Supports modest state tax increases for schools and services
+          - Supports large state tax increases on those with the most
 
   - id: health
     name: Healthcare
@@ -70,6 +176,8 @@ topics:
         name: Government role in health coverage
         a: Private insurance and market competition
         b: A government plan that covers everyone
+        levels: [federal, state]
+        tags: [Medicare for All, insurance, public option]
         anchors:
           - Supports repealing the Affordable Care Act and shrinking government's role
           - Supports scaling back Affordable Care Act rules or subsidies
@@ -80,6 +188,8 @@ topics:
         name: Prescription drug prices
         a: Government negotiates or caps drug prices
         b: Market pricing to protect new drug development
+        levels: [federal, state]
+        tags: [insulin, pharmacy, medicine]
         anchors:
           - Supports government-set price caps on most drugs
           - Supports expanding Medicare negotiation to more drugs
@@ -90,12 +200,66 @@ topics:
         name: Medicaid and low-income coverage
         a: Tighter eligibility and work requirements
         b: Broader eligibility and more funding
+        levels: [federal, state]
+        tags: [low income, work requirements]
         anchors:
           - Supports large Medicaid cuts or converting it to capped grants
           - Supports work requirements or tighter eligibility checks
           - Supports keeping Medicaid as it is
           - Supports expanding Medicaid in states that have not
           - Supports broad expansion of eligibility and benefits nationwide
+      - id: health_aca
+        name: The Affordable Care Act
+        a: Keep and expand it
+        b: Repeal it
+        levels: [federal, state]
+        tags: [Obamacare, premiums, subsidies, marketplace, preexisting conditions]
+        since: 2
+        anchors:
+          - "Supports expanding the law with larger, permanent subsidies"
+          - Supports keeping the law and extending its subsidies
+          - Supports keeping the law but letting extra subsidies end
+          - "Supports allowing cheaper plans that do not meet the law's rules"
+          - Supports repealing the law
+      - id: health_vaccines
+        name: Vaccines and public health powers
+        a: Vaccine requirements protect everyone
+        b: Vaccines are a personal choice
+        levels: [federal, state]
+        tags: [COVID, mandates, CDC, pandemic, school shots]
+        since: 2
+        anchors:
+          - Supports broad vaccine requirements with few exemptions
+          - Supports school vaccine requirements with limited exemptions
+          - Supports recommending vaccines and leaving requirements to states
+          - Supports broad exemptions and limits on mandates
+          - Opposes all vaccine requirements
+      - id: health_mental
+        name: Mental health and addiction care
+        a: More public funding and coverage rules
+        b: "Leave it to states, insurers and communities"
+        levels: [federal, state]
+        tags: [opioids, suicide prevention, therapy, treatment, rehab]
+        since: 2
+        anchors:
+          - Supports guaranteed mental health and addiction care paid for publicly
+          - Supports more federal funding and stronger insurance coverage rules
+          - Supports keeping current programs and funding
+          - Supports giving states more control with fewer federal rules
+          - Supports cutting federal programs and relying on communities
+      - id: health_bills
+        name: Hospital bills and medical debt
+        a: Limits on prices and medical debt
+        b: Let hospitals and insurers set prices
+        levels: [federal, state]
+        tags: [surprise billing, price transparency, hospital costs, debt collection]
+        since: 2
+        anchors:
+          - Supports government limits on hospital prices and canceling medical debt
+          - Supports banning surprise bills and keeping medical debt off credit reports
+          - "Supports requiring hospitals to post prices, without limits"
+          - Supports easing price and billing rules for hospitals and insurers
+          - Opposes government rules on medical prices and billing
 
   - id: imm
     name: Immigration
@@ -104,6 +268,8 @@ topics:
         name: Enforcement inside the country
         a: Focus on people who commit serious crimes
         b: Remove everyone who is here illegally
+        levels: [federal]
+        tags: [deportation, ICE]
         anchors:
           - Supports sharply limiting immigration arrests and deportations
           - Supports deporting mainly people convicted of serious crimes
@@ -114,6 +280,8 @@ topics:
         name: Legal immigration levels
         a: Admit fewer legal immigrants
         b: Admit more legal immigrants
+        levels: [federal]
+        tags: [green cards, family visas]
         anchors:
           - Supports large cuts to legal immigration
           - Supports modest cuts or ending some visa categories
@@ -124,6 +292,8 @@ topics:
         name: People living here without legal status
         a: A path to citizenship
         b: No legal status
+        levels: [federal]
+        tags: [Dreamers, DACA, amnesty, citizenship]
         anchors:
           - Supports a path to citizenship for most people here illegally
           - Supports citizenship for those brought as children and long-term residents
@@ -134,12 +304,79 @@ topics:
         name: Asylum and the border
         a: Restrict asylum claims at the border
         b: Keep asylum widely available
+        levels: [federal]
+        tags: [border, refugees]
         anchors:
           - Supports closing the border to most asylum claims
           - Supports stricter asylum standards and faster removals
           - Supports current asylum rules with more border staffing
           - Supports more capacity to hear claims and fewer restrictions
           - Supports broadly open access to asylum
+      - id: imm_border
+        name: Border walls and patrols
+        a: Build more walls and add agents
+        b: "Fewer barriers, more judges and processing"
+        levels: [federal]
+        tags: [border security, wall, Border Patrol, ports of entry]
+        since: 2
+        anchors:
+          - Supports finishing a border wall and sending the military to the border
+          - "Supports more barriers, agents and technology"
+          - Supports technology and staffing without new walls
+          - Supports shifting border money to judges and processing
+          - Supports taking down barriers and cutting border patrols
+      - id: imm_cities
+        name: Local police and immigration enforcement
+        a: Require local help with enforcement
+        b: Let cities and states decline
+        levels: [federal, state]
+        tags: [sanctuary cities, ICE, detainers, "287(g)"]
+        since: 2
+        anchors:
+          - Supports penalties and loss of funding for places that do not cooperate
+          - Supports requiring local jails to honor immigration requests
+          - Supports cooperation only for people convicted of serious crimes
+          - Supports letting cities and states decide for themselves
+          - Supports barring local police from immigration enforcement
+      - id: imm_workers
+        name: Visas for foreign workers
+        a: More visas for needed workers
+        b: "Fewer, to protect American workers"
+        levels: [federal]
+        tags: [H-1B, H-2A, farm workers, guest workers, skilled immigrants]
+        since: 2
+        anchors:
+          - Supports large increases in work visas at all skill levels
+          - Supports more visas for specific fields such as farming and medicine
+          - Supports keeping current limits
+          - Supports lower limits and higher wage rules for work visas
+          - Supports ending most work visa programs
+      - id: imm_benefits
+        name: Public benefits for immigrants
+        a: Citizens only
+        b: Open to immigrants who qualify
+        levels: [federal, state]
+        tags: [Medicaid, welfare, in-state tuition, "driver's licenses"]
+        since: 2
+        anchors:
+          - Supports limiting public benefits to citizens
+          - Supports longer waits before legal immigrants can get benefits
+          - "Supports current rules, with most benefits for legal residents only"
+          - Supports ending waiting periods for legal immigrants
+          - Supports opening benefits to immigrants regardless of status
+      - id: imm_refugees
+        name: Refugees and humanitarian protection
+        a: Accept more
+        b: Accept few or none
+        levels: [federal]
+        tags: [resettlement, temporary protected status, TPS, Afghan allies]
+        since: 2
+        anchors:
+          - Supports large increases in refugees and lasting protection for those here
+          - Supports admitting more refugees each year
+          - Supports a moderate number with careful screening
+          - Supports sharply lower numbers and ending temporary protections
+          - Supports ending refugee admissions
 
   - id: repro
     name: Abortion and reproductive health
@@ -148,6 +385,8 @@ topics:
         name: When abortion should be legal
         a: Illegal in nearly all cases
         b: A decision for the patient and doctor throughout pregnancy
+        levels: [federal, state]
+        tags: [Roe, pro-life, pro-choice, weeks, ban]
         anchors:
           - Supports banning abortion in nearly all cases
           - Supports a ban early in pregnancy, with exceptions
@@ -158,6 +397,8 @@ topics:
         name: Who sets abortion law
         a: One national law
         b: Each state decides
+        levels: [federal, state]
+        tags: [national ban, states]
         anchors:
           - Supports a federal law that overrides all state abortion laws
           - Supports a federal minimum standard that states can build on
@@ -168,12 +409,27 @@ topics:
         name: Abortion pills, IVF and contraception
         a: Guarantee access in federal law
         b: Allow limits on access
+        levels: [federal, state]
+        tags: [mifepristone, fertility, birth control]
         anchors:
           - Supports federal guarantees for abortion pills, IVF and contraception
           - Supports federal guarantees for IVF and contraception only
           - Supports current access without new federal law
           - Supports new limits on abortion pills
           - Supports limits on abortion pills and on some IVF or contraception methods
+      - id: repro_funding
+        name: Public money and abortion
+        a: No public money for abortion or its providers
+        b: Public insurance should cover it
+        levels: [federal, state]
+        tags: [Hyde Amendment, Planned Parenthood, Title X, Medicaid]
+        since: 2
+        anchors:
+          - Supports barring all public money to any group that provides abortions
+          - Supports a permanent ban on federal money for abortions
+          - "Supports keeping yearly limits on federal funding, with exceptions"
+          - "Supports funding providers for other care, such as cancer screening"
+          - Supports covering abortion in public insurance programs
 
   - id: guns
     name: Guns
@@ -182,6 +438,8 @@ topics:
         name: Buying a gun
         a: Background checks on every sale, with waiting periods
         b: Few federal conditions on buying
+        levels: [federal, state]
+        tags: [background checks, waiting period]
         anchors:
           - Supports licensing, waiting periods and checks on all sales
           - Supports background checks on all sales
@@ -192,6 +450,8 @@ topics:
         name: Types of weapons
         a: No bans on commonly owned firearms
         b: Ban assault-style weapons and large magazines
+        levels: [federal, state]
+        tags: [AR-15, assault weapons, magazines]
         anchors:
           - Supports repealing existing limits on firearm types
           - Opposes any new bans on firearm types
@@ -202,6 +462,8 @@ topics:
         name: Carrying guns in public
         a: Strict permits and local limits
         b: Carry without a permit, nationwide
+        levels: [federal, state]
+        tags: [concealed carry, permit]
         anchors:
           - Supports strict permit standards and broad gun-free zones
           - Supports permits with training requirements
@@ -212,12 +474,40 @@ topics:
         name: Removing guns from people judged dangerous
         a: Courts can order temporary removal
         b: Removal without a conviction violates rights
+        levels: [federal, state]
+        tags: [extreme risk, domestic violence]
         anchors:
           - Supports a national red-flag law
           - Supports federal funding for state red-flag laws
           - Supports leaving red-flag laws entirely to states
           - Opposes federal support for red-flag laws
           - Supports blocking or repealing red-flag laws
+      - id: guns_industry
+        name: Lawsuits against gun makers
+        a: Let victims sue
+        b: Protect makers and sellers from lawsuits
+        levels: [federal, state]
+        tags: [liability, manufacturers, gun industry]
+        since: 2
+        anchors:
+          - Supports ending all special legal protection for gun makers
+          - Supports allowing lawsuits over careless sales or marketing
+          - Supports keeping current protections and exceptions
+          - Supports stronger protection from lawsuits for gun makers
+          - Supports full protection from lawsuits over crimes by others
+      - id: guns_schools
+        name: Guns and safety in schools
+        a: Allow trained staff to carry
+        b: Keep guns out of schools
+        levels: [federal, state]
+        tags: [school shootings, armed teachers, school safety]
+        since: 2
+        anchors:
+          - Supports arming trained teachers and staff nationwide
+          - Supports letting each school allow trained staff to carry
+          - "Supports armed police in schools, but not armed staff"
+          - Supports spending on counselors and secure buildings over armed guards
+          - "Opposes all guns in schools, including those of police"
 
   - id: energy
     name: Climate and energy
@@ -226,6 +516,8 @@ topics:
         name: Oil, gas and coal
         a: Expand production
         b: Phase production down
+        levels: [federal, state]
+        tags: [drilling, gas prices, fracking, coal]
         anchors:
           - Supports opening far more land and water to drilling and mining
           - Supports faster permits and more production
@@ -236,6 +528,8 @@ topics:
         name: Public money for clean energy
         a: Large public investment
         b: No subsidies; let the market choose
+        levels: [federal, state]
+        tags: [solar, wind, tax credits]
         anchors:
           - Supports large new public investment in clean energy
           - Supports keeping or extending current clean energy credits
@@ -246,12 +540,66 @@ topics:
         name: Limits on emissions
         a: Loosen limits on vehicles and power plants
         b: Binding limits and targets
+        levels: [federal, state]
+        tags: [climate change, carbon]
         anchors:
           - Supports removing federal authority to limit greenhouse gases
           - Supports rolling back current emission rules
           - Supports keeping current emission rules
           - Supports tighter rules on vehicles or power plants
           - Supports binding national targets or a price on carbon
+      - id: energy_nuclear
+        name: Nuclear power
+        a: Build more
+        b: Phase it out
+        levels: [federal, state]
+        tags: [reactors, uranium, nuclear waste]
+        since: 2
+        anchors:
+          - Supports large public investment in new nuclear plants
+          - Supports faster approval of new reactors
+          - Supports keeping existing plants running
+          - Supports no new plants until waste and safety problems are solved
+          - Supports closing nuclear plants
+      - id: energy_permits
+        name: "Approving pipelines, mines and power lines"
+        a: Faster approval
+        b: Full environmental review
+        levels: [federal, state]
+        tags: [permitting, NEPA, pipelines, mining, transmission]
+        since: 2
+        anchors:
+          - Supports exempting most energy projects from environmental review
+          - Supports strict deadlines and limits on lawsuits
+          - Supports modest speedups that keep current reviews
+          - Supports stronger review and more say for nearby communities
+          - Supports blocking new pipelines and mines
+      - id: energy_cars
+        name: Electric cars and fuel rules
+        a: Help drivers switch to electric
+        b: No mandates or incentives
+        levels: [federal, state]
+        tags: [EV, tax credit, gas mileage, vehicles, tailpipe]
+        since: 2
+        anchors:
+          - Supports ending sales of new gas cars by a set date
+          - Supports tax credits and chargers for electric cars
+          - "Supports letting buyers choose, with current fuel rules"
+          - Supports ending electric car incentives
+          - Supports barring any rule that limits gas cars
+      - id: energy_pollution
+        name: Clean air and water rules
+        a: Stronger limits on pollution
+        b: Fewer limits on business and landowners
+        levels: [federal, state]
+        tags: [EPA, PFAS, drinking water, chemicals, wetlands, smog]
+        since: 2
+        anchors:
+          - Supports much stricter limits on pollution of all kinds
+          - Supports tighter limits on specific pollutants
+          - Supports keeping current rules
+          - Supports easing rules that cost businesses and landowners the most
+          - Supports broad cuts to federal pollution rules
 
   - id: edu
     name: Education
@@ -260,6 +608,8 @@ topics:
         name: Public money and school choice
         a: Keep public money in public schools
         b: Let funding follow students to any school
+        levels: [federal, state]
+        tags: [vouchers, charter schools, private school]
         anchors:
           - Opposes public funding for private or charter schools
           - Opposes vouchers but accepts public charter schools
@@ -270,6 +620,8 @@ topics:
         name: Federal role in schools
         a: Leave schools to states
         b: A strong federal role in funding and standards
+        levels: [federal, state]
+        tags: [Department of Education, testing]
         anchors:
           - Supports closing the federal Department of Education
           - Supports shrinking the federal role and sending funds to states as grants
@@ -280,6 +632,8 @@ topics:
         name: College costs and student debt
         a: Forgive debt and make public college free
         b: Borrowers repay; no forgiveness
+        levels: [federal, state]
+        tags: [student loans, tuition]
         anchors:
           - Supports broad debt cancellation and tuition-free public college
           - Supports targeted forgiveness and larger grants
@@ -290,12 +644,53 @@ topics:
         name: Who shapes what is taught
         a: Lawmakers and parents can restrict topics and books
         b: Educators decide
+        levels: [federal, state]
+        tags: [book bans, history, parents]
         anchors:
           - Supports laws restricting teaching on race and gender, and parent removal of books
           - Supports parent review and opt-outs
           - Supports local school board control
           - Opposes state laws restricting topics or books
           - Supports federal protection against curriculum and book restrictions
+      - id: edu_teachers
+        name: Teacher pay and unions
+        a: Raise pay and protect unions
+        b: Tie pay to results and limit unions
+        levels: [federal, state]
+        tags: [teachers, collective bargaining, tenure, school staff]
+        since: 2
+        anchors:
+          - Supports a high minimum salary for all teachers and stronger unions
+          - Supports raising teacher pay across the board
+          - Supports leaving pay to local districts
+          - Supports pay based on performance over seniority
+          - "Supports ending bargaining rights for teachers' unions"
+      - id: edu_preschool
+        name: Preschool
+        a: Free public preschool for all
+        b: Leave it to families
+        levels: [federal, state]
+        tags: [pre-K, Head Start, early childhood, kindergarten]
+        since: 2
+        anchors:
+          - Supports free public preschool for every child
+          - Supports more money for programs such as Head Start
+          - Supports keeping current programs
+          - Supports turning programs over to states with fewer rules
+          - Supports ending federal preschool programs
+      - id: edu_meals
+        name: School meals
+        a: Free meals for every student
+        b: Free only for families in need
+        levels: [federal, state]
+        tags: [lunch, breakfast, nutrition, hunger, whole milk]
+        since: 2
+        anchors:
+          - Supports free school meals for every student
+          - Supports making many more students eligible
+          - "Supports current rules, based on family income"
+          - Supports stricter checks on who gets free meals
+          - Supports cutting federal school meal programs
 
   - id: foreign
     name: Foreign policy and defense
@@ -304,6 +699,8 @@ topics:
         name: Military spending
         a: Spend less
         b: Spend more
+        levels: [federal]
+        tags: [Pentagon, defense budget]
         anchors:
           - Supports large cuts to the military budget
           - Supports modest cuts to the military budget
@@ -314,6 +711,8 @@ topics:
         name: America's role abroad
         a: Lead alliances and stay engaged
         b: Reduce commitments and focus at home
+        levels: [federal]
+        tags: [NATO, allies, isolation]
         anchors:
           - Supports expanding alliances and commitments abroad
           - Supports keeping current alliances such as NATO
@@ -324,6 +723,8 @@ topics:
         name: Ukraine
         a: Keep sending military aid
         b: End aid and press for a settlement
+        levels: [federal]
+        tags: [Russia, war]
         anchors:
           - Supports more military aid until Russia withdraws
           - Supports continuing aid at current levels
@@ -334,6 +735,8 @@ topics:
         name: Israel and the Palestinians
         a: Condition or end military aid to Israel
         b: Military aid to Israel without conditions
+        levels: [federal]
+        tags: [Gaza, Palestinians, ceasefire]
         anchors:
           - Supports ending military aid to Israel
           - Supports conditions on military aid to Israel
@@ -344,12 +747,66 @@ topics:
         name: China
         a: Keep trade ties and cooperate where possible
         b: Confront and separate the economies
+        levels: [federal]
+        tags: [Beijing, tariffs, decoupling]
         anchors:
           - Supports closer economic ties and cooperation with China
           - Supports keeping trade with limits on sensitive technology
           - Supports targeted tariffs and export controls
           - Supports broad tariffs and investment limits
           - Supports separating the two economies as far as possible
+      - id: foreign_iran
+        name: Iran
+        a: Diplomacy and an agreement
+        b: "Maximum pressure, including force"
+        levels: [federal]
+        tags: [nuclear deal, sanctions, Middle East]
+        since: 2
+        anchors:
+          - Supports lifting sanctions in return for a nuclear agreement
+          - "Supports talks, with some sanctions kept in place"
+          - Supports keeping current sanctions and the option of talks
+          - Supports much harsher sanctions
+          - "Supports military force to stop Iran's nuclear program"
+      - id: foreign_war
+        name: Who decides on military action
+        a: Congress must approve first
+        b: The president needs a free hand
+        levels: [federal]
+        tags: [war powers, authorization for use of military force, AUMF, troops]
+        since: 2
+        anchors:
+          - Supports barring any military action without a vote of Congress
+          - Supports ending old war authorizations and stricter limits on presidents
+          - "Supports current practice, with notice to Congress"
+          - Supports wide authority for presidents to act against threats
+          - "Opposes any limit by Congress on the president's use of force"
+      - id: foreign_aid
+        name: Foreign aid
+        a: Give more
+        b: Cut it sharply
+        levels: [federal]
+        tags: [USAID, global health, humanitarian aid, hunger]
+        since: 2
+        anchors:
+          - Supports large increases in aid to poorer countries
+          - "Supports moderate increases, mainly for health and hunger"
+          - Supports keeping aid near current levels
+          - Supports cutting aid and tying it to American interests
+          - Supports ending most foreign aid
+      - id: foreign_taiwan
+        name: Taiwan
+        a: Commit to defend it
+        b: Stay out of any conflict
+        levels: [federal]
+        tags: [China, Pacific, arms sales, Indo-Pacific]
+        since: 2
+        anchors:
+          - Supports a firm promise to defend Taiwan with American forces
+          - Supports more weapons and closer official ties
+          - Supports the current policy of arms sales with no firm promise
+          - Supports fewer arms sales to avoid provoking China
+          - Opposes any American role in defending Taiwan
 
   - id: justice
     name: Crime and justice
@@ -358,6 +815,8 @@ topics:
         name: Policing
         a: More funding and authority for police
         b: More accountability; shift some funds to alternatives
+        levels: [federal, state]
+        tags: [police funding, use of force]
         anchors:
           - Supports much more police funding and fewer limits on police
           - Supports more police funding
@@ -368,6 +827,8 @@ topics:
         name: Prison sentences
         a: Shorter sentences and alternatives to prison
         b: Longer sentences
+        levels: [federal, state]
+        tags: [prison, parole, mandatory minimums]
         anchors:
           - Supports ending mandatory minimums and broad sentence reductions
           - Supports shorter sentences for nonviolent offenses
@@ -378,6 +839,8 @@ topics:
         name: Marijuana and drug laws
         a: Keep drugs federally illegal
         b: Legalize marijuana; treat drug use as a health matter
+        levels: [federal, state]
+        tags: [cannabis, weed, legalization]
         anchors:
           - Supports stricter enforcement of all federal drug laws
           - Opposes federal marijuana legalization
@@ -388,12 +851,53 @@ topics:
         name: Death penalty
         a: Abolish it
         b: Keep and extend it
+        levels: [federal, state]
+        tags: [capital punishment, execution]
         anchors:
           - Supports abolishing the death penalty
           - Supports a pause on federal executions
           - Supports keeping it for the most serious crimes
           - Supports resuming and speeding up federal executions
           - Supports extending it to more crimes
+      - id: justice_bail
+        name: Bail and jail before trial
+        a: End cash bail for most charges
+        b: Keep cash bail and hold more people
+        levels: [federal, state]
+        tags: [pretrial, detention, jail, release]
+        since: 2
+        anchors:
+          - Supports ending cash bail for all charges
+          - Supports ending cash bail for minor charges
+          - Supports leaving bail decisions to judges
+          - Supports requiring cash bail for more charges
+          - Supports holding people without bail for a wide range of charges
+      - id: justice_fentanyl
+        name: Fentanyl and drug dealing
+        a: Tougher prison terms
+        b: Focus on treatment and prevention
+        levels: [federal, state]
+        tags: [opioids, trafficking, overdoses, mandatory minimums]
+        since: 2
+        anchors:
+          - Supports life in prison or death for fentanyl dealers
+          - Supports longer mandatory sentences for fentanyl
+          - Supports current penalties along with more treatment
+          - Supports treatment over new penalties
+          - Supports ending mandatory sentences for drug crimes
+      - id: justice_troops
+        name: Troops and federal agents in cities
+        a: Send them where crime is high
+        b: "Only at a state's request"
+        levels: [federal, state]
+        tags: [National Guard, Washington D.C., crime, Insurrection Act]
+        since: 2
+        anchors:
+          - Supports using the active military against crime in cities
+          - Supports sending the National Guard even where governors object
+          - "Supports sending federal help when crime spikes, for a limited time"
+          - Supports sending troops only when a governor asks
+          - Supports barring troops from any police work inside the country
 
   - id: rights
     name: Civil rights and identity
@@ -402,6 +906,8 @@ topics:
         name: Transgender policy
         a: Protections based on gender identity
         b: Rules based on sex at birth
+        levels: [federal, state]
+        tags: [gender identity, bathrooms, gender-affirming care]
         anchors:
           - Supports federal protection for gender identity in sports, facilities and medical care
           - Supports protections with case-by-case rules for sports
@@ -412,6 +918,8 @@ topics:
         name: LGBTQ protections and religious objections
         a: Protect the right of religious objectors to opt out
         b: One anti-discrimination law covering everyone
+        levels: [federal, state]
+        tags: [LGBTQ, Equality Act, gay rights]
         anchors:
           - Supports broad religious exemptions from anti-discrimination law
           - Supports exemptions for religious organizations and small businesses
@@ -422,12 +930,79 @@ topics:
         name: Race-conscious programs and diversity policy
         a: End them; treat everyone the same regardless of race
         b: Use them to address unequal outcomes
+        levels: [federal, state]
+        tags: [affirmative action, race, diversity]
         anchors:
           - Supports banning race-conscious and diversity programs in government and funded institutions
           - Supports ending them in federal agencies
           - Supports programs based on income, not race
           - Supports keeping current diversity programs
           - Supports expanding race-conscious programs
+      - id: rights_sports
+        name: Transgender athletes
+        a: Compete by gender identity
+        b: Compete by sex at birth
+        levels: [federal, state]
+        tags: ["girls' sports", "women's sports", Title IX]
+        since: 2
+        anchors:
+          - Supports letting athletes compete by gender identity at every level
+          - "Supports inclusion in school sports, with limits at elite levels"
+          - Supports leaving rules to each sport or school
+          - Supports separating teams by sex at birth in high school and college
+          - "Supports a national ban on transgender athletes in girls' and women's sports"
+      - id: rights_marriage
+        name: Same-sex marriage
+        a: Protect it in law
+        b: Marriage is between a man and a woman
+        levels: [federal, state]
+        tags: [gay marriage, Respect for Marriage Act, LGBTQ]
+        since: 2
+        anchors:
+          - Supports guaranteeing same-sex marriage in every state by law
+          - Supports requiring states to recognize same-sex marriages from elsewhere
+          - Supports leaving current court rulings in place
+          - Supports letting each state decide
+          - Supports defining marriage as between a man and a woman
+      - id: rights_religion
+        name: Religion in public life
+        a: Keep religion and government separate
+        b: More room for faith in public institutions
+        levels: [federal, state]
+        tags: [prayer in school, Ten Commandments, church and state, religious freedom]
+        since: 2
+        anchors:
+          - "Supports strict separation, with no public money for religious groups"
+          - Supports tighter limits on religion in public schools and offices
+          - Supports current court rules
+          - Supports voluntary prayer and public money for religious groups
+          - Supports religious displays and teaching in public schools
+      - id: rights_workplace
+        name: Equal pay and workplace discrimination
+        a: Stronger laws and easier lawsuits
+        b: Current laws are enough
+        levels: [federal, state]
+        tags: [gender pay gap, Paycheck Fairness, harassment, pregnancy]
+        since: 2
+        anchors:
+          - Supports strict pay reporting and much larger penalties for unequal pay
+          - Supports stronger equal pay laws and protection from retaliation
+          - Supports enforcing the laws already in place
+          - Supports limits on lawsuits over workplace discrimination
+          - Supports cutting federal rules on workplace discrimination
+      - id: rights_tribes
+        name: Tribal nations
+        a: More tribal control and funding
+        b: The same rules as everyone else
+        levels: [federal, state]
+        tags: [Native American, sovereignty, reservations, Indian country]
+        since: 2
+        anchors:
+          - Supports returning federal land and full funding of treaty promises
+          - "Supports more tribal control over land, courts and services"
+          - Supports keeping current arrangements
+          - Supports more state authority on tribal lands
+          - Supports ending separate legal status for tribes
 
   - id: gov
     name: Democracy and government
@@ -436,6 +1011,8 @@ topics:
         name: Voting rules
         a: Make voting easier with more mail and early voting
         b: Stricter ID and proof of citizenship
+        levels: [federal, state]
+        tags: [voter ID, mail ballots, early voting]
         anchors:
           - Supports automatic registration and national mail and early voting standards
           - Supports expanding early or mail voting
@@ -446,6 +1023,8 @@ topics:
         name: Money in politics
         a: Political spending is protected speech
         b: Strict limits and full disclosure
+        levels: [federal, state]
+        tags: [super PACs, campaign finance, dark money]
         anchors:
           - Supports removing limits on political contributions
           - Opposes new limits or disclosure rules
@@ -456,6 +1035,8 @@ topics:
         name: Presidential power
         a: The president should control the executive branch fully
         b: Congress and courts should check the president closely
+        levels: [federal]
+        tags: [executive orders, checks and balances]
         anchors:
           - Supports presidential power to dismiss officials and redirect spending at will
           - Supports more presidential control over agencies
@@ -466,6 +1047,8 @@ topics:
         name: The Senate filibuster
         a: End it
         b: Keep the 60-vote rule
+        levels: [federal]
+        tags: ["60 votes", Senate rules]
         anchors:
           - Supports ending the filibuster
           - Supports exceptions for certain bills
@@ -476,12 +1059,105 @@ topics:
         name: The Supreme Court
         a: Leave the Court as it is
         b: Term limits, a binding ethics code, or more seats
+        levels: [federal]
+        tags: [court packing, judges, ethics]
         anchors:
           - Opposes any change to the Court
           - Opposes structural change but accepts a voluntary ethics code
           - Supports a binding ethics code only
           - Supports term limits for justices
           - Supports adding seats to the Court
+      - id: gov_districts
+        name: Drawing election districts
+        a: Independent commissions
+        b: State lawmakers
+        levels: [federal, state]
+        tags: [gerrymandering, redistricting, maps]
+        since: 2
+        anchors:
+          - Supports requiring independent commissions in every state
+          - Supports a national ban on maps drawn to favor a party
+          - Supports letting courts strike down only the most extreme maps
+          - Supports leaving maps to state lawmakers
+          - Supports letting states redraw maps whenever lawmakers choose
+      - id: gov_stocks
+        name: Stock trading by members of Congress
+        a: Ban it
+        b: Disclosure is enough
+        levels: [federal]
+        tags: [insider trading, ethics, conflicts of interest]
+        since: 2
+        anchors:
+          - "Supports banning stock ownership by members, spouses and top officials"
+          - Supports banning members from trading individual stocks
+          - Supports bigger fines and faster disclosure
+          - Supports keeping current disclosure rules
+          - "Opposes any new limits on members' investments"
+      - id: gov_terms
+        name: Term limits for Congress
+        a: Set limits
+        b: Let voters decide
+        levels: [federal, state]
+        tags: [career politicians, age limits]
+        since: 2
+        anchors:
+          - Supports a constitutional amendment with strict term limits
+          - Supports term limits long enough to allow experience
+          - Supports limits on leadership posts only
+          - Supports leaving terms unlimited
+          - Opposes any limit on whom voters may elect
+      - id: gov_workers
+        name: Federal workers
+        a: Protect jobs and unions
+        b: Make it easier to cut and fire
+        levels: [federal]
+        tags: [civil service, layoffs, Schedule F, telework, DOGE]
+        since: 2
+        anchors:
+          - Supports strong job protections and union rights for federal workers
+          - Supports limits on mass layoffs
+          - Supports keeping current civil service rules
+          - Supports smaller staffs and easier firing for poor performance
+          - Supports deep cuts and letting presidents replace most workers
+      - id: gov_agencies
+        name: Power of federal agencies
+        a: Congress must approve major rules
+        b: Experts at agencies should decide
+        levels: [federal]
+        tags: [regulations, REINS Act, Chevron, bureaucracy]
+        since: 2
+        anchors:
+          - Supports requiring a vote of Congress on every major rule
+          - Supports making agency rules easier to block or overturn
+          - Supports the current process for making rules
+          - Supports more freedom for agencies to act
+          - Supports wide agency authority with little interference by courts or Congress
+      - id: gov_statehood
+        name: Statehood for D.C. and Puerto Rico
+        a: Admit new states
+        b: Keep fifty states
+        levels: [federal]
+        tags: [Washington D.C., territories, home rule]
+        since: 2
+        anchors:
+          - "Supports admitting both Washington, D.C. and Puerto Rico as states"
+          - Supports statehood where local voters choose it
+          - Supports more self-rule without statehood
+          - Supports keeping the current arrangement
+          - "Supports more control by Congress over Washington, D.C."
+      - id: gov_electoral
+        name: How presidents are elected
+        a: National popular vote
+        b: Keep the Electoral College
+        levels: [federal, state]
+        tags: [electoral votes, swing states, elections]
+        since: 2
+        anchors:
+          - Supports ending the Electoral College by amendment
+          - Supports state agreements to follow the national popular vote
+          - "Supports splitting each state's electoral votes"
+          - Supports keeping the current system
+          - "Opposes any change, including state agreements to work around it"
 
   - id: tech
     name: Technology and privacy
@@ -490,6 +1166,8 @@ topics:
         name: Rules for artificial intelligence
         a: Binding federal safety rules
         b: A light touch to keep America ahead
+        levels: [federal, state]
+        tags: [AI, ChatGPT, deepfakes]
         anchors:
           - Supports licensing or pre-release testing of advanced AI
           - Supports binding safety and transparency rules
@@ -500,6 +1178,8 @@ topics:
         name: Power of large tech companies
         a: Leave it to competition
         b: Break up or restrict the largest companies
+        levels: [federal, state]
+        tags: [Google, Amazon, monopoly, Big Tech]
         anchors:
           - Opposes antitrust action against tech companies
           - Supports enforcing current law case by case
@@ -510,6 +1190,8 @@ topics:
         name: Surveillance and personal data
         a: Broad surveillance powers for security
         b: Warrants and strict limits on data collection
+        levels: [federal, state]
+        tags: [surveillance, FISA, data brokers]
         anchors:
           - Supports expanding surveillance powers
           - Supports renewing current surveillance powers unchanged
@@ -520,12 +1202,53 @@ topics:
         name: Content on social media
         a: Platforms should remove more harmful or false content
         b: Platforms should not restrict lawful speech
+        levels: [federal, state]
+        tags: [censorship, misinformation, Section 230]
         anchors:
           - Supports making platforms legally liable for harmful content
           - Supports required moderation standards for the largest platforms
           - Supports leaving moderation to platforms
           - Supports limits on platforms removing lawful speech
           - Supports treating platforms as carriers that must host all lawful speech
+      - id: tech_kids
+        name: Children online
+        a: Strict limits and age checks
+        b: Leave it to parents
+        levels: [federal, state]
+        tags: [social media, age verification, phones, Kids Online Safety Act]
+        since: 2
+        anchors:
+          - Supports banning social media for children and requiring age checks
+          - "Supports requiring platforms to design for children's safety"
+          - Supports better tools for parents
+          - "Supports few new rules, because of privacy and speech concerns"
+          - "Opposes government limits on children's internet use"
+      - id: tech_datacenters
+        name: Data centers
+        a: "Limits on power, water and tax breaks"
+        b: Welcome them and build faster
+        levels: [federal, state, local]
+        tags: [AI, electricity bills, water use, power demand]
+        since: 2
+        anchors:
+          - Supports pausing new data centers
+          - Supports making data centers pay the full cost of power and water
+          - Supports case-by-case approval by local officials
+          - Supports faster approval of data centers
+          - Supports tax breaks and federal land for data centers
+      - id: tech_foreign_apps
+        name: Foreign-owned apps and equipment
+        a: Ban or force a sale
+        b: No bans without proof of harm
+        levels: [federal, state]
+        tags: [TikTok, Huawei, China, national security]
+        since: 2
+        anchors:
+          - Supports banning apps and equipment from rival countries
+          - Supports forcing foreign owners to sell or leave
+          - Supports keeping them off government devices only
+          - Supports data rules for all companies over bans on some
+          - Opposes banning any app
 
   - id: safety
     name: Safety net and families
@@ -534,6 +1257,8 @@ topics:
         name: Social Security and Medicare
         a: Raise taxes to keep or expand benefits
         b: Slow cost growth by changing benefits
+        levels: [federal]
+        tags: [retirement age, seniors]
         anchors:
           - Supports higher payroll taxes on high earners to expand benefits
           - Supports higher taxes to keep current benefits
@@ -544,29 +1269,272 @@ topics:
         name: Conditions on food and cash aid
         a: Aid without work requirements
         b: Work requirements for aid
+        levels: [federal, state]
+        tags: [SNAP, food stamps, welfare, TANF]
         anchors:
           - Supports removing work requirements and increasing benefits
           - Supports easing current work requirements
           - Supports current rules
           - Supports adding work requirements to more programs
           - Supports strict work requirements and time limits across aid programs
-      - id: safety_housing
-        name: Housing costs
-        a: Cut rules so more homes get built privately
-        b: Federal money for affordable housing and rent help
-        anchors:
-          - Supports cutting federal housing programs and relying on private building
-          - Supports incentives for looser local building rules, with no new spending
-          - Supports both looser rules and current funding
-          - Supports more funding for rent help and affordable housing
-          - Supports large public housing investment or national limits on rent increases
       - id: safety_family
         name: Support for families
         a: A larger child credit for all families and paid leave
         b: Credits tied to work; no new federal program
+        levels: [federal, state]
+        tags: [child tax credit, paid leave, parental leave]
         anchors:
           - Supports monthly child payments to all families and federal paid leave
           - Supports a larger child tax credit that includes non-earning families
           - Supports the current child tax credit
           - Supports credits only for working taxpayers and employer incentives for leave
           - Opposes expanding family credits or creating paid leave
+      - id: safety_medicare
+        name: Medicare benefits and private plans
+        a: Expand Medicare benefits
+        b: Rely more on private plans
+        levels: [federal]
+        tags: [seniors, Medicare Advantage, dental, vision, hearing]
+        since: 2
+        anchors:
+          - "Supports adding dental, vision and hearing and a lower eligibility age"
+          - Supports adding some new benefits
+          - Supports keeping current benefits and choices
+          - Supports giving private plans a larger role
+          - Supports turning Medicare into help with buying private insurance
+      - id: safety_childcare
+        name: Child care costs
+        a: Public money to cap costs
+        b: Fewer rules and tax breaks
+        levels: [federal, state]
+        tags: [daycare, working parents, child care workers]
+        since: 2
+        anchors:
+          - Supports public funding that caps what families pay
+          - Supports more money for child care programs
+          - Supports keeping current help for families with low incomes
+          - Supports tax breaks for families over public programs
+          - Supports cutting rules and public spending on child care
+      - id: safety_disability
+        name: Disability benefits and home care
+        a: Expand benefits and home care
+        b: Tighten eligibility
+        levels: [federal, state]
+        tags: [SSI, SSDI, caregivers, Americans with Disabilities Act]
+        since: 2
+        anchors:
+          - Supports much higher benefits and home care for all who need it
+          - Supports raising asset limits and funding more home care
+          - Supports keeping current programs
+          - Supports more frequent reviews of who qualifies
+          - Supports stricter rules and lower spending on disability benefits
+
+  - id: housing
+    name: Housing
+    axes:
+      - id: safety_housing
+        name: Housing costs
+        a: Cut rules so more homes get built privately
+        b: Federal money for affordable housing and rent help
+        levels: [federal, state]
+        tags: [rent, first home, affordable housing]
+        anchors:
+          - Supports cutting federal housing programs and relying on private building
+          - Supports incentives for looser local building rules, with no new spending
+          - Supports both looser rules and current funding
+          - Supports more funding for rent help and affordable housing
+          - Supports large public housing investment or national limits on rent increases
+      - id: housing_zoning
+        name: Zoning and what can be built
+        a: Allow more building everywhere
+        b: Keep local control
+        levels: [state, local, federal]
+        tags: [apartments, building permits, neighborhoods, density]
+        since: 2
+        anchors:
+          - Supports ending single-family-only zoning by law
+          - Supports state rules that make cities allow more homes
+          - Supports rewards for cities that allow more homes
+          - Supports leaving zoning to local governments
+          - Supports stronger local power to block new development
+      - id: housing_rent
+        name: Rent limits and tenant rights
+        a: Limit rent increases
+        b: No limits on rent
+        levels: [state, local, federal]
+        tags: [rent control, eviction, landlords, tenants]
+        since: 2
+        anchors:
+          - Supports strict limits on rent increases everywhere
+          - Supports caps on large increases and stronger eviction protection
+          - Supports basic tenant protections without rent limits
+          - Supports fewer rules on landlords
+          - Supports banning rent limits
+      - id: housing_homeless
+        name: Homelessness
+        a: Housing first
+        b: Clear camps and require treatment
+        levels: [federal, state, local]
+        tags: [encampments, shelters, addiction]
+        since: 2
+        anchors:
+          - "Supports permanent housing for everyone without a home, with no conditions"
+          - "Supports housing first, with services offered"
+          - "Supports a mix of shelter, housing and treatment"
+          - Supports clearing camps and requiring treatment for those who need it
+          - Supports arrest or forced treatment for people living on the street
+      - id: housing_investors
+        name: Large investors buying homes
+        a: Limit or ban it
+        b: Leave the market alone
+        levels: [federal, state]
+        tags: [Wall Street, hedge funds, private equity, rentals, first-time buyers]
+        since: 2
+        anchors:
+          - Supports forcing large investors to sell houses they own
+          - Supports banning large investors from buying more houses
+          - Supports giving families a first chance to buy
+          - Supports no new limits on investors
+          - Opposes any limit on who can buy a home
+
+  - id: infra
+    name: Infrastructure and disasters
+    axes:
+      - id: infra_transit
+        name: "Roads, rail and transit"
+        a: More money for trains and buses
+        b: Put the money into roads
+        levels: [federal, state]
+        tags: [Amtrak, highways, public transportation, bridges, high-speed rail]
+        since: 2
+        anchors:
+          - Supports major new spending on rail and transit over highways
+          - Supports a larger share for rail and transit
+          - Supports the current split between roads and transit
+          - Supports a larger share for roads and bridges
+          - Supports ending federal money for transit and passenger rail
+      - id: infra_internet
+        name: Internet access
+        a: Public money and price rules
+        b: Leave it to private companies
+        levels: [federal, state]
+        tags: [broadband, net neutrality, rural internet]
+        since: 2
+        anchors:
+          - Supports running internet service as a public utility
+          - Supports public money for access and rules on fair treatment of traffic
+          - Supports public money only where no company offers service
+          - Supports fewer rules on internet companies
+          - Opposes public spending and rules on internet service
+      - id: infra_disasters
+        name: Disaster relief
+        a: A strong federal role
+        b: States take the lead
+        levels: [federal, state]
+        tags: [FEMA, hurricanes, wildfires, floods, flood insurance]
+        since: 2
+        anchors:
+          - Supports more federal money for relief and for preparing ahead
+          - Supports faster federal help and more staff
+          - Supports the current split between states and FEMA
+          - Supports states paying a larger share
+          - Supports closing FEMA and leaving disasters to states
+
+  - id: land
+    name: Farms, water and public lands
+    axes:
+      - id: land_farms
+        name: Farm subsidies
+        a: Protect and expand farm aid
+        b: Cut it back
+        levels: [federal, state]
+        tags: [farm bill, crop insurance, agriculture, farmers]
+        since: 2
+        anchors:
+          - Supports larger payments and price guarantees for farmers
+          - Supports modest increases in farm aid
+          - Supports keeping current farm programs
+          - Supports limits on payments to the largest farms
+          - Supports ending most farm subsidies
+      - id: land_public
+        name: Federal public lands
+        a: Protect more land
+        b: "Open more to drilling, mining and sale"
+        levels: [federal, state]
+        tags: [national parks, monuments, wilderness, grazing, logging]
+        since: 2
+        anchors:
+          - Supports large new protected areas with no drilling or mining
+          - Supports protecting more land and rivers
+          - Supports the current balance of protection and use
+          - "Supports opening more land to drilling, mining and logging"
+          - Supports selling federal land or giving it to states
+      - id: land_wildlife
+        name: Endangered species
+        a: Stronger protection
+        b: Weigh costs and give states control
+        levels: [federal, state]
+        tags: [wildlife, wolves, habitat, hunting, conservation]
+        since: 2
+        anchors:
+          - Supports protecting more species and habitat regardless of cost
+          - Supports stronger enforcement of current protections
+          - Supports keeping current law
+          - Supports removing protection sooner and giving states more say
+          - Supports a broad rollback of federal species protections
+      - id: land_water
+        name: Water supply
+        a: Build more dams and storage
+        b: Conserve and protect rivers
+        levels: [federal, state]
+        tags: [drought, Colorado River, irrigation, reservoirs]
+        since: 2
+        anchors:
+          - Supports new dams and more water for farms and cities
+          - Supports more storage and fewer limits on pumping
+          - Supports a balance of storage and conservation
+          - Supports conservation and more water left in rivers
+          - Supports removing dams and strict limits on water use
+
+  - id: vets
+    name: Veterans and the military
+    axes:
+      - id: vets_care
+        name: "Veterans' health care"
+        a: Strengthen VA hospitals
+        b: More private care
+        levels: [federal]
+        tags: [VA, community care, Mission Act]
+        since: 2
+        anchors:
+          - Supports large new funding for VA hospitals and less use of private care
+          - "Supports more VA staff, with private care as a backup"
+          - Supports the current mix of VA and private care
+          - Supports easier access to private doctors
+          - Supports letting every veteran choose private care paid for by the VA
+      - id: vets_benefits
+        name: "Veterans' benefits"
+        a: Expand them
+        b: Control costs
+        levels: [federal, state]
+        tags: [toxic exposure, PACT Act, burn pits, GI Bill, disability pay]
+        since: 2
+        anchors:
+          - Supports broad new benefits for all veterans and their families
+          - "Supports adding benefits for specific groups, such as those exposed to toxins"
+          - "Supports keeping current benefits, adjusted for prices"
+          - Supports new benefits only if other spending is cut
+          - Supports tighter rules on who qualifies
+      - id: vets_social
+        name: Social policy in the military
+        a: Diversity programs and open service
+        b: End them
+        levels: [federal]
+        tags: [DEI, transgender troops, abortion travel, Pentagon]
+        since: 2
+        anchors:
+          - Supports diversity programs and service open to transgender people by law
+          - Supports keeping such programs and open service
+          - Supports leaving these choices to military leaders
+          - Supports ending diversity programs in the military
+          - Supports ending those programs and barring transgender service

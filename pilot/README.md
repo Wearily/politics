@@ -140,7 +140,7 @@ and asked for sentences that report the person's own position.
   less than a quote from the candidate.
 
 Items are in `data/judgments/stated/reported_wikipedia.json`; the article text is in `data/judgments/pages/`.
-`python -m tools.merge_reported` rebuilds the file from the two readings.
+New people are added with `python -m pipeline articles export` and `articles save`.
 
 ## Fifth pass: money, energy and the environment
 

@@ -1,0 +1,60 @@
+# The 34 US Senate seats of 2028 (Class 3), and Tennessee's special election.
+#
+# Candidates come from two places: everyone registered with the FEC for a 2028
+# Senate race, and the national overview page named below, which also says who
+# holds each seat and whether they have said they are running again. The FEC
+# keeps its files by two-year period and has not opened 2027-28 yet, so filers
+# are read from the 2025-26 files (fec_period). Change fec_period to 2028 once
+# https://www.fec.gov/data/browse-data/?tab=bulk-data lists 2028 files.
+#
+# NOT YET VERIFIED. Rules are copied from the same state's 2026 race.
+cycle: 2028
+office: us_senate
+general_date: 2028-11-07
+fec_period: 2026
+overview: 2028 United States Senate elections
+
+defaults:
+  special: false
+  seat_class: 3
+  primary_type: partisan
+  primary_method: plurality
+  general_method: plurality
+
+races:
+  - {state: AL, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AK, primary_type: top_four, general_method: ranked_choice}
+  - {state: AZ}
+  - {state: AR, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: CA, primary_type: top_two}
+  - {state: CO}
+  - {state: CT}
+  - {state: FL}
+  - {state: GA, primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: HI}
+  - {state: ID}
+  - {state: IL}
+  - {state: IN}
+  - {state: IA}
+  - {state: KS}
+  - {state: KY}
+  - {state: LA, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: MD}
+  - {state: MO}
+  - {state: NV}
+  - {state: NH}
+  - {state: NY}
+  - {state: NC, primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: ND}
+  - {state: OH}
+  - {state: OK, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: OR}
+  - {state: PA}
+  - {state: SC, primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SD, primary_method: majority_runoff, primary_runoff_threshold: 0.35}
+  - {state: UT}
+  - {state: VT}
+  - {state: WA, primary_type: top_two}
+  - {state: WI}
+  # The rest of the term Marsha Blackburn leaves to become governor.
+  - {state: TN, special: true, seat_class: 1}

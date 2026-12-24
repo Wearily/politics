@@ -39,7 +39,7 @@ NOT_SURE, DONT_CARE = "not_sure", "dont_care"
 NEITHER = "neither"
 NOISE_NEITHER = 0.75
 
-IMPORTANT = 3.0               # weight of a topic the person picked as mattering
+IMPORTANT = 3.0               # weight of a topic or single issue the person picked as mattering
 NORMAL = 1.0
 
 
@@ -74,7 +74,7 @@ class Profile:
     order: list[str]                                  # axis ids, fixing row/column order
     mean: list[float]
     cov: list[list[float]]
-    importance: dict[str, float] = field(default_factory=dict)      # topic id -> weight
+    importance: dict[str, float] = field(default_factory=dict)      # topic or axis id -> weight
     ignored: set[str] = field(default_factory=set)
     asked: list[str] = field(default_factory=list)
 
@@ -91,8 +91,10 @@ class Profile:
         i = self.order.index(axis_id)
         return AxisEstimate(max(-1.0, min(1.0, self.mean[i])), self.cov[i][i], axis_id in self.ignored)
 
-    def topic_weight(self, topic: str) -> float:
-        return self.importance.get(topic, NORMAL)
+    def weight(self, axis_id: str, topic: str) -> float:
+        """How much an issue matters to the person: picked by itself, or
+        through its topic."""
+        return self.importance.get(axis_id, self.importance.get(topic, NORMAL))
 
 
 def _reading_weights(profile: Profile, question: Question) -> list[float]:
@@ -107,9 +109,10 @@ def _reading_weights(profile: Profile, question: Question) -> list[float]:
 def _gain(profile: Profile, question: Question) -> tuple[list[float], float]:
     """(cov x h, expected variance of the reading) for a question."""
     h = _reading_weights(profile, question)
-    cov_h = [sum(row[j] * h[j] for j in range(len(h)) if h[j]) for row in profile.cov]
+    used = [j for j in range(len(h)) if h[j]]
+    cov_h = [sum(row[j] * h[j] for j in used) for row in profile.cov]
     noise = NOISE_BROAD if question.core else NOISE_NARROW if question.narrows else NOISE_SHARP
-    return cov_h, sum(h[i] * cov_h[i] for i in range(len(h)) if h[i]) + noise
+    return cov_h, sum(h[i] * cov_h[i] for i in used) + noise
 
 
 def record_answer(profile: Profile, question: Question, answer: str) -> None:
@@ -139,7 +142,7 @@ def record_answer(profile: Profile, question: Question, answer: str) -> None:
 def score(profile: Profile, question: Question, spread: dict[str, float] | None = None,
           bank: Bank | None = None) -> float:
     """Value of asking a question: the total uncertainty it is expected to
-    remove, counting each axis by how much its topic matters to the person.
+    remove, counting each axis by how much it matters to the person.
     For this model that does not depend on what the answer turns out to be.
 
     With `spread` (how much a contest's candidates differ on each axis) it
@@ -150,7 +153,7 @@ def score(profile: Profile, question: Question, spread: dict[str, float] | None 
     for i, axis_id in enumerate(profile.order):
         if axis_id in profile.ignored:
             continue
-        weight = profile.topic_weight(bank.axes[axis_id].topic) if bank else 1.0
+        weight = profile.weight(axis_id, bank.axes[axis_id].topic) if bank else 1.0
         if spread is not None:
             weight *= spread.get(axis_id, 0.0)
         total += weight * cov_h[i] ** 2 / reading_variance

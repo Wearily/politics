@@ -7,6 +7,8 @@ import { IMPORTANT, axisEstimate, coreQuestions, nextQuestion, replay, withRaceI
 import type { Answer, Bank, Question, RaceIssue } from "../../lib/quiz";
 import { candidateSpread } from "../../lib/match";
 import type { Positions } from "../../lib/match";
+import { IssuePicker } from "../../components/IssuePicker";
+import { pickedAxes } from "../../lib/picks";
 import { fresh, load, save } from "../../lib/store";
 import type { Saved } from "../../lib/store";
 import { ProfileView } from "./profile";
@@ -18,6 +20,7 @@ import { loadBallot, saveBallot } from "../../lib/ballot";
 
 const DEEPER_TARGET = 25;      // the "about 25 more" the profile screen promises
 const RACE_QUESTIONS = 6;      // a race quiz is short
+const FOCUS_QUESTIONS = 12;    // the most asked in one go about the issues picked
 
 // From the first statement shown to the second.
 const STEPS: { label: string; dot: string }[] = [
@@ -34,7 +37,6 @@ export default function QuizPage() {
   const [bank, setBank] = useState<Bank | null>(null);
   const [saved, setSaved] = useState<Saved | null>(null);
   const [failed, setFailed] = useState(false);
-  const [placing, setPlacing] = useState(false);      // the last step, for anyone who has not said where they vote
 
   // A race quiz: /quiz?race=tx asks only about what separates that race's candidates.
   const [race, setRace] = useState<{ id: string; spread: Record<string, number>; start: number } | null>(null);
@@ -77,8 +79,22 @@ export default function QuizPage() {
   const core = coreQuestions(bank);
   const inCore = saved.answers.length < core.length;
   const raceAsked = race ? saved.answers.length - Math.max(race.start, core.length) : 0;
-  const question: Question | null = inCore ? core[saved.answers.length]
-    : !saved.importanceDone || saved.view !== "quiz" ? null
+  const given = new Set(saved.answers.map(([id]) => id));
+
+  // After the opening questions come a few about exactly what the person picked.
+  const focusOn = saved.focus?.on ? bank.axes.filter((axis) => saved.focus!.on!.includes(axis.topic) || saved.focus!.on!.includes(axis.id))
+    : pickedAxes(bank, saved.important);
+  const focusMost = Math.min(FOCUS_QUESTIONS, 2 * focusOn.length);
+  const focusAsked = saved.focus ? saved.answers.length - Math.max(saved.focus.from, core.length) : 0;
+  const focused = saved.focus && !race && !inCore && focusAsked < focusMost
+    ? nextQuestion(profile, bank, undefined, undefined, new Set(focusOn.map((axis) => axis.id))) : null;
+
+  // Broad questions on the topics picked come first, while attention is fresh.
+  const broad = [...core].sort((x, y) => Number(saved.important.includes(y.topic)) - Number(saved.important.includes(x.topic)));
+  const question: Question | null = !saved.importanceDone ? null
+    : inCore ? broad.find((item) => !given.has(item.id)) ?? null
+    : focused ? focused
+    : saved.view !== "quiz" ? null
     : race ? (raceAsked < RACE_QUESTIONS ? nextQuestion(profile, bank, 0.02, race.spread) : null)
     : nextQuestion(profile, bank);
 
@@ -104,7 +120,8 @@ export default function QuizPage() {
 
   const answer = (question: Question, value: Answer) =>
     update((old) => ({ ...old, answers: [...old.answers, [question.id, value]] }));
-  const back = () => update((old) => ({ ...old, answers: old.answers.slice(0, -1), importanceDone: old.answers.length > core.length && old.importanceDone }));
+  const back = () => update((old) => ({ ...old, answers: old.answers.slice(0, -1), importanceDone: old.answers.length > 0,
+    focus: old.focus && { ...old.focus, from: Math.min(old.focus.from, Math.max(0, old.answers.length - 1)) } }));
 
   if (question) {
     const deeper = saved.answers.length - core.length;
@@ -115,52 +132,51 @@ export default function QuizPage() {
         topic={bank.topics.find((t) => t.id === question.topic)?.name ?? ""}
         flipped={flipFor(question.id, saved, update)}
         count={inCore ? `${saved.answers.length + 1} of ${core.length}`
+          : focused ? `${focusAsked + 1} of up to ${focusMost}`
           : race ? `${raceAsked + 1} of up to ${RACE_QUESTIONS}` : `${deeper + 1} of about ${Math.max(DEEPER_TARGET, deeper + 1)}`}
-        progress={inCore ? saved.answers.length / core.length : race ? raceAsked / RACE_QUESTIONS : Math.min(1, deeper / DEEPER_TARGET)}
+        progress={inCore ? saved.answers.length / core.length : focused ? focusAsked / focusMost : race ? raceAsked / RACE_QUESTIONS : Math.min(1, deeper / DEEPER_TARGET)}
         onAnswer={(value) => answer(question, value)}
-        onBack={saved.answers.length > 0 ? back : undefined}
-        onStop={inCore ? undefined : race ? () => { window.location.href = at(`/race/${race.id}/`); } : () => update((old) => ({ ...old, view: "profile" }))}
-        stopLabel={race ? "Back to the race" : "See my profile"}
+        note={focused && !saved.focus?.on ? "On what you picked" : undefined}
+        onBack={back}
+        onStop={inCore ? undefined : race ? () => { window.location.href = at(`/race/${race.id}/`); } : () => update((old) => ({ ...old, view: "profile", focus: null }))}
+        stopLabel={race ? "Back to the race" : "See my results"}
       />
     );
   }
 
   if (!saved.importanceDone) {
+    const picked = pickedAxes(bank, saved.important).length;
     return (
-      <main className="page">
+      <main className="page wide">
       <TopBar />
         <h1 className="h">What matters most to you?</h1>
-        <p className="soft">Pick any that do. They count for more when you are compared with candidates.</p>
-        <div className="chips">
-          {bank.topics.map((topic) => {
-            const on = saved.important.includes(topic.id);
-            return (
-              <button key={topic.id} aria-pressed={on} onClick={() => update((old) => ({
-                ...old, important: on ? old.important.filter((id) => id !== topic.id) : [...old.important, topic.id],
-              }))}>{topic.name}</button>
-            );
-          })}
+        <p className="soft">Pick whole topics or single issues. You are asked about them, and they count for more in your matches.</p>
+        <IssuePicker bank={bank} important={saved.important} onChange={(important) => update((old) => ({ ...old, important }))} />
+        <div className="pickfoot">
+          <button className="primary" onClick={() => {
+            window.scrollTo(0, 0);
+            update((old) => ({
+              ...old, importanceDone: true, view: race ? "quiz" : "profile", focus: old.important.length ? { from: old.answers.length } : null,
+              placing: old.placing ?? (!race && inCore && !loadBallot()),
+            }));
+          }}>
+            {!picked ? (inCore ? "Skip" : "Done") : `Continue with ${picked} ${picked === 1 ? "issue" : "issues"}`}
+          </button>
         </div>
-        <button className="primary" onClick={() => {
-          setPlacing(!race && !loadBallot());
-          update((old) => ({ ...old, importanceDone: true, view: race ? "quiz" : "profile" }));
-        }}>
-          {saved.important.length || race ? "Continue" : "Skip"}
-        </button>
-        <div className="quizfoot"><button className="textlink" onClick={back}>Back</button></div>
       </main>
     );
   }
 
-  if (placing) {
+  if (saved.placing) {
+    const placed = () => update((old) => ({ ...old, placing: false }));
     return (
       <main className="page">
         <TopBar />
         <h1 className="h">Find the races you vote in</h1>
         <p className="soft">Then you can see how each candidate on your ballot matches your answers.</p>
-        <WhereYouVote action="Continue" done={(ballot) => { saveBallot(ballot); setPlacing(false); }} />
-        <div className="actions"><button className="secondary" onClick={() => setPlacing(false)}>Skip and see my results</button></div>
-        <div className="quizfoot"><button className="textlink" onClick={() => { setPlacing(false); update((old) => ({ ...old, importanceDone: false })); }}>Back</button></div>
+        <WhereYouVote action="Continue" done={(ballot) => { saveBallot(ballot); placed(); }} />
+        <div className="actions"><button className="secondary" onClick={placed}>Skip and see my results</button></div>
+        <div className="quizfoot"><button className="textlink" onClick={back}>Back</button></div>
       </main>
     );
   }
@@ -174,7 +190,9 @@ export default function QuizPage() {
       answers={saved.answers}
       known={known}
       more={nextQuestion(profile, bank) !== null}
-      onDeeper={() => update((old) => ({ ...old, view: "quiz" }))}
+      onDeeper={() => update((old) => ({ ...old, view: "quiz", focus: null }))}
+      onAbout={(id) => { window.scrollTo(0, 0); update((old) => ({ ...old, focus: { from: old.answers.length, on: [id] } })); }}
+      onPick={() => { window.scrollTo(0, 0); update((old) => ({ ...old, importanceDone: false })); }}
       onRestart={() => update((old) => fresh(old.bankVersion))}
     />
   );
@@ -192,7 +210,7 @@ function flipFor(questionId: string, saved: Saved, update: (change: (old: Saved)
 let asked = false;      // whether a question has been on screen since the page loaded
 
 function QuestionScreen(props: {
-  question: Question; topic: string; flipped: boolean; count: string; progress: number;
+  question: Question; topic: string; flipped: boolean; count: string; progress: number; note?: string;
   onAnswer: (value: Answer) => void; onBack?: () => void; onStop?: () => void; stopLabel?: string;
 }) {
   const { question, flipped, onAnswer } = props;
@@ -227,7 +245,7 @@ function QuestionScreen(props: {
       </div>
       <h1 className="unseen">Quiz</h1>
       <div ref={top} className="question" role="group" aria-labelledby="ask first second" tabIndex={-1}>
-      <p className="topic">{props.topic}</p>
+      <p className="topic">{props.topic}{props.note && <span className="soft"> · {props.note}</span>}</p>
       <p className="prompt" id="ask">Which is closer to your view?</p>
       <p className="statement" id="first"><span className="unseen">First view: </span>{first ? question.b : question.a}</p>
       <ul className="scale">

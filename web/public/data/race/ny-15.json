@@ -7,6 +7,7 @@
  "district": "15",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-06-23",
   "primary_runoff": null,
@@ -45,10 +46,34 @@
    },
    "votes_on_record": 2969,
    "positions": {
+    "econ_banks": {
+     "record": [
+      0.317,
+      0.935
+     ]
+    },
+    "econ_crypto": {
+     "record": [
+      0.5,
+      0.978
+     ]
+    },
+    "econ_debt": {
+     "record": [
+      0.429,
+      0.632
+     ]
+    },
+    "econ_industry": {
+     "record": [
+      -0.5,
+      0.248
+     ]
+    },
     "econ_labor": {
      "record": [
       0.528,
-      0.956
+      0.955
      ]
     },
     "econ_regulation": {
@@ -90,7 +115,13 @@
     "edu_federal": {
      "record": [
       0.5,
-      0.326
+      0.325
+     ]
+    },
+    "energy_cars": {
+     "record": [
+      -0.24,
+      0.666
      ]
     },
     "energy_clean": {
@@ -111,6 +142,24 @@
       0.975
      ]
     },
+    "energy_nuclear": {
+     "record": [
+      -0.5,
+      0.644
+     ]
+    },
+    "energy_permits": {
+     "record": [
+      -0.025,
+      0.879
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      -0.281,
+      0.984
+     ]
+    },
     "foreign_china": {
      "record": [
       0.0,
@@ -121,6 +170,12 @@
      "record": [
       -0.521,
       0.788
+     ]
+    },
+    "foreign_iran": {
+     "record": [
+      0.473,
+      0.981
      ]
     },
     "foreign_israel": {
@@ -135,10 +190,28 @@
       0.843
      ]
     },
+    "foreign_war": {
+     "record": [
+      -0.5,
+      0.416
+     ]
+    },
+    "gov_agencies": {
+     "record": [
+      0.29,
+      0.695
+     ]
+    },
     "gov_courts": {
      "record": [
       0.191,
       0.328
+     ]
+    },
+    "gov_districts": {
+     "record": [
+      -0.864,
+      0.305
      ]
     },
     "gov_executive": {
@@ -153,10 +226,28 @@
       0.556
      ]
     },
+    "gov_statehood": {
+     "record": [
+      -0.5,
+      0.948
+     ]
+    },
+    "gov_stocks": {
+     "record": [
+      0.25,
+      0.433
+     ]
+    },
     "gov_voting": {
      "record": [
       -0.708,
       0.853
+     ]
+    },
+    "gov_workers": {
+     "record": [
+      -0.975,
+      0.886
      ]
     },
     "guns_purchase": {
@@ -174,13 +265,49 @@
     "guns_weapons": {
      "record": [
       0.276,
-      0.691
+      0.69
+     ]
+    },
+    "health_bills": {
+     "record": [
+      -0.146,
+      0.346
+     ]
+    },
+    "health_mental": {
+     "record": [
+      -0.5,
+      0.873
+     ]
+    },
+    "health_vaccines": {
+     "record": [
+      -0.25,
+      0.284
+     ]
+    },
+    "housing_zoning": {
+     "record": [
+      0.0,
+      0.498
      ]
     },
     "imm_asylum": {
      "record": [
       0.25,
       0.389
+     ]
+    },
+    "imm_border": {
+     "record": [
+      -0.009,
+      0.499
+     ]
+    },
+    "imm_cities": {
+     "record": [
+      0.356,
+      0.339
      ]
     },
     "imm_enforcement": {
@@ -192,19 +319,49 @@
     "imm_legal_levels": {
      "record": [
       0.5,
-      0.553
+      0.552
+     ]
+    },
+    "imm_refugees": {
+     "record": [
+      -0.507,
+      0.81
      ]
     },
     "imm_status": {
      "record": [
       -0.371,
-      0.715
+      0.714
+     ]
+    },
+    "imm_workers": {
+     "record": [
+      -0.5,
+      0.415
+     ]
+    },
+    "infra_disasters": {
+     "record": [
+      -0.877,
+      0.71
+     ]
+    },
+    "infra_internet": {
+     "record": [
+      -0.5,
+      0.436
      ]
     },
     "justice_drugs": {
      "record": [
       -0.096,
       0.757
+     ]
+    },
+    "justice_fentanyl": {
+     "record": [
+      -0.315,
+      0.533
      ]
     },
     "justice_policing": {
@@ -217,6 +374,18 @@
      "record": [
       -0.061,
       0.959
+     ]
+    },
+    "land_public": {
+     "record": [
+      -0.29,
+      0.964
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      -0.285,
+      0.775
      ]
     },
     "repro_access": {
@@ -240,7 +409,7 @@
     "rights_dei": {
      "record": [
       1.0,
-      0.267
+      0.266
      ]
     },
     "rights_discrimination": {
@@ -249,10 +418,34 @@
       0.722
      ]
     },
+    "rights_marriage": {
+     "record": [
+      -0.5,
+      0.603
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      -0.5,
+      0.339
+     ]
+    },
     "rights_trans": {
      "record": [
       -0.603,
       0.764
+     ]
+    },
+    "rights_tribes": {
+     "record": [
+      -0.5,
+      0.99
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      -0.5,
+      0.975
      ]
     },
     "safety_family": {
@@ -264,7 +457,25 @@
     "safety_housing": {
      "record": [
       0.159,
-      0.637
+      0.636
+     ]
+    },
+    "safety_medicare": {
+     "record": [
+      -0.5,
+      0.449
+     ]
+    },
+    "tech_datacenters": {
+     "record": [
+      -0.418,
+      0.44
+     ]
+    },
+    "tech_foreign_apps": {
+     "record": [
+      -0.5,
+      0.531
      ]
     },
     "tech_privacy": {
@@ -277,6 +488,18 @@
      "record": [
       -0.5,
       0.251
+     ]
+    },
+    "vets_benefits": {
+     "record": [
+      -0.307,
+      0.965
+     ]
+    },
+    "vets_care": {
+     "record": [
+      0.5,
+      0.313
      ]
     }
    },
@@ -411,7 +634,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/FEMA%20-%2043929%20-%20Michael%20Blake%2C%20from%20the%20White%20House%2C%20addresses%20the%20FEMA%20Black%20Le%20%28cropped%29.jpg",
    "website": null,
    "raised": 412123,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "NY",
+    "from": 2015,
+    "to": 2021
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

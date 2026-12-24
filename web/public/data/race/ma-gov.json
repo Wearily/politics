@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-09-01",
   "primary_runoff": null,
@@ -620,7 +621,7 @@
   }
  },
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 4943,
@@ -638,7 +639,44 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_industry": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "econ_state_tax": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "edu_college": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "guns_weapons": {
+     "stated": [
+      0.5,
+      0.3
+     ]
+    },
+    "justice_sentencing": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      1.0,
+      0.3
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

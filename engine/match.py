@@ -43,7 +43,7 @@ def effective_position(axis_data: dict[str, tuple[float, float]] | None) -> Axis
 @dataclass(frozen=True)
 class TopicMatch:
     score: float | None       # 0..1, None when nothing could be compared
-    coverage: float           # share of the topic's axes the candidate has a position on
+    coverage: float           # share of the topic's axes the person answered on that the candidate has a position on
 
 
 @dataclass(frozen=True)
@@ -62,26 +62,30 @@ def match(profile: Profile, candidate: CandidateData, bank: Bank) -> Match:
     weighted_score = weight_total = covered = possible = 0.0
 
     for topic in bank.topics:
-        axis_ids = [a for a in bank.axes_in(topic) if not profile.axis(a).ignored]
+        # Only issues the person has said something about: the list is long, and
+        # a candidate is not harder to compare for want of a view nobody asked for.
+        axis_ids = [a for a in bank.axes_in(topic) if profile.axis(a).certainty > 0]
         agreement = weight = 0.0
+        importance = 0.0            # a topic counts as much as the weightiest issue compared in it
         have = 0
         for axis_id in axis_ids:
+            matters = profile.weight(axis_id, topic)
+            possible += matters
             position = effective_position(candidate.get(axis_id))
             if position is None:
                 continue
             have += 1
+            covered += matters
             estimate = profile.axis(axis_id)
-            w = position.confidence * estimate.certainty
+            w = matters * position.confidence * estimate.certainty
             if w > 0:
                 agreement += w * (1.0 - abs(estimate.mean - position.value) / 2.0)
                 weight += w
+                importance = max(importance, matters)
                 used[position.kind] += 1
         coverage = have / len(axis_ids) if axis_ids else 0.0
         topics[topic] = TopicMatch(agreement / weight if weight else None, coverage)
 
-        importance = profile.topic_weight(topic)
-        possible += importance * len(axis_ids)
-        covered += importance * have
         if weight:
             weighted_score += importance * (agreement / weight)
             weight_total += importance

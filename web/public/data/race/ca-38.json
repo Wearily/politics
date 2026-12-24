@@ -7,6 +7,7 @@
  "district": "38",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-06-02",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 1836,
@@ -44,7 +45,32 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_labor": {
+     "stated": [
+      0.5,
+      0.51
+     ]
+    },
+    "health_vaccines": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "land_public": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

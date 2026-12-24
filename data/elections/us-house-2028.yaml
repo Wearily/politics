@@ -1,0 +1,474 @@
+# All 435 U.S. House seats, 2028, the five non-voting delegates and Puerto
+# Rico's resident commissioner, who is elected every four years.
+#
+# Candidates are FEC filers plus the officeholders and announced candidates on
+# the overview page named below. The FEC has not opened its 2027-28 files yet,
+# so filers are read from the 2025-26 ones; change fec_period to 2028 once
+# https://www.fec.gov/data/browse-data/?tab=bulk-data lists 2028 files.
+#
+# NOT YET VERIFIED. Rules are the 2026 ones. A state that redraws its
+# districts before 2028 keeps the same number of seats but not the same lines.
+cycle: 2028
+office: us_house
+general_date: 2028-11-07
+fec_period: 2026
+overview: 2028 United States House of Representatives elections
+
+defaults:
+  special: false
+  primary_type: partisan
+  primary_method: plurality
+  general_method: plurality
+
+races:
+  - {state: AL, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AL, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AL, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AL, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AL, district: "05", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AL, district: "06", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AL, district: "07", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AK, district: "00", primary_type: top_four, general_method: ranked_choice}
+  - {state: AZ, district: "01"}
+  - {state: AZ, district: "02"}
+  - {state: AZ, district: "03"}
+  - {state: AZ, district: "04"}
+  - {state: AZ, district: "05"}
+  - {state: AZ, district: "06"}
+  - {state: AZ, district: "07"}
+  - {state: AZ, district: "08"}
+  - {state: AZ, district: "09"}
+  - {state: AR, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AR, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AR, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: AR, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: CA, district: "01", primary_type: top_two}
+  - {state: CA, district: "02", primary_type: top_two}
+  - {state: CA, district: "03", primary_type: top_two}
+  - {state: CA, district: "04", primary_type: top_two}
+  - {state: CA, district: "05", primary_type: top_two}
+  - {state: CA, district: "06", primary_type: top_two}
+  - {state: CA, district: "07", primary_type: top_two}
+  - {state: CA, district: "08", primary_type: top_two}
+  - {state: CA, district: "09", primary_type: top_two}
+  - {state: CA, district: "10", primary_type: top_two}
+  - {state: CA, district: "11", primary_type: top_two}
+  - {state: CA, district: "12", primary_type: top_two}
+  - {state: CA, district: "13", primary_type: top_two}
+  - {state: CA, district: "14", primary_type: top_two}
+  - {state: CA, district: "15", primary_type: top_two}
+  - {state: CA, district: "16", primary_type: top_two}
+  - {state: CA, district: "17", primary_type: top_two}
+  - {state: CA, district: "18", primary_type: top_two}
+  - {state: CA, district: "19", primary_type: top_two}
+  - {state: CA, district: "20", primary_type: top_two}
+  - {state: CA, district: "21", primary_type: top_two}
+  - {state: CA, district: "22", primary_type: top_two}
+  - {state: CA, district: "23", primary_type: top_two}
+  - {state: CA, district: "24", primary_type: top_two}
+  - {state: CA, district: "25", primary_type: top_two}
+  - {state: CA, district: "26", primary_type: top_two}
+  - {state: CA, district: "27", primary_type: top_two}
+  - {state: CA, district: "28", primary_type: top_two}
+  - {state: CA, district: "29", primary_type: top_two}
+  - {state: CA, district: "30", primary_type: top_two}
+  - {state: CA, district: "31", primary_type: top_two}
+  - {state: CA, district: "32", primary_type: top_two}
+  - {state: CA, district: "33", primary_type: top_two}
+  - {state: CA, district: "34", primary_type: top_two}
+  - {state: CA, district: "35", primary_type: top_two}
+  - {state: CA, district: "36", primary_type: top_two}
+  - {state: CA, district: "37", primary_type: top_two}
+  - {state: CA, district: "38", primary_type: top_two}
+  - {state: CA, district: "39", primary_type: top_two}
+  - {state: CA, district: "40", primary_type: top_two}
+  - {state: CA, district: "41", primary_type: top_two}
+  - {state: CA, district: "42", primary_type: top_two}
+  - {state: CA, district: "43", primary_type: top_two}
+  - {state: CA, district: "44", primary_type: top_two}
+  - {state: CA, district: "45", primary_type: top_two}
+  - {state: CA, district: "46", primary_type: top_two}
+  - {state: CA, district: "47", primary_type: top_two}
+  - {state: CA, district: "48", primary_type: top_two}
+  - {state: CA, district: "49", primary_type: top_two}
+  - {state: CA, district: "50", primary_type: top_two}
+  - {state: CA, district: "51", primary_type: top_two}
+  - {state: CA, district: "52", primary_type: top_two}
+  - {state: CO, district: "01"}
+  - {state: CO, district: "02"}
+  - {state: CO, district: "03"}
+  - {state: CO, district: "04"}
+  - {state: CO, district: "05"}
+  - {state: CO, district: "06"}
+  - {state: CO, district: "07"}
+  - {state: CO, district: "08"}
+  - {state: CT, district: "01"}
+  - {state: CT, district: "02"}
+  - {state: CT, district: "03"}
+  - {state: CT, district: "04"}
+  - {state: CT, district: "05"}
+  - {state: DE, district: "00"}
+  - {state: FL, district: "01"}
+  - {state: FL, district: "02"}
+  - {state: FL, district: "03"}
+  - {state: FL, district: "04"}
+  - {state: FL, district: "05"}
+  - {state: FL, district: "06"}
+  - {state: FL, district: "07"}
+  - {state: FL, district: "08"}
+  - {state: FL, district: "09"}
+  - {state: FL, district: "10"}
+  - {state: FL, district: "11"}
+  - {state: FL, district: "12"}
+  - {state: FL, district: "13"}
+  - {state: FL, district: "14"}
+  - {state: FL, district: "15"}
+  - {state: FL, district: "16"}
+  - {state: FL, district: "17"}
+  - {state: FL, district: "18"}
+  - {state: FL, district: "19"}
+  - {state: FL, district: "20"}
+  - {state: FL, district: "21"}
+  - {state: FL, district: "22"}
+  - {state: FL, district: "23"}
+  - {state: FL, district: "24"}
+  - {state: FL, district: "25"}
+  - {state: FL, district: "26"}
+  - {state: FL, district: "27"}
+  - {state: FL, district: "28"}
+  - {state: GA, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "05", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "06", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "07", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "08", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "09", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "10", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "11", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "12", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "13", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: GA, district: "14", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: HI, district: "01"}
+  - {state: HI, district: "02"}
+  - {state: ID, district: "01"}
+  - {state: ID, district: "02"}
+  - {state: IL, district: "01"}
+  - {state: IL, district: "02"}
+  - {state: IL, district: "03"}
+  - {state: IL, district: "04"}
+  - {state: IL, district: "05"}
+  - {state: IL, district: "06"}
+  - {state: IL, district: "07"}
+  - {state: IL, district: "08"}
+  - {state: IL, district: "09"}
+  - {state: IL, district: "10"}
+  - {state: IL, district: "11"}
+  - {state: IL, district: "12"}
+  - {state: IL, district: "13"}
+  - {state: IL, district: "14"}
+  - {state: IL, district: "15"}
+  - {state: IL, district: "16"}
+  - {state: IL, district: "17"}
+  - {state: IN, district: "01"}
+  - {state: IN, district: "02"}
+  - {state: IN, district: "03"}
+  - {state: IN, district: "04"}
+  - {state: IN, district: "05"}
+  - {state: IN, district: "06"}
+  - {state: IN, district: "07"}
+  - {state: IN, district: "08"}
+  - {state: IN, district: "09"}
+  - {state: IA, district: "01"}
+  - {state: IA, district: "02"}
+  - {state: IA, district: "03"}
+  - {state: IA, district: "04"}
+  - {state: KS, district: "01"}
+  - {state: KS, district: "02"}
+  - {state: KS, district: "03"}
+  - {state: KS, district: "04"}
+  - {state: KY, district: "01"}
+  - {state: KY, district: "02"}
+  - {state: KY, district: "03"}
+  - {state: KY, district: "04"}
+  - {state: KY, district: "05"}
+  - {state: KY, district: "06"}
+  # Louisiana's House seats went back to the open system for 2026 (see the note on
+  # LA in us-senate-2026.yaml): everyone on one ballot on November 3, and a runoff
+  # on December 12 where nobody had a majority. The FEC calendar lists that runoff
+  # and two districts held one, so general_method is majority_runoff. The primary
+  # fields are still the closed-primary ones and are WRONG for these seats: no
+  # party primary was held for the House. There is no way to write "no primary"
+  # yet; the automatic rule check keeps flagging these six until there is.
+  - {state: LA, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "05", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: LA, district: "06", primary_method: majority_runoff, primary_runoff_threshold: 0.5, general_method: majority_runoff}
+  - {state: ME, district: "01", primary_method: ranked_choice, general_method: ranked_choice}
+  - {state: ME, district: "02", primary_method: ranked_choice, general_method: ranked_choice}
+  - {state: MD, district: "01"}
+  - {state: MD, district: "02"}
+  - {state: MD, district: "03"}
+  - {state: MD, district: "04"}
+  - {state: MD, district: "05"}
+  - {state: MD, district: "06"}
+  - {state: MD, district: "07"}
+  - {state: MD, district: "08"}
+  - {state: MA, district: "01"}
+  - {state: MA, district: "02"}
+  - {state: MA, district: "03"}
+  - {state: MA, district: "04"}
+  - {state: MA, district: "05"}
+  - {state: MA, district: "06"}
+  - {state: MA, district: "07"}
+  - {state: MA, district: "08"}
+  - {state: MA, district: "09"}
+  - {state: MI, district: "01"}
+  - {state: MI, district: "02"}
+  - {state: MI, district: "03"}
+  - {state: MI, district: "04"}
+  - {state: MI, district: "05"}
+  - {state: MI, district: "06"}
+  - {state: MI, district: "07"}
+  - {state: MI, district: "08"}
+  - {state: MI, district: "09"}
+  - {state: MI, district: "10"}
+  - {state: MI, district: "11"}
+  - {state: MI, district: "12"}
+  - {state: MI, district: "13"}
+  - {state: MN, district: "01"}
+  - {state: MN, district: "02"}
+  - {state: MN, district: "03"}
+  - {state: MN, district: "04"}
+  - {state: MN, district: "05"}
+  - {state: MN, district: "06"}
+  - {state: MN, district: "07"}
+  - {state: MN, district: "08"}
+  - {state: MS, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: MS, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: MS, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: MS, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: MO, district: "01"}
+  - {state: MO, district: "02"}
+  - {state: MO, district: "03"}
+  - {state: MO, district: "04"}
+  - {state: MO, district: "05"}
+  - {state: MO, district: "06"}
+  - {state: MO, district: "07"}
+  - {state: MO, district: "08"}
+  - {state: MT, district: "01"}
+  - {state: MT, district: "02"}
+  - {state: NE, district: "01"}
+  - {state: NE, district: "02"}
+  - {state: NE, district: "03"}
+  - {state: NV, district: "01"}
+  - {state: NV, district: "02"}
+  - {state: NV, district: "03"}
+  - {state: NV, district: "04"}
+  - {state: NH, district: "01"}
+  - {state: NH, district: "02"}
+  - {state: NJ, district: "01"}
+  - {state: NJ, district: "02"}
+  - {state: NJ, district: "03"}
+  - {state: NJ, district: "04"}
+  - {state: NJ, district: "05"}
+  - {state: NJ, district: "06"}
+  - {state: NJ, district: "07"}
+  - {state: NJ, district: "08"}
+  - {state: NJ, district: "09"}
+  - {state: NJ, district: "10"}
+  - {state: NJ, district: "11"}
+  - {state: NJ, district: "12"}
+  - {state: NM, district: "01"}
+  - {state: NM, district: "02"}
+  - {state: NM, district: "03"}
+  - {state: NY, district: "01"}
+  - {state: NY, district: "02"}
+  - {state: NY, district: "03"}
+  - {state: NY, district: "04"}
+  - {state: NY, district: "05"}
+  - {state: NY, district: "06"}
+  - {state: NY, district: "07"}
+  - {state: NY, district: "08"}
+  - {state: NY, district: "09"}
+  - {state: NY, district: "10"}
+  - {state: NY, district: "11"}
+  - {state: NY, district: "12"}
+  - {state: NY, district: "13"}
+  - {state: NY, district: "14"}
+  - {state: NY, district: "15"}
+  - {state: NY, district: "16"}
+  - {state: NY, district: "17"}
+  - {state: NY, district: "18"}
+  - {state: NY, district: "19"}
+  - {state: NY, district: "20"}
+  - {state: NY, district: "21"}
+  - {state: NY, district: "22"}
+  - {state: NY, district: "23"}
+  - {state: NY, district: "24"}
+  - {state: NY, district: "25"}
+  - {state: NY, district: "26"}
+  - {state: NC, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "05", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "06", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "07", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "08", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "09", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "10", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "11", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "12", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "13", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: NC, district: "14", primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: ND, district: "00"}
+  - {state: OH, district: "01"}
+  - {state: OH, district: "02"}
+  - {state: OH, district: "03"}
+  - {state: OH, district: "04"}
+  - {state: OH, district: "05"}
+  - {state: OH, district: "06"}
+  - {state: OH, district: "07"}
+  - {state: OH, district: "08"}
+  - {state: OH, district: "09"}
+  - {state: OH, district: "10"}
+  - {state: OH, district: "11"}
+  - {state: OH, district: "12"}
+  - {state: OH, district: "13"}
+  - {state: OH, district: "14"}
+  - {state: OH, district: "15"}
+  - {state: OK, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: OK, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: OK, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: OK, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: OK, district: "05", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: OR, district: "01"}
+  - {state: OR, district: "02"}
+  - {state: OR, district: "03"}
+  - {state: OR, district: "04"}
+  - {state: OR, district: "05"}
+  - {state: OR, district: "06"}
+  - {state: PA, district: "01"}
+  - {state: PA, district: "02"}
+  - {state: PA, district: "03"}
+  - {state: PA, district: "04"}
+  - {state: PA, district: "05"}
+  - {state: PA, district: "06"}
+  - {state: PA, district: "07"}
+  - {state: PA, district: "08"}
+  - {state: PA, district: "09"}
+  - {state: PA, district: "10"}
+  - {state: PA, district: "11"}
+  - {state: PA, district: "12"}
+  - {state: PA, district: "13"}
+  - {state: PA, district: "14"}
+  - {state: PA, district: "15"}
+  - {state: PA, district: "16"}
+  - {state: PA, district: "17"}
+  - {state: RI, district: "01"}
+  - {state: RI, district: "02"}
+  - {state: SC, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SC, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SC, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SC, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SC, district: "05", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SC, district: "06", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SC, district: "07", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: SD, district: "00", primary_method: majority_runoff, primary_runoff_threshold: 0.35}
+  - {state: TN, district: "01"}
+  - {state: TN, district: "02"}
+  - {state: TN, district: "03"}
+  - {state: TN, district: "04"}
+  - {state: TN, district: "05"}
+  - {state: TN, district: "06"}
+  - {state: TN, district: "07"}
+  - {state: TN, district: "08"}
+  - {state: TN, district: "09"}
+  - {state: TX, district: "01", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "02", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "03", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "04", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "05", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "06", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "07", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "08", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "09", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "10", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "11", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "12", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "13", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "14", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "15", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "16", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "17", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "18", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "19", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "20", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "21", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "22", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "23", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "24", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "25", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "26", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "27", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "28", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "29", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "30", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "31", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "32", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "33", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "34", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "35", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "36", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "37", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: TX, district: "38", primary_method: majority_runoff, primary_runoff_threshold: 0.5}
+  - {state: UT, district: "01"}
+  - {state: UT, district: "02"}
+  - {state: UT, district: "03"}
+  - {state: UT, district: "04"}
+  - {state: VT, district: "00"}
+  - {state: VA, district: "01"}
+  - {state: VA, district: "02"}
+  - {state: VA, district: "03"}
+  - {state: VA, district: "04"}
+  - {state: VA, district: "05"}
+  - {state: VA, district: "06"}
+  - {state: VA, district: "07"}
+  - {state: VA, district: "08"}
+  - {state: VA, district: "09"}
+  - {state: VA, district: "10"}
+  - {state: VA, district: "11"}
+  - {state: WA, district: "01", primary_type: top_two}
+  - {state: WA, district: "02", primary_type: top_two}
+  - {state: WA, district: "03", primary_type: top_two}
+  - {state: WA, district: "04", primary_type: top_two}
+  - {state: WA, district: "05", primary_type: top_two}
+  - {state: WA, district: "06", primary_type: top_two}
+  - {state: WA, district: "07", primary_type: top_two}
+  - {state: WA, district: "08", primary_type: top_two}
+  - {state: WA, district: "09", primary_type: top_two}
+  - {state: WA, district: "10", primary_type: top_two}
+  - {state: WV, district: "01"}
+  - {state: WV, district: "02"}
+  - {state: WI, district: "01"}
+  - {state: WI, district: "02"}
+  - {state: WI, district: "03"}
+  - {state: WI, district: "04"}
+  - {state: WI, district: "05"}
+  - {state: WI, district: "06"}
+  - {state: WI, district: "07"}
+  - {state: WI, district: "08"}
+  - {state: WY, district: "00"}
+  # Non-voting delegates. Guam and the Virgin Islands hold party primaries; American Samoa
+  # and the Northern Marianas put everyone on the November ballot. Not verified.
+  - {state: DC, district: "00"}
+  - {state: AS, district: "00"}
+  # The FEC calendar lists a general runoff on November 17 for both of these delegates.
+  - {state: GU, district: "00", general_method: majority_runoff}
+  - {state: MP, district: "00"}
+  - {state: VI, district: "00", general_method: majority_runoff}
+  - {state: PR, district: "00"}

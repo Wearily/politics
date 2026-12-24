@@ -3,13 +3,18 @@
 // both reach the same numbers. See docs/2-quiz-and-matching.md, 2.3 and 2.4.
 
 export type Topic = { id: string; name: string };
-export type Axis = { id: string; topic: string; name: string; a: string; b: string; anchors: string[] };
+export type Axis = {
+  id: string; topic: string; name: string; a: string; b: string; anchors: string[];
+  levels?: string[];              // the offices where it is decided: federal, state, local
+  tags?: string[];                // other words for it, for search
+};
+export type Group = { id: string; name: string; axes: string[] };      // an everyday concern that cuts across topics
 export type Question = {
   id: string; topic: string; core: boolean; a: string; b: string;
   axes: Record<string, number>;   // 1: statement a sits at the axis's pole a; -1: at pole b
   span?: [number, number];        // a "how far" question: where its two statements sit on the axis
 };
-export type Bank = { version: number; topics: Topic[]; axes: Axis[]; questions: Question[] };
+export type Bank = { version: number; topics: Topic[]; groups?: Group[]; axes: Axis[]; questions: Question[] };
 
 // An issue that matters in one race only: a scale and the question that asks about it.
 export type RaceIssue = { axis: Axis; question: Question; why: string; sources: string[] };
@@ -47,7 +52,7 @@ export type Profile = {
   index: Map<string, number>;
   mean: number[];
   cov: number[][];
-  importance: Record<string, number>;
+  importance: Record<string, number>;   // topic or axis id -> weight
   ignored: Set<string>;
   asked: string[];
 };
@@ -89,6 +94,10 @@ export function axisEstimate(profile: Profile, axisId: string): AxisEstimate {
   };
 }
 
+// How much an issue matters to the person: picked by itself, or through its topic.
+export const weightOf = (profile: Profile, axisId: string, topic: string): number =>
+  profile.importance[axisId] ?? profile.importance[topic] ?? NORMAL;
+
 // What a question measures: one axis, or the average of several. Signed so
 // that statement A reads as -1.
 function readingWeights(profile: Profile, question: Question): number[] {
@@ -99,9 +108,10 @@ function readingWeights(profile: Profile, question: Question): number[] {
 }
 
 function gain(profile: Profile, question: Question, h: number[]): [number[], number] {
+  const used = h.flatMap((value, j) => (value ? [j] : []));
   const covH = profile.cov.map((row) => {
     let sum = 0;
-    for (let j = 0; j < h.length; j++) if (h[j]) sum += row[j] * h[j];
+    for (const j of used) sum += row[j] * h[j];
     return sum;
   });
   let variance = 0;
@@ -133,7 +143,7 @@ export function recordAnswer(profile: Profile, question: Question, answer: Answe
 }
 
 // Value of asking a question: the uncertainty it is expected to remove,
-// counting each axis by how much its topic matters to the person.
+// counting each axis by how much it matters to the person.
 // With `spread` (how much a race's candidates differ on each axis) it becomes
 // the race-quiz score: an axis the candidates agree on counts for nothing.
 function score(profile: Profile, question: Question, topicOf: Map<string, string>,
@@ -143,7 +153,7 @@ function score(profile: Profile, question: Question, topicOf: Map<string, string
   for (let i = 0; i < profile.order.length; i++) {
     const axisId = profile.order[i];
     if (profile.ignored.has(axisId)) continue;
-    let weight = profile.importance[topicOf.get(axisId)!] ?? NORMAL;
+    let weight = weightOf(profile, axisId, topicOf.get(axisId)!);
     if (spread) weight *= spread[axisId] ?? 0;
     total += (weight * covH[i] ** 2) / readingVariance;
   }
@@ -163,8 +173,9 @@ export function coreQuestions(bank: Bank): Question[] {
 }
 
 // The best unasked non-core question, or null when nothing is worth asking.
+// `only` limits it to questions about certain issues.
 export function nextQuestion(profile: Profile, bank: Bank, minimumScore = 0.02,
-                             spread?: Record<string, number>): Question | null {
+                             spread?: Record<string, number>, only?: Set<string>): Question | null {
   const topicOf = new Map(bank.axes.map((axis) => [axis.id, axis.topic]));
   const asked = new Set(profile.asked);
   let best: Question | null = null;
@@ -172,6 +183,7 @@ export function nextQuestion(profile: Profile, bank: Bank, minimumScore = 0.02,
   for (const question of bank.questions) {
     if (question.core || asked.has(question.id)) continue;
     if (Object.keys(question.axes).every((axisId) => profile.ignored.has(axisId))) continue;
+    if (only && !Object.keys(question.axes).some((axisId) => only.has(axisId))) continue;
     if (question.span && !readyToNarrow(profile, question)) continue;
     const value = score(profile, question, topicOf, spread);
     if (best === null || value > bestScore + 1e-9) { best = question; bestScore = value; }

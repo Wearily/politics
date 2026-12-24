@@ -25,6 +25,7 @@ The stages, in order:
 | Stage | What it does | Source |
 |---|---|---|
 | roster | races from the election file; candidates | FEC registrations |
+| field | for a seat years ahead: who holds it, whether they are running, who has announced | the national overview page named in the election file |
 | identity | replays reviewers' "same person?" decisions | `data/judgments/identity.yaml` |
 | calendar | primary and runoff dates | FEC election calendar |
 | enrich | everyday names, photos, birth dates | Wikidata |
@@ -32,7 +33,8 @@ The stages, in order:
 | committees | who sits on which committee of Congress now | congress-legislators |
 | bills | titles, official summaries, sponsors | govinfo |
 | readings | replays saved readings of bills | `data/judgments/bill_readings/` |
-| score-record | votes on read bills become record positions | arithmetic |
+| governors | bills each governor signed or vetoed | the state files already on disk |
+| score-record | votes, signatures and vetoes on read bills become record positions | arithmetic |
 | stated | replays saved quotes as stated positions | `data/judgments/stated/` |
 | wiki-results | results, withdrawals, campaign sites | each race's Wikipedia page |
 | enrich-linked | photos for people those pages linked | Wikidata |
@@ -40,6 +42,14 @@ The stages, in order:
 | polls | polls and trackers' averages | each race's Wikipedia page |
 | check | refuses to publish data that looks wrong | the database, and the live site's files |
 | publish | writes the files the site reads | |
+
+Two jobs sit outside `run`, because they wait on something:
+
+- `python -m pipeline statehouse --state next` fetches state votes for the
+  states not loaded yet, until the day's Open States requests run out.
+- `python -m pipeline articles export` and `articles save` read reported
+  positions for people with no voting record. A reader fills in the
+  worksheets in between.
 
 Useful switches: `--only a,b`, `--skip a,b`, `--from stage`, and
 `--max-age 12` (skip a download stage that worked in the last 12 hours).

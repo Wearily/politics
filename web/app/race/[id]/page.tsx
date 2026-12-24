@@ -1,5 +1,5 @@
 import Link from "../../../components/Go";
-import { STATE_CHAMBERS, STATE_NAMES, legislature, longDate, race, races, seatName, stateRaces, resultLines } from "../../../lib/data";
+import { CYCLES, STATE_CHAMBERS, STATE_NAMES, cycleOf, legislature, longDate, race, races, seatName, stateRaces, resultLines } from "../../../lib/data";
 import type { Race } from "../../../lib/data";
 import { Chambers } from "../../../components/Chambers";
 import { RaceField } from "../../../components/RaceField";
@@ -49,6 +49,7 @@ function method(data: Race): string {
 export default async function RacePage({ params }: { params: Promise<{ id: string }> }) {
   const data = race((await params).id);
   const national = data.office === "president";
+  const later = !national && cycleOf(data) !== CYCLES[0] ? `/${data.cycle}` : "";
   const stateSeat = Boolean(data.office && STATE_CHAMBERS[data.office]);
   const map = stateSeat ? onMap(data) : null;
   return (
@@ -56,12 +57,12 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
       <TopBar />
       {national && <Chambers current="president" />}
       <p className="crumb">
-        {national ? null : stateSeat ? <Link href={`/legislature/${data.state.toLowerCase()}`}>{legislatureName(data.state)}</Link> : data.office === "governor" ? <Link href="/governors">All governor races</Link> : data.office === "house"
-          ? (data.nonvoting ? <Link href="/house">All House races</Link> : <Link href={`/house/${data.state.toLowerCase()}`}>{STATE_NAMES[data.state]} House races</Link>)
-          : <Link href="/races">All Senate races</Link>}
+        {national ? null : stateSeat ? <Link href={`/legislature/${data.state.toLowerCase()}`}>{legislatureName(data.state)}</Link> : data.office === "governor" ? <Link href={`/governors${later}`}>All governor races</Link> : data.office === "house"
+          ? (data.nonvoting ? <Link href={`/house${later}`}>All House races</Link> : <Link href={`/house${later}/${data.state.toLowerCase()}`}>{STATE_NAMES[data.state]} House races</Link>)
+          : <Link href={`/races${later}`}>All Senate races</Link>}
         {map && <> · <a href={at(map)}>District map</a></>}
       </p>
-      <h1 className="h">{seatName(data)}{national && ` ${data.cycle}`}{data.special && " (special election)"}</h1>
+      <h1 className="h">{seatName(data)}{(national || later) && ` ${data.cycle}`}{data.special && " (special election)"}</h1>
       {data.nonvoting && <p className="soft small">A non-voting seat: the delegate sits on committees and speaks in the House, but has no vote when the full House passes a bill.</p>}
       <dl className="facts">
         <div><dt>General election</dt><dd>{longDate(data.dates.general)}</dd></div>
@@ -69,6 +70,9 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
         {data.dates.primary_runoff && <div><dt>Primary runoff, if needed</dt><dd>{longDate(data.dates.primary_runoff)}</dd></div>}
         {data.dates.general_runoff && <div><dt>General runoff, if needed</dt><dd>{longDate(data.dates.general_runoff)}</dd></div>}
       </dl>
+      {data.holder && (data.holder.plans === "retiring" || data.holder.plans === "term_limited") && (
+        <p className="small"><Link href={`/candidate/${data.holder.id}`}>{data.holder.name}</Link> holds this seat and {data.holder.plans === "retiring" ? "is not running again" : "cannot run again because of term limits"}.</p>
+      )}
       <p className="soft small">{method(data)}{!data.rules.verified && (
         data.rules.check === "agrees" ? (data.rules.check_basis === "calendar and count" ? " (Matches the FEC’s election calendar and how the count went.)" : data.rules.check_basis === "count" ? " (Fits how the count went.)" : " (Matches the FEC’s election calendar.)")
         : data.rules.check === "differs" ? (data.rules.check_basis === "count" ? " (Under review: the count does not fit this rule.)" : " (Under review: the FEC’s election calendar does not match this rule.)")
@@ -93,6 +97,13 @@ export default async function RacePage({ params }: { params: Promise<{ id: strin
           Wikipedia, which cites the state’s election office. Campaign money for a state office is filed with the state, not the
           Federal Election Commission, and is not shown yet. A candidate who sits in the legislature has their votes there on
           their own page.
+        </p>
+      ) : later ? (
+        <p className="soft small" style={{ marginTop: "1.5rem" }}>
+          This race is years off, so the list is short. It has whoever holds the seat, unless they have said they are not running,
+          and people who have announced, as kept on <a href={data.holder?.source ?? "https://en.wikipedia.org/wiki/2028_United_States_elections"}>Wikipedia’s page for these
+          elections</a>{data.office !== "governor" && ", plus everyone registered with the Federal Election Commission for this race who has raised or spent at least $5,000"}.
+          People others have only guessed about are not listed.
         </p>
       ) : data.office === "governor" ? (
         <p className="soft small" style={{ marginTop: "1.5rem" }}>

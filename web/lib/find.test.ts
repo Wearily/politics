@@ -136,3 +136,12 @@ test("a ZIP code or city is offered while it is typed, and finds its race", () =
   assert.equal(areaRace("Lansing, KS", places), "ks-02");
   assert.equal(areaRace("00000", places), null);
 });
+
+test("a later race's address carries its year into its title and its seat", async () => {
+  const { seatOf } = await import("./people.ts");
+  assert.equal(raceTitle("mi-07-2028"), "Michigan 7th District 2028");
+  assert.equal(raceTitle("nh-gov-2028"), "New Hampshire Governor 2028");
+  assert.equal(raceTitle("president-2028"), "President 2028");
+  assert.deepEqual(seatOf("mi-2028"), { state: "MI", office: "senate", district: "" });
+  assert.deepEqual(seatOf("mi-07-2028"), { state: "MI", office: "house", district: "07" });
+});

@@ -16,7 +16,10 @@ const BY_NAME = new Map(CODES.map((code) => [clean(STATE_NAMES[code]), code]));
 
 // "mi-07" -> "Michigan 7th District"; "mi" -> "Michigan Senate";
 // "mi-sd-021" -> "Michigan State Senate District 21"; "mi-hd-077" -> "Michigan State House District 77".
+// A race after 2026 has its year at the end: "mi-07-2028" -> "Michigan 7th District 2028".
 export function raceTitle(id: string): string {
+  const later = /^(?!president|legislature)(.+)-(20\d\d)$/.exec(id);
+  if (later) return `${raceTitle(later[1])} ${later[2]}`;
   const [state, seat, ...rest] = id.split("-");
   if ((seat === "sd" || seat === "hd") && rest.length) {
     const special = rest[rest.length - 1] === "special";

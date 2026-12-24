@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -144,7 +145,7 @@
   }
  },
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 4918,
@@ -162,7 +163,50 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_state_tax": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "guns_purchase": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "justice_death": {
+     "stated": [
+      1.0,
+      0.3
+     ]
+    },
+    "justice_drugs": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "rights_sports": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "rights_trans": {
+     "stated": [
+      1.0,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

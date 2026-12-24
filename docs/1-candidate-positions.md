@@ -147,6 +147,10 @@ Not built yet:
 - **Bills** (built: `python -m pipeline bills`): from GovInfo's bill status
   files, the title, official summary and subject areas of every bill that had
   a roll call, plus every bill a rostered person sponsored or cosponsored.
+- **Governors' signatures and vetoes** (built, `pipeline/governors.py`): read
+  from the last line of each state bill's history, and only where that line
+  says so outright. A signature counts for less than a yes vote, because
+  governors sign most of what reaches them; a veto counts as a full no vote.
 - **Sponsorships** (built, with bills): bills a person sponsored or
   cosponsored. This is a cleaner signal than votes, because nobody cosponsors
   a bill by accident.

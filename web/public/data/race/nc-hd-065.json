@@ -7,6 +7,7 @@
  "district": "065",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-03-03",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 13238,
@@ -103,7 +104,56 @@
     "to": null
    },
    "votes_on_record": 486,
-   "positions": {},
+   "positions": {
+    "econ_crypto": {
+     "record": [
+      1.0,
+      0.466
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.5,
+      0.472
+     ]
+    },
+    "econ_state_tax": {
+     "record": [
+      -0.5,
+      0.48
+     ]
+    },
+    "edu_choice": {
+     "record": [
+      0.5,
+      0.486
+     ]
+    },
+    "gov_districts": {
+     "record": [
+      1.0,
+      0.457
+     ]
+    },
+    "housing_homeless": {
+     "record": [
+      0.5,
+      0.462
+     ]
+    },
+    "repro_funding": {
+     "record": [
+      -1.0,
+      0.255
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.892,
+      0.902
+     ]
+    }
+   },
    "reached": {
     "stage": "primary",
     "party": "REP",

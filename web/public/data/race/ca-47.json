@@ -7,6 +7,7 @@
  "district": "47",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-06-02",
   "primary_runoff": null,
@@ -45,6 +46,24 @@
    },
    "votes_on_record": 738,
    "positions": {
+    "econ_banks": {
+     "record": [
+      0.196,
+      0.858
+     ]
+    },
+    "econ_crypto": {
+     "record": [
+      0.407,
+      0.748
+     ]
+    },
+    "econ_debt": {
+     "record": [
+      0.5,
+      0.23
+     ]
+    },
     "econ_labor": {
      "record": [
       0.153,
@@ -60,13 +79,19 @@
     "econ_spending": {
      "record": [
       0.25,
-      0.514
+      0.513
      ]
     },
     "econ_trade": {
      "record": [
       0.0,
       0.442
+     ]
+    },
+    "energy_cars": {
+     "record": [
+      0.0,
+      0.336
      ]
     },
     "energy_emissions": {
@@ -81,16 +106,58 @@
       0.918
      ]
     },
+    "energy_nuclear": {
+     "record": [
+      -0.5,
+      0.498
+     ]
+    },
+    "energy_permits": {
+     "record": [
+      0.205,
+      0.672
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      -0.25,
+      0.909
+     ]
+    },
     "foreign_engagement": {
      "record": [
       -0.406,
       0.373
      ]
     },
+    "foreign_iran": {
+     "record": [
+      0.0,
+      0.292
+     ]
+    },
     "foreign_ukraine": {
      "record": [
       -1.0,
-      0.36
+      0.359
+     ]
+    },
+    "gov_agencies": {
+     "record": [
+      -0.252,
+      0.501
+     ]
+    },
+    "gov_statehood": {
+     "record": [
+      0.545,
+      0.941
+     ]
+    },
+    "gov_stocks": {
+     "record": [
+      0.25,
+      0.433
      ]
     },
     "gov_voting": {
@@ -99,10 +166,34 @@
       0.389
      ]
     },
+    "gov_workers": {
+     "record": [
+      -1.0,
+      0.589
+     ]
+    },
+    "housing_zoning": {
+     "record": [
+      0.0,
+      0.476
+     ]
+    },
     "imm_asylum": {
      "record": [
       0.25,
       0.263
+     ]
+    },
+    "imm_border": {
+     "record": [
+      -0.136,
+      0.424
+     ]
+    },
+    "imm_cities": {
+     "record": [
+      0.356,
+      0.339
      ]
     },
     "imm_enforcement": {
@@ -111,16 +202,40 @@
       0.896
      ]
     },
+    "imm_refugees": {
+     "record": [
+      -0.402,
+      0.413
+     ]
+    },
     "imm_status": {
      "record": [
       0.0,
       0.276
      ]
     },
+    "infra_disasters": {
+     "record": [
+      -0.75,
+      0.244
+     ]
+    },
+    "justice_bail": {
+     "record": [
+      1.0,
+      0.37
+     ]
+    },
     "justice_drugs": {
      "record": [
       -1.0,
       0.345
+     ]
+    },
+    "justice_fentanyl": {
+     "record": [
+      -0.5,
+      0.436
      ]
     },
     "justice_policing": {
@@ -135,10 +250,28 @@
       0.892
      ]
     },
+    "land_public": {
+     "record": [
+      -0.25,
+      0.888
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      -0.25,
+      0.499
+     ]
+    },
     "rights_trans": {
      "record": [
       -0.296,
       0.56
+     ]
+    },
+    "rights_tribes": {
+     "record": [
+      -0.5,
+      0.688
      ]
     },
     "safety_housing": {
@@ -147,16 +280,28 @@
       0.476
      ]
     },
+    "tech_datacenters": {
+     "record": [
+      -0.457,
+      0.302
+     ]
+    },
     "tech_privacy": {
      "record": [
       0.25,
-      0.486
+      0.485
      ]
     },
     "tech_speech": {
      "record": [
       -0.5,
       0.251
+     ]
+    },
+    "vets_benefits": {
+     "record": [
+      -0.366,
+      0.774
      ]
     }
    },
@@ -335,7 +480,12 @@
    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/California%20State%20Assemblyman%2C%20Bill%20Brough.jpg",
    "website": "https://ad73.assemblygop.com/",
    "raised": 7150,
-   "office": null,
+   "office": {
+    "title": "State Representative",
+    "state": "CA",
+    "from": 2014,
+    "to": 2020
+   },
    "votes_on_record": 0,
    "positions": {},
    "reached": {

@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-06-23",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5096,
@@ -44,7 +45,62 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "foreign_israel": {
+     "stated": [
+      0.0,
+      0.231
+     ]
+    },
+    "gov_voting": {
+     "stated": [
+      -0.5,
+      0.408
+     ]
+    },
+    "health_aca": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "housing_zoning": {
+     "stated": [
+      -0.5,
+      0.408
+     ]
+    },
+    "imm_cities": {
+     "stated": [
+      1.0,
+      0.231
+     ]
+    },
+    "imm_status": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "infra_transit": {
+     "stated": [
+      -0.5,
+      0.408
+     ]
+    },
+    "justice_drugs": {
+     "stated": [
+      0.0,
+      0.231
+     ]
+    },
+    "rights_marriage": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

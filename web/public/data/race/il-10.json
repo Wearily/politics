@@ -7,6 +7,7 @@
  "district": "10",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-03-17",
   "primary_runoff": null,
@@ -45,6 +46,30 @@
    },
    "votes_on_record": 6330,
    "positions": {
+    "econ_banks": {
+     "record": [
+      0.321,
+      0.999
+     ]
+    },
+    "econ_crypto": {
+     "record": [
+      0.405,
+      0.916
+     ]
+    },
+    "econ_debt": {
+     "record": [
+      0.273,
+      0.763
+     ]
+    },
+    "econ_industry": {
+     "record": [
+      -0.431,
+      0.455
+     ]
+    },
     "econ_labor": {
      "record": [
       0.45,
@@ -78,7 +103,7 @@
     "edu_college": {
      "record": [
       -0.369,
-      0.634
+      0.633
      ]
     },
     "edu_curriculum": {
@@ -91,6 +116,12 @@
      "record": [
       0.44,
       0.524
+     ]
+    },
+    "energy_cars": {
+     "record": [
+      -0.27,
+      0.711
      ]
     },
     "energy_clean": {
@@ -111,10 +142,34 @@
       0.998
      ]
     },
+    "energy_nuclear": {
+     "record": [
+      -0.5,
+      0.705
+     ]
+    },
+    "energy_permits": {
+     "record": [
+      0.192,
+      0.94
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      -0.294,
+      0.997
+     ]
+    },
+    "foreign_aid": {
+     "record": [
+      -0.122,
+      0.387
+     ]
+    },
     "foreign_china": {
      "record": [
       0.0,
-      0.853
+      0.852
      ]
     },
     "foreign_engagement": {
@@ -123,10 +178,22 @@
       0.974
      ]
     },
+    "foreign_iran": {
+     "record": [
+      0.476,
+      0.998
+     ]
+    },
     "foreign_israel": {
      "record": [
       0.425,
       0.893
+     ]
+    },
+    "foreign_taiwan": {
+     "record": [
+      -0.5,
+      0.392
      ]
     },
     "foreign_ukraine": {
@@ -135,10 +202,28 @@
       0.905
      ]
     },
+    "foreign_war": {
+     "record": [
+      -0.5,
+      0.664
+     ]
+    },
+    "gov_agencies": {
+     "record": [
+      0.209,
+      0.877
+     ]
+    },
     "gov_courts": {
      "record": [
       0.138,
       0.424
+     ]
+    },
+    "gov_districts": {
+     "record": [
+      -0.914,
+      0.436
      ]
     },
     "gov_executive": {
@@ -150,13 +235,31 @@
     "gov_money": {
      "record": [
       0.447,
-      0.795
+      0.794
+     ]
+    },
+    "gov_statehood": {
+     "record": [
+      -0.5,
+      0.968
+     ]
+    },
+    "gov_stocks": {
+     "record": [
+      -0.286,
+      0.629
      ]
     },
     "gov_voting": {
      "record": [
       -0.656,
       0.922
+     ]
+    },
+    "gov_workers": {
+     "record": [
+      -0.803,
+      0.948
      ]
     },
     "guns_carry": {
@@ -180,7 +283,19 @@
     "guns_weapons": {
      "record": [
       0.276,
-      0.691
+      0.69
+     ]
+    },
+    "health_aca": {
+     "record": [
+      -0.118,
+      0.798
+     ]
+    },
+    "health_bills": {
+     "record": [
+      -0.5,
+      0.287
      ]
     },
     "health_coverage": {
@@ -201,10 +316,40 @@
       0.321
      ]
     },
+    "health_mental": {
+     "record": [
+      -0.5,
+      0.943
+     ]
+    },
+    "health_vaccines": {
+     "record": [
+      -0.25,
+      0.284
+     ]
+    },
+    "housing_zoning": {
+     "record": [
+      0.0,
+      0.476
+     ]
+    },
     "imm_asylum": {
      "record": [
       0.166,
       0.584
+     ]
+    },
+    "imm_border": {
+     "record": [
+      0.03,
+      0.756
+     ]
+    },
+    "imm_cities": {
+     "record": [
+      0.374,
+      0.466
      ]
     },
     "imm_enforcement": {
@@ -219,16 +364,46 @@
       0.48
      ]
     },
+    "imm_refugees": {
+     "record": [
+      -0.544,
+      0.876
+     ]
+    },
     "imm_status": {
      "record": [
       -0.301,
       0.887
      ]
     },
+    "imm_workers": {
+     "record": [
+      -0.5,
+      0.365
+     ]
+    },
+    "infra_disasters": {
+     "record": [
+      -0.919,
+      0.847
+     ]
+    },
+    "infra_internet": {
+     "record": [
+      -0.479,
+      0.664
+     ]
+    },
     "justice_drugs": {
      "record": [
       -0.13,
       0.724
+     ]
+    },
+    "justice_fentanyl": {
+     "record": [
+      -0.383,
+      0.694
      ]
     },
     "justice_policing": {
@@ -243,6 +418,24 @@
       0.987
      ]
     },
+    "land_public": {
+     "record": [
+      -0.312,
+      0.999
+     ]
+    },
+    "land_water": {
+     "record": [
+      0.068,
+      0.373
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      -0.162,
+      0.906
+     ]
+    },
     "repro_access": {
      "record": [
       -0.726,
@@ -252,7 +445,7 @@
     "repro_federal": {
      "record": [
       -0.643,
-      0.699
+      0.698
      ]
     },
     "repro_legality": {
@@ -273,10 +466,46 @@
       0.819
      ]
     },
+    "rights_marriage": {
+     "record": [
+      -0.5,
+      0.603
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      -0.5,
+      0.339
+     ]
+    },
     "rights_trans": {
      "record": [
       -0.642,
       0.798
+     ]
+    },
+    "rights_tribes": {
+     "record": [
+      -0.5,
+      0.994
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      -0.5,
+      0.991
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      -0.5,
+      0.628
+     ]
+    },
+    "safety_disability": {
+     "record": [
+      -0.46,
+      0.289
      ]
     },
     "safety_family": {
@@ -291,6 +520,30 @@
       0.738
      ]
     },
+    "safety_medicare": {
+     "record": [
+      -0.5,
+      0.534
+     ]
+    },
+    "tech_datacenters": {
+     "record": [
+      -0.104,
+      0.435
+     ]
+    },
+    "tech_foreign_apps": {
+     "record": [
+      -0.627,
+      0.441
+     ]
+    },
+    "tech_kids": {
+     "record": [
+      -0.5,
+      0.282
+     ]
+    },
     "tech_privacy": {
      "record": [
       -0.052,
@@ -301,6 +554,18 @@
      "record": [
       -0.5,
       0.526
+     ]
+    },
+    "vets_benefits": {
+     "record": [
+      -0.426,
+      0.995
+     ]
+    },
+    "vets_care": {
+     "record": [
+      0.452,
+      0.667
      ]
     }
    },

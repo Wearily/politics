@@ -16,7 +16,7 @@ export const NO_FILTERS: Filters = { q: "", state: "", office: "", party: "", st
 
 // "mi-hd-077" -> Michigan, State House; "legislature-mi-lower-77" likewise; "mi-07" -> U.S. House.
 export function seatOf(id: string): { state: string; office: OfficeKey; district: string } {
-  const [first, second, ...rest] = id.split("-");
+  const [first, second, ...rest] = (id.startsWith("president") ? id : id.replace(/-20\d\d$/, "")).split("-");
   if (first === "president") return { state: "", office: "president", district: "" };
   if (first === "legislature") return { state: second.toUpperCase(), office: rest[0] === "upper" ? "upper" : "lower", district: rest.slice(1).join("-") };
   const state = first.toUpperCase();

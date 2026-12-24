@@ -7,6 +7,7 @@
  "district": "028",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 10583,
@@ -44,7 +45,74 @@
     "to": null
    },
    "votes_on_record": 1792,
-   "positions": {},
+   "positions": {
+    "econ_industry": {
+     "record": [
+      0.25,
+      0.305
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.25,
+      0.6
+     ]
+    },
+    "edu_college": {
+     "record": [
+      -0.5,
+      0.39
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.288,
+      0.493
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      0.061,
+      0.514
+     ]
+    },
+    "repro_access": {
+     "record": [
+      -0.5,
+      0.606
+     ]
+    },
+    "rights_marriage": {
+     "record": [
+      -1.0,
+      0.382
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      -0.31,
+      0.496
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.357
+     ]
+    },
+    "tech_ai": {
+     "record": [
+      -0.378,
+      0.705
+     ]
+    },
+    "tech_datacenters": {
+     "record": [
+      -0.29,
+      0.497
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

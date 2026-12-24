@@ -7,6 +7,7 @@
  "district": "038",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-08-04",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5177,
@@ -44,7 +45,56 @@
     "to": null
    },
    "votes_on_record": 777,
-   "positions": {},
+   "positions": {
+    "econ_state_tax": {
+     "record": [
+      0.25,
+      0.431
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      -0.5,
+      0.307
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      0.0,
+      0.286
+     ]
+    },
+    "imm_cities": {
+     "record": [
+      0.375,
+      0.293
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      -0.25,
+      0.292
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.443,
+      0.525
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      -0.5,
+      0.484
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.809
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

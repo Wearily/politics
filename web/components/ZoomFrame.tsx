@@ -23,6 +23,7 @@ export type Detail = {
   scale: number; translate: [number, number];
   states: { code: string; bounds: [number, number, number, number] }[];
   labels: Record<string, string>;        // race id -> what to call the district
+  year?: number;                          // added to the race ids in links, for an election after the first on file
 };
 type District = { race: string; d: string; x: number; y: number; short: string; label: string; need: number };
 type View = { k: number; x: number; y: number };
@@ -183,7 +184,7 @@ export function ZoomFrame({ width, height, name, children, detail, fixed }: { wi
           {view.k >= DISTRICTS_UNTIL && Object.entries(districts).map(([code, list]) => (
             <g key={code} className="districts">
               {list.map((item) => (
-                <Link key={item.race} href={`/race/${item.race}`} aria-label={spoken(item.label, item.short)} draggable={false}>
+                <Link key={item.race} href={`/race/${item.race}${detail?.year ? `-${detail.year}` : ""}`} aria-label={spoken(item.label, item.short)} draggable={false}>
                   <path d={item.d} />
                   <text x={item.x} y={item.y} textAnchor="middle" dominantBaseline="central" data-k={item.need}
                         style={{ display: view.k >= item.need ? undefined : "none" }}>{item.short}</text>

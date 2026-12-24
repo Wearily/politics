@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-06-23",
   "primary_runoff": null,
@@ -820,7 +821,7 @@
   }
  },
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5112,
@@ -838,7 +839,92 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_debt": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    },
+    "econ_spending": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "econ_top_tax": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "econ_trade": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "edu_college": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "edu_preschool": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    },
+    "energy_clean": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "guns_carry": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    },
+    "health_aca": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "health_drug_prices": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "safety_childcare": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "safety_housing": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "safety_medicare": {
+     "stated": [
+      0.0,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

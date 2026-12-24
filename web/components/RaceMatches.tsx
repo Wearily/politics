@@ -2,21 +2,23 @@
 
 import Link from "./Go";
 import { useEffect, useState } from "react";
-import { match } from "../lib/match";
+import { issueMatch, match } from "../lib/match";
 import type { Match, Positions } from "../lib/match";
+import { byImportance } from "../lib/results";
+import { pickedTopics, singles } from "../lib/picks";
 import { IMPORTANT, coreQuestions, replay, withRaceIssues } from "../lib/quiz";
-import type { Bank, RaceIssue } from "../lib/quiz";
+import type { Axis, Bank, RaceIssue } from "../lib/quiz";
 import { CORE, answered, load } from "../lib/store";
 import { at } from "../lib/base";
 import { Lines } from "./Wait";
 
 type Person = { id: number; name: string; party_name: string; positions: Positions };
-type Row = { person: Person; result: Match };
+type Row = { person: Person; result: Match; picked: (number | null)[] };       // closeness on each issue picked by itself
 type State =
   | { kind: "loading" }
   | { kind: "no_positions" }
   | { kind: "no_quiz" }
-  | { kind: "matches"; rows: Row[]; bank: Bank; blank: Person[]; trial: boolean };
+  | { kind: "matches"; rows: Row[]; bank: Bank; issues: Axis[]; blank: Person[]; trial: boolean };
 
 const percent = (share: number) => `${Math.round(share * 100)}%`;
 
@@ -42,9 +44,11 @@ export function useRaceMatch(raceId: string, placed: boolean): State {
       if (saved.answers.length < coreQuestions(bank).length) return setState({ kind: "no_quiz" });
       const importance = Object.fromEntries(saved.important.map((topic) => [topic, IMPORTANT]));
       const profile = replay(bank, saved.answers, importance);
-      const rows = scored.map((person) => ({ person, result: match(profile, person.positions, bank) }));
+      const issues = singles(bank, saved.important);
+      const rows = scored.map((person) => ({ person, result: match(profile, person.positions, bank),
+        picked: issues.map((axis) => issueMatch(profile, person.positions, axis.id)) }));
       rows.sort((x, y) => (y.result.score ?? -1) - (x.result.score ?? -1));
-      setState({ kind: "matches", rows, bank, blank, trial: Boolean(race.positions_trial) });
+      setState({ kind: "matches", rows, bank: { ...bank, topics: byImportance(bank.topics, pickedTopics(bank, saved.important)) }, issues, blank, trial: Boolean(race.positions_trial) });
     }).catch(() => setState({ kind: "no_positions" }));
   }, [raceId, placed]);
   return state;
@@ -95,6 +99,21 @@ export function MatchLine({ state, personId }: { state: State; personId: number 
           </span>
         </span>
       </summary>
+      {state.issues.length > 0 && (
+        <>
+          <p className="small soft listhead">Issues you picked</p>
+          <ul className="topiclist">
+            {state.issues.map((axis, index) => (
+              <li key={axis.id}>
+                <Square score={row.picked[index]} />
+                <span>{axis.name}</span>
+                <span className="soft">{row.picked[index] === null ? "No position" : percent(row.picked[index]!)}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="small soft listhead">By topic</p>
+        </>
+      )}
       <ul className="topiclist">
         {state.bank.topics.map((topic) => {
           const score = result.topics[topic.id].score;

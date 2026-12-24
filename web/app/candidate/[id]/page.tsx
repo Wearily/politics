@@ -10,10 +10,12 @@ import { Money } from "../../../components/Money";
 import { Stands } from "../../../components/Stands";
 import { YouAndThem } from "../../../components/YouAndThem";
 import type { Positions } from "../../../lib/match";
+import { SignedAndVetoed } from "../../../components/SignedAndVetoed";
 import { TopBar } from "../../../components/TopBar";
 
 export function generateStaticParams() {
   const ids = new Set([...races(), ...stateRaces()].flatMap((item) => race(item.id).candidates.map((person) => String(person.id))));
+  for (const item of races()) if (item.holder) ids.add(String(item.holder.id));
   for (const item of legislatures()) for (const chamber of legislature(item.state).chambers) for (const member of chamber.members) ids.add(String(member.id));
   return [...ids].map((id) => ({ id }));
 }
@@ -36,12 +38,13 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
   const missing = [
     ...(lead && !hasStands ? ["Positions: none read for this candidate yet. They are worked out from votes, bills and the candidate’s own words."] : []),
     ...(lead && !person.money ? [lead.office === "governor" ? "Money: filed with the state, not the Federal Election Commission, and not shown yet." : "Money: no reports on file."] : []),
-    ...(!record ? [seat ? "Votes: this state’s votes are not loaded yet." : `${noVotes(person.offices[0] ?? null)}.`] : []),
+    ...(!record && !person.desk ? [seat ? "Votes: this state’s votes are not loaded yet." : `${noVotes(person.offices[0] ?? null)}.`] : []),
   ];
   const parts = [
-    ...(lead && hasStands ? [{ id: "match", label: "Match" }, { id: "positions", label: "Positions" }] : []),
+    ...(hasStands ? [{ id: "match", label: "Match" }, { id: "positions", label: "Positions" }] : []),
     ...(lead && person.money ? [{ id: "money", label: "Money" }] : []),
     ...(record ? [{ id: "votes", label: "Votes" }] : []),
+    ...(person.desk ? [{ id: "desk", label: "Signed and vetoed" }] : []),
     ...(person.sponsored ? [{ id: "bills", label: "Bills" }] : []),
   ];
   return (
@@ -107,21 +110,21 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         </div>
       )}
 
-      {lead && hasStands && (
+      {hasStands && (
         <>
-          <div className="part narrow" id="match"><YouAndThem name={person.name} raceId={lead.id} positions={person.positions as Positions} /></div>
-          <div className="part" id="positions"><Stands person={person.id} stands={person.stands} trial={race(lead.id).positions_trial ?? false}
-            local={(person.races ?? [lead]).flatMap((item) => (race(item.id).issues ?? []).map((issue) => issue.axis))} /></div>
+          <div className="part narrow" id="match"><YouAndThem name={person.name} raceId={lead?.id} positions={person.positions as Positions} /></div>
+          <div className="part" id="positions"><Stands person={person.id} stands={person.stands} trial={lead ? race(lead.id).positions_trial ?? false : false}
+            local={(person.races ?? []).flatMap((item) => (race(item.id).issues ?? []).map((issue) => issue.axis))} /></div>
         </>
       )}
 
-      <div className={[lead && person.money, record, person.sponsored].filter(Boolean).length > 1 ? "pair" : "narrow"}>
+      <div className={[lead && person.money, record, person.desk, person.sponsored].filter(Boolean).length > 1 ? "pair" : "narrow"}>
       {lead && person.money && (
         <div className="part" id="money"><Money data={person.money} stateOffice={lead.office === "governor"} campaign={`${seatName(lead)}${lead.cycle ? ` ${lead.cycle}` : ""}`} /></div>
       )}
       {record && (
       <div>
-      {!lead && record && <p className="soft small" style={{ marginTop: "1rem" }}>State votes are shown as cast. They are not yet read into positions, so there is no match score here.</p>}
+      {seat && !lead && !hasStands && <p className="soft small" style={{ marginTop: "1rem" }}>State votes are shown as cast. This state’s bills have not been read into positions yet, so there is no match score here.</p>}
 
       <h2 className="sub part" id="votes">Voting record</h2>
         <>
@@ -144,6 +147,8 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
         </>
       </div>
       )}
+
+      {person.desk && <SignedAndVetoed desk={person.desk} />}
 
       {person.sponsored && (
         <section className="part" id="bills">

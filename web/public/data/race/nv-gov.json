@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-06-09",
   "primary_runoff": null,
@@ -553,7 +554,7 @@
   }
  },
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 4992,
@@ -566,7 +567,20 @@
    "raised": null,
    "office": null,
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "tech_kids": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
@@ -601,7 +615,14 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.25,
+      0.254
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

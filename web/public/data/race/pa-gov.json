@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -674,7 +675,7 @@
   }
  },
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5022,
@@ -692,7 +693,92 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_labor": {
+     "stated": [
+      0.5,
+      0.51
+     ]
+    },
+    "econ_top_tax": {
+     "stated": [
+      0.5,
+      0.408
+     ]
+    },
+    "edu_choice": {
+     "stated": [
+      0.0,
+      0.408
+     ]
+    },
+    "edu_meals": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "energy_cars": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "energy_permits": {
+     "stated": [
+      0.0,
+      0.408
+     ]
+    },
+    "foreign_israel": {
+     "stated": [
+      0.0,
+      0.408
+     ]
+    },
+    "gov_voting": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "health_vaccines": {
+     "stated": [
+      0.0,
+      0.231
+     ]
+    },
+    "justice_death": {
+     "stated": [
+      -1.0,
+      0.51
+     ]
+    },
+    "justice_drugs": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "justice_policing": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "tech_datacenters": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

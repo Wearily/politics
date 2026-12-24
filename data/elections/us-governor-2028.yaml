@@ -1,0 +1,29 @@
+# The 11 states electing a governor in 2028.
+#
+# There are no FEC filers for governor. Until ballots exist, the race lists
+# who holds the office and who has announced, from the page named below.
+#
+# NOT YET VERIFIED. Rules are copied from the same state's race for Congress.
+cycle: 2028
+office: governor
+general_date: 2028-11-07
+overview: 2028 United States gubernatorial elections
+
+defaults:
+  special: false
+  primary_type: partisan
+  primary_method: plurality
+  general_method: plurality
+
+races:
+  - {state: DE}
+  - {state: IN}
+  - {state: MO}
+  - {state: MT}
+  - {state: NH}
+  - {state: NC, primary_method: majority_runoff, primary_runoff_threshold: 0.3}
+  - {state: ND}
+  - {state: UT}
+  - {state: VT}
+  - {state: WA, primary_type: top_two}
+  - {state: WV}

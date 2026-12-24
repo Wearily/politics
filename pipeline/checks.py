@@ -21,11 +21,11 @@ PUBLISHED = Path(__file__).resolve().parent.parent / "web" / "public" / "data"
 MAX_DROP = 0.25          # losing more than a quarter of anything since the last publish is not believed
 
 
-def published_counts(office: str = "senate") -> dict | None:
-    """What the site shows now for one office: candidates on race pages, photos, donor detail."""
+def published_counts(office: str = "senate", cycle: int = 2026) -> dict | None:
+    """What the site shows now for one office in one election year: candidates on race pages, photos, donor detail."""
     try:
         races = [race for race in json.loads((PUBLISHED / "races.json").read_text())["races"]
-                 if race.get("office", "senate") == office]
+                 if race.get("office", "senate") == office and race.get("cycle", cycle) == cycle]
         files = [json.loads((PUBLISHED / "race" / f"{race['id']}.json").read_text()) for race in races]
     except (FileNotFoundError, KeyError, json.JSONDecodeError):
         return None
@@ -38,8 +38,9 @@ def published_counts(office: str = "senate") -> dict | None:
             detail = json.loads((PUBLISHED / "candidate" / f"{person_id}.json").read_text())
         except FileNotFoundError:
             continue
-        # A person's page leads with one race; its money is that race's, so it counts for that office only.
-        if (detail.get("race") or {}).get("office", office) == office:
+        # A person's page leads with one race; its money is that race's, so it counts for that race only.
+        lead = detail.get("race") or {}
+        if (lead.get("office", office), lead.get("cycle", cycle)) == (office, cycle):
             donors += bool((detail.get("money") or {}).get("employers"))
     return {"races": len(races), "candidates": sum(race["candidates"] for race in races),
             "people_on_map": sum(len(person["positions"]) >= 4 for person in people.values()),
@@ -256,7 +257,7 @@ def run(conn: psycopg.Connection, election: elections.Election | None = None) ->
         errors.append(f"{bad} stated positions have no quote or no saved page")
 
     # Compared with what is published now.
-    before = published_counts(election.office.body.lower())
+    before = published_counts(election.office.body.lower(), election.cycle)
     if before:
         now = {
             "races": len(in_db),

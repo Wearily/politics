@@ -7,6 +7,7 @@
  "district": "002",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-07-21",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 14131,
@@ -74,7 +75,68 @@
     "to": null
    },
    "votes_on_record": 800,
-   "positions": {},
+   "positions": {
+    "econ_crypto": {
+     "record": [
+      0.625,
+      0.72
+     ]
+    },
+    "edu_choice": {
+     "record": [
+      0.5,
+      0.546
+     ]
+    },
+    "guns_weapons": {
+     "record": [
+      -1.0,
+      0.272
+     ]
+    },
+    "health_medicaid": {
+     "record": [
+      -0.5,
+      0.272
+     ]
+    },
+    "health_vaccines": {
+     "record": [
+      0.5,
+      0.474
+     ]
+    },
+    "infra_transit": {
+     "record": [
+      0.5,
+      0.274
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      0.5,
+      0.618
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -1.0,
+      0.28
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      0.219,
+      0.409
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.723,
+      0.773
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

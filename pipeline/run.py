@@ -24,8 +24,8 @@ from typing import Callable
 
 import psycopg
 
-from . import (ballot_roster, bills, checks, committees, corrections, db, election_calendar, elections, enrich, field, judgments, label_bills, money, polls,
-               publish, race_issues, roster, same_person, score_record, taxonomy, vote_context, vote_reasons, votes, wikipedia)
+from . import (ballot_roster, bills, checks, committees, corrections, db, election_calendar, elections, enrich, field, governors, issue_readings, judgments, label_bills, money, polls,
+               overview, publish, race_issues, reused_bills, roster, same_person, score_record, taxonomy, vote_context, vote_reasons, votes, wikipedia)
 
 
 @dataclass(frozen=True)
@@ -51,8 +51,8 @@ STAGES = [
           lambda conn, e, o: roster.run(conn, e, refresh=o.refresh), downloads=True),
     Stage("ballot-roster", "candidates from the ballots, for an office with no FEC filers",
           lambda conn, e, o: ballot_roster.run(conn, e, refresh=o.refresh), downloads=True, optional=True),
-    Stage("field", "people who have declared or said they may run, from the pages the election file names",
-          lambda conn, e, o: field.run(conn, e, refresh=o.refresh), downloads=True, optional=True),
+    Stage("field", "who holds each seat, who has declared and who says they may run, from the pages the election file names",
+          lambda conn, e, o: (overview if e.spec.get("overview") else field).run(conn, e, refresh=o.refresh), downloads=True, optional=True),
     Stage("race-issues", "issues that matter in one race only, from data/race_issues",
           lambda conn, e, o: race_issues.run(conn)),
     Stage("identity", "replay reviewers' saved decisions on who is who",
@@ -76,7 +76,9 @@ STAGES = [
           lambda conn, e, o: vote_reasons.apply(conn)),
     Stage("readings", "replay saved readings of bills; read new ones only with --label",
           lambda conn, e, o: _readings(conn, o)),
-    Stage("score-record", "votes and sponsorships on read bills -> record positions",
+    Stage("governors", "bills each governor signed or vetoed, from the state files on disk",
+          lambda conn, e, o: governors.run(conn)),
+    Stage("score-record", "votes, sponsorships, signatures and vetoes on read bills -> record positions",
           lambda conn, e, o: score_record.run(conn)),
     Stage("stated", "replay saved quotes -> stated positions",
           lambda conn, e, o: judgments.apply_stated(conn)),
@@ -98,13 +100,14 @@ STAGES = [
     Stage("check", "refuse to publish data that looks wrong",
           lambda conn, e, o: checks.run(conn, e)),
     Stage("publish", "write the files the website reads",
-          lambda conn, e, o: publish.run(conn, cycle=e.cycle)),
+          lambda conn, e, o: publish.run(conn)),
 ]
 NAMES = [stage.name for stage in STAGES]
 
 
 def _readings(conn: psycopg.Connection, options: Options) -> dict:
     result = judgments.apply_readings(conn)
+    result["later_issues"] = issue_readings.apply(conn)
     result["plain_summaries"] = judgments.apply_summaries(conn)
     if options.label:
         result["read_now"] = label_bills.run(conn, limit=options.label)

@@ -331,6 +331,27 @@ def complete(state: str, session: str) -> bool:
 
 LAST_DOWNLOAD: dict = {}
 
+# Which state's votes to fetch next. First the states whose governor is in the
+# 2028 presidential field, then those electing a governor in 2028, then the
+# rest by size. A state already held whole is skipped.
+ORDER = ("ga ky ca fl in nh ut wa wv mo nd de vt mt "
+         "tx ny il oh nj va tn ma md mn co al sc la or ok ct ia ar ms ks nm ne id hi me ri sd ak wy").split()
+
+
+def run_next(conn: psycopg.Connection) -> dict:
+    """Work through ORDER until the day's allowance of requests is used up."""
+    done = {}
+    for state in ORDER:
+        session = session_of(state, known().get(state, {}))
+        if session and complete(state, session):
+            continue
+        LAST_DOWNLOAD.clear()
+        done[state] = run(conn, state, refresh=True)
+        if "stopped" in LAST_DOWNLOAD:
+            break
+    return {"states": done, "still_to_fetch": [state for state in ORDER if not (
+        (session := session_of(state, known().get(state, {}))) and complete(state, session))]}
+
 
 def session_bills(state: str, session: str, refresh: bool = False):
     """Every bill of the session. Downloads when nothing is held or on a refresh."""

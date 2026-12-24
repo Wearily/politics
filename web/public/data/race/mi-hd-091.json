@@ -7,6 +7,7 @@
  "district": "091",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-08-04",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5224,
@@ -44,7 +45,98 @@
     "to": null
    },
    "votes_on_record": 1193,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.25,
+      0.448
+     ]
+    },
+    "econ_state_tax": {
+     "record": [
+      -0.5,
+      0.609
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.553
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      -0.5,
+      0.252
+     ]
+    },
+    "energy_permits": {
+     "record": [
+      0.312,
+      0.786
+     ]
+    },
+    "gov_voting": {
+     "record": [
+      1.0,
+      0.613
+     ]
+    },
+    "health_bills": {
+     "record": [
+      -0.5,
+      0.274
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      0.0,
+      0.415
+     ]
+    },
+    "imm_cities": {
+     "record": [
+      -0.5,
+      0.251
+     ]
+    },
+    "justice_sentencing": {
+     "record": [
+      0.5,
+      0.606
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      0.5,
+      0.599
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      0.937,
+      0.897
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      0.25,
+      0.629
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      -0.158,
+      0.934
+     ]
+    },
+    "tech_kids": {
+     "record": [
+      0.25,
+      0.442
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

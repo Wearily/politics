@@ -7,7 +7,9 @@ results, positions) is left out, and the page says it is missing.
 
 import json
 import re
+import os
 import shutil
+from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
@@ -34,11 +36,17 @@ PUBLISHED_OFFICES = tuple(OFFICE_SHORT)
 STATE_OFFICES = {"state_senate": "upper", "state_house": "lower"}
 
 
+FIRST_CYCLE = 2026          # its races have no year in their addresses: they came first
+
+
 def slug(state: str, special: bool, district: str | None = None, office: str | None = None,
          cycle: int | None = None) -> str:
     """'tx' for a Senate seat, 'tx-07' for a House district, 'wy-al' where the
     state is one district, 'president-2028' for the presidency, 'tx-gov' for a
-    governor, 'tx-sd-007' and 'tx-hd-007' for a state senate and a state house district."""
+    governor, 'tx-sd-007' and 'tx-hd-007' for a state senate and a state house district.
+    Every cycle after the first adds its year: 'tx-07-2028'."""
+    if cycle and cycle != FIRST_CYCLE and office != "us_president":
+        return f"{slug(state, special, district, office)}-{cycle}"
     if office in STATE_OFFICES:
         return f"{state.lower()}-{'sd' if office == 'state_senate' else 'hd'}-{district}" + ("-special" if special else "")
     if office == "us_president":
@@ -125,6 +133,15 @@ def stands(conn: psycopg.Connection, person_id: int) -> list[dict]:
     return list(found.values())
 
 
+def holder(conn: psycopg.Connection, race_id: int) -> dict | None:
+    """Who holds the seat now and what they have said about running, for a race still years off."""
+    row = conn.execute(
+        "select p.id, coalesce(p.display_name, p.full_name), r.holder_plans, r.holder_source, rc.party_code "
+        "from race r join person p on p.id = r.holder_id "
+        "left join race_candidate rc on rc.race_id = r.id and rc.person_id = p.id where r.id = %s", (race_id,)).fetchone()
+    return dict(zip(("id", "name", "plans", "source", "party"), row)) if row else None
+
+
 def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     (race_id, state, special, name, primary_type, primary_method, general_method,
      primary_runoff, general_runoff, verified, office, district, cycle) = race
@@ -193,12 +210,13 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
     # Whoever went furthest comes first; people who never reached a ballot keep the money order.
     stage_rank = {"general_runoff": 0, "general": 1, "primary_runoff": 2, "primary": 3}
     candidates.sort(key=lambda c: (stage_rank[c["reached"]["stage"]], -(c["reached"]["votes"] or 0)) if c["reached"]
-                    else (9, ("declared", "exploring", "interested", None).index(c["status"])))
+                    else (9, not c["incumbent"], ("declared", "undecided", "exploring", "interested", None).index(c["status"])))
     return {
         "id": slug(state, special, district, office, cycle), "state": state, "name": name, "special": special,
         "office": OFFICE_SHORT[office], "district": district, "cycle": cycle,
         # a delegate sits and speaks in the House but has no vote on the floor
         "nonvoting": office == "us_house" and state in NON_VOTING,
+        "holder": holder(conn, race_id),
         "dates": {"primary": primary and primary.isoformat(),
                   "primary_runoff": primary_runoff and primary_runoff.isoformat(),
                   "general": general and general.isoformat(),
@@ -494,6 +512,7 @@ def race_ref(race: dict, person: dict) -> dict:
 
 
 SPONSORED_SHOWN = 8
+DESK_SHOWN = 25                         # of each: bills signed, bills vetoed
 
 
 def seat(conn: psycopg.Connection, person_id: int) -> dict | None:
@@ -522,6 +541,24 @@ def sponsored(conn: psycopg.Connection, person_id: int) -> dict | None:
             "select b.number, b.title, b.introduced_on, b.source_url from bill_sponsor s join bill b on b.id = s.bill_id "
             "where s.person_id = %s and s.role = 'sponsor' and b.jurisdiction <> 'us' "
             "order by b.introduced_on desc nulls last, b.number limit %s", (person_id, SPONSORED_SHOWN))]}
+
+
+def desk(conn: psycopg.Connection, person_id: int) -> dict | None:
+    """Bills they signed and vetoed as governor: how many, and the newest of each."""
+    counts = dict(conn.execute("select action, count(*) from governor_action where person_id = %s group by action", (person_id,)).fetchall())
+    if not counts:
+        return None
+    first, last, overridden = conn.execute(
+        "select min(acted_on), max(acted_on), count(*) filter (where overridden) from governor_action where person_id = %s",
+        (person_id,)).fetchone()
+    newest = {action: [
+        {"bill": number, "title": title, "date": day.isoformat(), "url": url, **({"overridden": True} if undone else {})}
+        for number, title, day, url, undone in conn.execute(
+            "select b.number, b.title, g.acted_on, b.source_url, g.overridden from governor_action g join bill b on b.id = g.bill_id "
+            "where g.person_id = %s and g.action = %s order by g.acted_on desc, b.number limit %s", (person_id, action, DESK_SHOWN))]
+        for action in ("vetoed", "signed")}
+    return {"signed": counts.get("signed", 0), "vetoed": counts.get("vetoed", 0), "overridden": overridden,
+            "from": first.isoformat(), "to": last.isoformat(), "newest": newest}
 
 
 def district_number(district: str | None) -> str | None:
@@ -554,12 +591,11 @@ def race_for_seat(races: list[dict], person_id: int) -> str | None:
 
 
 def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[tuple]],
-                      state_races: dict[tuple[str, str], list[dict]] | None = None) -> list[dict]:
-    """One file per state legislature the site covers, and a page for every
+                      state_races: dict[tuple[str, str], list[dict]], pages: list[tuple]) -> list[dict]:
+    """One file per state legislature the site covers. Adds a page for every
     member who has none yet from a race. Returns the index of legislatures.
     `state_races` are the races for seats in each chamber, by (state, chamber):
     they are listed here, each district's with the member who holds it."""
-    state_races = state_races or {}
     from . import statehouse
     folder = OUT / "legislature"
     shutil.rmtree(folder, ignore_errors=True)
@@ -598,8 +634,7 @@ def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[t
                           "photo": photo, "website": website, "raised": None, "reached": None,
                           "age": born and today.year - born.year - ((today.month, today.day) < (born.month, born.day)),
                           "positions": positions(conn, person_id)}
-                (OUT / "candidate" / f"{person_id}.json").write_text(json.dumps(
-                    candidate_file(conn, person, None, today, 0), separators=(",", ":")) + "\n")
+                pages.append((person, None, today, 0))
         natural = lambda member: (int(member["district"]) if member["district"].isdigit() else 9999, member["district"])
         roll_calls, first, last_day = conn.execute(
             "select count(*), min(held_on), max(held_on) from roll_call where chamber like %s", (f"{state}:%",)).fetchone()
@@ -651,7 +686,7 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict | None, to
             "race": race and {"id": race["id"], "state": race["state"], "special": race["special"],
                               "office": race["office"], "district": race["district"], "cycle": race["cycle"]},
             "races": races or ([race_ref(race, person)] if race else []),
-            "seat": seat(conn, person_id), "sponsored": sponsored(conn, person_id),
+            "seat": seat(conn, person_id), "sponsored": sponsored(conn, person_id), "desk": desk(conn, person_id),
             "offices": offices, "record": record,
             "committees": [{"name": name, "url": url, "role": role} for name, url, role in conn.execute(
                 "select name, url, role from committee_seat where person_id = %s "
@@ -660,6 +695,47 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict | None, to
             **dict(zip(("work", "role"), conn.execute(
                 "select coalesce(occupations, '[]'::jsonb), role_note from person where id = %s", (person_id,)).fetchone())),
             "positions": person["positions"], "stands": stands(conn, person_id)}
+
+
+@lru_cache(maxsize=1)
+def _own_connection() -> psycopg.Connection:
+    """One for a worker's whole life: what is the same for everybody (related_votes) is worked out once per connection."""
+    from . import db
+    return db.connect()
+
+
+def _write_some(pages: list[tuple]) -> int:
+    conn = _own_connection()
+    for person, *rest in pages:
+        (OUT / "candidate" / f"{person['id']}.json").write_text(
+            json.dumps(candidate_file(conn, person, *rest), separators=(",", ":")) + "\n")
+    conn.rollback()                               # nothing was changed: do not hold a transaction open
+    return len(pages)
+
+
+def write_people(pages: list[tuple], at_once: int = 50) -> None:
+    """Every person's file. They do not depend on each other, so each processor takes some, with its own connection."""
+    with ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as pool:
+        for _ in pool.map(_write_some, [pages[i:i + at_once] for i in range(0, len(pages), at_once)]):
+            pass                                  # reading the results is what raises an error a worker met
+
+
+def holders_not_running(conn: psycopg.Connection, index: list[dict], entries: dict, today) -> list[tuple[dict, dict]]:
+    """Whoever holds a seat but is in no race: still in office, so still worth a page. With the race for their seat."""
+    leaving = {summary["holder"]["id"]: summary for summary in index
+               if summary["holder"] and summary["holder"]["id"] not in entries}
+    found = []
+    for person_id, summary in leaving.items():
+        photo, website, born, party = conn.execute(
+            "select p.photo_url, p.website, p.birth_date, (select t.party from office_term t where t.person_id = p.id "
+            "order by t.start_date desc limit 1) from person p where p.id = %s", (person_id,)).fetchone()
+        party = summary["holder"]["party"] or party
+        found.append(({"id": person_id, "name": summary["holder"]["name"], "party": party,
+                       "party_name": PARTY_NAMES.get(party, party or "Party not listed"), "incumbent": True,
+                       "photo": photo, "website": website, "raised": None, "reached": None,
+                       "age": born and today.year - born.year - ((today.month, today.day) < (born.month, born.day)),
+                       "positions": positions(conn, person_id)}, summary))
+    return found
 
 
 MAP_MIN_POSITIONS = 4
@@ -674,8 +750,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         "select id, state, is_special, name, primary_type, primary_method, general_method, "
         "primary_runoff_date, general_runoff_date, rules_verified, office, district, cycle from race r "
         "where office = any(%s) "
-        "and exists (select 1 from race_candidate rc where rc.race_id = r.id) "
-        "order by array_position(%s, office), state, district nulls first, is_special",
+        "and (r.holder_id is not null or exists (select 1 from race_candidate rc where rc.race_id = r.id)) "
+        "order by array_position(%s, office), state, district nulls first, is_special, cycle",
         (list(PUBLISHED_OFFICES), list(PUBLISHED_OFFICES))).fetchall()
     for folder in ("race", "candidate"):          # start clean so nobody dropped from the roster lingers
         shutil.rmtree(OUT / folder, ignore_errors=True)
@@ -695,6 +771,7 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         summary = {"id": data["id"], "state": data["state"], "name": data["name"],
                    "office": data["office"], "district": data["district"], "nonvoting": data["nonvoting"],
                    "special": data["special"], "general": data["dates"]["general"],
+                   "cycle": data["cycle"], "holder": data["holder"],
                    "held": data["held"], "has_results": data["results"] is not None,
                    "candidates": len(data["candidates"]),
                    # a district that elects several has winners, never one of them alone
@@ -707,22 +784,31 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
                  "district": district_number(data["district"]), "cycle": data["cycle"]})
         else:
             index.append(summary)
+    pages: list[tuple] = []                       # one person's page each, written together at the end
     for person_id, listed in entries.items():
         # The race they are still in leads; then the one they raised most for.
-        listed.sort(key=lambda item: (item[0]["withdrew"], -(item[0]["raised"] or 0)))
+        # A seat two years off that they simply hold today comes after any race they have really run.
+        listed.sort(key=lambda item: (item[0]["withdrew"], item[0]["status"] == "undecided", -(item[0]["raised"] or 0)))
         person, data, race_id = listed[0]
-        (OUT / "candidate" / f"{person_id}.json").write_text(json.dumps(
-            candidate_file(conn, person, data, today, race_id, [race_ref(d, p) for p, d, _ in listed]),
-            separators=(",", ":")) + "\n")
+        lead = {k: data[k] for k in ("id", "state", "special", "office", "district", "cycle")}
+        pages.append((person, lead, today, race_id, [race_ref(d, p) for p, d, _ in listed]))
         # The belief map draws everyone with enough positions to be placed.
         if len(person["positions"]) >= MAP_MIN_POSITIONS:
             people_on_map.append({"id": person_id, "name": person["name"], "party_name": person["party_name"],
-                                  "state": data["state"], "race": data["id"], "positions": person["positions"]})
+                                  "state": data["state"], "race": data["id"], "positions": person["positions"],
+                                  **({"also": [d["id"] for _, d, _ in listed[1:]]} if len(listed) > 1 else {})})
+    leaving = holders_not_running(conn, index, entries, today)
+    for person, summary in leaving:
+        pages.append((person, None, today, 0))
+        if len(person["positions"]) >= MAP_MIN_POSITIONS:
+            people_on_map.append({"id": person["id"], "name": person["name"], "party_name": person["party_name"],
+                                  "state": summary["state"], "race": summary["id"], "positions": person["positions"]})
     (OUT / "people.json").write_text(json.dumps({
         "trial": any(race_trial.values()),
         "people": sorted(people_on_map, key=lambda person: person["id"])}, separators=(",", ":")) + "\n")      # browsers read this one
     explained_votes(conn)
-    legislatures = legislature_files(conn, today, entries, state_races)
+    legislatures = legislature_files(conn, today, entries, state_races, pages)
+    write_people(pages)
     # Members whose page comes from their seat are found by that seat: "legislature-mi-lower-77".
     held: dict[int, list[tuple]] = {}             # person id -> the offices they hold today
     for person_id, *term in conn.execute(
@@ -748,7 +834,8 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         return IN_OFFICE * (holds_it or person_id in held) + WON * won + HOLDS_IT * holds_it
     (OUT / "search.json").write_text(json.dumps(
         sorted([[person_id, listed[0][0]["name"], listed[0][1]["id"], listed[0][0]["party"] or "", standing(person_id, listed)]
-                for person_id, listed in entries.items()] + seated_only),
+                for person_id, listed in entries.items()] + seated_only
+               + [[person["id"], person["name"], summary["id"], person["party"] or "", IN_OFFICE + HOLDS_IT] for person, summary in leaving]),
         separators=(",", ":")) + "\n")
     return {"races": len(index), "candidates": sum(r["candidates"] for r in index), "people": len(entries),
             "state_legislative_races": sum(len(listed) for listed in state_races.values()),

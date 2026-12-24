@@ -29,14 +29,15 @@ export function RaceList({ rows }: { rows: RaceRow[] }) {
     Promise.all([
       fetch(at("/data/bank.json")).then((r) => r.json()),
       fetch(at("/data/people.json")).then((r) => r.json()),
-    ]).then(([bank, file]: [Bank, { people: { name: string; race: string; positions: Positions }[] }]) => {
+    ]).then(([bank, file]: [Bank, { people: { name: string; race: string; also?: string[]; positions: Positions }[] }]) => {
       const saved = load(bank.version);
       if (saved.answers.length < coreQuestions(bank).length) return;
       const profile = replay(bank, saved.answers, Object.fromEntries(saved.important.map((topic) => [topic, IMPORTANT])));
       const best: Closest = {};
       for (const person of file.people) {
         const score = match(profile, person.positions, bank).score;
-        if (score !== null && score > (best[person.race]?.score ?? -1)) best[person.race] = { name: person.name, score };
+        for (const id of score === null ? [] : [person.race, ...(person.also ?? [])])
+          if (score! > (best[id]?.score ?? -1)) best[id] = { name: person.name, score: score! };
       }
       setClosest(best);
     }).catch(() => {});

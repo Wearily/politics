@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-06-02",
   "primary_runoff": null,
@@ -487,6 +488,12 @@
    },
    "votes_on_record": 1028,
    "positions": {
+    "econ_banks": {
+     "record": [
+      -0.288,
+      0.483
+     ]
+    },
     "econ_labor": {
      "record": [
       0.834,
@@ -529,6 +536,12 @@
       0.84
      ]
     },
+    "energy_pollution": {
+     "record": [
+      -0.5,
+      0.531
+     ]
+    },
     "foreign_china": {
      "record": [
       0.0,
@@ -541,10 +554,22 @@
       0.606
      ]
     },
+    "foreign_war": {
+     "record": [
+      -0.5,
+      0.425
+     ]
+    },
     "gov_courts": {
      "record": [
       0.0,
       0.295
+     ]
+    },
+    "gov_districts": {
+     "record": [
+      -1.0,
+      0.378
      ]
     },
     "gov_executive": {
@@ -559,22 +584,40 @@
       0.727
      ]
     },
+    "gov_statehood": {
+     "record": [
+      -0.5,
+      0.419
+     ]
+    },
     "gov_voting": {
      "record": [
       -0.727,
       0.688
      ]
     },
+    "gov_workers": {
+     "record": [
+      -1.0,
+      0.28
+     ]
+    },
     "guns_purchase": {
      "record": [
       -0.5,
-      0.627
+      0.626
+     ]
+    },
+    "health_aca": {
+     "record": [
+      -0.698,
+      0.433
      ]
     },
     "health_coverage": {
      "record": [
       0.359,
-      0.403
+      0.402
      ]
     },
     "health_drug_prices": {
@@ -589,10 +632,34 @@
       0.244
      ]
     },
+    "imm_border": {
+     "record": [
+      0.0,
+      0.365
+     ]
+    },
+    "imm_refugees": {
+     "record": [
+      -0.599,
+      0.549
+     ]
+    },
     "imm_status": {
      "record": [
       -0.279,
       0.65
+     ]
+    },
+    "infra_disasters": {
+     "record": [
+      -1.0,
+      0.409
+     ]
+    },
+    "infra_internet": {
+     "record": [
+      -0.5,
+      0.347
      ]
     },
     "justice_drugs": {
@@ -604,7 +671,13 @@
     "justice_policing": {
      "record": [
       0.5,
-      0.642
+      0.641
+     ]
+    },
+    "land_public": {
+     "record": [
+      -0.627,
+      0.853
      ]
     },
     "rights_dei": {
@@ -625,6 +698,24 @@
       0.499
      ]
     },
+    "rights_tribes": {
+     "record": [
+      -0.5,
+      0.585
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      -0.5,
+      0.88
+     ]
+    },
+    "safety_childcare": {
+     "record": [
+      -0.5,
+      0.628
+     ]
+    },
     "safety_family": {
      "record": [
       -0.5,
@@ -635,6 +726,12 @@
      "record": [
       0.5,
       0.38
+     ]
+    },
+    "vets_benefits": {
+     "record": [
+      -0.5,
+      0.526
      ]
     }
    },

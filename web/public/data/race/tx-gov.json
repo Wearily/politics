@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-03-03",
   "primary_runoff": "2026-05-26",
@@ -1921,7 +1922,7 @@
   }
  },
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5056,
@@ -1939,7 +1940,74 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_state_tax": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    },
+    "edu_choice": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "edu_teachers": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "gov_districts": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "gov_voting": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "health_medicaid": {
+     "stated": [
+      0.5,
+      0.3
+     ]
+    },
+    "housing_investors": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "imm_status": {
+     "stated": [
+      0.0,
+      0.231
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      0.5,
+      0.3
+     ]
+    },
+    "tech_ai": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "tech_datacenters": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

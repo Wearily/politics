@@ -7,6 +7,7 @@
  "district": "00",
  "cycle": 2026,
  "nonvoting": true,
+ "holder": null,
  "dates": {
   "primary": "2026-08-01",
   "primary_runoff": null,
@@ -193,7 +194,7 @@
     "econ_spending": {
      "record": [
       0.5,
-      0.586
+      0.585
      ]
     },
     "gov_executive": {
@@ -208,10 +209,22 @@
       0.249
      ]
     },
+    "gov_statehood": {
+     "record": [
+      -0.5,
+      0.315
+     ]
+    },
     "gov_voting": {
      "record": [
       -0.71,
       0.495
+     ]
+    },
+    "gov_workers": {
+     "record": [
+      -1.0,
+      0.493
      ]
     },
     "guns_purchase": {
@@ -226,10 +239,16 @@
       0.417
      ]
     },
+    "imm_refugees": {
+     "record": [
+      -0.75,
+      0.32
+     ]
+    },
     "imm_status": {
      "record": [
       -0.5,
-      0.408
+      0.407
      ]
     },
     "justice_policing": {
@@ -241,13 +260,13 @@
     "repro_access": {
      "record": [
       -0.623,
-      0.364
+      0.363
      ]
     },
     "repro_legality": {
      "record": [
       0.5,
-      0.26
+      0.259
      ]
     },
     "rights_discrimination": {
@@ -259,7 +278,13 @@
     "rights_trans": {
      "record": [
       -0.693,
-      0.377
+      0.376
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      -0.5,
+      0.673
      ]
     }
    },

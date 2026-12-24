@@ -5,6 +5,7 @@ import type { SavedBallot } from "../../lib/ballot";
 import { page } from "../../lib/base";
 import { axisEstimate } from "../../lib/quiz";
 import type { Answer, Axis, Bank, Profile } from "../../lib/quiz";
+import { isPicked, pickedTopics, singles } from "../../lib/picks";
 import { byImportance, topicViews } from "../../lib/results";
 import type { Side, TopicView } from "../../lib/results";
 import { BeliefMap } from "../../components/BeliefMap";
@@ -19,11 +20,13 @@ const ANY = 0.05;
 
 export function ProfileView(props: {
   bank: Bank; profile: Profile; important: string[]; answers: [string, Answer][]; known: number; more: boolean;
-  onDeeper: () => void; onRestart: () => void;
+  onDeeper: () => void; onAbout: (id: string) => void; onPick: () => void; onRestart: () => void;
 }) {
   const { bank, profile, important, answers } = props;
   const [sharing, setSharing] = useState(false);
   const views = topicViews(bank, answers);
+  const topics = pickedTopics(bank, important);
+  const issues = singles(bank, important);
   return (
     <main className="page wide results">
       <TopBar />
@@ -38,13 +41,21 @@ export function ProfileView(props: {
             {props.known < bank.axes.length ? "Answer more to fill in the rest" : "Keep sharpening"}
           </button>
         )}
+        <button className="secondary" onClick={props.onPick}>{important.length ? "Change what matters" : "Pick what matters"}</button>
       </div>
-      {sharing && <ShareResults views={views} important={important} />}
+      {sharing && <ShareResults views={views} important={topics} />}
+
+      {issues.length > 0 && (
+        <section className="topiccard yourissues">
+          <h2>Issues you picked</h2>
+          <div className="axes">{issues.map((axis) => <AxisRow key={axis.id} axis={axis} profile={profile} onAsk={() => props.onAbout(axis.id)} />)}</div>
+        </section>
+      )}
 
       <div className="topicgrid">
-        {byImportance(bank.topics, important).map((topic) => (
+        {byImportance(bank.topics, topics).map((topic) => (
           <TopicCard key={topic.id} id={topic.id} name={topic.name} view={views.find((view) => view.id === topic.id)}
-            axes={bank.axes.filter((axis) => axis.topic === topic.id)} profile={profile} matters={important.includes(topic.id)} />
+            axes={bank.axes.filter((axis) => axis.topic === topic.id)} profile={profile} important={important} matters={topics.includes(topic.id)} onAsk={() => props.onAbout(topic.id)} />
         ))}
       </div>
       <Firmest bank={bank} profile={profile} answers={answers} />
@@ -80,8 +91,8 @@ const SAID: Record<Side, string> = {
 };
 
 // One topic: the statement picked, with the finer issues folded underneath.
-function TopicCard({ id, name, view, axes, profile, matters }: {
-  id: string; name: string; view: TopicView | undefined; axes: Axis[]; profile: Profile; matters: boolean;
+function TopicCard({ id, name, view, axes, profile, important, matters, onAsk }: {
+  id: string; name: string; view: TopicView | undefined; axes: Axis[]; profile: Profile; important: string[]; matters: boolean; onAsk: () => void;
 }) {
   const known = axes.filter((axis) => axisEstimate(profile, axis.id).certainty > ANY).length;
   return (
@@ -96,8 +107,9 @@ function TopicCard({ id, name, view, axes, profile, matters }: {
           <span><i /> Direct answer</span>
           <span><i className="rough" /> Rough, from a broad answer</span>
         </div>
-        <div className="axes">{axes.map((axis) => <AxisRow key={axis.id} axis={axis} profile={profile} />)}</div>
+        <div className="axes">{[...axes].sort((x, y) => Number(isPicked(important, y)) - Number(isPicked(important, x))).map((axis) => <AxisRow key={axis.id} axis={axis} profile={profile} />)}</div>
       </details>
+      {known < axes.length && <button className="textlink askmore" aria-label={`Answer more on ${name}`} onClick={onAsk}>Answer more</button>}
     </section>
   );
 }
@@ -127,13 +139,13 @@ function Firmest({ bank, profile, answers }: { bank: Bank; profile: Profile; ans
   );
 }
 
-function AxisRow({ axis, profile }: { axis: Axis; profile: Profile }) {
+function AxisRow({ axis, profile, onAsk }: { axis: Axis; profile: Profile; onAsk?: () => void }) {
   const estimate = axisEstimate(profile, axis.id);
   if (estimate.ignored) {
     return <div className="axis"><h3>{axis.name}</h3><p className="where none">You said this doesn’t matter to you.</p></div>;
   }
   if (estimate.certainty <= ANY) {
-    return <div className="axis"><h3>{axis.name}</h3><p className="where none">Not asked yet.</p></div>;
+    return <div className="axis"><h3>{axis.name}</h3><p className="where none">Not asked yet.{onAsk && <> <button className="textlink" onClick={onAsk}>Answer now</button></>}</p></div>;
   }
   const clear = estimate.certainty >= CLEAR;
   const place = (value: number) => `${((Math.max(-1, Math.min(1, value)) + 1) / 2) * 100}%`;

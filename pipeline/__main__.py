@@ -131,7 +131,7 @@ def main() -> None:
     same_cmd = commands.add_parser("same-person")
     same_cmd.add_argument("--dry", action="store_true")
     statehouse_cmd = commands.add_parser("statehouse")
-    statehouse_cmd.add_argument("--state", required=True)
+    statehouse_cmd.add_argument("--state", required=True, help="two letters, all, or next: the states not fetched yet, until the day's requests run out")
     statehouse_cmd.add_argument("--refresh", action="store_true")
     statehouse_cmd.add_argument("--members-only", action="store_true")
     commands.add_parser("websites").add_argument("--limit", type=int, default=None)
@@ -141,6 +141,16 @@ def main() -> None:
     sheet_cmd.add_argument("--dir", default="worksheets")
     sheet_cmd.add_argument("--parts", type=int, default=12)
     sheet_cmd.add_argument("--size", type=int, default=60)
+    issues_cmd = commands.add_parser("issues", help="read bills for issues added since they were first read")
+    issues_cmd.add_argument("action", choices=["export", "save", "apply"])
+    issues_cmd.add_argument("--dir", default="worksheets")
+    issues_cmd.add_argument("--parts", type=int, default=8)
+    issues_cmd.add_argument("--jurisdiction", choices=["us", "states"], default="us")
+    articles_cmd = commands.add_parser("articles", help="positions reported in Wikipedia articles, for people with no record")
+    articles_cmd.add_argument("action", choices=["export", "save"])
+    articles_cmd.add_argument("--dir", default="worksheets")
+    articles_cmd.add_argument("--parts", type=int, default=6)
+    articles_cmd.add_argument("--limit", type=int)
     commands.add_parser("publish").add_argument("--cycle", type=int, default=2026)
     review_cmd = commands.add_parser("review")
     review_cmd.add_argument("action", choices=("list", "approve", "reject"))
@@ -225,9 +235,9 @@ def main() -> None:
         elif args.command == "statehouse":
             db.migrate(conn)
             states = sorted(statehouse.known()) if args.state == "all" else [args.state]
-            result = {state: statehouse.run(conn, state, refresh=args.refresh, members_only=args.members_only)
+            result = statehouse.run_next(conn) if args.state == "next" else {state: statehouse.run(conn, state, refresh=args.refresh, members_only=args.members_only)
                       for state in states}
-            result = result[args.state] if args.state != "all" else {
+            result = result if args.state == "next" else result[args.state] if args.state != "all" else {
                 "states": len(result), "members": sum(r["members"] for r in result.values()),
                 "already_on_file": {state: r["already_on_file"] for state, r in result.items() if r["already_on_file"]}}
         elif args.command == "offices-held":
@@ -251,6 +261,17 @@ def main() -> None:
                 result = worksheets.check(conn, files)
             else:
                 result = worksheets.save(conn, files)
+        elif args.command == "issues":
+            from pathlib import Path
+            from . import issue_readings
+            result = (issue_readings.export(conn, Path(args.dir), args.parts, args.jurisdiction) if args.action == "export"
+                      else issue_readings.save(conn, Path(args.dir)) if args.action == "save"
+                      else issue_readings.apply(conn))
+        elif args.command == "articles":
+            from pathlib import Path
+            from . import articles
+            result = (articles.export(conn, Path(args.dir), args.parts, args.limit) if args.action == "export"
+                      else articles.save(conn, Path(args.dir)))
         elif args.command == "review":
             if args.action == "list":
                 result = review.list_open(conn, args.kind)

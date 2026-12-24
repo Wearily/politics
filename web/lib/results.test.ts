@@ -16,7 +16,7 @@ test("each topic shows the statement the person picked", () => {
     [[core[0].a, "much"], [core[1].a, "somewhat"], [core[2].b, "somewhat"], [core[3].b, "much"]]);
 });
 test("every core question has a topic of its own", () => {
-  assert.equal(new Set(core.map((q) => q.topic)).size, bank.topics.length);
+  assert.equal(new Set(core.map((q) => q.topic)).size, core.length);
 });
 test("answers that pick no statement are never put in the person's mouth", () => {
   const none = (["between", "neither", "not_sure", "dont_care"] as const);

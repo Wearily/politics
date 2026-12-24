@@ -19,9 +19,9 @@ const INSET_X = 598, INSET_Y = 222, INSET_W = 36, INSET_H = 20, INSET_STEP = 25;
 // states that open into their districts in place.
 // `insets`: places too small or too far away to draw, shown as labeled boxes
 // beside the map (the District of Columbia and the territories).
-export function ShapeMap({ shapes, describe, nation = false, name, districts, insets, insetsTitle }:
+export function ShapeMap({ shapes, describe, nation = false, name, districts, year, insets, insetsTitle }:
   { shapes: FeatureCollection; describe: (feature: Feature) => Shape | null; nation?: boolean; name: string;
-    districts?: Record<string, string>; insets?: Shape[]; insetsTitle?: string }) {
+    districts?: Record<string, string>; year?: number; insets?: Shape[]; insetsTitle?: string }) {
   const height = nation ? 400 : 480;
   const projection = (nation ? geoAlbersUsa() : geoMercator()).fitSize([WIDTH, height], shapes);
   const draw = geoPath(projection).digits(2);
@@ -45,7 +45,7 @@ export function ShapeMap({ shapes, describe, nation = false, name, districts, in
   for (const race of Object.keys(districts ?? {})) seats.set(race.slice(0, 2).toUpperCase(), (seats.get(race.slice(0, 2).toUpperCase()) ?? 0) + 1);
   const opens = (state: string | null) => !!state && (seats.get(state) ?? 0) > 1;
   const detail = districts && nation ? {
-    scale: projection.scale(), translate: projection.translate(), labels: districts,
+    scale: projection.scale(), translate: projection.translate(), labels: districts, year,
     states: items.filter((item) => opens(item.state)).map((item) => ({ code: item.state!, bounds: item.bounds })),
   } : undefined;
   return (

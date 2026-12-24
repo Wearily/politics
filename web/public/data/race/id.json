@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -289,6 +290,24 @@
    },
    "votes_on_record": 5091,
    "positions": {
+    "econ_banks": {
+     "record": [
+      0.5,
+      0.954
+     ]
+    },
+    "econ_crypto": {
+     "record": [
+      0.5,
+      0.895
+     ]
+    },
+    "econ_debt": {
+     "record": [
+      -0.094,
+      0.5
+     ]
+    },
     "econ_labor": {
      "record": [
       -0.5,
@@ -305,6 +324,12 @@
      "record": [
       0.158,
       0.983
+     ]
+    },
+    "econ_tips": {
+     "record": [
+      -0.5,
+      0.272
      ]
     },
     "econ_trade": {
@@ -325,6 +350,12 @@
       0.464
      ]
     },
+    "energy_cars": {
+     "record": [
+      -0.168,
+      0.866
+     ]
+    },
     "energy_emissions": {
      "record": [
       -0.491,
@@ -335,6 +366,24 @@
      "record": [
       -0.495,
       0.985
+     ]
+    },
+    "energy_permits": {
+     "record": [
+      -0.482,
+      0.909
+     ]
+    },
+    "energy_pollution": {
+     "record": [
+      0.49,
+      0.998
+     ]
+    },
+    "foreign_aid": {
+     "record": [
+      0.5,
+      0.331
      ]
     },
     "foreign_china": {
@@ -355,6 +404,12 @@
       0.799
      ]
     },
+    "foreign_iran": {
+     "record": [
+      0.236,
+      0.659
+     ]
+    },
     "foreign_israel": {
      "record": [
       0.5,
@@ -367,10 +422,16 @@
       0.494
      ]
     },
+    "foreign_war": {
+     "record": [
+      0.25,
+      0.831
+     ]
+    },
     "gov_executive": {
      "record": [
       -0.216,
-      0.95
+      0.949
      ]
     },
     "gov_money": {
@@ -379,10 +440,22 @@
       0.298
      ]
     },
+    "gov_statehood": {
+     "record": [
+      1.0,
+      0.422
+     ]
+    },
     "gov_voting": {
      "record": [
       0.567,
-      0.663
+      0.662
+     ]
+    },
+    "health_aca": {
+     "record": [
+      0.427,
+      0.429
      ]
     },
     "health_coverage": {
@@ -391,10 +464,40 @@
       0.539
      ]
     },
+    "health_mental": {
+     "record": [
+      -0.416,
+      0.531
+     ]
+    },
+    "health_vaccines": {
+     "record": [
+      0.497,
+      0.832
+     ]
+    },
+    "housing_zoning": {
+     "record": [
+      0.0,
+      0.552
+     ]
+    },
     "imm_asylum": {
      "record": [
       -0.266,
       0.569
+     ]
+    },
+    "imm_benefits": {
+     "record": [
+      -0.534,
+      0.44
+     ]
+    },
+    "imm_border": {
+     "record": [
+      -0.24,
+      0.516
      ]
     },
     "imm_enforcement": {
@@ -409,6 +512,18 @@
       0.458
      ]
     },
+    "infra_disasters": {
+     "record": [
+      -0.578,
+      0.541
+     ]
+    },
+    "infra_internet": {
+     "record": [
+      -0.23,
+      0.64
+     ]
+    },
     "justice_policing": {
      "record": [
       -0.16,
@@ -418,7 +533,19 @@
     "justice_sentencing": {
      "record": [
       0.478,
-      0.508
+      0.507
+     ]
+    },
+    "land_public": {
+     "record": [
+      0.472,
+      0.962
+     ]
+    },
+    "land_wildlife": {
+     "record": [
+      0.5,
+      0.832
      ]
     },
     "repro_access": {
@@ -433,6 +560,12 @@
       0.49
      ]
     },
+    "repro_funding": {
+     "record": [
+      -0.665,
+      0.382
+     ]
+    },
     "repro_legality": {
      "record": [
       -0.059,
@@ -445,10 +578,28 @@
       0.321
      ]
     },
+    "rights_marriage": {
+     "record": [
+      0.25,
+      0.299
+     ]
+    },
+    "rights_sports": {
+     "record": [
+      1.0,
+      0.476
+     ]
+    },
     "rights_trans": {
      "record": [
       0.554,
       0.516
+     ]
+    },
+    "safety_disability": {
+     "record": [
+      -0.5,
+      0.291
      ]
     },
     "safety_family": {
@@ -466,7 +617,19 @@
     "tech_privacy": {
      "record": [
       -0.03,
-      0.645
+      0.644
+     ]
+    },
+    "vets_benefits": {
+     "record": [
+      -0.096,
+      0.667
+     ]
+    },
+    "vets_care": {
+     "record": [
+      0.5,
+      0.269
      ]
     }
    },
@@ -523,31 +686,31 @@
     "econ_regulation": {
      "stated": [
       -0.5,
-      0.407
+      0.406
      ]
     },
     "econ_top_tax": {
      "stated": [
       -0.5,
-      0.23
+      0.229
      ]
     },
     "foreign_engagement": {
      "stated": [
       0.5,
-      0.23
+      0.229
      ]
     },
     "health_coverage": {
      "stated": [
       0.5,
-      0.23
+      0.229
      ]
     },
     "health_medicaid": {
      "stated": [
       0.0,
-      0.23
+      0.229
      ]
     },
     "repro_legality": {

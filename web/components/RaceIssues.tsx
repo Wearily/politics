@@ -63,7 +63,7 @@ export function RaceIssues({ raceId, only = null }: { raceId: string; only?: num
   return (
     <section>
       <h2 className="sub">Issue by issue</h2>
-      <p className="soft small">Where they differ most comes first. Select a dot to see what it rests on.{state.trial && " Trial run: only part of each record has been read."}</p>
+      <p className="soft small">{people.length > 1 && "Where they differ most comes first. "}Select a dot to see what it rests on.{state.trial && " Trial run: only part of each record has been read."}</p>
       <p className="soft small standkey">
         <span className="dot" aria-hidden="true" /> by votes and bills
         <span className="dot hollow" aria-hidden="true" /> by what they say

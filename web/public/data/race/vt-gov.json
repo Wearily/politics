@@ -7,6 +7,7 @@
  "district": null,
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-08-11",
   "primary_runoff": null,
@@ -310,7 +311,7 @@
   }
  },
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5066,
@@ -328,7 +329,56 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_state_tax": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "energy_emissions": {
+     "stated": [
+      0.0,
+      0.408
+     ]
+    },
+    "guns_purchase": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "guns_weapons": {
+     "stated": [
+      0.0,
+      0.3
+     ]
+    },
+    "imm_cities": {
+     "stated": [
+      1.0,
+      0.231
+     ]
+    },
+    "justice_troops": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      1.0,
+      0.3
+     ]
+    },
+    "safety_childcare": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

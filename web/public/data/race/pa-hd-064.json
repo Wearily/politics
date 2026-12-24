@@ -7,6 +7,7 @@
  "district": "064",
  "cycle": 2026,
  "nonvoting": false,
+ "holder": null,
  "dates": {
   "primary": "2026-05-19",
   "primary_runoff": null,
@@ -26,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 10683,
@@ -44,7 +45,56 @@
     "to": null
    },
    "votes_on_record": 1606,
-   "positions": {},
+   "positions": {
+    "econ_industry": {
+     "record": [
+      0.25,
+      0.305
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.22,
+      0.77
+     ]
+    },
+    "energy_clean": {
+     "record": [
+      -0.288,
+      0.493
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      -0.223,
+      0.626
+     ]
+    },
+    "repro_access": {
+     "record": [
+      0.25,
+      0.311
+     ]
+    },
+    "rights_workplace": {
+     "record": [
+      0.25,
+      0.315
+     ]
+    },
+    "tech_ai": {
+     "record": [
+      -0.373,
+      0.702
+     ]
+    },
+    "tech_datacenters": {
+     "record": [
+      0.25,
+      0.323
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
