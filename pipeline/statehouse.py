@@ -23,6 +23,7 @@ import io
 import json
 import re
 import time
+import unicodedata
 import zlib
 from collections import defaultdict
 from datetime import date
@@ -183,9 +184,10 @@ def load_members(conn: psycopg.Connection, state: str, session: str | None, refr
     """Everyone sitting now. Returns Open States id -> (person id, party, chamber)."""
     numbers = roster.load_numbers()
     today = date.today()
-    start = date(int(session[:4]) if session and session[:4].isdigit() else today.year - (today.year + 1) % 2, 1, 1)
+    start = date(int(session[:4]) if session and re.match(r"(19|20)\d\d", session) else today.year - (today.year + 1) % 2, 1, 1)
     seated, matched = {}, []
-    for member in members(state, refresh):
+    sitting = members(state, refresh)
+    for member in sitting:
         person_id, how = find_member(conn, member, state, numbers)
         if how not in ("new", "seen before"):
             matched.append(f"{member['name']}: {how}")
@@ -219,7 +221,7 @@ def load_members(conn: psycopg.Connection, state: str, session: str | None, refr
         (state.upper(), [person_id for person_id, _, _ in seated.values()]))
     drop_old_seat_photos(conn)
     roster.save_numbers(conn, numbers)
-    return {"seated": seated, "matched": matched}
+    return {"seated": seated, "matched": matched, "sitting": sitting}
 
 
 def _folder(state: str, session: str) -> Path:
@@ -263,6 +265,15 @@ def api_page(state: str, session: str, page: int, since: str | None) -> dict:
     return ask_api("bills", params)
 
 
+def newest_regular(sessions: list[dict], today: str) -> str | None:
+    """The newest regular session that has begun. Some states' sessions come
+    without a kind, and then only the name tells a special one apart."""
+    begun = [item for item in sessions if (item.get("start_date") or "9") <= today and (
+        item.get("classification") == "primary"
+        or not item.get("classification") and "special" not in (item.get("name") or "").lower())]
+    return max(begun, key=lambda item: item["start_date"])["identifier"] if begun else None
+
+
 def session_of(state: str, spec: dict, ask: bool = False) -> str | None:
     """The session to read: the one named in the settings file, else the
     state's newest regular session that has begun, asked of Open States once
@@ -275,12 +286,9 @@ def session_of(state: str, spec: dict, ask: bool = False) -> str | None:
     if not ask:
         return None
     answer = ask_api(f"jurisdictions/{state}", {"include": "legislative_sessions"})
-    today = date.today().isoformat()
-    begun = [item for item in answer.get("legislative_sessions", [])
-             if item.get("classification") == "primary" and (item.get("start_date") or "9") <= today]
-    if not begun:
+    newest = newest_regular(answer.get("legislative_sessions", []), date.today().isoformat())
+    if newest is None:
         return None
-    newest = max(begun, key=lambda item: item["start_date"])["identifier"]
     note.parent.mkdir(parents=True, exist_ok=True)
     note.write_text(newest + "\n")
     return newest
@@ -349,7 +357,27 @@ def roll_number(vote_id: str) -> int:
     return zlib.crc32(vote_id.encode()) & 0x7FFFFFFF
 
 
-def load_bill(conn: psycopg.Connection, state: str, session: str, bill: dict, seated: dict) -> dict:
+def plain_words(name: str) -> list[str]:
+    letters = unicodedata.normalize("NFKD", name.replace("-", " ")).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z ]", "", letters).split()
+
+
+def by_name(printed: str, chamber: str, sitting: list[dict]) -> str | None:
+    """The member a vote names, where Open States did not say who it is: a last
+    name alone has to be the only one in that chamber, a full name the only one
+    in the legislature (members do change chamber). Otherwise nobody."""
+    words = plain_words(printed.partition(",")[0])
+    if "," in printed:
+        first = set(plain_words(printed.partition(",")[2]))
+    else:
+        first, words = set(words[:-1]), words if len(words) == 1 else words[-1:]
+    found = {member["key"] for member in sitting
+             if (last := plain_words(member["last"])) and (last[-1] in words if first else last[-1:] == words)
+             and (first & set(plain_words(f"{member['first']} {member['name']}")) - set(last) if first else member["chamber"] == chamber)}
+    return found.pop() if len(found) == 1 else None
+
+
+def load_bill(conn: psycopg.Connection, state: str, session: str, bill: dict, seated: dict, sitting: list[dict] = []) -> dict:
     source = next((item["url"] for item in bill.get("sources") or [] if item.get("url")), None) or bill.get("openstates_url")
     bill_id = conn.execute(
         "insert into bill (jurisdiction, session, number, title, introduced_on, source_url, subjects) "
@@ -374,10 +402,12 @@ def load_bill(conn: psycopg.Connection, state: str, session: str, bill: dict, se
         chamber = chamber_key(state, vote["organization"]["classification"])
         split = defaultdict(lambda: {"yea": 0, "nay": 0})
         rows = []
+        named = {(line.get("voter") or {}).get("id") for line in vote["votes"]}
         for line in vote["votes"]:
             how = CAST.get(line["option"], "absent")
             voter = line.get("voter") or {}
-            person = seated.get(voter.get("id"))
+            who = voter.get("id") or by_name(line["voter_name"], vote["organization"]["classification"], sitting)
+            person = seated.get(who) if voter or who not in named else None      # nobody votes twice
             party = person[1] if person else PARTIES.get(voter.get("party"))
             if how in ("yea", "nay") and party:
                 split[party][how] += 1
@@ -432,7 +462,7 @@ def run(conn: psycopg.Connection, state: str, refresh: bool = False, members_onl
               "sponsorships": 0, "votes_by_people_not_seated_now": 0}
     if not members_only and session:
         for bill in session_bills(state, session, refresh):
-            result = load_bill(conn, state, session, bill, loaded["seated"])
+            result = load_bill(conn, state, session, bill, loaded["seated"], loaded["sitting"])
             report["bills"] += 1
             report["roll_calls"] += result["roll_calls"]
             report["votes"] += result["votes"]

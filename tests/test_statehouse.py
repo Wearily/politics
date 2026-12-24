@@ -55,3 +55,32 @@ def test_only_official_portraits():
     assert statehouse.official_photo("https://senatedems.com/x.jpg", hosts)
     assert statehouse.official_photo("https://www.detroitnews.com/x.jpg", hosts) is None
     assert statehouse.official_photo("", hosts) is None
+
+
+def test_the_newest_regular_session_with_or_without_a_kind():
+    unlabeled = [{"identifier": "2023_24", "name": "2023-2024 Regular Session", "classification": "", "start_date": "2023-01-09"},
+                 {"identifier": "2025_26", "name": "2025-2026 Regular Session", "classification": "", "start_date": "2025-01-13"},
+                 {"identifier": "2026_ss", "name": "2026 Special Session", "classification": "", "start_date": "2026-06-17"},
+                 {"identifier": "2027_28", "name": "2027-2028 Regular Session", "classification": "", "start_date": "2027-01-11"}]
+    assert statehouse.newest_regular(unlabeled, "2026-12-24") == "2025_26"
+    labeled = [{**item, "classification": "special" if "ss" in item["identifier"] else "primary"} for item in unlabeled]
+    assert statehouse.newest_regular(labeled, "2026-12-24") == "2025_26"
+    assert statehouse.newest_regular([], "2026-12-24") is None
+
+
+def test_a_vote_with_only_a_printed_name_finds_its_member():
+    def member(key, name, chamber):
+        first, last = name.split(" ", 1)
+        return {"key": key, "name": name, "first": first, "last": last, "chamber": chamber}
+    sitting = [member("1", "Danielle Gallant", "upper"), member("2", "Shelly Crawford", "upper"), member("3", "Cinthia Moore", "lower"),
+               member("4", "Amos O'Neal", "lower"), member("5", "Tom Jones", "upper"), member("6", "Mike Jones", "lower"),
+               {**member("7", "Beth Helfrich", "lower"), "last": "Gardner Helfrich"}]
+    find = lambda printed, chamber: statehouse.by_name(printed, chamber, sitting)
+    assert find("Gallant, Danielle", "lower") == "1"                    # has changed chamber since
+    assert find('Cruz-Crawford, Michelee "Shelly"', "upper") == "2"
+    assert find("Moore, Cinthia Zermeño", "lower") == "3"
+    assert find("O’Neal", "lower") == "4"
+    assert find("Tom Jones", "lower") == "5"
+    assert find("Jones", "lower") == "6" and find("Gallant", "lower") is None
+    assert find("Helfrich", "lower") == "7"
+    assert find("Stevens", "lower") is None and find("Ann Moore", "lower") is None
