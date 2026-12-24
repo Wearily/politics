@@ -10,7 +10,7 @@ export function StandItem({ item }: { item: StandEvidence }) {
     return (
       <li>
         <span>“{item.quote}”</span>
-        <span className="soft small"> {item.reported ? "As reported on Wikipedia, not their own words" : "Their campaign site"}{item.url && <> · <a href={item.url}>Source</a></>}</span>
+        <span className="soft small"> {item.reported ? "As reported on Wikipedia, not their own words" : item.floor ? `Said on the floor of Congress${item.date ? `, ${longDate(item.date)}` : ""}` : "Their campaign site"}{item.url && <> · <a href={item.url}>Source</a></>}</span>
       </li>
     );
   }

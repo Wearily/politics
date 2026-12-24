@@ -24,7 +24,7 @@ from typing import Callable
 
 import psycopg
 
-from . import (ballot_roster, bills, checks, committees, corrections, db, election_calendar, elections, enrich, field, governors, issue_readings, judgments, label_bills, money, polls,
+from . import (ballot_roster, bills, checks, committees, congress, corrections, db, election_calendar, elections, enrich, field, governors, issue_readings, judgments, label_bills, money, polls,
                overview, publish, race_issues, reused_bills, roster, same_person, score_record, taxonomy, vote_context, vote_reasons, votes, wikipedia)
 
 
@@ -57,6 +57,8 @@ STAGES = [
           lambda conn, e, o: race_issues.run(conn)),
     Stage("identity", "replay reviewers' saved decisions on who is who",
           lambda conn, e, o: judgments.apply_identity(conn)),
+    Stage("congress", "everyone sitting in Congress, whether or not their seat is up",
+          lambda conn, e, o: congress.run(conn, refresh=o.refresh), downloads=True),
     Stage("calendar", "official primary and runoff dates",
           lambda conn, e, o: election_calendar.run(conn, cycle=e.cycle, refresh=o.refresh),
           downloads=True, optional=True),

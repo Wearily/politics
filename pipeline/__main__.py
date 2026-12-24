@@ -146,6 +146,18 @@ def main() -> None:
     issues_cmd.add_argument("--dir", default="worksheets")
     issues_cmd.add_argument("--parts", type=int, default=8)
     issues_cmd.add_argument("--jurisdiction", choices=["us", "states"], default="us")
+    speeches_cmd = commands.add_parser("speeches", help="positions members of Congress took on the floor, from the Congressional Record")
+    speeches_cmd.add_argument("action", choices=["export", "save"])
+    speeches_cmd.add_argument("--dir", default="worksheets")
+    speeches_cmd.add_argument("--parts", type=int, default=12)
+    speeches_cmd.add_argument("--office", choices=["us_senate", "us_house"])
+    speeches_cmd.add_argument("--limit", type=int)
+    sites_cmd = commands.add_parser("campaign-sites", help="positions on candidates' own campaign sites")
+    sites_cmd.add_argument("action", choices=["hosts", "export", "save"])
+    sites_cmd.add_argument("--dir", default="worksheets")
+    sites_cmd.add_argument("--parts", type=int, default=6)
+    sites_cmd.add_argument("--office", choices=["us_president", "us_senate", "us_house", "governor"])
+    sites_cmd.add_argument("--limit", type=int)
     articles_cmd = commands.add_parser("articles", help="positions reported in Wikipedia articles, for people with no record")
     articles_cmd.add_argument("action", choices=["export", "save"])
     articles_cmd.add_argument("--dir", default="worksheets")
@@ -267,6 +279,17 @@ def main() -> None:
             result = (issue_readings.export(conn, Path(args.dir), args.parts, args.jurisdiction) if args.action == "export"
                       else issue_readings.save(conn, Path(args.dir)) if args.action == "save"
                       else issue_readings.apply(conn))
+        elif args.command == "speeches":
+            from pathlib import Path
+            from . import speeches
+            result = (speeches.export(conn, Path(args.dir), args.parts, args.office, args.limit) if args.action == "export"
+                      else speeches.save(conn, Path(args.dir)))
+        elif args.command == "campaign-sites":
+            from pathlib import Path
+            from . import campaign_sites
+            result = (campaign_sites.hosts(conn, args.office) if args.action == "hosts"
+                      else campaign_sites.export(conn, Path(args.dir), args.parts, args.office, args.limit) if args.action == "export"
+                      else campaign_sites.save(conn, Path(args.dir)))
         elif args.command == "articles":
             from pathlib import Path
             from . import articles

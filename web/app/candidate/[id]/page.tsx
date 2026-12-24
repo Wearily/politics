@@ -1,6 +1,6 @@
 import Link from "../../../components/Go";
 import { Face } from "../../../components/Face";
-import { candidate, legislature, legislatures, longDate, money, races, race, seatName, stateRaces, years, STATE_NAMES } from "../../../lib/data";
+import { candidate, peopleListed, legislature, legislatures, longDate, money, races, race, seatName, stateRaces, years, STATE_NAMES } from "../../../lib/data";
 import { iconFile } from "../../../lib/icon";
 import { noVotes, photoCredit } from "../../../lib/places";
 import { TabIcon } from "../../../components/TabIcon";
@@ -17,6 +17,7 @@ export function generateStaticParams() {
   const ids = new Set([...races(), ...stateRaces()].flatMap((item) => race(item.id).candidates.map((person) => String(person.id))));
   for (const item of races()) if (item.holder) ids.add(String(item.holder.id));
   for (const item of legislatures()) for (const chamber of legislature(item.state).chambers) for (const member of chamber.members) ids.add(String(member.id));
+  for (const id of peopleListed()) ids.add(id);      // members of Congress whose seat is not up in a year covered here
   return [...ids].map((id) => ({ id }));
 }
 

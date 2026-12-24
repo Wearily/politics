@@ -60,9 +60,9 @@ def person_key(conn: psycopg.Connection, person_id: int) -> str | None:
 
 
 def find_person(conn: psycopg.Connection, key: str) -> int | None:
-    if key.startswith("wikipedia:"):
-        row = conn.execute("select person_id from person_external_id where scheme = 'wikipedia' and value = %s",
-                           (key.removeprefix("wikipedia:"),)).fetchone()
+    scheme, _, value = key.partition(":")
+    if scheme in ("wikipedia", "bioguide"):
+        row = conn.execute("select person_id from person_external_id where scheme = %s and value = %s", (scheme, value)).fetchone()
         return row[0] if row else None
     row = conn.execute(
         "select person_id from person_external_id where scheme = 'fec' and value = %s "
@@ -247,6 +247,7 @@ def apply_stated(conn: psycopg.Connection, today: date | None = None) -> dict:
     files = sorted((ROOT / "stated").glob("*.json"))
     for path in files:
         data = json.loads(path.read_text())
+        pages |= data.get("pages", {})            # the Record is kept as the passages read, not whole pages
         for item in data["items"]:
             person_id = find_person(conn, item["person"])
             if person_id is None:

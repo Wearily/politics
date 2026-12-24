@@ -100,7 +100,7 @@ export type DeskBill = { bill: string; title: string | null; date: string; url: 
 export type Desk = { signed: number; vetoed: number; overridden: number; from: string; to: string; newest: { vetoed: DeskBill[]; signed: DeskBill[] } };
 export type StandEvidence = {
   kind: "record" | "stated"; type: "vote" | "sponsorship" | "cosponsorship" | "signature" | "veto" | "passage"; value: number; date: string | null;
-  title?: string | null; bill?: string | null; url?: string | null; vote?: "yea" | "nay" | null; quote?: string | null; reported?: boolean;
+  title?: string | null; bill?: string | null; url?: string | null; vote?: "yea" | "nay" | null; quote?: string | null; reported?: boolean; floor?: boolean;
 };
 export type StandPosition = { value: number; confidence: number; count: number };
 export type Stand = { axis: string; record?: StandPosition; stated?: StandPosition; evidence: StandEvidence[] };
@@ -109,6 +109,7 @@ const read = (file: string) => JSON.parse(readFileSync(path.join(process.cwd(), 
 export const races = (): RaceSummary[] => read("races.json").races;
 export const race = (id: string): Race => read(`race/${id}.json`);
 export const candidate = (id: string): CandidateDetail => read(`candidate/${id}.json`);
+export const peopleListed = (): string[] => (read("search.json") as [number][]).map(([id]) => String(id));
 export const legislatures = (): LegislatureSummary[] => { try { return read("legislatures.json"); } catch { return []; } };
 export const legislature = (state: string): Legislature => read(`legislature/${state.toLowerCase()}.json`);
 

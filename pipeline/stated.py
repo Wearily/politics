@@ -64,7 +64,7 @@ def agreeing(first: list[dict], second: list[dict]) -> list[dict]:
 def load(conn: psycopg.Connection, items: list[dict], pages: dict[str, str],
          today: date | None = None) -> dict:
     """Items are {person_id, url, axis_id, position, confidence, quote,
-    fetched_on, reported?}. Replaces every stated position of the people named."""
+    fetched_on, reported?, said_on?}. Replaces every stated position of the people named."""
     today = today or date.today()
     bad = missing_quotes(items, pages)
     if bad:
@@ -85,7 +85,7 @@ def load(conn: psycopg.Connection, items: list[dict], pages: dict[str, str],
                 "insert into source_document (person_id, kind, url, content_hash, body) "
                 "values (%s, %s, %s, %s, %s) "
                 "on conflict (url, content_hash) do update set fetched_at = now() returning id",
-                (key[0], "other" if item.get("reported") else "campaign_site", key[1], digest, body)).fetchone()
+                (key[0], "other" if item.get("reported") else "floor_statement" if item.get("said_on") else "campaign_site", key[1], digest, body)).fetchone()
             documents[key] = row[0]
         document_id = documents[key]
         position = conn.execute(
@@ -94,7 +94,7 @@ def load(conn: psycopg.Connection, items: list[dict], pages: dict[str, str],
         passage_id = conn.execute(
             "insert into passage (document_id, position, body) values (%s, %s, %s) returning id",
             (document_id, position, item["quote"])).fetchone()[0]
-        fetched = date.fromisoformat(item["fetched_on"])
+        fetched = date.fromisoformat(item.get("said_on") or item["fetched_on"])
         value = ANCHOR_VALUES[item["position"] - 1]
         confidence = CONFIDENCE[item["confidence"]]
         weight = REPORTED_WEIGHT if item.get("reported") else 1.0

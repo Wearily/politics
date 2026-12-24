@@ -92,6 +92,7 @@ export default function HowPage() {
             <li><b>Bills change on the way.</b> When parts were added after the summary was written, we say which, and a no on that vote moves nobody. Congress also reuses bill numbers, so a vote is judged by what the bill was that day.</li>
             <li><b>The reasons are their own.</b> For the most contested votes we list what each side argued, in the words of members who spoke in the debate.</li>
             <li><b>Newer counts more.</b> A vote loses half its weight every {WORDS[RECORD_HALVES]} years, a statement every {WORDS[STATED_HALVES]}.</li>
+            <li><b>AI reads speeches without knowing who spoke.</b> Two readings must agree, and the quote must be word for word in the Congressional Record.</li>
             <li><b>AI reads the bills, twice.</b> It sees the title and official summary, or only the title for state bills, and not who voted for it. The second time the ends of each scale are swapped, and a reading is used only if both agree.</li>
           </ul>
         </div>
@@ -121,7 +122,7 @@ export default function HowPage() {
         </div>
         <ul className="howlist">
           <li><b>Most challengers have no match score.</b> Someone who has never held office has no votes for us to read, and few campaign sites have been read.</li>
-          <li><b>Most statements come from Wikipedia so far,</b> not the candidate directly. Those are labeled “Reported position.”</li>
+          <li><b>Statements have three sources.</b> What members of Congress said on the floor, a few campaign sites, and Wikipedia. The last is labeled “Reported position” and counts for less.</li>
           <li><b>State records are partly read.</b> Only the most contested state bills count toward positions so far, and we judged those by their titles.</li>
         </ul>
         <div className="onfile">

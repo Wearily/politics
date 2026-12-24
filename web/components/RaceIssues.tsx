@@ -101,7 +101,7 @@ function Reasons({ axis, item, onClose }: { axis: Axis; item: Placed; onClose: (
   }, [person.id, axis.id]);
   const evidence = (stand?.evidence ?? []).filter((entry) => (entry.kind === "stated") === said);
   const basis = stand && (said ? stand.stated : stand.record);
-  const reported = evidence.some((entry) => entry.reported);
+  const reported = evidence.length > 0 && evidence.every((entry) => entry.reported);
   return (
     <div className="reasons" role="region" aria-label={`Why ${person.name} is placed here`}>
       <button className="close" onClick={onClose} aria-label="Close">×</button>

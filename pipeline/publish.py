@@ -24,6 +24,7 @@ PARTY_NAMES = {
     "LIB": "Libertarian", "GRE": "Green", "CON": "Constitution", "FWD": "Forward",
     "NPA": "No party", "NNE": "No party", "UNK": "Party not listed", "OTH": "Other party",
 }
+PARTY_CODES = {"Democrat": "DEM", "Republican": "REP", "Independent": "IND"}      # as the list of members writes them
 OFFICE_NAMES = {"us_senate": "U.S. Senator", "us_house": "U.S. Representative", "governor": "Governor",
                 "state_senate": "State Senator", "state_house": "State Representative"}
 
@@ -126,7 +127,8 @@ def stands(conn: psycopg.Connection, person_id: int) -> list[dict]:
         item = {"kind": kind, "type": source, "value": round(float(value), 2),
                 "date": dated.isoformat() if dated else None}
         if source == "passage":
-            item |= {"quote": quote, "url": page, "reported": page_kind == "other"}
+            item |= {"quote": quote, "url": page, "reported": page_kind == "other",
+                     **({"floor": True} if page_kind == "floor_statement" else {})}
         else:
             item |= {"title": title, "bill": bill_label(number) if number else None, "url": url, "vote": vote}
         found[axis_id]["evidence"].append(item)
@@ -764,6 +766,19 @@ def holders_not_running(conn: psycopg.Connection, index: list[dict], entries: di
     return found
 
 
+def members_in_no_race(conn: psycopg.Connection, listed: set[int], today) -> list[dict]:
+    """Members of Congress whose seat is next up in a year the site does not cover yet."""
+    return [{"id": person_id, "name": name, "party": PARTY_CODES.get(party, party), "party_name": PARTY_NAMES.get(PARTY_CODES.get(party, party), party),
+             "incumbent": True, "photo": photo, "website": website, "raised": None, "reached": None,
+             "age": born and today.year - born.year - ((today.month, today.day) < (born.month, born.day)),
+             "positions": positions(conn, person_id), "state": state,
+             "seat": state.lower() + (f"-{int(district):02d}" if district and int(district) else "-al" if district else "")}
+            for person_id, name, party, photo, website, born, state, district in conn.execute(
+                "select distinct on (p.id) p.id, coalesce(p.display_name, p.full_name), t.party, p.photo_url, p.website, p.birth_date, t.state, t.district "
+                "from office_term t join person p on p.id = t.person_id where t.source = 'congress-legislators' "
+                "and t.start_date <= %s and t.end_date > %s and not p.id = any(%s) order by p.id, t.start_date desc", (today, today, list(listed)))]
+
+
 MAP_MIN_POSITIONS = 4
 IN_OFFICE, WON, HOLDS_IT = 1, 2, 4      # added together in search.json; the last: the office held is the seat listed
 
@@ -829,6 +844,12 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
         if len(person["positions"]) >= MAP_MIN_POSITIONS:
             people_on_map.append({"id": person["id"], "name": person["name"], "party_name": person["party_name"],
                                   "state": summary["state"], "race": summary["id"], "positions": person["positions"]})
+    elsewhere = members_in_no_race(conn, {*entries, *(person["id"] for person, _ in leaving)}, today)
+    for person in elsewhere:
+        pages.append((person, None, today, 0))
+        if len(person["positions"]) >= MAP_MIN_POSITIONS:
+            people_on_map.append({"id": person["id"], "name": person["name"], "party_name": person["party_name"],
+                                  "state": person["state"], "race": None, "positions": person["positions"]})
     (OUT / "people.json").write_text(json.dumps({
         "trial": any(race_trial.values()),
         "people": sorted(people_on_map, key=lambda person: person["id"])}, separators=(",", ":")) + "\n")      # browsers read this one
@@ -861,8 +882,10 @@ def run(conn: psycopg.Connection, cycle: int = 2026) -> dict:
     (OUT / "search.json").write_text(json.dumps(
         sorted([[person_id, listed[0][0]["name"], listed[0][1]["id"], listed[0][0]["party"] or "", standing(person_id, listed)]
                 for person_id, listed in entries.items()] + seated_only
-               + [[person["id"], person["name"], summary["id"], person["party"] or "", IN_OFFICE + HOLDS_IT] for person, summary in leaving]),
+               + [[person["id"], person["name"], summary["id"], person["party"] or "", IN_OFFICE + HOLDS_IT] for person, summary in leaving]
+               + [[person["id"], person["name"], person["seat"], person["party"] or "", IN_OFFICE + HOLDS_IT] for person in elsewhere]),
         separators=(",", ":")) + "\n")
     return {"races": len(index), "candidates": sum(r["candidates"] for r in index), "people": len(entries),
             "state_legislative_races": sum(len(listed) for listed in state_races.values()),
-            "legislatures": len(legislatures), "members_with_no_race": len(seated_only)}
+            "legislatures": len(legislatures), "members_with_no_race": len(seated_only),
+            "members_of_congress_with_no_race": len(elsewhere)}

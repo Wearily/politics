@@ -40,7 +40,7 @@
   what: Committees in Congress
   name: congress-legislators project
   url: https://github.com/unitedstates/congress-legislators
-  stages: {committees: 7}
+  stages: {committees: 7, congress: 7}
 - id: govinfo
   what: Bills, their official summaries and the debates before votes
   name: GovInfo
@@ -72,6 +72,6 @@
   by_hand: python tools/build_maps.py
 - id: statements
   what: What candidates say
-  name: Campaign sites and Wikipedia
+  name: Congressional Record, campaign sites and Wikipedia
   url: ""
-  by_hand: python -m pipeline worksheet export or articles export, then save (docs/5-adding-an-election.md)
+  by_hand: python -m pipeline worksheet export, speeches export or articles export, then save (docs/5-adding-an-election.md)

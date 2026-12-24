@@ -66,7 +66,8 @@ function Row({ person, axis, stand }: { person: number; axis: Axis; stand: Stand
   const { record, stated } = stand;
   const gap = record && stated && Math.abs(record.value - stated.value) >= GAP
     && Math.min(record.confidence, stated.confidence) >= GAP_CONFIDENCE;
-  const reported = stand.evidence.some((item) => item.kind === "stated" && item.reported);
+  const words = stand.evidence.filter((item) => item.kind === "stated");
+  const reported = words.length > 0 && words.every((item) => item.reported);
   const says = reported ? "Reported position" : "Says";
   return (
     <div className="axis">

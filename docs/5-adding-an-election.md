@@ -47,6 +47,14 @@ Two jobs sit outside `run`, because they wait on something:
 
 - `python -m pipeline statehouse --state next` fetches state votes for the
   states not loaded yet, until the day's Open States requests run out.
+- `python -m pipeline speeches export --office us_senate` and `speeches save` read
+  what members of Congress said on the floor since January 2025. The readers are
+  not told who is speaking. Give each `passages-NN.txt` to one reader with
+  `guide-plain.txt` and another with `guide-flipped.txt`; answers go in
+  `answers-plain-NN.jsonl` and `answers-flipped-NN.jsonl`.
+- `python -m pipeline campaign-sites export` and `campaign-sites save` do the same
+  with the issue pages of candidates' own sites. `campaign-sites hosts` lists the
+  sites that would be opened, for a network that needs them allowed first.
 - `python -m pipeline articles export` and `articles save` read reported
   positions for people with no voting record. A reader fills in the
   worksheets in between.

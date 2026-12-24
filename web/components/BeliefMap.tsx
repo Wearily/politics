@@ -11,7 +11,7 @@ import { axisEstimate } from "../lib/quiz";
 import type { Bank, Profile } from "../lib/quiz";
 import { MapWait } from "./Wait";
 
-type Person = { id: number; name: string; party_name: string; state: string; race: string; positions: Positions };
+type Person = { id: number; name: string; party_name: string; state: string; race: string | null; positions: Positions };
 type File = { trial: boolean; people: Person[] };
 
 const SURE = 0.3;      // how settled one of your own positions must be to count
@@ -120,7 +120,7 @@ export function BeliefMap({ bank, profile }: { bank: Bank; profile: Profile }) {
           return (
             <li key={person.id}>
               <Link href={`/candidate/${person.id}`}>{person.name}</Link>
-              <span className="soft small"> {person.party_name}, <Link href={`/race/${person.race}`}>{person.state}</Link> · agrees with you on about {Math.round((1 - away! / 2) * 100)}%</span>
+              <span className="soft small"> {person.party_name}, {person.race ? <Link href={`/race/${person.race}`}>{person.state}</Link> : person.state} · agrees with you on about {Math.round((1 - away! / 2) * 100)}%</span>
             </li>
           );
         })}
