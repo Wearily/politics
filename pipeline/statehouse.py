@@ -236,6 +236,21 @@ def held_bills(state: str, session: str) -> dict[str, dict]:
     return bills
 
 
+def ask_api(path: str, params) -> dict:
+    """One request. A first refusal is waited out, since it may only be the
+    limit per minute; a second means the day's allowance is gone."""
+    for attempt in range(4):
+        response = requests.get(f"{API}/{path}", params=params, timeout=120, headers=sources.HEADERS)
+        if response.status_code not in (429, 500, 502, 503, 504) or (response.status_code == 429 and attempt):
+            break
+        time.sleep(20 * (attempt + 1))
+    if response.status_code == 429:
+        raise OutOfRequests()
+    response.raise_for_status()
+    time.sleep(PAUSE)
+    return response.json()
+
+
 def api_page(state: str, session: str, page: int, since: str | None) -> dict:
     """One page of the session's bills in the order they were last changed.
     That order has no ties, so walking the pages misses nothing; sorting by
@@ -245,16 +260,7 @@ def api_page(state: str, session: str, page: int, since: str | None) -> dict:
               ("include", "votes"), ("include", "sponsorships"), ("include", "sources")]
     if since:
         params.append(("updated_since", since))
-    for attempt in range(4):
-        response = requests.get(f"{API}/bills", params=params, timeout=120, headers=sources.HEADERS)
-        if response.status_code not in (429, 500, 502, 503, 504) or (response.status_code == 429 and attempt):
-            break
-        time.sleep(20 * (attempt + 1))
-    if response.status_code == 429:
-        raise OutOfRequests()
-    response.raise_for_status()
-    time.sleep(PAUSE)
-    return response.json()
+    return ask_api("bills", params)
 
 
 def session_of(state: str, spec: dict, ask: bool = False) -> str | None:
@@ -268,14 +274,9 @@ def session_of(state: str, spec: dict, ask: bool = False) -> str | None:
         return note.read_text().strip() or None
     if not ask:
         return None
-    response = requests.get(f"{API}/jurisdictions/{state}", params={"include": "legislative_sessions"},
-                            timeout=120, headers=sources.HEADERS)
-    if response.status_code == 429:
-        raise OutOfRequests()
-    response.raise_for_status()
-    time.sleep(PAUSE)
+    answer = ask_api(f"jurisdictions/{state}", {"include": "legislative_sessions"})
     today = date.today().isoformat()
-    begun = [item for item in response.json().get("legislative_sessions", [])
+    begun = [item for item in answer.get("legislative_sessions", [])
              if item.get("classification") == "primary" and (item.get("start_date") or "9") <= today]
     if not begun:
         return None
@@ -423,6 +424,7 @@ def run(conn: psycopg.Connection, state: str, refresh: bool = False, members_onl
         session = session_of(state, spec, ask=not members_only)
     except OutOfRequests:
         session = None
+        LAST_DOWNLOAD["stopped"] = "the day's allowance of requests ran out; run again tomorrow"
     loaded = load_members(conn, state, session, refresh)
     conn.commit()
     report = {"state": state, "session": session, "members": len(loaded["seated"]),
