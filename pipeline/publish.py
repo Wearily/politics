@@ -399,7 +399,7 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool = Fals
         left join bill b on b.id = rc.bill_id
         left join amendment a on a.id = rc.amendment_id
         left join vote_reason r on r.roll_call_id = rc.id
-        where vc.person_id = %s and vc.vote in ('yea', 'nay') and rc.vote_type = any(%s)
+        where vc.person_id = %s and vc.vote in ('yea', 'nay') and rc.vote_type = any(%s) and not rc.in_committee
           {"and vc.broke_with_party" if only_breaks else ""}
           {"and r.roll_call_id is not null" if explained else ""}
         order by rc.held_on desc, rc.number desc limit %s
@@ -606,10 +606,12 @@ def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[t
             """
             select p.id, coalesce(p.display_name, p.full_name), t.party, t.office, t.district, p.photo_url, p.website,
                    p.birth_date, p.last_name,
-                   (select count(*) from vote_cast vc where vc.person_id = p.id and vc.vote in ('yea', 'nay')),
-                   (select count(*) filter (where broke_with_party is not null) from vote_cast vc where vc.person_id = p.id),
-                   (select count(*) filter (where broke_with_party) from vote_cast vc where vc.person_id = p.id)
+                   tally.votes, tally.counted, tally.breaks
             from office_term t join person p on p.id = t.person_id
+            cross join lateral (
+              select count(*) filter (where vote in ('yea', 'nay')) votes, count(broke_with_party) counted,
+                     count(*) filter (where broke_with_party) breaks
+              from floor_vote where person_id = p.id) tally
             where t.is_current and t.source = 'open_states' and t.state = %s
             """, (state.upper(),)).fetchall()
         if not rows:
@@ -654,6 +656,33 @@ def legislature_files(conn: psycopg.Connection, today, entries: dict[int, list[t
     return index
 
 
+MEASURED = 50                            # votes somebody needs to count toward what is typical
+
+
+@lru_cache(maxsize=1)
+def typical_missed(conn: psycopg.Connection) -> dict[str, float]:
+    """The share of votes the member in the middle misses, by chamber. A chamber
+    whose journal hardly ever lists anybody as absent does not keep track, and is left out."""
+    return {chamber: float(middle) for chamber, middle, absent in conn.execute(
+        """
+        select chamber, percentile_cont(0.5) within group (order by absent::float / listed), sum(absent)::float / sum(listed)
+        from (select chamber, person_id, count(*) listed, count(*) filter (where vote = 'absent') absent
+              from floor_vote group by 1, 2 having count(*) >= %s) each_member
+        group by chamber
+        """, (MEASURED,)) if absent >= 0.001}
+
+
+def missed(conn: psycopg.Connection, person_id: int) -> dict | None:
+    """The share of votes missed in the chamber they last voted in, and what is typical there."""
+    chamber, listed, absent = conn.execute(
+        "select chamber, count(*), count(*) filter (where vote = 'absent') from floor_vote where person_id = %s "
+        "group by chamber order by max(held_on) desc limit 1", (person_id,)).fetchone()
+    typical = typical_missed(conn).get(chamber)
+    if typical is None or listed < MEASURED:
+        return None
+    return {"share": round(absent / listed, 3), "typical": round(typical, 3)}
+
+
 def candidate_file(conn: psycopg.Connection, person: dict, race: dict | None, today, race_id: int,
                    races: list[dict] | None = None) -> dict:
     """One file per person, however many races they are in. `race` is the one
@@ -665,18 +694,15 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict | None, to
                    "select office, state, title, min(start_date), nullif(max(coalesce(end_date, 'infinity')), 'infinity'), "
                    "bool_and(source = 'open_states') "
                    "from office_term where person_id = %s group by office, state, title order by 4 desc", (person_id,))]
-    total, counted, breaks, absent = conn.execute(
+    total, counted, breaks, first, last = conn.execute(
         "select count(*), count(*) filter (where broke_with_party is not null), "
-        "count(*) filter (where broke_with_party), count(*) filter (where vote = 'absent') "
-        "from vote_cast where person_id = %s", (person_id,)).fetchone()
-    first, last = conn.execute(
-        "select min(rc.held_on), max(rc.held_on) from vote_cast vc join roll_call rc on rc.id = vc.roll_call_id "
-        "where vc.person_id = %s", (person_id,)).fetchone()
+        "count(*) filter (where broke_with_party), min(held_on), max(held_on) "
+        "from floor_vote where person_id = %s", (person_id,)).fetchone()
     record = None
     if total:
         record = {"votes": total, "from": first.isoformat(), "to": last.isoformat(),
                   "with_party": round(1 - breaks / counted, 3) if counted else None,
-                  "missed": round(absent / total, 3),
+                  "missed": missed(conn, person_id),
                   "explained": vote_rows(conn, person_id, explained=True),
                   "breaks": vote_rows(conn, person_id, only_breaks=True),
                   "recent": vote_rows(conn, person_id, only_breaks=False)}

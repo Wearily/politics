@@ -2,7 +2,7 @@ import {
   Apple, Baby, Banknote, Bird, BookOpen, Bot, Building2, CalendarDays, ClipboardList, Coins, Container, Crosshair,
   Factory, Fence, FileText, Flag, FlaskConical, Footprints, Fuel, Gavel, Globe, GraduationCap, Handshake, Home,
   Hospital, IdCard, Landmark, Leaf, Lock, Map, MapPinned, MessageSquare, Mic, PenLine, PiggyBank, Pill, PlaneLanding,
-  Receipt, Scale, School, Shield, Ship, ShoppingCart, Siren, Stethoscope, Sun, Timer, User, Users, Vote, Wrench, MapPin,
+  Receipt, Scale, School, Shield, Ship, ShoppingCart, Siren, Stethoscope, Sun, Target, Timer, User, Users, Vote, Wrench, MapPin,
   Accessibility, AppWindow, Atom, Backpack, BadgeCheck, Bed, Bitcoin, Blocks, Brain, BrickWall, Briefcase, BriefcaseBusiness, Building, Calculator, Car, ChartLine, Church, ClipboardPlus, CloudLightning, Cog, CreditCard, Droplets, Feather, Gem, HandCoins, HeartHandshake, HeartPulse, Hourglass, Key, KeyRound, LifeBuoy, ListChecks, Medal, Mountain, Package, PawPrint, Presentation, Ruler, Server, Shapes, ShieldAlert, Smartphone, Stamp, Star, Store, Swords, Syringe, ToyBrick, TrainFront, TrendingUp, TriangleAlert, Trophy, Utensils, Wallet, Wheat, Wifi, Wind,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -14,7 +14,7 @@ const ICONS: Record<string, LucideIcon> = {
   health_coverage: Hospital, health_drug_prices: Pill, health_medicaid: Stethoscope,
   imm_enforcement: IdCard, imm_legal_levels: PlaneLanding, imm_status: FileText, imm_asylum: Fence,
   repro_legality: CalendarDays, repro_federal: Map, repro_access: FlaskConical,
-  guns_purchase: Receipt, guns_weapons: Crosshair, guns_carry: Footprints, guns_redflag: Flag,
+  guns_purchase: Crosshair, guns_weapons: Target, guns_carry: Footprints, guns_redflag: Flag,
   energy_fossil: Fuel, energy_clean: Sun, energy_emissions: Factory,
   edu_choice: School, edu_federal: Apple, edu_college: GraduationCap, edu_curriculum: BookOpen,
   foreign_defense: Shield, foreign_engagement: Globe, foreign_ukraine: MapPinned, foreign_israel: Bird, foreign_china: Container,

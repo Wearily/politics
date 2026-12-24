@@ -91,7 +91,7 @@ export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_n
   offices: Office[];
   committees?: { name: string; url: string | null; role: string | null }[];
   work?: string[]; role?: string | null;
-  record: null | { votes: number; from: string; to: string; with_party: number | null; missed: number; explained?: Vote[]; breaks: Vote[]; recent: Vote[] };
+  record: null | { votes: number; from: string; to: string; with_party: number | null; missed: { share: number; typical: number } | null; explained?: Vote[]; breaks: Vote[]; recent: Vote[] };
   positions: unknown;
   stands: Stand[];
 };

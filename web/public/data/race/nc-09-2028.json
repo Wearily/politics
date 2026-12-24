@@ -33,7 +33,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 2918,
@@ -51,7 +51,56 @@
     "to": 2019
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_labor": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "edu_teachers": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "health_aca": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "health_medicaid": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "imm_status": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "justice_drugs": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "vets_benefits": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,

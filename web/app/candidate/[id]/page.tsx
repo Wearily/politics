@@ -131,7 +131,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
           <div className="stats">
             <div><b>{record.votes.toLocaleString("en-US")}</b><span>votes, {record.from.slice(0, 4)}–{record.to.slice(0, 4)}</span></div>
             {record.with_party !== null && <div><b>{percent(record.with_party)}</b><span>with most of their party</span></div>}
-            <div><b>{percent(record.missed)}</b><span>missed</span></div>
+            {record.missed && <div><b>{percent(record.missed.share)}</b><span>missed ({percent(record.missed.typical)} is typical)</span></div>}
           </div>
           {(record.explained?.length ?? 0) > 0 && (
             <VoteList title="Contested votes, explained" votes={record.explained!.slice(0, 5)} total={record.explained!.length} person={person.id} list="explained" empty="" />
