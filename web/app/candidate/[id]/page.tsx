@@ -87,6 +87,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ id: 
             </dd>
           </div>
         )}
+        {person.next_up && <div><dt>Seat next up</dt><dd>{person.next_up}</dd></div>}
         {person.age != null && <div><dt>Age</dt><dd>{person.age}</dd></div>}
         {lead && lead.office !== "governor" && <div><dt>Raised for this race</dt><dd>{money(person.raised)}</dd></div>}
         {person.website && <div><dt>Website</dt><dd><a href={person.website}>{new URL(person.website).hostname.replace(/^www\./, "")}</a></dd></div>}

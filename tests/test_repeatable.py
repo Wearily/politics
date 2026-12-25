@@ -82,9 +82,10 @@ def test_every_saved_reading_and_quote_in_the_repository_is_valid():
     import json
     from pipeline.stated import missing_quotes
     for path in (judgments.ROOT / "stated").glob("*.json"):
-        items = json.loads(path.read_text())["items"]
+        data = json.loads(path.read_text())
+        items = data["items"]
         assert all(item["person"] and "person_id" not in item for item in items)   # keyed to outlive a database
-        assert missing_quotes(items, pages) == []
+        assert missing_quotes(items, {**pages, **data.get("pages", {})}) == []     # some keep their passages beside them
 
 
 def test_the_plan_runs_stages_in_order_and_rejects_unknown_names():

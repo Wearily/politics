@@ -85,6 +85,7 @@ export type CandidateDetail = Pick<Candidate, "id" | "name" | "party" | "party_n
   money: MoneyDetail | null;
   race: RaceRef | null;
   races?: RaceRef[];
+  next_up?: number | null;      // a member of Congress in no race here: the year the seat is next on the ballot
   seat?: Seat | null;
   desk?: Desk | null;
   sponsored?: { count: number; bills: { bill: string; title: string | null; date: string | null; url: string | null }[] } | null;

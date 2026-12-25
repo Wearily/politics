@@ -714,6 +714,7 @@ def candidate_file(conn: psycopg.Connection, person: dict, race: dict | None, to
             "race": race and {"id": race["id"], "state": race["state"], "special": race["special"],
                               "office": race["office"], "district": race["district"], "cycle": race["cycle"]},
             "races": races or ([race_ref(race, person)] if race else []),
+            "next_up": person.get("next_up"),
             "seat": seat(conn, person_id), "sponsored": sponsored(conn, person_id), "desk": desk(conn, person_id),
             "offices": offices, "record": record,
             "committees": [{"name": name, "url": url, "role": role} for name, url, role in conn.execute(
@@ -772,9 +773,10 @@ def members_in_no_race(conn: psycopg.Connection, listed: set[int], today) -> lis
              "incumbent": True, "photo": photo, "website": website, "raised": None, "reached": None,
              "age": born and today.year - born.year - ((today.month, today.day) < (born.month, born.day)),
              "positions": positions(conn, person_id), "state": state,
+             "next_up": end.year - 1 if end.month == 1 else end.year,          # terms end in the January after an election
              "seat": state.lower() + (f"-{int(district):02d}" if district and int(district) else "-al" if district else "")}
-            for person_id, name, party, photo, website, born, state, district in conn.execute(
-                "select distinct on (p.id) p.id, coalesce(p.display_name, p.full_name), t.party, p.photo_url, p.website, p.birth_date, t.state, t.district "
+            for person_id, name, party, photo, website, born, state, district, end in conn.execute(
+                "select distinct on (p.id) p.id, coalesce(p.display_name, p.full_name), t.party, p.photo_url, p.website, p.birth_date, t.state, t.district, t.end_date "
                 "from office_term t join person p on p.id = t.person_id where t.source = 'congress-legislators' "
                 "and t.start_date <= %s and t.end_date > %s and not p.id = any(%s) order by p.id, t.start_date desc", (today, today, list(listed)))]
 
