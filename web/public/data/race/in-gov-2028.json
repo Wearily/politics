@@ -88,16 +88,40 @@
       0.951
      ]
     },
+    "econ_state_tax": {
+     "stated": [
+      -0.5,
+      0.759
+     ]
+    },
     "econ_trade": {
      "record": [
       -0.091,
       0.579
      ]
     },
+    "edu_choice": {
+     "stated": [
+      0.5,
+      0.562
+     ]
+    },
     "edu_college": {
      "record": [
       0.475,
       0.61
+     ]
+    },
+    "edu_curriculum": {
+     "stated": [
+      -1.0,
+      0.378
+     ]
+    },
+    "edu_teachers": {
+     "stated": [
+      -0.5,
+      0.613
      ]
     },
     "energy_cars": {
@@ -110,6 +134,12 @@
      "record": [
       -0.481,
       0.934
+     ]
+    },
+    "energy_fossil": {
+     "stated": [
+      -0.5,
+      0.503
      ]
     },
     "energy_permits": {
@@ -176,6 +206,16 @@
      "record": [
       0.45,
       0.254
+     ],
+     "stated": [
+      0.0,
+      0.295
+     ]
+    },
+    "health_bills": {
+     "stated": [
+      0.0,
+      0.378
      ]
     },
     "health_vaccines": {
@@ -194,6 +234,12 @@
      "record": [
       -0.5,
       0.394
+     ]
+    },
+    "imm_cities": {
+     "stated": [
+      -0.5,
+      0.295
      ]
     },
     "imm_legal_levels": {
@@ -218,6 +264,16 @@
      "record": [
       -0.16,
       0.338
+     ],
+     "stated": [
+      -0.5,
+      0.727
+     ]
+    },
+    "justice_sentencing": {
+     "stated": [
+      0.5,
+      0.295
      ]
     },
     "land_public": {
@@ -254,6 +310,10 @@
      "record": [
       -0.095,
       0.353
+     ],
+     "stated": [
+      -0.5,
+      0.295
      ]
     },
     "rights_discrimination": {
@@ -266,6 +326,18 @@
      "record": [
       0.25,
       0.299
+     ]
+    },
+    "rights_sports": {
+     "stated": [
+      0.5,
+      0.503
+     ]
+    },
+    "rights_trans": {
+     "stated": [
+      1.0,
+      0.378
      ]
     },
     "safety_disability": {
