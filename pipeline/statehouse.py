@@ -26,7 +26,7 @@ import time
 import unicodedata
 import zlib
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
@@ -265,18 +265,25 @@ def api_page(state: str, session: str, page: int, since: str | None) -> dict:
     return ask_api("bills", params)
 
 
+SETTLED_DAYS = 120               # by then a session has held most of its floor votes
+
+
 def newest_regular(sessions: list[dict], today: str) -> str | None:
-    """The newest regular session that has begun. Some states' sessions come
-    without a kind, and then only the name tells a special one apart."""
+    """The newest regular session far enough along to say something. One that
+    opened last month has hardly a vote in it, so the one before is read
+    instead. Some states' sessions come without a kind, and then only the name
+    tells a special one apart."""
+    settled = (date.fromisoformat(today) - timedelta(days=SETTLED_DAYS)).isoformat()
     begun = [item for item in sessions if (item.get("start_date") or "9") <= today and (
         item.get("classification") == "primary"
         or not item.get("classification") and "special" not in (item.get("name") or "").lower())]
+    begun = [item for item in begun if item["start_date"] <= settled] or begun
     return max(begun, key=lambda item: item["start_date"])["identifier"] if begun else None
 
 
 def session_of(state: str, spec: dict, ask: bool = False) -> str | None:
     """The session to read: the one named in the settings file, else the
-    state's newest regular session that has begun, asked of Open States once
+    state's newest regular session that is well under way, asked of Open States once
     and remembered."""
     if spec.get("session"):
         return spec["session"]

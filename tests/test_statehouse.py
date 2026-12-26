@@ -66,6 +66,10 @@ def test_the_newest_regular_session_with_or_without_a_kind():
     labeled = [{**item, "classification": "special" if "ss" in item["identifier"] else "primary"} for item in unlabeled]
     assert statehouse.newest_regular(labeled, "2026-12-24") == "2025_26"
     assert statehouse.newest_regular([], "2026-12-24") is None
+    # A session a month old has hardly voted; the finished one before it is read until it has.
+    assert statehouse.newest_regular(labeled, "2027-02-11") == "2025_26"
+    assert statehouse.newest_regular(labeled, "2027-06-11") == "2027_28"
+    assert statehouse.newest_regular(labeled[-1:], "2027-02-11") == "2027_28"
 
 
 def test_a_vote_with_only_a_printed_name_finds_its_member():
