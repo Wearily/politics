@@ -33,7 +33,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 3251,
@@ -46,7 +46,20 @@
    "raised": 12062499,
    "office": null,
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "health_medicaid": {
+     "stated": [
+      0.0,
+      0.231
+     ]
+    },
+    "repro_federal": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,

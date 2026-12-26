@@ -33,7 +33,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 3366,
@@ -46,7 +46,26 @@
    "raised": 1609654,
    "office": null,
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "foreign_israel": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    },
+    "health_coverage": {
+     "stated": [
+      0.5,
+      0.3
+     ]
+    },
+    "safety_childcare": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,

@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 3831,
@@ -40,7 +40,26 @@
    "raised": 1517917,
    "office": null,
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "imm_asylum": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "imm_enforcement": {
+     "stated": [
+      1.0,
+      0.3
+     ]
+    },
+    "imm_legal_levels": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

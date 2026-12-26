@@ -33,7 +33,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 3190,
@@ -51,7 +51,32 @@
     "to": 2025
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_labor": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "foreign_israel": {
+     "stated": [
+      -0.5,
+      0.51
+     ]
+    },
+    "health_coverage": {
+     "stated": [
+      1.0,
+      0.3
+     ]
+    },
+    "justice_policing": {
+     "stated": [
+      1.0,
+      0.3
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,

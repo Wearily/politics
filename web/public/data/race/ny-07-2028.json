@@ -33,7 +33,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 3172,
@@ -51,7 +51,62 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_labor": {
+     "stated": [
+      0.5,
+      0.461
+     ]
+    },
+    "energy_clean": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "foreign_israel": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "health_coverage": {
+     "stated": [
+      1.0,
+      0.3
+     ]
+    },
+    "housing_rent": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    },
+    "imm_cities": {
+     "stated": [
+      1.0,
+      0.3
+     ]
+    },
+    "imm_enforcement": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "rights_trans": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "safety_housing": {
+     "stated": [
+      1.0,
+      0.3
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,

@@ -33,7 +33,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 3663,
@@ -51,7 +51,56 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "econ_state_tax": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    },
+    "edu_choice": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "edu_curriculum": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    },
+    "edu_teachers": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "guns_weapons": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "repro_funding": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    },
+    "repro_legality": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    },
+    "rights_trans": {
+     "stated": [
+      1.0,
+      0.408
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,

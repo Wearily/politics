@@ -33,7 +33,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 4134,
@@ -50,8 +50,51 @@
     "from": null,
     "to": null
    },
-   "votes_on_record": 0,
-   "positions": {},
+   "votes_on_record": 3,
+   "positions": {
+    "housing_zoning": {
+     "stated": [
+      -0.5,
+      0.51
+     ]
+    },
+    "infra_internet": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "infra_transit": {
+     "stated": [
+      -0.5,
+      0.231
+     ]
+    },
+    "justice_drugs": {
+     "stated": [
+      1.0,
+      0.231
+     ]
+    },
+    "justice_policing": {
+     "stated": [
+      0.5,
+      0.231
+     ]
+    },
+    "rights_trans": {
+     "stated": [
+      -1.0,
+      0.231
+     ]
+    },
+    "tech_ai": {
+     "stated": [
+      -0.5,
+      0.3
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,

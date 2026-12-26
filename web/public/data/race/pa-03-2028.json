@@ -33,7 +33,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 3432,
@@ -51,7 +51,14 @@
     "to": null
    },
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "justice_death": {
+     "stated": [
+      -1.0,
+      0.3
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,

@@ -33,7 +33,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 3921,
@@ -46,7 +46,14 @@
    "raised": 5341094,
    "office": null,
    "votes_on_record": 0,
-   "positions": {},
+   "positions": {
+    "justice_policing": {
+     "stated": [
+      0.0,
+      0.231
+     ]
+    }
+   },
    "reached": null,
    "ballots": [],
    "withdrew": false,
