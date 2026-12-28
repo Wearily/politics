@@ -374,9 +374,15 @@ def question_of(vote: dict) -> str:
 
 
 def vote_type(vote: dict) -> str:
-    kinds = vote.get("motion_classification") or []
-    if "amendment" in kinds or "amendment" in (vote["motion_text"] or "").lower():
+    """What was voted on. Open States labels most votes; the clerk's own words
+    settle the ones it leaves blank or gets wrong."""
+    kinds, words = vote.get("motion_classification") or [], (vote["motion_text"] or "").lower()
+    if "amendment" in kinds or "amendment" in words or re.match(r"[hs]fa\b", words):
         return "amendment"
+    if re.match(r"effect(ive)?\b", words):    # when a bill starts, voted on apart from the bill
+        return "other"
+    if "final passage" in words and not words.startswith("motion"):
+        return "passage"
     return "passage" if "passage" in kinds or "veto-override" in kinds else "other"
 
 

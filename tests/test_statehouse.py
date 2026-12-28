@@ -19,6 +19,17 @@ def test_question_drops_the_tally():
     assert statehouse.vote_type({"motion_text": "Motion to discharge", "motion_classification": []}) == "other"
 
 
+def test_the_clerks_words_settle_an_unlabeled_vote():
+    def kind(text, *labels):
+        return statehouse.vote_type({"motion_text": text, "motion_classification": list(labels)})
+    assert kind("3rd Reading & Final Passage as Amended by the House (#7)") == "passage"
+    assert kind("MOTION TO RECONSIDER BILL ON FINAL PASSAGE") == "other"
+    assert kind("EFFECT FROM PASSAGE", "passage") == "other"
+    assert kind("Effective from passage") == "other"
+    assert kind("HFA YOUNG 1-14", "passage") == "amendment"
+    assert kind("Do pass as amended.") == "other"
+
+
 def test_roll_number_is_steady():
     assert statehouse.roll_number("ocd-vote/abc") == statehouse.roll_number("ocd-vote/abc")
     assert 0 <= statehouse.roll_number("ocd-vote/abc") < 2 ** 31
