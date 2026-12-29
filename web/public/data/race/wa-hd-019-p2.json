@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 15081,
@@ -73,8 +73,51 @@
     "from": null,
     "to": null
    },
-   "votes_on_record": 7,
-   "positions": {},
+   "votes_on_record": 1205,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.036,
+      0.709
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      0.25,
+      0.248
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      0.25,
+      0.292
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.25,
+      0.29
+     ]
+    },
+    "guns_purchase": {
+     "record": [
+      0.375,
+      0.291
+     ]
+    },
+    "justice_policing": {
+     "record": [
+      0.25,
+      0.291
+     ]
+    },
+    "tech_ai": {
+     "record": [
+      0.25,
+      0.316
+     ]
+    }
+   },
    "reached": {
     "stage": "primary",
     "party": null,

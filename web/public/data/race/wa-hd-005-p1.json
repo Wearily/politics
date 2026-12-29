@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 11963,
@@ -44,8 +44,39 @@
     "from": null,
     "to": null
    },
-   "votes_on_record": 0,
-   "positions": {},
+   "votes_on_record": 528,
+   "positions": {
+    "econ_labor": {
+     "record": [
+      0.5,
+      0.469
+     ]
+    },
+    "econ_regulation": {
+     "record": [
+      -0.5,
+      0.47
+     ]
+    },
+    "econ_state_tax": {
+     "record": [
+      1.0,
+      0.471
+     ]
+    },
+    "housing_homeless": {
+     "record": [
+      0.0,
+      0.47
+     ]
+    },
+    "tech_ai": {
+     "record": [
+      -0.5,
+      0.72
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

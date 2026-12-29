@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5691,
@@ -45,7 +45,38 @@
     "to": null
    },
    "votes_on_record": 4682,
-   "positions": {},
+   "positions": {
+    "econ_top_tax": {
+     "record": [
+      -0.5,
+      0.281
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.5,
+      0.508
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      -0.25,
+      0.447
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      1.0,
+      0.591
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.645
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

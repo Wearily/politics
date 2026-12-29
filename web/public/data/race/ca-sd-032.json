@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5758,
@@ -45,7 +45,32 @@
     "to": null
    },
    "votes_on_record": 8083,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.25,
+      0.296
+     ]
+    },
+    "infra_transit": {
+     "record": [
+      0.25,
+      0.299
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.415
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      -0.25,
+      0.321
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

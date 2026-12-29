@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5800,
@@ -45,7 +45,62 @@
     "to": null
    },
    "votes_on_record": 4500,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      -0.5,
+      0.442
+     ]
+    },
+    "econ_top_tax": {
+     "record": [
+      -0.5,
+      0.248
+     ]
+    },
+    "edu_choice": {
+     "record": [
+      -1.0,
+      0.253
+     ]
+    },
+    "energy_fossil": {
+     "record": [
+      0.5,
+      0.503
+     ]
+    },
+    "housing_rent": {
+     "record": [
+      -0.25,
+      0.26
+     ]
+    },
+    "infra_transit": {
+     "record": [
+      -0.5,
+      0.447
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      1.0,
+      0.591
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.475
+     ]
+    },
+    "tech_speech": {
+     "record": [
+      -1.0,
+      0.447
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

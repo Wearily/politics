@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5749,
@@ -45,7 +45,26 @@
     "to": null
    },
    "votes_on_record": 4810,
-   "positions": {},
+   "positions": {
+    "housing_rent": {
+     "record": [
+      0.125,
+      0.299
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.415
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.304,
+      0.488
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

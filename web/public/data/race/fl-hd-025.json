@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 6294,
@@ -45,7 +45,20 @@
     "to": null
    },
    "votes_on_record": 389,
-   "positions": {},
+   "positions": {
+    "econ_state_tax": {
+     "record": [
+      -1.0,
+      0.272
+     ]
+    },
+    "energy_emissions": {
+     "record": [
+      -0.5,
+      0.273
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

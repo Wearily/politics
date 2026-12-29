@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 5790,
@@ -45,7 +45,26 @@
     "to": null
    },
    "votes_on_record": 4667,
-   "positions": {},
+   "positions": {
+    "econ_regulation": {
+     "record": [
+      0.25,
+      0.296
+     ]
+    },
+    "infra_transit": {
+     "record": [
+      0.25,
+      0.299
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      -0.5,
+      0.415
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
