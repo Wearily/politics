@@ -107,7 +107,8 @@ def stands(conn: psycopg.Connection, person_id: int) -> list[dict]:
                  coalesce(b.title, rc.as_voted->>'title', vb.title, rc.description) as title,
                  coalesce(b.number, vb.number) as number,
                  coalesce(rc.source_url, b.source_url) as url,
-                 vc.vote, e.quote, d.url as page, d.kind as page_kind,
+                 case when rc.vote_type = 'against' then case vc.vote when 'yea' then 'kill' when 'nay' then 'keep' end
+                      else vc.vote end as vote, e.quote, d.url as page, d.kind as page_kind,
                  row_number() over (partition by e.axis_id, e.kind
                                     order by e.dated desc nulls last, rc.chamber, rc.number desc nulls last,
                                              coalesce(b.number, vb.number), e.value, e.quote) as place
@@ -250,7 +251,7 @@ def race_file(conn: psycopg.Connection, race: tuple, today) -> dict:
 
 BILL_PREFIX = {"hr": "H.R.", "s": "S.", "hjres": "H.J.Res.", "sjres": "S.J.Res.", "hconres": "H.Con.Res.",
                "sconres": "S.Con.Res.", "hres": "H.Res.", "sres": "S.Res.", "treatydoc": "Treaty Doc."}
-VOTE_TYPES = ("passage", "cloture", "amendment")       # votes about a bill's content
+VOTE_TYPES = ("passage", "against", "cloture", "amendment")       # votes about a bill's content
 VOTES_SHOWN = 20
 
 

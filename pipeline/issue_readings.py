@@ -141,7 +141,7 @@ def state_bills(conn: psycopg.Connection) -> dict[str, tuple[str, list[str]]]:
     rows = conn.execute(
         "select jurisdiction, session, number, title from bill b where jurisdiction <> 'us' and (exists ("
         "  select 1 from governor_action g where g.bill_id = b.id and g.action = 'vetoed') or exists ("
-        "  select 1 from roll_call r where r.bill_id = b.id and r.vote_type = 'passage' and yeas + nays > 0"
+        "  select 1 from roll_call r where r.bill_id = b.id and r.vote_type in ('passage', 'against') and yeas + nays > 0"
         "  and least(yeas, nays) >= %s * (yeas + nays)))", (CONTESTED,)).fetchall()
     return {judgments.bill_key(j, s, n): ("", [" ".join(title.split())]) for j, s, n, title in rows if title}
 

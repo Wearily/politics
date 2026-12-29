@@ -70,6 +70,9 @@ def test_how_votes_become_evidence():
     assert vote_evidence("yea", 0.5, "rider", "passage", False)[1] == 0.1  # riders barely count
     assert vote_evidence("yea", 0.5, "main_purpose", "cloture", False)[1] == 0.5
     assert vote_evidence("yea", 0.5, "main_purpose", "passage", True)[1] == 1.5
+    # a yes to killing the bill is a no to the bill
+    assert vote_evidence("yea", 0.5, "main_purpose", "against", False) == vote_evidence("nay", 0.5, "main_purpose", "passage", False)
+    assert vote_evidence("nay", 0.5, "main_purpose", "against", False) == vote_evidence("yea", 0.5, "main_purpose", "passage", False)
     for vote, vote_type in (("absent", "passage"), ("present", "passage"), ("yea", "procedural"),
                             ("yea", "amendment")):
         assert vote_evidence(vote, 0.5, "main_purpose", vote_type, False) is None

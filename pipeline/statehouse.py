@@ -259,7 +259,8 @@ def api_page(state: str, session: str, page: int, since: str | None) -> dict:
     date of introduction does, because hundreds of bills share a date."""
     params = [("jurisdiction", state), ("session", session), ("sort", "updated_asc"),
               ("per_page", PER_PAGE), ("page", page),
-              ("include", "votes"), ("include", "sponsorships"), ("include", "sources")]
+              ("include", "votes"), ("include", "sponsorships"), ("include", "sources"),
+              ("include", "abstracts")]
     if since:
         params.append(("updated_since", since))
     return ask_api("bills", params)
@@ -367,22 +368,46 @@ def session_bills(state: str, session: str, refresh: bool = False):
     yield from held_bills(state, session).values()
 
 
+# Clerks' shorthand, spelled out.
+SHORTHAND = {"itl": "Inexpedient to legislate (kill the bill)", "inexpedient to legislate": "Inexpedient to legislate (kill the bill)",
+             "otp": "Ought to pass", "otpa": "Ought to pass with amendment", "veto message -": "Override the veto",
+             "adopt cofc report": "Adopt the conference report"}
+
+
 def question_of(vote: dict) -> str:
     """The motion without the clerk's tally: 'passed; given immediate effect'."""
     text = re.split(r"\s+Roll Call\b", vote["motion_text"] or "", flags=re.I)[0].strip(" ;,")
+    text = SHORTHAND.get(text.lower(), text)
     return text[:1].upper() + text[1:] if text else "(not recorded)"
 
 
+# Open States files nearly every motion as a vote on passage, so the clerk's
+# own words are read first. In this order: the first that fits decides.
+MOTIONS = [(re.compile(pattern), kind) for pattern, kind in (
+    (r"^motion\b.*(reconsider|table|co-introduce|to read)", "other"),
+    (r"previous question|\bnot concur", "other"),
+    (r"final passage", "passage"),
+    (r"^(inexpedient|indefinitely postpone|postpone indefinitely)", "against"),
+    (r"^ought to pass( w/ ?amendment| with amendment)?$", "passage"),
+    # when a bill starts, whether to take it up, and what to do with it for now
+    (r"^effect(ive)?\b|^suspend|rule suspended|^special order|^(refer to )?interim study|^retained|^misc$", "other"),
+    (r"^(laid on |remove from |motion to )?table\b|^committee( report -.*)?$|\bsubstitute(d| adoption failed)$", "other"),
+    (r"^(?!.*pass).*\breconsider", "other"),
+    # a floor amendment, named by its number or by who offered it
+    (r"^[hs]fa\b|^aa? - \d+|^a\d+ |^[hs]\w+ \d+ - .* - 2nd reading$", "amendment"),
+    (r"^[hs]\w+ \d+ - (?!.*reading)", "other"),
+    (r"amendment", "amendment"),
+)]
+
+
 def vote_type(vote: dict) -> str:
-    """What was voted on. Open States labels most votes; the clerk's own words
-    settle the ones it leaves blank or gets wrong."""
-    kinds, words = vote.get("motion_classification") or [], (vote["motion_text"] or "").lower()
-    if "amendment" in kinds or "amendment" in words or re.match(r"[hs]fa\b", words):
+    """What was voted on. "against" is a vote to kill the bill, where a yes is a no."""
+    kinds, words = vote.get("motion_classification") or [], question_of(vote).lower()
+    for pattern, kind in MOTIONS:
+        if pattern.search(words):
+            return kind
+    if "amendment" in kinds:
         return "amendment"
-    if re.match(r"effect(ive)?\b", words):    # when a bill starts, voted on apart from the bill
-        return "other"
-    if "final passage" in words and not words.startswith("motion"):
-        return "passage"
     return "passage" if "passage" in kinds or "veto-override" in kinds else "other"
 
 

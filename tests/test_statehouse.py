@@ -99,3 +99,21 @@ def test_a_vote_with_only_a_printed_name_finds_its_member():
     assert find("Jones", "lower") == "6" and find("Gallant", "lower") is None
     assert find("Helfrich", "lower") == "7"
     assert find("Stevens", "lower") is None and find("Ann Moore", "lower") is None
+
+
+def test_a_vote_to_kill_a_bill_is_not_a_vote_for_it():
+    def kind(text):                       # Open States calls every one of these "passage"
+        return statehouse.vote_type({"motion_text": text, "motion_classification": ["passage"]})
+    for text in ("ITL", "Inexpedient to Legislate", "Indefinitely Postpone", "Postpone Indefinitely - Johnson B"):
+        assert kind(text) == "against", text
+    for text in ("Table", "Laid on Table", "Remove From Table", "Refer to Interim Study", "M11 Not Concur", "Suspend the Rules",
+                 "Veto Override M4 Previous Question", "Reconsider", "M6 Reconsider", "Retained on the Calendar",
+                 "3rd Reading SB274 Cervantes Motion to Reconsider", "Committee Report - Smaltz", "HB 1002 - Shonkwiler"):
+        assert kind(text) == "other", text
+    for text in ("HB 1002 - Shonkwiler - 2nd Reading", "A - 230053, Adoption, Second Reading", "A1 Chesser Second Reading"):
+        assert kind(text) == "amendment", text
+    for text in ("OTP", "OTPA", "Ought to Pass w/Amendment", "VETO MESSAGE - Roll Call Required", "PASSED", "M11 Concur", "Second Reading",
+                 "HB 1032 - Gaskill - 3rd Reading", "Final Passage on Reconsideration (#7)", "Senate/ passed 2nd reading",
+                 "Conference Report Motion 8 To Adopt", "PASSED; GIVEN IMMEDIATE EFFECT", "Agree to Senate Substitute"):
+        assert kind(text) == "passage", text
+    assert statehouse.question_of({"motion_text": "ITL"}).startswith("Inexpedient to legislate")

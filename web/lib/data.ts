@@ -101,7 +101,7 @@ export type DeskBill = { bill: string; title: string | null; date: string; url: 
 export type Desk = { signed: number; vetoed: number; overridden: number; from: string; to: string; newest: { vetoed: DeskBill[]; signed: DeskBill[] } };
 export type StandEvidence = {
   kind: "record" | "stated"; type: "vote" | "sponsorship" | "cosponsorship" | "signature" | "veto" | "passage"; value: number; date: string | null;
-  title?: string | null; bill?: string | null; url?: string | null; vote?: "yea" | "nay" | null; quote?: string | null; reported?: boolean; floor?: boolean;
+  title?: string | null; bill?: string | null; url?: string | null; vote?: "yea" | "nay" | "kill" | "keep" | null; quote?: string | null; reported?: boolean; floor?: boolean;
 };
 export type StandPosition = { value: number; confidence: number; count: number };
 export type Stand = { axis: string; record?: StandPosition; stated?: StandPosition; evidence: StandEvidence[] };

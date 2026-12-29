@@ -7,7 +7,7 @@ import type { Vote, VoteReason, VoteReasons } from "../lib/data";
 import { Lines } from "./Wait";
 
 const PARTY_PLURAL: Record<string, string> = { DEM: "Democrats", REP: "Republicans", IND: "Independents" };
-const VOTE_KIND: Record<string, string> = { passage: "Vote to pass", cloture: "Vote to end debate", amendment: "Vote on an amendment" };
+const VOTE_KIND: Record<string, string> = { passage: "Vote to pass", against: "Vote to kill the bill", cloture: "Vote to end debate", amendment: "Vote on an amendment" };
 const SHOWN = 5;
 
 // The page ships the first few votes; the rest are read from the person's data file when asked for,
@@ -85,18 +85,19 @@ function Reasons({ file }: { file: string }) {
 
 function VoteRow({ vote }: { vote: Vote }) {
   const yes = vote.vote === "yea";
+  const forIt = yes !== (vote.type === "against");
   const [opened, setOpened] = useState(false);
   const hint = vote.headline ?? (vote.changed ? "Changed before this vote" : null);
   return (
     <li>
       <details onToggle={(event) => event.currentTarget.open && setOpened(true)}>
         <summary>
-          <span className={`mark2 ${yes ? "yes" : "no"}`} aria-hidden="true">{yes ? "✓" : "✕"}</span>
+          <span className={`mark2 ${forIt ? "yes" : "no"}`} aria-hidden="true">{forIt ? "✓" : "✕"}</span>
           <span>
             <span className="votetitle">{vote.amendment?.purpose ?? vote.title ?? vote.question}</span>
             {hint && <span className="small votehint">{hint}</span>}
             <span className="soft small votemeta">
-              Voted {yes ? "yes" : "no"} · {longDate(vote.date)}
+              {vote.type === "against" ? (yes ? "Voted to kill it" : "Voted against killing it") : `Voted ${yes ? "yes" : "no"}`} · {longDate(vote.date)}
               {vote.broke_with_party && <span className="tag">Broke with party</span>}
               {vote.amendment?.own && <span className="tag">Their amendment</span>}
             </span>

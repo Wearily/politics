@@ -4,6 +4,7 @@ import { longDate } from "../lib/format";
 // One thing a position rests on: a vote, a bill, or a quote, with its source.
 
 const ACTION: Record<string, string> = { sponsorship: "Sponsored", cosponsorship: "Co-sponsored", signature: "Signed as governor", veto: "Vetoed as governor" };
+const VOTED: Record<string, string> = { yea: "Voted yes", nay: "Voted no", kill: "Voted to kill", keep: "Voted against killing" };
 
 export function StandItem({ item }: { item: StandEvidence }) {
   if (item.type === "passage") {
@@ -14,7 +15,7 @@ export function StandItem({ item }: { item: StandEvidence }) {
       </li>
     );
   }
-  const action = item.type === "vote" ? (item.vote === "yea" ? "Voted yes" : "Voted no") : ACTION[item.type];
+  const action = item.type === "vote" ? VOTED[item.vote ?? "nay"] : ACTION[item.type];
   return (
     <li>
       <span>{action}: {item.title ?? item.bill ?? "untitled measure"}</span>

@@ -35,6 +35,8 @@ def vote_evidence(vote: str, value: float, role: str, vote_type: str,
     `change` is set when the bill gained sections after the summary its labels
     were read from (vote_context.py). A no may then be about what was added,
     so it is not counted; a yes is, unless the whole text was replaced."""
+    if vote_type == "against":                           # a vote to kill the bill: yes means no
+        vote, vote_type = {"yea": "nay", "nay": "yea"}.get(vote, vote), "passage"
     if change and (vote == "nay" or change.get("replaced")):
         return None
     if vote not in ("yea", "nay") or vote_type not in VOTE_TYPE_WEIGHT:
