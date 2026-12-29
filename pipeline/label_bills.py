@@ -251,7 +251,7 @@ def pending(conn: psycopg.Connection, limit: int | None) -> list[tuple]:
         """
         select b.id, b.session, b.number, b.title, b.summary
         from bill b
-        where b.summary is not null and (b.labelled_with is null or not starts_with(b.labelled_with, %s))
+        where b.jurisdiction = 'us' and b.summary is not null and (b.labelled_with is null or not starts_with(b.labelled_with, %s))
           and exists (select 1 from roll_call rc where rc.bill_id = b.id and rc.vote_type = 'passage')
         order by (select max(rc.held_on) from roll_call rc where rc.bill_id = b.id) desc
         limit %s

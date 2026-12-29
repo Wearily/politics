@@ -386,7 +386,8 @@ def vote_rows(conn: psycopg.Connection, person_id: int, only_breaks: bool = Fals
                b.number, coalesce(rc.as_voted->>'title', b.title),
                case when rc.as_voted is null or rc.as_voted->>'different' = 'false' then b.summary else rc.as_voted->>'summary' end,
                b.source_url, case when rc.as_voted->>'different' = 'true' then null else b.policy_area end,
-               case when rc.as_voted->>'different' = 'true' then null else coalesce(b.label_kind, b.plain_reading->>'kind') end,
+               -- a state bill's one provision is only its title or official text, which is shown as such
+               case when rc.as_voted->>'different' = 'true' or b.jurisdiction <> 'us' then null else coalesce(b.label_kind, b.plain_reading->>'kind') end,
                case when rc.as_voted->>'different' = 'true' then null else coalesce((select json_agg(json_build_array(p.role, p.summary) order by p.position)
                          from bill_provision p where p.bill_id = b.id),
                         (select json_agg(json_build_array(part->>'role', part->>'summary'))

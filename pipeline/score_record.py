@@ -91,7 +91,7 @@ def run(conn: psycopg.Connection, today: date | None = None,
         """
         select v.person_id, rc.id, rc.bill_id, v.vote, rc.vote_type, v.broke_with_party, rc.held_on, rc.text_change
         from vote_cast v join roll_call rc on rc.id = v.roll_call_id
-        where rc.bill_id = any(%s) and (%s::bigint[] is null or v.person_id = any(%s))
+        where rc.bill_id = any(%s) and not rc.in_committee and (%s::bigint[] is null or v.person_id = any(%s))
           -- the labels describe what the bill became, not what it was then (reused_bills.py)
           and not coalesce((rc.as_voted->>'different')::boolean, false)
         """, (bill_ids, people, people)).fetchall()

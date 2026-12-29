@@ -6,9 +6,9 @@ again in full would be wasteful, and would disturb readings that are fine. So
 a reader is given only the provisions already written down and only the issues
 that are new, and answers with the few that apply.
 
-State bills are read the same way, from their official titles: state
-legislatures rarely publish a summary. A title says less than a summary, so
-those labels never count as more than medium confidence, and a reader leaves
+State bills are read the same way, from their official titles, and from the
+legislature's summary in the few states that write one. A title says less than
+a summary, so labels from a title alone never count as more than medium confidence, and a reader leaves
 out any bill whose title does not say which way it goes.
 
 As with a first reading, each bill is read twice, the second time with every
@@ -36,6 +36,7 @@ from .label_bills import AGREE_WITHIN, ANCHOR_VALUES, CONFIDENCE
 FOLDER = judgments.ROOT / "issue_readings"
 VERSION = "issue-reading-1"
 TITLE_ONLY_MOST = CONFIDENCE["medium"]
+SUMMARY_READ = 1800      # characters of a state's own summary a reader is given
 CONTESTED = 0.2          # a state bill is read when at least this share voted the other way
 
 GUIDE = """\
@@ -135,15 +136,24 @@ def federal_bills() -> dict[str, tuple[str, list[str]]]:
             for key, record in judgments.load_readings().items() if record["plain"]["kind"] == "focused"}
 
 
+def state_text(title: str | None, summary: str | None) -> str:
+    """What a reader is given for a state bill: the title, then the opening of
+    the legislature's summary where it writes one."""
+    title, summary = " ".join((title or "").split()), " ".join((summary or "").split())
+    if len(summary) > SUMMARY_READ:
+        summary = summary[:SUMMARY_READ].rsplit(" ", 1)[0] + " ..."
+    return f"{title.rstrip('.')}. {summary}" if summary else title
+
+
 def state_bills(conn: psycopg.Connection) -> dict[str, tuple[str, list[str]]]:
     """State bills whose passage was contested, and those a governor vetoed. A
     vote nearly everyone cast the same way tells nobody apart."""
     rows = conn.execute(
-        "select jurisdiction, session, number, title from bill b where jurisdiction <> 'us' and (exists ("
+        "select jurisdiction, session, number, title, summary from bill b where jurisdiction <> 'us' and (exists ("
         "  select 1 from governor_action g where g.bill_id = b.id and g.action = 'vetoed') or exists ("
-        "  select 1 from roll_call r where r.bill_id = b.id and r.vote_type in ('passage', 'against') and yeas + nays > 0"
+        "  select 1 from roll_call r where r.bill_id = b.id and r.vote_type in ('passage', 'against') and yeas + nays > 0 and not r.in_committee"
         "  and least(yeas, nays) >= %s * (yeas + nays)))", (CONTESTED,)).fetchall()
-    return {judgments.bill_key(j, s, n): ("", [" ".join(title.split())]) for j, s, n, title in rows if title}
+    return {judgments.bill_key(j, s, n): ("", [state_text(title, summary)]) for j, s, n, title, summary in rows if title}
 
 
 def asked_of(key: str) -> int:
@@ -257,8 +267,8 @@ def apply(conn: psycopg.Connection) -> dict:
     since those rebuild a bill's provisions."""
     counts = {"saved": 0, "labels": 0, "labels_only_one_reading_gave": 0, "bill_not_loaded": 0, "text_changed": 0}
     axes = {row[0] for row in conn.execute("select id from axis")}
-    ids = {judgments.bill_key(j, s, n): (bill_id, title) for bill_id, j, s, n, title in conn.execute(
-        "select id, jurisdiction, session, number, title from bill")}
+    ids = {judgments.bill_key(j, s, n): (bill_id, title, summary) for bill_id, j, s, n, title, summary in conn.execute(
+        "select id, jurisdiction, session, number, title, case when jurisdiction <> 'us' then summary end from bill")}
     conn.execute("delete from provision_axis_label where extractor_version like %s", (f"{VERSION}%",))
     for key, record in load().items():
         counts["saved"] += 1
@@ -268,15 +278,15 @@ def apply(conn: psycopg.Connection) -> dict:
         labels = [label for label in agreed(record) if label[1] in axes]
         if not labels:
             continue
-        bill_id, title = ids[key]
-        by_title = not key.startswith("us/")
-        if by_title:
-            text = " ".join((title or "").split())
+        bill_id, title, summary = ids[key]
+        by_title = not key.startswith("us/") and not summary
+        if not key.startswith("us/"):
+            text = state_text(title, summary)
             conn.execute("delete from bill_provision where bill_id = %s", (bill_id,))
             conn.execute("insert into bill_provision (bill_id, position, summary, role) "
                          "values (%s, 0, %s, 'main_purpose')", (bill_id, text))
             conn.execute("update bill set label_kind = 'focused', labelled_with = %s where id = %s",
-                         (f"title only {VERSION}", bill_id))
+                         (f"{'title only' if by_title else 'state summary'} {VERSION}", bill_id))
         parts = conn.execute("select id, summary from bill_provision where bill_id = %s order by position",
                              (bill_id,)).fetchall()
         if mark([summary for _, summary in parts]) != record["on"]:

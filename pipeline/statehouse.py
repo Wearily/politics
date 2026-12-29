@@ -368,6 +368,15 @@ def session_bills(state: str, session: str, refresh: bool = False):
     yield from held_bills(state, session).values()
 
 
+def summary_of(bill: dict) -> str | None:
+    """The legislature's own summary, where it writes one, without the bill
+    number in front and the name of the staff member who signed it."""
+    text = "\n".join((item.get("abstract") or "").strip() for item in bill.get("abstracts") or []).strip()
+    text = re.sub(r"^[A-Z]{2,4} \d+ - ", "", re.sub(r"\n\s*[A-Z][A-Z .'-]+$", "", text)).strip()
+    # Some states put the title there, or a line that says nothing more.
+    return text if len(text) > 60 and text.lower().rstrip(".") != (bill.get("title") or "").lower().rstrip(".") else None
+
+
 # Clerks' shorthand, spelled out.
 SHORTHAND = {"itl": "Inexpedient to legislate (kill the bill)", "inexpedient to legislate": "Inexpedient to legislate (kill the bill)",
              "otp": "Ought to pass", "otpa": "Ought to pass with amendment", "veto message -": "Override the veto",
@@ -376,7 +385,7 @@ SHORTHAND = {"itl": "Inexpedient to legislate (kill the bill)", "inexpedient to 
 
 def question_of(vote: dict) -> str:
     """The motion without the clerk's tally: 'passed; given immediate effect'."""
-    text = re.split(r"\s+Roll Call\b", vote["motion_text"] or "", flags=re.I)[0].strip(" ;,")
+    text = re.split(r"\s+Roll Call\b|\s+-\s+AYES:", vote["motion_text"] or "", flags=re.I)[0].strip(" ;,")
     text = SHORTHAND.get(text.lower(), text)
     return text[:1].upper() + text[1:] if text else "(not recorded)"
 
@@ -387,10 +396,12 @@ MOTIONS = [(re.compile(pattern), kind) for pattern, kind in (
     (r"^motion\b.*(reconsider|table|co-introduce|to read)", "other"),
     (r"previous question|\bnot concur", "other"),
     (r"final passage", "passage"),
+    # agreeing to the other chamber's changes is the last vote a bill needs
+    (r"concurrence in|^unfinished business.*concurrence|amendments? and passed bill$", "passage"),
     (r"^(inexpedient|indefinitely postpone|postpone indefinitely)", "against"),
     (r"^ought to pass( w/ ?amendment| with amendment)?$", "passage"),
     # when a bill starts, whether to take it up, and what to do with it for now
-    (r"^effect(ive)?\b|^suspend|rule suspended|^special order|^(refer to )?interim study|^retained|^misc$", "other"),
+    (r"^effect(ive)?\b|^suspend|rule suspended|^special order|^(refer to )?interim study|^retained|^misc$|^emergency clause", "other"),
     (r"^(laid on |remove from |motion to )?table\b|^committee( report -.*)?$|\bsubstitute(d| adoption failed)$", "other"),
     (r"^(?!.*pass).*\breconsider", "other"),
     # a floor amendment, named by its number or by who offered it
@@ -439,12 +450,12 @@ def by_name(printed: str, chamber: str, sitting: list[dict]) -> str | None:
 def load_bill(conn: psycopg.Connection, state: str, session: str, bill: dict, seated: dict, sitting: list[dict] = []) -> dict:
     source = next((item["url"] for item in bill.get("sources") or [] if item.get("url")), None) or bill.get("openstates_url")
     bill_id = conn.execute(
-        "insert into bill (jurisdiction, session, number, title, introduced_on, source_url, subjects) "
-        "values (%s, %s, %s, %s, %s, %s, %s) on conflict (jurisdiction, session, number) do update set "
+        "insert into bill (jurisdiction, session, number, title, introduced_on, source_url, subjects, summary) "
+        "values (%s, %s, %s, %s, %s, %s, %s, %s) on conflict (jurisdiction, session, number) do update set "
         "title = excluded.title, introduced_on = excluded.introduced_on, source_url = excluded.source_url, "
-        "subjects = excluded.subjects returning id",
+        "subjects = excluded.subjects, summary = coalesce(excluded.summary, bill.summary) returning id",
         (state, session, bill["identifier"], bill["title"], (bill.get("first_action_date") or "")[:10] or None,
-         source, json.dumps(bill.get("subject") or []))).fetchone()[0]
+         source, json.dumps(bill.get("subject") or []), summary_of(bill))).fetchone()[0]
     sponsors = 0
     for sponsor in bill.get("sponsorships") or []:
         person = seated.get((sponsor.get("person") or {}).get("id"))

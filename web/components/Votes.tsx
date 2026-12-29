@@ -158,7 +158,7 @@ function VoteRow({ vote }: { vote: Vote }) {
             </div>
           ) : vote.summary
             ? <p className="small"><span className="soft">Official summary{vote.type === "amendment" && " of the whole bill"}: </span>{vote.summary}</p>
-            : <p className="small soft">{vote.chamber === "Senate" || vote.chamber === "House" ? "No official summary for this measure." : "State bills have no official summary. The title above is the legislature’s own description; the bill is linked below."}</p>}
+            : <p className="small soft">{vote.chamber === "Senate" || vote.chamber === "House" ? "No official summary for this measure." : "No official summary on file. The title above is the legislature’s own description; the bill is linked below."}</p>}
           <p className="small">
             <span className="soft">{vote.chamber} result: </span>{vote.result ?? "not recorded"}
             {vote.yeas !== null && vote.nays !== null && `, ${vote.yeas} yes to ${vote.nays} no`}

@@ -108,12 +108,24 @@ def test_a_vote_to_kill_a_bill_is_not_a_vote_for_it():
         assert kind(text) == "against", text
     for text in ("Table", "Laid on Table", "Remove From Table", "Refer to Interim Study", "M11 Not Concur", "Suspend the Rules",
                  "Veto Override M4 Previous Question", "Reconsider", "M6 Reconsider", "Retained on the Calendar",
-                 "3rd Reading SB274 Cervantes Motion to Reconsider", "Committee Report - Smaltz", "HB 1002 - Shonkwiler"):
+                 "3rd Reading SB274 Cervantes Motion to Reconsider", "Committee Report - Smaltz", "HB 1002 - Shonkwiler",
+                 "Emergency Clause Adopted (H) - AYES: 100 NOES: 20 PRESENT: 1"):
         assert kind(text) == "other", text
     for text in ("HB 1002 - Shonkwiler - 2nd Reading", "A - 230053, Adoption, Second Reading", "A1 Chesser Second Reading"):
         assert kind(text) == "amendment", text
     for text in ("OTP", "OTPA", "Ought to Pass w/Amendment", "VETO MESSAGE - Roll Call Required", "PASSED", "M11 Concur", "Second Reading",
                  "HB 1032 - Gaskill - 3rd Reading", "Final Passage on Reconsideration (#7)", "Senate/ passed 2nd reading",
-                 "Conference Report Motion 8 To Adopt", "PASSED; GIVEN IMMEDIATE EFFECT", "Agree to Senate Substitute"):
+                 "Conference Report Motion 8 To Adopt", "PASSED; GIVEN IMMEDIATE EFFECT", "AB 4 Berman Concurrence in Senate Amendments",
+                 "Senate concurred in House amendments and passed bill", "Agree to Senate Substitute"):
         assert kind(text) == "passage", text
     assert statehouse.question_of({"motion_text": "ITL"}).startswith("Inexpedient to legislate")
+    assert statehouse.question_of({"motion_text": "Third Read and Passed (H) - AYES: 100 NOES: 20 PRESENT: 1"}) == "Third Read and Passed (H)"
+
+
+def test_a_legislatures_own_summary_is_kept_without_its_trimmings():
+    def of(text):
+        return statehouse.summary_of({"title": "Food tax", "abstracts": [{"abstract": text}]})
+    body = "This act exempts retail sales of food from state sales taxes, starting January 1, 2027."
+    assert of(f"SB 1656 - {body}\nJOSH NORBERG") == body
+    assert of("Food tax") is None and of("") is None
+    assert statehouse.summary_of({"title": "Food tax"}) is None
