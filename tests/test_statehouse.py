@@ -109,13 +109,16 @@ def test_a_vote_to_kill_a_bill_is_not_a_vote_for_it():
     for text in ("Table", "Laid on Table", "Remove From Table", "Refer to Interim Study", "M11 Not Concur", "Suspend the Rules",
                  "Veto Override M4 Previous Question", "Reconsider", "M6 Reconsider", "Retained on the Calendar",
                  "3rd Reading SB274 Cervantes Motion to Reconsider", "Committee Report - Smaltz", "HB 1002 - Shonkwiler",
-                 "Emergency Clause Adopted (H) - AYES: 100 NOES: 20 PRESENT: 1"):
+                 "Emergency Clause Adopted (H) - AYES: 100 NOES: 20 PRESENT: 1",
+                 "Which was agreed to on a Roll Call Passed -- Needed 65 of 130 to Pass -- Yeas = 114, Nays = 16",
+                 "Roll Call, requested by Senator Smith, Failed -- Needed 15 of 30 to Pass -- Yeas = 13, Nays = 17"):
         assert kind(text) == "other", text
     for text in ("HB 1002 - Shonkwiler - 2nd Reading", "A - 230053, Adoption, Second Reading", "A1 Chesser Second Reading"):
         assert kind(text) == "amendment", text
     for text in ("OTP", "OTPA", "Ought to Pass w/Amendment", "VETO MESSAGE - Roll Call Required", "PASSED", "M11 Concur", "Second Reading",
                  "HB 1032 - Gaskill - 3rd Reading", "Final Passage on Reconsideration (#7)", "Senate/ passed 2nd reading",
-                 "Conference Report Motion 8 To Adopt", "PASSED; GIVEN IMMEDIATE EFFECT", "AB 4 Berman Concurrence in Senate Amendments",
+                 "Conference Report Motion 8 To Adopt", "PASSED; GIVEN IMMEDIATE EFFECT", "Third Read and Passed with Amendments (S) - SA 1, adopted",
+                 "AB 4 Berman Concurrence in Senate Amendments",
                  "Senate concurred in House amendments and passed bill", "Agree to Senate Substitute"):
         assert kind(text) == "passage", text
     assert statehouse.question_of({"motion_text": "ITL"}).startswith("Inexpedient to legislate")
@@ -129,3 +132,6 @@ def test_a_legislatures_own_summary_is_kept_without_its_trimmings():
     assert of(f"SB 1656 - {body}\nJOSH NORBERG") == body
     assert of("Food tax") is None and of("") is None
     assert statehouse.summary_of({"title": "Food tax"}) is None
+    title = "AN ACT to amend section 57-39.2, relating to a sales tax exemption for volunteer fire departments and districts"
+    again = "Relating to a sales tax exemption for volunteer fire departments and districts."
+    assert statehouse.summary_of({"title": title, "abstracts": [{"abstract": again}]}) is None

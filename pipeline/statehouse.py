@@ -374,7 +374,9 @@ def summary_of(bill: dict) -> str | None:
     text = "\n".join((item.get("abstract") or "").strip() for item in bill.get("abstracts") or []).strip()
     text = re.sub(r"^[A-Z]{2,4} \d+ - ", "", re.sub(r"\n\s*[A-Z][A-Z .'-]+$", "", text)).strip()
     # Some states put the title there, or a line that says nothing more.
-    return text if len(text) > 60 and text.lower().rstrip(".") != (bill.get("title") or "").lower().rstrip(".") else None
+    def plain(words: str) -> str:
+        return " ".join(re.sub(r"[^a-z0-9 ]", " ", words.lower()).split())
+    return text if len(text) > 60 and plain(text) not in plain(bill.get("title") or "") else None
 
 
 # Clerks' shorthand, spelled out.
@@ -385,7 +387,7 @@ SHORTHAND = {"itl": "Inexpedient to legislate (kill the bill)", "inexpedient to 
 
 def question_of(vote: dict) -> str:
     """The motion without the clerk's tally: 'passed; given immediate effect'."""
-    text = re.split(r"\s+Roll Call\b|\s+-\s+AYES:", vote["motion_text"] or "", flags=re.I)[0].strip(" ;,")
+    text = re.split(r"(?i)(?<=\w)(?: on a)?\s+Roll Call\b|\s+-\s+AYES:|\s+--\s+Needed\b", vote["motion_text"] or "", flags=re.I)[0].strip(" ;,")
     text = SHORTHAND.get(text.lower(), text)
     return text[:1].upper() + text[1:] if text else "(not recorded)"
 
@@ -393,6 +395,10 @@ def question_of(vote: dict) -> str:
 # Open States files nearly every motion as a vote on passage, so the clerk's
 # own words are read first. In this order: the first that fits decides.
 MOTIONS = [(re.compile(pattern), kind) for pattern, kind in (
+    # Vermont often records only that a question was agreed to, not which one
+    (r"^which was (dis)?agreed to|^roll call, requested by", "other"),
+    (r"^third read and passed with amendments|conference committee report", "passage"),
+    (r"^[hs]?[cs]?s#?\d* adopted", "amendment"),
     (r"^motion\b.*(reconsider|table|co-introduce|to read)", "other"),
     (r"previous question|\bnot concur", "other"),
     (r"final passage", "passage"),

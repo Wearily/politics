@@ -67,6 +67,7 @@ position. Leave it out.
 - A title is often a slogan. Trust the provisions over the title. Where a \
 bill has only a title, label it only if the title itself says which way the \
 bill goes. "Revises provisions relating to elections" says nothing.
+- Some summaries are written by the bill's sponsor. Go by what the bill does, and ignore what is said about its benefits or need.
 - A topic in common is not enough. The provision must move toward one of the \
 five positions.
 
