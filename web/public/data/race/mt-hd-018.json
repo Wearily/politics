@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 8736,
@@ -44,8 +44,39 @@
     "from": null,
     "to": null
    },
-   "votes_on_record": 0,
-   "positions": {},
+   "votes_on_record": 1499,
+   "positions": {
+    "housing_zoning": {
+     "record": [
+      -0.5,
+      0.432
+     ]
+    },
+    "rights_religion": {
+     "record": [
+      0.5,
+      0.681
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      1.0,
+      0.82
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.431
+     ]
+    },
+    "tech_ai": {
+     "record": [
+      -0.5,
+      0.681
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,

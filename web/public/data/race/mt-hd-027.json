@@ -27,7 +27,7 @@
  "results": null,
  "polls": {},
  "issues": [],
- "positions_trial": false,
+ "positions_trial": true,
  "candidates": [
   {
    "id": 8833,
@@ -44,8 +44,51 @@
     "from": null,
     "to": null
    },
-   "votes_on_record": 0,
-   "positions": {},
+   "votes_on_record": 1404,
+   "positions": {
+    "gov_money": {
+     "record": [
+      1.0,
+      0.246
+     ]
+    },
+    "health_bills": {
+     "record": [
+      -0.5,
+      0.245
+     ]
+    },
+    "rights_dei": {
+     "record": [
+      0.5,
+      0.289
+     ]
+    },
+    "rights_religion": {
+     "record": [
+      -0.25,
+      0.288
+     ]
+    },
+    "rights_trans": {
+     "record": [
+      -0.5,
+      0.404
+     ]
+    },
+    "safety_housing": {
+     "record": [
+      0.5,
+      0.575
+     ]
+    },
+    "tech_ai": {
+     "record": [
+      -0.5,
+      0.436
+     ]
+    }
+   },
    "reached": {
     "stage": "general",
     "party": null,
