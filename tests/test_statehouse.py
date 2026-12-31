@@ -121,6 +121,11 @@ def test_a_vote_to_kill_a_bill_is_not_a_vote_for_it():
                  "AB 4 Berman Concurrence in Senate Amendments",
                  "Senate concurred in House amendments and passed bill", "Agree to Senate Substitute"):
         assert kind(text) == "passage", text
+    assert statehouse.question_of({"motion_text": "do_pass_as_amended"}) == "Committee vote: do pass as amended"
+    for text, kind in {"Do Concur": "passage", "Do Pass As Amended": "passage", "Do Not Pass": "against", "Do Not Concur": "other",
+                       "AMD-HB0217.001.001 Fitzpatrick J DO PASS": "amendment", "be_concurred_in": "other"}.items():
+        assert statehouse.vote_type({"motion_text": text, "motion_classification": []}) == kind, text
+    assert statehouse.question_of({"motion_text": "Do pass"}) == "Do pass"          # Arizona's committees
     assert statehouse.question_of({"motion_text": "ITL"}).startswith("Inexpedient to legislate")
     assert statehouse.question_of({"motion_text": "Third Read and Passed (H) - AYES: 100 NOES: 20 PRESENT: 1"}) == "Third Read and Passed (H)"
 

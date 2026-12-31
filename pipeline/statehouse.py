@@ -365,7 +365,8 @@ def session_bills(state: str, session: str, refresh: bool = False):
     """Every bill of the session. Downloads when nothing is held or on a refresh."""
     if refresh or not complete(state, session):
         LAST_DOWNLOAD.update(download(state, session))
-    yield from held_bills(state, session).values()
+    # a request for a draft (Montana's "LC 1984") is not a bill; the ones that became bills are listed again as bills
+    yield from (bill for bill in held_bills(state, session).values() if not bill["identifier"].startswith("LC "))
 
 
 def summary_of(bill: dict) -> str | None:
@@ -389,12 +390,20 @@ def question_of(vote: dict) -> str:
     """The motion without the clerk's tally: 'passed; given immediate effect'."""
     text = re.split(r"(?i)(?<=\w)(?: on a)?\s+Roll Call\b|\s+-\s+AYES:|\s+--\s+Needed\b", vote["motion_text"] or "", flags=re.I)[0].strip(" ;,")
     text = SHORTHAND.get(text.lower(), text)
+    # Montana: "Do Pass" is the whole chamber voting, "do_pass" is a committee.
+    if re.fullmatch(r"Do (Not )?(Pass|Concur|Adopt)( As Amended)?", text):
+        return f"Floor vote: {text.lower()}"
+    if re.fullmatch(r"[a-z]+(_[a-z]+)+", text):
+        return f"Committee vote: {text.replace('_', ' ')}"
     return text[:1].upper() + text[1:] if text else "(not recorded)"
 
 
 # Open States files nearly every motion as a vote on passage, so the clerk's
 # own words are read first. In this order: the first that fits decides.
 MOTIONS = [(re.compile(pattern), kind) for pattern, kind in (
+    (r"^floor vote: do not pass", "against"),
+    (r"^floor vote: do (pass|concur|adopt)", "passage"),
+    (r"^amd-", "amendment"),
     # Vermont often records only that a question was agreed to, not which one
     (r"^which was (dis)?agreed to|^roll call, requested by", "other"),
     (r"^third read and passed with amendments|conference committee report", "passage"),
