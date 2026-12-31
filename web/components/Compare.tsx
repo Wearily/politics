@@ -126,7 +126,6 @@ function Issue({ row, people, profile }: { row: Line; people: Candidate[]; profi
             <li key={person.id}>
               <span className="who small">{person.name}</span>
               <span className="rail" aria-hidden="true">
-                {[0, 25, 50, 75, 100].map((tick) => <span className="tick" key={tick} style={{ left: `${tick}%` }} />)}
                 {you !== null && <span className="youline" style={{ left: `${((you + 1) / 2) * 100}%` }} />}
                 {position && <span className={`mark${position.kind === "stated" ? " rough" : ""}`} style={{ left: `${((position.value + 1) / 2) * 100}%` }} />}
               </span>

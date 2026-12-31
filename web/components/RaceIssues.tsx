@@ -156,7 +156,6 @@ function Line({ value, label, hollow = false, you = false, youAt = null, pressed
   const mark = `mark${hollow ? " rough" : ""}${you ? " you" : ""}${pressed ? " on" : ""}`;
   return (
     <span className="rail thin" title={label}>
-      <span className="tick" style={{ left: "50%" }} />
       {youAt !== null && <span className="youline" style={{ left: left(youAt) }} aria-hidden="true" />}
       {you ? null : onPress
         ? <button className={mark} style={{ left: left(value) }} aria-label={`${label}. Show why.`} aria-expanded={pressed} onClick={onPress} />

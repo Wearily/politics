@@ -157,7 +157,6 @@ function AxisRow({ axis, profile, onAsk }: { axis: Axis; profile: Profile; onAsk
       <h3>{axis.name}</h3>
       <p className="where">{clear ? anchor : `Probably: ${anchor.charAt(0).toLowerCase()}${anchor.slice(1)}`}</p>
       <div className="rail" role="img" aria-label={`${clear ? "From a direct answer" : "Rough estimate"}: ${anchor}`}>
-        {[-1, -0.5, 0, 0.5, 1].map((tick) => <span key={tick} className="tick" style={{ left: place(tick) }} />)}
         {!clear && <span className="range" style={{ left: place(low), width: `calc(${place(high)} - ${place(low)})` }} />}
         <span className={`mark${clear ? "" : " rough"}`} style={{ left: place(estimate.mean) }} />
       </div>

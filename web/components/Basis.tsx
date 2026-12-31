@@ -25,9 +25,11 @@ function standsOf(person: number): Promise<Stand[]> {
 export function Basis({ person, axis, summary, more }: { person: number; axis: string; summary: string; more: boolean }) {
   const [evidence, setEvidence] = useState<StandEvidence[] | null>(null);
   const [failed, setFailed] = useState(false);
+  const [asked, setAsked] = useState(false);
   const load = () => {
     if (evidence) return;
     setFailed(false);
+    setAsked(true);
     standsOf(person).then((stands) => setEvidence(stands.find((stand) => stand.axis === axis)?.evidence ?? []))
       .catch(() => setFailed(true));
   };
@@ -35,7 +37,7 @@ export function Basis({ person, axis, summary, more }: { person: number; axis: s
     <details className="basis" onToggle={(event) => event.currentTarget.open && load()}>
       <summary>{summary}</summary>
       {failed && <p className="soft small">Could not load the list. Close this and open it again to retry.</p>}
-      {!evidence && !failed && <Lines rows={3} />}
+      {asked && !evidence && !failed && <Lines rows={3} />}
       {evidence && <ul>{evidence.map((item, index) => <StandItem key={index} item={item} />)}</ul>}
       {evidence && more && <p className="soft small">Newest shown.</p>}
     </details>

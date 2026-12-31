@@ -77,7 +77,6 @@ function Row({ person, axis, stand }: { person: number; axis: Axis; stand: Stand
         <p className={record ? "how" : "where"}>{says}: {lower(anchor(axis, stated.value))}</p>
       )}
       <div className="rail" role="img" aria-label={[record && `By record: ${anchor(axis, record.value)}`, stated && `${says}: ${anchor(axis, stated.value)}`].filter(Boolean).join(". ")}>
-        {[0, 25, 50, 75, 100].map((tick) => <span className="tick" key={tick} style={{ left: `${tick}%` }} />)}
         {stated && <span className="mark rough" style={{ left: left(stated.value) }} />}
         {record && <span className="mark" style={{ left: left(record.value) }} />}
       </div>
