@@ -267,6 +267,7 @@ def api_page(state: str, session: str, page: int, since: str | None) -> dict:
 
 
 SETTLED_DAYS = 120               # by then a session has held most of its floor votes
+OLDEST_YEARS = 3                 # every legislature meets at least every other year, so an older "newest" session is a mistake
 
 
 def newest_regular(sessions: list[dict], today: str) -> str | None:
@@ -274,12 +275,17 @@ def newest_regular(sessions: list[dict], today: str) -> str | None:
     opened last month has hardly a vote in it, so the one before is read
     instead. Some states' sessions come without a kind, and then only the name
     tells a special one apart."""
+    def opened(item: dict) -> str:      # some are listed without a date, and only the name says the year
+        year = re.search(r"\b20\d\d\b", item.get("name") or "")
+        return item.get("start_date") or (f"{year[0]}-01-01" if year else "9")
+    sessions = [{**item, "start_date": opened(item)} for item in sessions]
     settled = (date.fromisoformat(today) - timedelta(days=SETTLED_DAYS)).isoformat()
-    begun = [item for item in sessions if (item.get("start_date") or "9") <= today and (
+    begun = [item for item in sessions if item["start_date"] <= today and (
         item.get("classification") == "primary"
         or not item.get("classification") and "special" not in (item.get("name") or "").lower())]
     begun = [item for item in begun if item["start_date"] <= settled] or begun
-    return max(begun, key=lambda item: item["start_date"])["identifier"] if begun else None
+    newest = max(begun, key=lambda item: item["start_date"], default=None)
+    return newest["identifier"] if newest and int(newest["start_date"][:4]) > int(today[:4]) - OLDEST_YEARS else None
 
 
 def session_of(state: str, spec: dict, ask: bool = False) -> str | None:
@@ -294,10 +300,13 @@ def session_of(state: str, spec: dict, ask: bool = False) -> str | None:
     if not ask:
         return None
     answer = ask_api(f"jurisdictions/{state}", {"include": "legislative_sessions"})
-    newest = newest_regular(answer.get("legislative_sessions", []), date.today().isoformat())
-    if newest is None:
-        return None
+    listed = answer.get("legislative_sessions", [])
     note.parent.mkdir(parents=True, exist_ok=True)
+    (note.parent / "sessions.json").write_text(json.dumps(listed, indent=1))
+    newest = newest_regular(listed, date.today().isoformat())
+    if newest is None:
+        LAST_DOWNLOAD["no_session"] = f"no recent regular session listed; see {note.parent / 'sessions.json'}"
+        return None
     note.write_text(newest + "\n")
     return newest
 

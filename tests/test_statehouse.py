@@ -77,6 +77,11 @@ def test_the_newest_regular_session_with_or_without_a_kind():
     labeled = [{**item, "classification": "special" if "ss" in item["identifier"] else "primary"} for item in unlabeled]
     assert statehouse.newest_regular(labeled, "2026-12-24") == "2025_26"
     assert statehouse.newest_regular([], "2026-12-24") is None
+    # Texas came back with its 2021 session: an undated one goes by the year in its name, and an old one is never used.
+    old = {"identifier": "87", "name": "87th Legislature (2021)", "classification": "primary", "start_date": "2021-01-12"}
+    undated = {"identifier": "89", "name": "89th Legislature (2025)", "classification": "primary", "start_date": ""}
+    assert statehouse.newest_regular([old, undated], "2027-01-01") == "89"
+    assert statehouse.newest_regular([old], "2027-01-01") is None
     # A session a month old has hardly voted; the finished one before it is read until it has.
     assert statehouse.newest_regular(labeled, "2027-02-11") == "2025_26"
     assert statehouse.newest_regular(labeled, "2027-06-11") == "2027_28"
