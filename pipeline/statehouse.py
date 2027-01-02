@@ -281,7 +281,7 @@ def newest_regular(sessions: list[dict], today: str) -> str | None:
     sessions = [{**item, "start_date": opened(item)} for item in sessions]
     settled = (date.fromisoformat(today) - timedelta(days=SETTLED_DAYS)).isoformat()
     begun = [item for item in sessions if item["start_date"] <= today and (
-        item.get("classification") == "primary"
+        item.get("classification") in ("primary", "regular")
         or not item.get("classification") and "special" not in (item.get("name") or "").lower())]
     begun = [item for item in begun if item["start_date"] <= settled] or begun
     newest = max(begun, key=lambda item: item["start_date"], default=None)

@@ -81,6 +81,9 @@ def test_the_newest_regular_session_with_or_without_a_kind():
     old = {"identifier": "87", "name": "87th Legislature (2021)", "classification": "primary", "start_date": "2021-01-12"}
     undated = {"identifier": "89", "name": "89th Legislature (2025)", "classification": "primary", "start_date": ""}
     assert statehouse.newest_regular([old, undated], "2027-01-01") == "89"
+    dated = {**undated, "identifier": "89R", "classification": "regular", "start_date": "2025-01-14"}      # the other word for it
+    called = {"identifier": "892", "name": "89th Legislature, 2nd Called Session (2025)", "classification": "special", "start_date": "2025-08-15"}
+    assert statehouse.newest_regular([old, dated, called], "2027-01-01") == "89R"
     assert statehouse.newest_regular([old], "2027-01-01") is None
     # A session a month old has hardly voted; the finished one before it is read until it has.
     assert statehouse.newest_regular(labeled, "2027-02-11") == "2025_26"
